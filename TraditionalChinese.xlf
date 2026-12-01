@@ -2,6 +2,14 @@
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
   <file source-language="zh-CN" target-language="zh-TW" datatype="plaintext" original="OmniToolbox">
     <body>
+      <trans-unit id="ActionCastRecastReductionDescription" xml:space="preserve">
+        <source>缩短技能的咏唱与复唱时间，支持忍者快速结印。</source>
+        <target>縮短技能的詠唱與復唱時間，支持忍者快速結印。</target>
+      </trans-unit>
+      <trans-unit id="ActionCastRecastReductionTitle" xml:space="preserve">
+        <source>技能咏唱与复唱缩减</source>
+        <target>技能詠唱與復唱縮減</target>
+      </trans-unit>
       <trans-unit id="AetheryteModelReplacementDescription" xml:space="preserve">
         <source>以太之光换装，切换区域重新后生效！</source>
         <target>以太之光換裝，切換區域重新后生效！</target>
@@ -187,8 +195,8 @@
         <target>自動推薦換裝</target>
       </trans-unit>
       <trans-unit id="AutoRepairDescription" xml:space="preserve">
-        <source>按耐久阈值修理已装备物品，支持自行修理或前往最近修理 NPC。</source>
-        <target>按耐久閾值修理已裝備物品，支持自行修理或前往最近修理 NPC。</target>
+        <source>按耐久阈值修理已装备物品，支持自行修理、前往最近修理 NPC 或委托玩家修理。</source>
+        <target>按耐久閾值修理已裝備物品，支持自行修理、前往最近修理 NPC 或委託玩家修理。</target>
       </trans-unit>
       <trans-unit id="AutoRepairTitle" xml:space="preserve">
         <source>自动修理</source>
@@ -1942,6 +1950,26 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>/omni aetheryte</source>
         <target>/omni aetheryte</target>
       </trans-unit>
+      <trans-unit id="Command.antiknockback.Applied" xml:space="preserve">
+        <source>已开启临时防击退，切换区域时清除。</source>
+        <target>已開啟臨時防擊退，切換區域時清除。</target>
+      </trans-unit>
+      <trans-unit id="Command.antiknockback.Cleared" xml:space="preserve">
+        <source>已清除临时防击退。</source>
+        <target>已清除臨時防擊退。</target>
+      </trans-unit>
+      <trans-unit id="Command.antiknockback.Description" xml:space="preserve">
+        <source>临时开启或关闭防击退（不检测玩家和PVP），重复输入或切换区域时清除。</source>
+        <target>臨時開啟或關閉防擊退（不檢測玩家和PVP），重複輸入或切換區域時清除。</target>
+      </trans-unit>
+      <trans-unit id="Command.antiknockback.Name" xml:space="preserve">
+        <source>临时防击退</source>
+        <target>臨時防擊退</target>
+      </trans-unit>
+      <trans-unit id="Command.antiknockback.Usage" xml:space="preserve">
+        <source>/omni antiknockback</source>
+        <target>/omni antiknockback</target>
+      </trans-unit>
       <trans-unit id="Command.armoirecheck.Description" xml:space="preserve">
         <source>检查收藏柜收录记录</source>
         <target>檢查收藏柜收錄記錄</target>
@@ -2962,6 +2990,34 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>快捷跨界传送</source>
         <target>快捷跨界傳送</target>
       </trans-unit>
+      <trans-unit id="Feature.ActionCastRecastReduction.CastReduction" xml:space="preserve">
+        <source>咏唱缩减</source>
+        <target>詠唱縮減</target>
+      </trans-unit>
+      <trans-unit id="Feature.ActionCastRecastReduction.CastReduction.Help" xml:space="preserve">
+        <source>全局缩短技能咏唱时间，不影响瞬发技能。</source>
+        <target>全局縮短技能詠唱時間，不影響瞬發技能。</target>
+      </trans-unit>
+      <trans-unit id="Feature.ActionCastRecastReduction.DisableInPVP" xml:space="preserve">
+        <source>在 PVP 区域内禁用</source>
+        <target>在 PVP 區域內禁用</target>
+      </trans-unit>
+      <trans-unit id="Feature.ActionCastRecastReduction.FastMudra" xml:space="preserve">
+        <source>忍者快速结印</source>
+        <target>忍者快速結印</target>
+      </trans-unit>
+      <trans-unit id="Feature.ActionCastRecastReduction.FastMudra.Help" xml:space="preserve">
+        <source>移除天、地、人之印的结印公共冷却，不影响充能。</source>
+        <target>移除天、地、人之印的結印公共冷卻，不影響充能。</target>
+      </trans-unit>
+      <trans-unit id="Feature.ActionCastRecastReduction.RecastReduction" xml:space="preserve">
+        <source>复唱缩减</source>
+        <target>復唱縮減</target>
+      </trans-unit>
+      <trans-unit id="Feature.ActionCastRecastReduction.RecastReduction.Help" xml:space="preserve">
+        <source>全局缩短技能复唱时间；缩减过大可能导致技能无法释放。</source>
+        <target>全局縮短技能復唱時間；縮減過大可能導致技能無法釋放。</target>
+      </trans-unit>
       <trans-unit id="Feature.AetheryteModelReplacement.Actions" xml:space="preserve">
         <source>操作</source>
         <target>操作</target>
@@ -3247,6 +3303,26 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
 白名单：仅在表格勾选地图中启用自动接受复活。</source>
         <target>黑名單：除表格勾選地圖外，其他地圖均啟用自動接受復活。
 白名單：僅在表格勾選地圖中啟用自動接受復活。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoAntiKnockback.CommandTemporary" xml:space="preserve">
+        <source>临时开启或关闭防击退（不检测玩家和PVP），重复输入或切换区域时清除。</source>
+        <target>臨時開啟或關閉防擊退（不檢測玩家和PVP），重複輸入或切換區域時清除。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoAntiKnockback.Description" xml:space="preserve">
+        <source>屏蔽自身受到的击退与吸引等强制位移效果。</source>
+        <target>屏蔽自身受到的擊退與吸引等強制位移效果。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoAntiKnockback.DisableInPVP" xml:space="preserve">
+        <source>在 PVP 区域内禁用</source>
+        <target>在 PVP 區域內禁用</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoAntiKnockback.DisableWhenPlayersAround" xml:space="preserve">
+        <source>周围有玩家时禁用</source>
+        <target>周圍有玩家時禁用</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoAntiKnockback.Title" xml:space="preserve">
+        <source>自动防击退</source>
+        <target>自動防擊退</target>
       </trans-unit>
       <trans-unit id="Feature.AutoBoboFarm.Busy" xml:space="preserve">
         <source>其他自动化正在运行。</source>
@@ -4354,6 +4430,58 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>未能抵达陆行鸟广场，请确认传送可用且已解锁该小水晶。</source>
         <target>未能抵達陸行鳥廣場，請確認傳送可用且已解鎖該小水晶。</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Action.Accept" xml:space="preserve">
+        <source>自动接受</source>
+        <target>自動接受</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Action.Decline" xml:space="preserve">
+        <source>自动拒绝</source>
+        <target>自動拒絕</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Column.CharacterName" xml:space="preserve">
+        <source>角色名</source>
+        <target>角色名</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Column.World" xml:space="preserve">
+        <source>世界名</source>
+        <target>世界名</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.CurrentSuffix" xml:space="preserve">
+        <source>{0}（当前）</source>
+        <target>{0}（當前）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Description" xml:space="preserve">
+        <source>按玩家配置自动接受或拒绝收到的组队邀请。</source>
+        <target>按玩家配置自動接受或拒絕收到的組隊邀請。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Empty" xml:space="preserve">
+        <source>暂无配置，右键目标玩家或在聊天框右键玩家名即可添加。</source>
+        <target>暫無配置，右鍵目標玩家或在聊天框右鍵玩家名即可添加。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Menu" xml:space="preserve">
+        <source>自动处理组队邀请</source>
+        <target>自動處理組隊邀請</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.NotLoggedIn" xml:space="preserve">
+        <source>请先登录角色后再查看当前角色的配置。</source>
+        <target>請先登錄角色后再查看當前角色的配置。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Notify.Accepted" xml:space="preserve">
+        <source>已自动接受来自 {0} 的组队邀请。</source>
+        <target>已自動接受來自 {0} 的組隊邀請。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Notify.Declined" xml:space="preserve">
+        <source>已自动拒绝来自 {0} 的组队邀请。</source>
+        <target>已自動拒絕來自 {0} 的組隊邀請。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Notify.RuleSet" xml:space="preserve">
+        <source>已将 {0} 设为{1}组队邀请。</source>
+        <target>已將 {0} 設為{1}組隊邀請。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Title" xml:space="preserve">
+        <source>自动处理组队邀请</source>
+        <target>自動處理組隊邀請</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoHideModel.Beasts" xml:space="preserve">
         <source>魔兽</source>
         <target>魔獸</target>
@@ -5253,12 +5381,12 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>未找到{0}。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.NavigationNotReady" xml:space="preserve">
-        <source>进入天穹街后，vnavmesh 导航网格未能准备完成。</source>
-        <target>進入天穹街后，vnavmesh 導航網格未能準備完成。</target>
+        <source>进入天穹街后，vnavmesh / vnavmesh CN 导航网格未能准备完成。</source>
+        <target>進入天穹街后，vnavmesh / vnavmesh CN 導航網格未能準備完成。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.NavigationUnavailable" xml:space="preserve">
-        <source>vnavmesh 未安装或未启用。</source>
-        <target>vnavmesh 未安裝或未啟用。</target>
+        <source>vnavmesh / vnavmesh CN 未安装或未启用。</source>
+        <target>vnavmesh / vnavmesh CN 未安裝或未啟用。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.NoItemsToSubmit" xml:space="preserve">
         <source>生产结束，但背包中没有可提交的目标物品，可能已无法继续制作</source>
@@ -5689,8 +5817,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>等待交互結束后打開{0}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.WaitingForNavigationReady" xml:space="preserve">
-        <source>玩家已可动，等待 vnavmesh 导航网格准备完成</source>
-        <target>玩家已可動，等待 vnavmesh 導航網格準備完成</target>
+        <source>玩家已可动，等待 vnavmesh / vnavmesh CN 导航网格准备完成</source>
+        <target>玩家已可動，等待 vnavmesh / vnavmesh CN 導航網格準備完成</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.WaitingForPlayerMovable" xml:space="preserve">
         <source>已进入天穹街，等待玩家恢复可动</source>
@@ -6327,6 +6455,122 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoMateriaExtraction.Scope" xml:space="preserve">
         <source>精制范围</source>
         <target>精制范圍</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.AutoConfirm" xml:space="preserve">
+        <source>队员请先启用自动确认参加任务。</source>
+        <target>隊員請先啟用自動確認參加任務。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.BossModMissingModule" xml:space="preserve">
+        <source>当前 BossMod Reborn 缺少深读商客奇谭首领模块，请更新插件。</source>
+        <target>當前 BossMod Reborn 缺少深讀商客奇譚首領模塊，請更新插件。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.Busy" xml:space="preserve">
+        <source>请先停止其他自动化和导航。</source>
+        <target>請先停止其他自動化和導航。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.Changed" xml:space="preserve">
+        <source>角色、队伍或副本状态已变更，请停止后重新开始。</source>
+        <target>角色、隊伍或副本狀態已變更，請停止后重新開始。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.CombatFailed" xml:space="preserve">
+        <source>战斗或机制接管异常，请检查循环插件与 BossMod Reborn 状态。</source>
+        <target>戰斗或機制接管異常，請檢查循環插件與 BossMod Reborn 狀態。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.Description" xml:space="preserve">
+        <source>自动完成深读商客奇谭的排本、战斗、开箱与退本，并按设定轮数循环，支持 2～4 人小队。</source>
+        <target>自動完成深讀商客奇譚的排本、戰鬥、開箱與退本，並按設定輪數循環，支援 2～4 人小隊。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.EarlyExit" xml:space="preserve">
+        <source>已提前离本，本轮未计入。</source>
+        <target>已提前離本，本輪未計入。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.LeaderStatus" xml:space="preserve">
+        <source>当前为 队长模式，负责排本与重复进本。</source>
+        <target>當前為 隊長模式，負責排本與重復進本。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.MemberStatus" xml:space="preserve">
+        <source>当前为 队员模式，跟随队长完成目标轮数。</source>
+        <target>當前為 隊員模式，跟隨隊長完成目標輪數。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.NavigationFailed" xml:space="preserve">
+        <source>副本内自动寻路失败，请检查 vnavmesh / vnavmesh CN 状态后继续。</source>
+        <target>副本內自動尋路失敗，請檢查 vnavmesh / vnavmesh CN 狀態后繼續。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.Party" xml:space="preserve">
+        <source>需要 2～4 人固定小队，且全员队伍信息可用。</source>
+        <target>需要 2～4 人固定小隊，且全員隊伍資訊可用。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.Pause" xml:space="preserve">
+        <source>暂停</source>
+        <target>暫停</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.Resume" xml:space="preserve">
+        <source>继续</source>
+        <target>繼續</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.ReturnDelay" xml:space="preserve">
+        <source>自动返回</source>
+        <target>自動返回</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.ReturnDelayHelp" xml:space="preserve">
+        <source>开启“原地复活”时，角色死亡立即触发原地复活，不考虑延迟；
+没有“原地复活”权限时，所有角色死亡自动返回重新开始。</source>
+        <target>開啟「原地復活」時，角色死亡立即觸發原地復活，不考慮延遲；
+沒有「原地復活」權限時，所有角色死亡自動返回重新開始。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.Runs" xml:space="preserve">
+        <source>目标轮数</source>
+        <target>目標輪數</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.Start" xml:space="preserve">
+        <source>开始</source>
+        <target>開始</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.StartOutside" xml:space="preserve">
+        <source>请在副本外开始，以便记录完整的三场战斗。</source>
+        <target>請在副本外開始，以便記錄完整的三場戰斗。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.Stop" xml:space="preserve">
+        <source>停止</source>
+        <target>停止</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.StartHelp" xml:space="preserve">
+        <source>本功能需要同步开启“自动开启宝箱”“自动修理”等推荐功能，关于修理部分，最好是自行修理或者委托一个队内玩家帮忙修理。出本时会预留一分钟的时间寻找NPC修理，最好停留在修理NPC附近。自动深读功能运行期间，临时屏蔽玩家检测，目的是执行“原地复活”与“自动防击退”逻辑。
+另外，如果使用奶妈请使用AE或PR版本的ACR，RSR我的体感是奶人逻辑很差，而且不会释放减伤，因为本人RSR用的比较少，所以也可能是设置不对。
+队伍组成部分：四人小队最好是 1T 1N 2D，队内一个人带多变复活与多变治疗，其余技能随意。
+特别说明：为什么强制要求开启Omni的“自动调整移速”，首先是部分机制移动需要时间，其次就是人鱼这个BOSS的强制移动机制，原本只需要移动18m的距离，开启移速后会根据移速的倍率移动出超出安全计算的距离，比如30多米的情况都可能，直接就走出电网外了，所以这个机制触发时会强制移速为1x。</source>
+        <target>本功能需要同步開啟「自動開啟寶箱」「自動修理」等推薦功能，關於修理部分，最好是自行修理或者委託一個隊內玩家幫忙修理。出本時會預留一分鐘的時間尋找NPC修理，最好停留在修理NPC附近。自動深讀功能運行期間，臨時屏蔽玩家檢測，目的是執行「原地復活」與「自動防擊退」邏輯。
+另外，如果使用奶媽請使用AE或PR版本的ACR，RSR我的體感是奶人邏輯很差，而且不會釋放減傷，因為本人RSR用的比較少，所以也可能是設置不對。
+隊伍組成部分：四人小隊最好是 1T 1N 2D，隊內一個人帶多變復活與多變治療，其餘技能隨意。
+特別說明：為什麼強制要求開啟Omni的「自動調整移速」，首先是部分機制移動需要時間，其次就是人魚這個BOSS的強制移動機制，原本只需要移動18m的距離，開啟移速後會根據移速的倍率移動出超出安全計算的距離，比如30多米的情況都可能，直接就走出電網外了，所以這個機制觸發時會強制移速為1x。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.RequiredModules" xml:space="preserve">
+        <source>请先启用推荐功能：{0}。</source>
+        <target>請先啟用推薦功能：{0}。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.RequiredModulesSeparator" xml:space="preserve">
+        <source>、</source>
+        <target>、</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.Timeout" xml:space="preserve">
+        <source>等待超时</source>
+        <target>等待超時</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.Title" xml:space="preserve">
+        <source>自动深读商客奇谭</source>
+        <target>自動深讀商客奇譚</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.TreasureModuleRequired" xml:space="preserve">
+        <source>请先启用自动开启宝箱。</source>
+        <target>請先啟用自動開啟寶箱。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.VariantActionModuleRequired" xml:space="preserve">
+        <source>请先启用自动使用多变技能。</source>
+        <target>請先啟用自動使用多變技能。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.Wipes" xml:space="preserve">
+        <source>同一首领已连续团灭两次。</source>
+        <target>同一首領已連續團滅兩次。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMining.Status.Failed" xml:space="preserve">
         <source>自动挖矿运行失败，请查看日志</source>
@@ -7368,6 +7612,38 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>自行修理优先</source>
         <target>自行修理優先</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoRepair.PlayerRequest" xml:space="preserve">
+        <source>委托玩家修理</source>
+        <target>委託玩家修理</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRepair.Menu" xml:space="preserve">
+        <source>自动委托对方修理</source>
+        <target>自動委託對方修理</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRepair.MenuAdded" xml:space="preserve">
+        <source>{0}（已添加）</source>
+        <target>{0}（已添加）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRepair.Column.CharacterName" xml:space="preserve">
+        <source>角色名</source>
+        <target>角色名</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRepair.Column.World" xml:space="preserve">
+        <source>世界名</source>
+        <target>世界名</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRepair.Empty" xml:space="preserve">
+        <source>暂无委托对象，右键目标玩家或在聊天框右键玩家名即可添加。</source>
+        <target>暫無委託對象，右鍵目標玩家或在聊天框右鍵玩家名即可添加。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRepair.NotLoggedIn" xml:space="preserve">
+        <source>请先登录角色后再查看当前角色的配置。</source>
+        <target>請先登錄角色后再查看當前角色的配置。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRepair.Notify.TargetAdded" xml:space="preserve">
+        <source>已将 {0} 添加为自动委托修理对象。</source>
+        <target>已將 {0} 添加為自動委託修理對象。</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoRepair.Mode" xml:space="preserve">
         <source>模式：</source>
         <target>模式：</target>
@@ -7375,10 +7651,12 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoRepair.Mode.Help" xml:space="preserve">
         <source>自行修理：自己修，备齐暗物质；
 NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
-自行修理优先：优先判断自身是否具备修理条件，如暗物质不足，修理等级不符合等情况时，寻找最近NPC修理装备。</source>
+自行修理优先：优先判断自身是否具备修理条件，如暗物质不足，修理等级不符合等情况时，寻找最近NPC修理装备；
+委托玩家修理：目标在自身45米范围内时，自动委托对方完成修理，需双方都开启“自动修理”。</source>
         <target>自行修理：自己修，備齊暗物質；
 NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
-自行修理優先：優先判斷自身是否具備修理條件，如暗物質不足，修理等級不符合等情況時，尋找最近NPC修理裝備。</target>
+自行修理優先：優先判斷自身是否具備修理條件，如暗物質不足，修理等級不符合等情況時，尋找最近NPC修理裝備；
+委託玩家修理：目標在自身45米範圍內時，自動委託對方完成修理，需雙方都開啟「自動修理」。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRepair.NearbyNPC" xml:space="preserve">
         <source>NPC修理</source>
@@ -8611,8 +8889,8 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>目標 NPC 距離過遠，請靠近后重試</target>
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.npc_path_failed" xml:space="preserve">
-        <source>未能走到「{0}」的 NPC 附近，请检查 vnavmesh 或手动靠近。</source>
-        <target>未能走到「{0}」的 NPC 附近，請檢查 vnavmesh 或手動靠近。</target>
+        <source>未能走到「{0}」的 NPC 附近，请检查 vnavmesh / vnavmesh CN 或手动靠近。</source>
+        <target>未能走到「{0}」的 NPC 附近，請檢查 vnavmesh / vnavmesh CN 或手動靠近。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.npc_roulette_unavailable" xml:space="preserve">
         <source>当前 NPC 对局未包含天选规则</source>
@@ -9077,6 +9355,40 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
       <trans-unit id="Feature.AutoUseUncollectedItems.SecretRecipeBooks" xml:space="preserve">
         <source>秘籍</source>
         <target>秘籍</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseVariantAction.Cure.Help" xml:space="preserve">
+        <source>治疗阈值：目标血量低于此阈值时指定触发。</source>
+        <target>治療閾值：目標血量低于此閾值時指定觸發。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseVariantAction.Description" xml:space="preserve">
+        <source>在多变迷宫中按设定的血量、状态剩余时间及死刑/AOE条件自动释放已装备的多变技能。</source>
+        <target>在多變迷宮中按設定的血量、狀態剩余時間及死刑/AOE條件自動釋放已裝備的多變技能。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseVariantAction.EagleEyeShot.Help" xml:space="preserve">
+        <source>目标血量不低于此值时冷却结束即释放。</source>
+        <target>目標血量不低于此值時冷卻結束即釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseVariantAction.Raise.Help" xml:space="preserve">
+        <source>复活延迟：队友倒地后的复活延迟，兼容复活II。</source>
+        <target>復活延遲：隊友倒地后的復活延遲，兼容復活II。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseVariantAction.Rampart.Help" xml:space="preserve">
+        <source>死刑、AOE或血量低于50%且无护盾时立即释放；
+其余情况BUFF剩余时间低于此时间阈值时自动释放。</source>
+        <target>死刑、AOE或血量低于50%且無護盾時立即釋放；
+其余情況BUFF剩余時間低于此時間閾值時自動釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseVariantAction.SpiritDart.Help" xml:space="preserve">
+        <source>DOT阈值：目标血量低于此阈值时不使用，正常DOT剩余3秒时补DOT。</source>
+        <target>DOT閾值：目標血量低于此閾值時不使用，正常DOT剩余3秒時補DOT。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseVariantAction.Title" xml:space="preserve">
+        <source>自动使用多变技能</source>
+        <target>自動使用多變技能</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseVariantAction.Ultimatum.Help" xml:space="preserve">
+        <source>战斗中仇恨上升剩余时间低于此阈值时自动使用，默认3秒。</source>
+        <target>戰斗中仇恨上升剩余時間低于此閾值時自動使用，默認3秒。</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundChatReminder.Party" xml:space="preserve">
         <source>小队频道</source>
@@ -12797,8 +13109,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>無間隔</target>
       </trans-unit>
       <trans-unit id="Feature.InnEntry.AutoPathUnavailable" xml:space="preserve">
-        <source>无法靠近旅馆接待员，请确认自动寻路与 vnavmesh 已启用，且目标地图的寻路网格可用。</source>
-        <target>無法靠近旅館接待員，請確認自動尋路與 vnavmesh 已啟用，且目標地圖的尋路網格可用。</target>
+        <source>无法靠近旅馆接待员，请确认自动寻路与 vnavmesh / vnavmesh CN 已启用，且目标地图的寻路网格可用。</source>
+        <target>無法靠近旅館接待員，請確認自動尋路與 vnavmesh / vnavmesh CN 已啟用，且目標地圖的尋路網格可用。</target>
       </trans-unit>
       <trans-unit id="Feature.InnEntry.CommandDescription" xml:space="preserve">
         <source>一键进入旅馆</source>
@@ -17451,12 +17763,12 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>近戰輸出</target>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.Flow.NavmeshPending" xml:space="preserve">
-        <source>vnavmesh 尚未就绪</source>
-        <target>vnavmesh 尚未就緒</target>
+        <source>vnavmesh / vnavmesh CN 尚未就绪</source>
+        <target>vnavmesh / vnavmesh CN 尚未就緒</target>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.Flow.OfficerArrivalFailed" xml:space="preserve">
-        <source>vnavmesh 未能到达义军司令部军官</source>
-        <target>vnavmesh 未能到達義軍司令部軍官</target>
+        <source>vnavmesh / vnavmesh CN 未能到达义军司令部军官</source>
+        <target>vnavmesh / vnavmesh CN 未能到達義軍司令部軍官</target>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.Flow.OfficerDialogPending" xml:space="preserve">
         <source>等待义军司令部军官对话窗口</source>
@@ -17483,8 +17795,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>尋路暫時中斷，正在從當前位置重新規劃</target>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.Flow.PathRetry" xml:space="preserve">
-        <source>vnavmesh 暂时未接受路线，正在重试</source>
-        <target>vnavmesh 暫時未接受路線，正在重試</target>
+        <source>vnavmesh / vnavmesh CN 暂时未接受路线，正在重试</source>
+        <target>vnavmesh / vnavmesh CN 暫時未接受路線，正在重試</target>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.Flow.PlayerPending" xml:space="preserve">
         <source>等待角色对象加载</source>
@@ -17641,8 +17953,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>正在傳送至延夏</target>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.Flow.TransitArrivalFailed" xml:space="preserve">
-        <source>vnavmesh 未能到达内部以太之光</source>
-        <target>vnavmesh 未能到達內部以太之光</target>
+        <source>vnavmesh / vnavmesh CN 未能到达内部以太之光</source>
+        <target>vnavmesh / vnavmesh CN 未能到達內部以太之光</target>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.Flow.TransitCompleted" xml:space="preserve">
         <source>内部传送完成，继续前往活动</source>
@@ -18093,8 +18405,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>正在使用解讀技能</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.DependenciesMissing" xml:space="preserve">
-        <source>请启用自动寻路、vnavmesh 和 BossMod Reborn，并停用原版 BossMod。</source>
-        <target>請啟用自動尋路、vnavmesh 和 BossMod Reborn，并停用原版 BossMod。</target>
+        <source>请启用自动寻路、vnavmesh / vnavmesh CN 和 BossMod Reborn，并停用原版 BossMod。</source>
+        <target>請啟用自動尋路、vnavmesh / vnavmesh CN 和 BossMod Reborn，并停用原版 BossMod。</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.Digging" xml:space="preserve">
         <source>正在挖掘宝箱</source>
@@ -21464,9 +21776,13 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>插件接口 {0} 不可用，请检查插件版本。</source>
         <target>插件接口 {0} 不可用，請檢查插件版本。</target>
       </trans-unit>
+      <trans-unit id="Requirements.Failure.lazyloot_unavailable" xml:space="preserve">
+        <source>请先启用 LazyLoot。</source>
+        <target>請先啟用 LazyLoot。</target>
+      </trans-unit>
       <trans-unit id="Requirements.Failure.navigation_ipc_unavailable" xml:space="preserve">
-        <source>vnavmesh 接口 {0} 不可用，请检查插件版本。</source>
-        <target>vnavmesh 接口 {0} 不可用，請檢查插件版本。</target>
+        <source>vnavmesh / vnavmesh CN 接口 {0} 不可用，请检查插件版本。</source>
+        <target>vnavmesh / vnavmesh CN 接口 {0} 不可用，請檢查插件版本。</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.prome_acr_unavailable" xml:space="preserve">
         <source>PromeRotation 未为当前职业加载 ACR，请在插件中配置。</source>
@@ -21497,8 +21813,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>請先啟用 Rotation Solver Reborn。</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.vnavmesh_unavailable" xml:space="preserve">
-        <source>请先启用 vnavmesh。</source>
-        <target>請先啟用 vnavmesh。</target>
+        <source>请先启用 vnavmesh 或 vnavmesh CN（推荐 CN 版）。</source>
+        <target>請先啟用 vnavmesh 或 vnavmesh CN（推薦 CN 版）。</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.wrathcombo_conflict" xml:space="preserve">
         <source>请先停用 WrathCombo，避免 AutoDuty CN 同时控制其他循环插件。</source>
@@ -21536,6 +21852,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>Item Vendor Location</source>
         <target>Item Vendor Location</target>
       </trans-unit>
+      <trans-unit id="Requirements.Plugin.LazyLoot" xml:space="preserve">
+        <source>LazyLoot</source>
+        <target>LazyLoot</target>
+      </trans-unit>
       <trans-unit id="Requirements.Plugin.PriceInsight" xml:space="preserve">
         <source>Price Insight</source>
         <target>Price Insight</target>
@@ -21565,8 +21885,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>執行副本路線和刷本流程，必須使用 YouShu 維護的 AutoDuty CN。</target>
       </trans-unit>
       <trans-unit id="Requirements.Reason.BossMod" xml:space="preserve">
-        <source>提供战斗机制提示和自动避让，需启用 BossMod Reborn。</source>
-        <target>提供戰斗機制提示和自動避讓，需啟用 BossMod Reborn。</target>
+        <source>提供战斗机制提示和自动避让，需启用 BossMod Reborn AI ON。</source>
+        <target>提供戰斗機制提示和自動避讓，需啟用 BossMod Reborn AI ON。</target>
       </trans-unit>
       <trans-unit id="Requirements.Reason.DCTravelerX" xml:space="preserve">
         <source>所有跨大区功能的前置插件。</source>
@@ -21575,6 +21895,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Requirements.Reason.DuplicateTooltip" xml:space="preserve">
         <source>悬浮窗绘制内容重复，请择一使用。</source>
         <target>懸浮窗繪制內容重復，請擇一使用。</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Reason.LazyLoot" xml:space="preserve">
+        <source>提供战利品自动投掷，需要获取战利品的角色开启需求，其余人选择贪婪或者放弃。</source>
+        <target>提供戰利品自動投擲，需要獲取戰利品的角色開啟需求，其余人選擇貪婪或者放棄。</target>
       </trans-unit>
       <trans-unit id="Requirements.Reason.Rotation" xml:space="preserve">
         <source>只需启用一个循环插件，并为当前职业配置可用ACR。</source>
@@ -21589,8 +21913,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>Tooltip 分類中的 Extra Information for Tooltips、Item Hotkeys、Materia Stats、Precise Durability、Precise Spiritbond、Preview Unlockable Items、Show Collectable Rewards、Show Glamour in Item Name、Show ID、Show Painting Preview、Track Outfits 等功能會產生重復內容。</target>
       </trans-unit>
       <trans-unit id="Requirements.Reason.Vnavmesh" xml:space="preserve">
-        <source>提供自动寻路和移动。推荐使用 vnavmesh CN，需等待当前地图的导航网格加载完成。</source>
-        <target>提供自動尋路和移動。推薦使用 vnavmesh CN，需等待當前地圖的導航網格加載完成。</target>
+        <source>提供自动寻路和移动。原版 vnavmesh 与 vnavmesh CN 均可正常使用（推荐使用 CN 版），需等待当前地图的导航网格加载完成。</source>
+        <target>提供自動尋路和移動。原版 vnavmesh 與 vnavmesh CN 均可正常使用（推薦使用 CN 版），需等待當前地圖的導航網格加載完成。</target>
       </trans-unit>
       <trans-unit id="Requirements.Required.Title" xml:space="preserve">
         <source>必需插件</source>
@@ -21919,8 +22243,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>懸浮窗：</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.AutoPath.Help" xml:space="preserve">
-        <source>自动寻路需要启用 vnavmesh，推荐使用 vnavmesh CN。</source>
-        <target>自動尋路需要啟用 vnavmesh，推薦使用 vnavmesh CN。</target>
+        <source>自动寻路支持原版 vnavmesh 或 vnavmesh CN，推荐使用 vnavmesh CN。</source>
+        <target>自動尋路支持原版 vnavmesh 或 vnavmesh CN，推薦使用 vnavmesh CN。</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.CommandDisplayMode" xml:space="preserve">
         <source>命令显示模式</source>
