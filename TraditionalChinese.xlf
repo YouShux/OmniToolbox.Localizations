@@ -13076,6 +13076,82 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>无视骑乘限制</source>
         <target>無視騎乘限制</target>
       </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Arrived" xml:space="preserve">
+        <source>已到达目标服务器</source>
+        <target>已到達目標服務器</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Busy" xml:space="preserve">
+        <source>已有跨界排队或迁移正在进行</source>
+        <target>已有跨界排隊或遷移正在進行</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Cancelled" xml:space="preserve">
+        <source>游戏已取消申请</source>
+        <target>游戲已取消申請</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.CommandDescription" xml:space="preserve">
+        <source>在当前位置申请前往指定服务器</source>
+        <target>在當前位置申請前往指定服務器</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Current" xml:space="preserve">
+        <source>当前服务器：{0}</source>
+        <target>當前服務器：{0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Description" xml:space="preserve">
+        <source>在当前位置尝试申请跨服，不自动传送至主城。能否成功以游戏实际结果为准。</source>
+        <target>在當前位置嘗試申請跨服，不自動傳送至主城。能否成功以游戲實際結果為準。</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Help" xml:space="preserve">
+        <source>每次点击只申请一次，不修改角色坐标。排队和错误请查看游戏提示。</source>
+        <target>每次點擊只申請一次，不修改角色坐標。排隊和錯誤請查看游戲提示。</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.InvalidTarget" xml:space="preserve">
+        <source>请选择其他有效服务器</source>
+        <target>請選擇其他有效服務器</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.MissingAgent" xml:space="preserve">
+        <source>跨界传送入口不可用</source>
+        <target>跨界傳送入口不可用</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Ready" xml:space="preserve">
+        <source>尚未申请</source>
+        <target>尚未申請</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Request" xml:space="preserve">
+        <source>原地申请</source>
+        <target>原地申請</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Requested" xml:space="preserve">
+        <source>已调用原生申请入口，等待游戏响应</source>
+        <target>已調用原生申請入口，等待游戲響應</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Reset" xml:space="preserve">
+        <source>结束观察</source>
+        <target>結束觀察</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Select" xml:space="preserve">
+        <source>请选择目标服务器</source>
+        <target>請選擇目標服務器</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Source" xml:space="preserve">
+        <source>申请起点：{0}（区域 {1}）</source>
+        <target>申請起點：{0}（區域 {1}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Target" xml:space="preserve">
+        <source>目标服务器</source>
+        <target>目標服務器</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Title" xml:space="preserve">
+        <source>原地跨服（实验）</source>
+        <target>原地跨服（實驗）</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Unavailable" xml:space="preserve">
+        <source>请在国服登录并结束战斗、副本、过场和读图后操作</source>
+        <target>請在國服登錄并結束戰斗、副本、過場和讀圖后操作</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Unconfirmed" xml:space="preserve">
+        <source>尚未确认到达，请查看游戏排队状态或错误提示</source>
+        <target>尚未確認到達，請查看游戲排隊狀態或錯誤提示</target>
+      </trans-unit>
       <trans-unit id="Feature.InfiniteReturn.DisableInPVP" xml:space="preserve">
         <source>在 PVP 区域内禁用</source>
         <target>在 PVP 區域內禁用</target>

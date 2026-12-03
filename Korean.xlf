@@ -8937,6 +8937,82 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <source>服务器</source>
         <target>서버</target>
       </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Arrived" xml:space="preserve">
+        <source>已到达目标服务器</source>
+        <target>목적지 서버에 도착했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Busy" xml:space="preserve">
+        <source>已有跨界排队或迁移正在进行</source>
+        <target>이미 서버 이동 대기 중이거나 이동 중입니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Cancelled" xml:space="preserve">
+        <source>游戏已取消申请</source>
+        <target>게임에서 요청을 취소했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.CommandDescription" xml:space="preserve">
+        <source>在当前位置申请前往指定服务器</source>
+        <target>현재 위치에서 지정한 서버로 이동을 요청합니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Current" xml:space="preserve">
+        <source>当前服务器：{0}</source>
+        <target>현재 서버: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Description" xml:space="preserve">
+        <source>在当前位置尝试申请跨服，不自动传送至主城。能否成功以游戏实际结果为准。</source>
+        <target>시작 도시로 자동 텔레포하지 않고 현재 위치에서 서버 이동을 요청합니다. 성공 여부는 실제 게임 내 결과로 확인하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Help" xml:space="preserve">
+        <source>每次点击只申请一次，不修改角色坐标。排队和错误请查看游戏提示。</source>
+        <target>클릭할 때마다 한 번만 요청하며 캐릭터 좌표는 변경하지 않습니다. 대기 상태와 오류는 게임 내 안내를 확인하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.InvalidTarget" xml:space="preserve">
+        <source>请选择其他有效服务器</source>
+        <target>현재 서버와 다른 유효한 서버를 선택하세요</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.MissingAgent" xml:space="preserve">
+        <source>跨界传送入口不可用</source>
+        <target>서버 이동 기능을 사용할 수 없습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Ready" xml:space="preserve">
+        <source>尚未申请</source>
+        <target>아직 요청하지 않음</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Request" xml:space="preserve">
+        <source>原地申请</source>
+        <target>현재 위치에서 요청</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Requested" xml:space="preserve">
+        <source>已调用原生申请入口，等待游戏响应</source>
+        <target>게임의 요청 처리를 호출했습니다. 응답을 기다리는 중입니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Reset" xml:space="preserve">
+        <source>结束观察</source>
+        <target>관찰 종료</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Select" xml:space="preserve">
+        <source>请选择目标服务器</source>
+        <target>목적지 서버를 선택하세요</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Source" xml:space="preserve">
+        <source>申请起点：{0}（区域 {1}）</source>
+        <target>요청 시작 위치: {0} (지역 {1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Target" xml:space="preserve">
+        <source>目标服务器</source>
+        <target>목적지 서버</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Title" xml:space="preserve">
+        <source>原地跨服（实验）</source>
+        <target>현재 위치에서 서버 이동 (실험 기능)</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Unavailable" xml:space="preserve">
+        <source>请在国服登录并结束战斗、副本、过场和读图后操作</source>
+        <target>중국 서비스에 로그인하고 전투, 임무, 컷신, 지역 로딩을 마친 후 이용하세요</target>
+      </trans-unit>
+      <trans-unit id="Feature.InPlaceWorldTravel.Unconfirmed" xml:space="preserve">
+        <source>尚未确认到达，请查看游戏排队状态或错误提示</source>
+        <target>도착이 확인되지 않았습니다. 게임 내 대기 상태나 오류 안내를 확인하세요</target>
+      </trans-unit>
       <trans-unit id="Feature.InfiniteReturn.DisableInPVP" xml:space="preserve">
         <source>在 PVP 区域内禁用</source>
         <target>PVP 지역에서 비활성화</target>
