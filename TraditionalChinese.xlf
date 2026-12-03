@@ -196,7 +196,7 @@
       </trans-unit>
       <trans-unit id="AutoRepairDescription" xml:space="preserve">
         <source>按耐久阈值修理已装备物品，支持自行修理、前往最近修理 NPC 或委托玩家修理。</source>
-        <target>按耐久閾值修理已裝備物品，支持自行修理、前往最近修理 NPC 或委託玩家修理。</target>
+        <target>按耐久閾值修理已裝備物品，支持自行修理、前往最近修理 NPC 或委托玩家修理。</target>
       </trans-unit>
       <trans-unit id="AutoRepairTitle" xml:space="preserve">
         <source>自动修理</source>
@@ -1960,7 +1960,7 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       </trans-unit>
       <trans-unit id="Command.antiknockback.Description" xml:space="preserve">
         <source>临时开启或关闭防击退（不检测玩家和PVP），重复输入或切换区域时清除。</source>
-        <target>臨時開啟或關閉防擊退（不檢測玩家和PVP），重複輸入或切換區域時清除。</target>
+        <target>臨時開啟或關閉防擊退（不檢測玩家和PVP），重復輸入或切換區域時清除。</target>
       </trans-unit>
       <trans-unit id="Command.antiknockback.Name" xml:space="preserve">
         <source>临时防击退</source>
@@ -2983,8 +2983,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>更快的搜索結果</target>
       </trans-unit>
       <trans-unit id="FastWorldTravelDescription" xml:space="preserve">
-        <source>提供快捷跨大区传送，并支持通过 DTR 信息栏或命令选择目标服务器。跨大区需安装并启用 DCTravelerX。</source>
-        <target>提供快捷跨大區傳送，并支持通過 DTR 信息欄或命令選擇目標服務器。跨大區需安裝并啟用 DCTravelerX。</target>
+        <source>提供快捷跨界传送，并支持通过 DTR 信息栏或命令选择目标服务器。</source>
+        <target>提供快捷跨界傳送，并支持通過 DTR 信息欄或命令選擇目標服務器。</target>
       </trans-unit>
       <trans-unit id="FastWorldTravelTitle" xml:space="preserve">
         <source>快捷跨界传送</source>
@@ -3306,7 +3306,7 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoAntiKnockback.CommandTemporary" xml:space="preserve">
         <source>临时开启或关闭防击退（不检测玩家和PVP），重复输入或切换区域时清除。</source>
-        <target>臨時開啟或關閉防擊退（不檢測玩家和PVP），重複輸入或切換區域時清除。</target>
+        <target>臨時開啟或關閉防擊退（不檢測玩家和PVP），重復輸入或切換區域時清除。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoAntiKnockback.Description" xml:space="preserve">
         <source>屏蔽自身受到的击退与吸引等强制位移效果。</source>
@@ -6428,10 +6428,6 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>重新登录到配置的目标角色</source>
         <target>重新登錄到配置的目標角色</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoLogin.DataCenterUnavailable" xml:space="preserve">
-        <source>DCTravelerX 登录接口未就绪，已停止自动登录。</source>
-        <target>DCTravelerX 登錄接口未就緒，已停止自動登錄。</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoLogin.Delete" xml:space="preserve">
         <source>删除</source>
         <target>刪除</target>
@@ -6478,7 +6474,7 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Description" xml:space="preserve">
         <source>自动完成深读商客奇谭的排本、战斗、开箱与退本，并按设定轮数循环，支持 2～4 人小队。</source>
-        <target>自動完成深讀商客奇譚的排本、戰鬥、開箱與退本，並按設定輪數循環，支援 2～4 人小隊。</target>
+        <target>自動完成深讀商客奇譚的排本、戰斗、開箱與退本，并按設定輪數循環，支持 2～4 人小隊。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.EarlyExit" xml:space="preserve">
         <source>已提前离本，本轮未计入。</source>
@@ -6498,11 +6494,19 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Party" xml:space="preserve">
         <source>需要 2～4 人固定小队，且全员队伍信息可用。</source>
-        <target>需要 2～4 人固定小隊，且全員隊伍資訊可用。</target>
+        <target>需要 2～4 人固定小隊，且全員隊伍信息可用。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Pause" xml:space="preserve">
         <source>暂停</source>
         <target>暫停</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.RequiredModules" xml:space="preserve">
+        <source>请先启用推荐功能：{0}。</source>
+        <target>請先啟用推薦功能：{0}。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.RequiredModulesSeparator" xml:space="preserve">
+        <source>、</source>
+        <target>、</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Resume" xml:space="preserve">
         <source>继续</source>
@@ -6515,8 +6519,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoMerchantsTale.ReturnDelayHelp" xml:space="preserve">
         <source>开启“原地复活”时，角色死亡立即触发原地复活，不考虑延迟；
 没有“原地复活”权限时，所有角色死亡自动返回重新开始。</source>
-        <target>開啟「原地復活」時，角色死亡立即觸發原地復活，不考慮延遲；
-沒有「原地復活」權限時，所有角色死亡自動返回重新開始。</target>
+        <target>開啟“原地復活”時，角色死亡立即觸發原地復活，不考慮延遲；
+沒有“原地復活”權限時，所有角色死亡自動返回重新開始。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Runs" xml:space="preserve">
         <source>目标轮数</source>
@@ -6526,6 +6530,16 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>开始</source>
         <target>開始</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.StartHelp" xml:space="preserve">
+        <source>本功能需要同步开启“自动开启宝箱”“自动修理”等推荐功能，关于修理部分，最好是自行修理或者委托一个队内玩家帮忙修理。出本时会预留一分钟的时间寻找NPC修理，最好停留在修理NPC附近。自动深读功能运行期间，临时屏蔽玩家检测，目的是执行“原地复活”与“自动防击退”逻辑。
+另外，如果使用奶妈请使用AE或PR版本的ACR，RSR我的体感是奶人逻辑很差，而且不会释放减伤，因为本人RSR用的比较少，所以也可能是设置不对。
+队伍组成部分：四人小队最好是 1T 1N 2D，队内一个人带多变复活与多变治疗，其余技能随意。
+特别说明：为什么强制要求开启Omni的“自动调整移速”，首先是部分机制移动需要时间，其次就是人鱼这个BOSS的强制移动机制，原本只需要移动18m的距离，开启移速后会根据移速的倍率移动出超出安全计算的距离，比如30多米的情况都可能，直接就走出电网外了，所以这个机制触发时会强制移速为1x。</source>
+        <target>本功能需要同步開啟“自動開啟寶箱”“自動修理”等推薦功能，關于修理部分，最好是自行修理或者委托一個隊內玩家幫忙修理。出本時會預留一分鐘的時間尋找NPC修理，最好停留在修理NPC附近。自動深讀功能運行期間，臨時屏蔽玩家檢測，目的是執行“原地復活”與“自動防擊退”邏輯。
+另外，如果使用奶媽請使用AE或PR版本的ACR，RSR我的體感是奶人邏輯很差，而且不會釋放減傷，因為本人RSR用的比較少，所以也可能是設置不對。
+隊伍組成部分：四人小隊最好是 1T 1N 2D，隊內一個人帶多變復活與多變治療，其余技能隨意。
+特別說明：為什么強制要求開啟Omni的“自動調整移速”，首先是部分機制移動需要時間，其次就是人魚這個BOSS的強制移動機制，原本只需要移動18m的距離，開啟移速后會根據移速的倍率移動出超出安全計算的距離，比如30多米的情況都可能，直接就走出電網外了，所以這個機制觸發時會強制移速為1x。</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.StartOutside" xml:space="preserve">
         <source>请在副本外开始，以便记录完整的三场战斗。</source>
         <target>請在副本外開始，以便記錄完整的三場戰斗。</target>
@@ -6533,24 +6547,6 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoMerchantsTale.Stop" xml:space="preserve">
         <source>停止</source>
         <target>停止</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoMerchantsTale.StartHelp" xml:space="preserve">
-        <source>本功能需要同步开启“自动开启宝箱”“自动修理”等推荐功能，关于修理部分，最好是自行修理或者委托一个队内玩家帮忙修理。出本时会预留一分钟的时间寻找NPC修理，最好停留在修理NPC附近。自动深读功能运行期间，临时屏蔽玩家检测，目的是执行“原地复活”与“自动防击退”逻辑。
-另外，如果使用奶妈请使用AE或PR版本的ACR，RSR我的体感是奶人逻辑很差，而且不会释放减伤，因为本人RSR用的比较少，所以也可能是设置不对。
-队伍组成部分：四人小队最好是 1T 1N 2D，队内一个人带多变复活与多变治疗，其余技能随意。
-特别说明：为什么强制要求开启Omni的“自动调整移速”，首先是部分机制移动需要时间，其次就是人鱼这个BOSS的强制移动机制，原本只需要移动18m的距离，开启移速后会根据移速的倍率移动出超出安全计算的距离，比如30多米的情况都可能，直接就走出电网外了，所以这个机制触发时会强制移速为1x。</source>
-        <target>本功能需要同步開啟「自動開啟寶箱」「自動修理」等推薦功能，關於修理部分，最好是自行修理或者委託一個隊內玩家幫忙修理。出本時會預留一分鐘的時間尋找NPC修理，最好停留在修理NPC附近。自動深讀功能運行期間，臨時屏蔽玩家檢測，目的是執行「原地復活」與「自動防擊退」邏輯。
-另外，如果使用奶媽請使用AE或PR版本的ACR，RSR我的體感是奶人邏輯很差，而且不會釋放減傷，因為本人RSR用的比較少，所以也可能是設置不對。
-隊伍組成部分：四人小隊最好是 1T 1N 2D，隊內一個人帶多變復活與多變治療，其餘技能隨意。
-特別說明：為什麼強制要求開啟Omni的「自動調整移速」，首先是部分機制移動需要時間，其次就是人魚這個BOSS的強制移動機制，原本只需要移動18m的距離，開啟移速後會根據移速的倍率移動出超出安全計算的距離，比如30多米的情況都可能，直接就走出電網外了，所以這個機制觸發時會強制移速為1x。</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoMerchantsTale.RequiredModules" xml:space="preserve">
-        <source>请先启用推荐功能：{0}。</source>
-        <target>請先啟用推薦功能：{0}。</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoMerchantsTale.RequiredModulesSeparator" xml:space="preserve">
-        <source>、</source>
-        <target>、</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Timeout" xml:space="preserve">
         <source>等待超时</source>
@@ -7612,18 +7608,6 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>自行修理优先</source>
         <target>自行修理優先</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoRepair.PlayerRequest" xml:space="preserve">
-        <source>委托玩家修理</source>
-        <target>委託玩家修理</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoRepair.Menu" xml:space="preserve">
-        <source>自动委托对方修理</source>
-        <target>自動委託對方修理</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoRepair.MenuAdded" xml:space="preserve">
-        <source>{0}（已添加）</source>
-        <target>{0}（已添加）</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoRepair.Column.CharacterName" xml:space="preserve">
         <source>角色名</source>
         <target>角色名</target>
@@ -7634,15 +7618,15 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRepair.Empty" xml:space="preserve">
         <source>暂无委托对象，右键目标玩家或在聊天框右键玩家名即可添加。</source>
-        <target>暫無委託對象，右鍵目標玩家或在聊天框右鍵玩家名即可添加。</target>
+        <target>暫無委托對象，右鍵目標玩家或在聊天框右鍵玩家名即可添加。</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoRepair.NotLoggedIn" xml:space="preserve">
-        <source>请先登录角色后再查看当前角色的配置。</source>
-        <target>請先登錄角色后再查看當前角色的配置。</target>
+      <trans-unit id="Feature.AutoRepair.Menu" xml:space="preserve">
+        <source>自动委托对方修理</source>
+        <target>自動委托對方修理</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoRepair.Notify.TargetAdded" xml:space="preserve">
-        <source>已将 {0} 添加为自动委托修理对象。</source>
-        <target>已將 {0} 添加為自動委託修理對象。</target>
+      <trans-unit id="Feature.AutoRepair.MenuAdded" xml:space="preserve">
+        <source>{0}（已添加）</source>
+        <target>{0}（已添加）</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRepair.Mode" xml:space="preserve">
         <source>模式：</source>
@@ -7656,11 +7640,23 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <target>自行修理：自己修，備齊暗物質；
 NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
 自行修理優先：優先判斷自身是否具備修理條件，如暗物質不足，修理等級不符合等情況時，尋找最近NPC修理裝備；
-委託玩家修理：目標在自身45米範圍內時，自動委託對方完成修理，需雙方都開啟「自動修理」。</target>
+委托玩家修理：目標在自身45米范圍內時，自動委托對方完成修理，需雙方都開啟“自動修理”。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRepair.NearbyNPC" xml:space="preserve">
         <source>NPC修理</source>
         <target>NPC修理</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRepair.NotLoggedIn" xml:space="preserve">
+        <source>请先登录角色后再查看当前角色的配置。</source>
+        <target>請先登錄角色后再查看當前角色的配置。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRepair.Notify.TargetAdded" xml:space="preserve">
+        <source>已将 {0} 添加为自动委托修理对象。</source>
+        <target>已將 {0} 添加為自動委托修理對象。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRepair.PlayerRequest" xml:space="preserve">
+        <source>委托玩家修理</source>
+        <target>委托玩家修理</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRepair.Self" xml:space="preserve">
         <source>自行修理</source>
@@ -12054,19 +12050,11 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>快捷传送至指定服务器</source>
         <target>快捷傳送至指定服務器</target>
       </trans-unit>
-      <trans-unit id="Feature.FastWorldTravel.DCTravelerNotStarted" xml:space="preserve">
-        <source>DCTravelerX 未启动！</source>
-        <target>DCTravelerX 未啟動！</target>
-      </trans-unit>
       <trans-unit id="Feature.FastWorldTravel.DtrTooltip" xml:space="preserve">
         <source>左键：打开快捷跨界传送；
 右键：返回原始服务器。</source>
         <target>左鍵：打開快捷跨界傳送；
 右鍵：返回原始服務器。</target>
-      </trans-unit>
-      <trans-unit id="Feature.FastWorldTravel.TravelFailed" xml:space="preserve">
-        <source>跨大区传送失败：{0}</source>
-        <target>跨大區傳送失敗：{0}</target>
       </trans-unit>
       <trans-unit id="Feature.FloatingInfoOverlay.Action" xml:space="preserve">
         <source>操作</source>
@@ -13396,6 +13384,10 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>导入</source>
         <target>導入</target>
       </trans-unit>
+      <trans-unit id="Feature.LootRollHistory.ImportConflict" xml:space="preserve">
+        <source>同一编号 {0} 的记录内容不同，已取消导入。</source>
+        <target>同一編號 {0} 的記錄內容不同，已取消導入。</target>
+      </trans-unit>
       <trans-unit id="Feature.LootRollHistory.Imported" xml:space="preserve">
         <source>{0:yyyy-MM-dd HH:mm:ss} {1} 已从剪贴板导入</source>
         <target>{0:yyyy-MM-dd HH:mm:ss} {1} 已從剪貼板導入</target>
@@ -13453,8 +13445,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>需求</target>
       </trans-unit>
       <trans-unit id="Feature.LootRollHistory.NoNewRecords" xml:space="preserve">
-        <source>没有可新增的记录，内容可能已存在或超出保留范围。</source>
-        <target>沒有可新增的記錄，內容可能已存在或超出保留范圍。</target>
+        <source>没有需要新增的记录。</source>
+        <target>沒有需要新增的記錄。</target>
       </trans-unit>
       <trans-unit id="Feature.LootRollHistory.NoPending" xml:space="preserve">
         <source>无</source>
@@ -13879,14 +13871,14 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>紅色</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.WorldPrices.Help.Travel" xml:space="preserve">
-        <source>左键：查看服务器对应报价；右键：前往目标服务器。（跨大区需安装 DCTravelerX）</source>
-        <target>左鍵：查看服務器對應報價；右鍵：前往目標服務器。（跨大區需安裝 DCTravelerX）</target>
+        <source>左键：查看服务器对应报价；右键：前往目标服务器。</source>
+        <target>左鍵：查看服務器對應報價；右鍵：前往目標服務器。</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.WorldPrices.View" xml:space="preserve">
         <source>左键：查看 {0} 报价；
-右键：前往 {0}。（跨大区需安装 DCTravelerX）</source>
+右键：前往 {0}。</source>
         <target>左鍵：查看 {0} 報價；
-右鍵：前往 {0}。（跨大區需安裝 DCTravelerX）</target>
+右鍵：前往 {0}。</target>
       </trans-unit>
       <trans-unit id="Feature.MaxGrandCompanyRank.RankUnavailable" xml:space="preserve">
         <source>当前客户端数据中不存在 17 级军衔。</source>
@@ -16865,8 +16857,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>職業需求</target>
       </trans-unit>
       <trans-unit id="Feature.PartyFinderInDuty.Description" xml:space="preserve">
-        <source>在副本内查看队员招募，预览国服各大区的公开招募，并隐藏指定副本的招募。</source>
-        <target>在副本內查看隊員招募，預覽國服各大區的公開招募，并隱藏指定副本的招募。</target>
+        <source>在副本内预览国服公开队员招募，并隐藏指定副本的招募。</source>
+        <target>在副本內預覽國服公開隊員招募，并隱藏指定副本的招募。</target>
       </trans-unit>
       <trans-unit id="Feature.PartyFinderInDuty.Details" xml:space="preserve">
         <source>共享招募详情</source>
@@ -19104,13 +19096,53 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>复制名称</source>
         <target>復制名稱</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.Exchange" xml:space="preserve">
+        <source>用于兑换</source>
+        <target>用于兌換</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.Affordable" xml:space="preserve">
+        <source>可换数量</source>
+        <target>可換數量</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.AffordableHelp" xml:space="preserve">
+        <source>按当前角色背包中的货币计算可兑换的次数。</source>
+        <target>按當前角色背包中的貨幣計算可兌換的次數。</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.Condition" xml:space="preserve">
+        <source>兑换条件</source>
+        <target>兌換條件</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.Item" xml:space="preserve">
+        <source>获得物品</source>
+        <target>獲得物品</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.Affordable" xml:space="preserve">
+        <source>可兑换</source>
+        <target>可兌換</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.All" xml:space="preserve">
+        <source>全部</source>
+        <target>全部</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.Locked" xml:space="preserve">
+        <source>未满足条件</source>
+        <target>未滿足條件</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.Uncollected" xml:space="preserve">
+        <source>未收集</source>
+        <target>未收集</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Search" xml:space="preserve">
+        <source>搜索兑换物品</source>
+        <target>搜索兌換物品</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.MarketBoard" xml:space="preserve">
         <source>市场板</source>
         <target>市場板</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Owned" xml:space="preserve">
-        <source>持有情况:</source>
-        <target>持有情況:</target>
+        <source>持有</source>
+        <target>持有</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Owned.Empty" xml:space="preserve">
         <source>未持有</source>
@@ -19131,8 +19163,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>{0}級或更高</target>
       </trans-unit>
       <trans-unit id="ItemInfo.ShopSources" xml:space="preserve">
-        <source>商店获取途径：</source>
-        <target>商店獲取途徑：</target>
+        <source>获取途径</source>
+        <target>獲取途徑</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Source.Currency" xml:space="preserve">
         <source>货币</source>
@@ -19157,6 +19189,26 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemInfo.Title" xml:space="preserve">
         <source>物品信息</source>
         <target>物品信息</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Achievement" xml:space="preserve">
+        <source>需要成就：{0}</source>
+        <target>需要成就：{0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Complete" xml:space="preserve">
+        <source>已完成</source>
+        <target>已完成</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Incomplete" xml:space="preserve">
+        <source>未完成</source>
+        <target>未完成</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Quest" xml:space="preserve">
+        <source>需要完成任务：{0}</source>
+        <target>需要完成任務：{0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Unknown" xml:space="preserve">
+        <source>成就进度尚未载入，打开成就窗口后更新。</source>
+        <target>成就進度尚未載入，打開成就窗口后更新。</target>
       </trans-unit>
       <trans-unit id="ItemManagementDescription" xml:space="preserve">
         <source>自动记忆丢弃的物品，再次手动丢弃时自动确认；批量处理时向附近金币商人出售可售卖物品，未能出售时保留，不可售卖物品则丢弃。</source>
@@ -19207,8 +19259,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>圖標</target>
       </trans-unit>
       <trans-unit id="ItemSearch.BlindBox.DropPool" xml:space="preserve">
-        <source>盲盒预览：{0}</source>
-        <target>盲盒預覽：{0}</target>
+        <source>盲盒内容</source>
+        <target>盲盒內容</target>
       </trans-unit>
       <trans-unit id="ItemSearch.BlindBox.Status.NotObtained" xml:space="preserve">
         <source>未获取</source>
@@ -20475,6 +20527,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="Monitor.Ledger.Filter.Type" xml:space="preserve">
         <source>类型</source>
         <target>類型</target>
+      </trans-unit>
+      <trans-unit id="Monitor.Ledger.Import.Conflict" xml:space="preserve">
+        <source>交易 ID {0} 对应不同记录，本次未导入。</source>
+        <target>交易 ID {0} 對應不同記錄，本次未導入。</target>
       </trans-unit>
       <trans-unit id="Monitor.Ledger.Import.Failed" xml:space="preserve">
         <source>导入收支记录失败</source>
@@ -21844,10 +21900,6 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>BossMod Reborn</source>
         <target>BossMod Reborn</target>
       </trans-unit>
-      <trans-unit id="Requirements.Plugin.DCTravelerX" xml:space="preserve">
-        <source>DCTravelerX</source>
-        <target>DCTravelerX</target>
-      </trans-unit>
       <trans-unit id="Requirements.Plugin.ItemVendorLocation" xml:space="preserve">
         <source>Item Vendor Location</source>
         <target>Item Vendor Location</target>
@@ -21887,10 +21939,6 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Requirements.Reason.BossMod" xml:space="preserve">
         <source>提供战斗机制提示和自动避让，需启用 BossMod Reborn AI ON。</source>
         <target>提供戰斗機制提示和自動避讓，需啟用 BossMod Reborn AI ON。</target>
-      </trans-unit>
-      <trans-unit id="Requirements.Reason.DCTravelerX" xml:space="preserve">
-        <source>所有跨大区功能的前置插件。</source>
-        <target>所有跨大區功能的前置插件。</target>
       </trans-unit>
       <trans-unit id="Requirements.Reason.DuplicateTooltip" xml:space="preserve">
         <source>悬浮窗绘制内容重复，请择一使用。</source>
@@ -22258,6 +22306,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>英文模式</source>
         <target>英文模式</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.FeatureToggles" xml:space="preserve">
+        <source>功能开关</source>
+        <target>功能開關</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.Font" xml:space="preserve">
         <source>字体</source>
         <target>字體</target>
@@ -22269,6 +22321,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Settings.Ui.Font.Search" xml:space="preserve">
         <source>搜索字体</source>
         <target>搜索字體</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.FontAndSize" xml:space="preserve">
+        <source>字体 / 字号</source>
+        <target>字體 / 字號</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.FontSize" xml:space="preserve">
         <source>字号</source>
@@ -22289,6 +22345,22 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Settings.Ui.GlassMaskOpacity" xml:space="preserve">
         <source>遮罩浓度</source>
         <target>遮罩濃度</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Group.AppearanceWindow" xml:space="preserve">
+        <source>外观与窗口</source>
+        <target>外觀與窗口</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Group.DisplayFormat" xml:space="preserve">
+        <source>显示与格式</source>
+        <target>顯示與格式</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Group.InteractionFeatures" xml:space="preserve">
+        <source>交互与功能</source>
+        <target>交互與功能</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Group.LauncherIcon" xml:space="preserve">
+        <source>悬浮图标</source>
+        <target>懸浮圖標</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.InteractionKey.Gamepad" xml:space="preserve">
         <source>交互按键（手柄）</source>
@@ -22415,8 +22487,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>插件配置</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.PluginConfig.Open" xml:space="preserve">
-        <source>打开文件夹</source>
-        <target>打開文件夾</target>
+        <source>配置文件夹</source>
+        <target>配置文件夾</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.RecommendedFeatures" xml:space="preserve">
         <source>推荐功能</source>
@@ -22653,6 +22725,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Transfer.ImportFileSucceeded" xml:space="preserve">
         <source>信息已从 {0} 导入。</source>
         <target>信息已從 {0} 導入。</target>
+      </trans-unit>
+      <trans-unit id="Transfer.ImportHistoryLimit" xml:space="preserve">
+        <source>导入将超出记录保留上限，已取消导入。</source>
+        <target>導入將超出記錄保留上限，已取消導入。</target>
       </trans-unit>
       <trans-unit id="Transfer.OpenLinkFailed" xml:space="preserve">
         <source>信息已复制到剪切板，但未能打开链接，请手动打开。</source>

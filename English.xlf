@@ -2751,8 +2751,8 @@ Stages marked "(One-time)": the quantity required once for the entire series, ra
         <target>Faster Search Results</target>
       </trans-unit>
       <trans-unit id="FastWorldTravelDescription" xml:space="preserve">
-        <source>提供快捷跨大区传送，并支持通过 DTR 信息栏或命令选择目标服务器。跨大区需安装并启用 DCTravelerX。</source>
-        <target>Quickly travel between data centers and select destination Worlds through the DTR bar or commands. Data center travel requires DCTravelerX to be installed and enabled.</target>
+        <source>提供快捷跨界传送，并支持通过 DTR 信息栏或命令选择目标服务器。</source>
+        <target>Quickly travel between Worlds and select destination Worlds through the DTR bar or commands.</target>
       </trans-unit>
       <trans-unit id="FastWorldTravelTitle" xml:space="preserve">
         <source>快捷跨界传送</source>
@@ -8010,14 +8010,6 @@ Detection type: {1}</target>
         <source>快捷传送至指定服务器</source>
         <target>Quickly travel to the specified World</target>
       </trans-unit>
-      <trans-unit id="Feature.FastWorldTravel.DCTravelerNotStarted" xml:space="preserve">
-        <source>DCTravelerX 未启动！</source>
-        <target>DCTravelerX is not running!</target>
-      </trans-unit>
-      <trans-unit id="Feature.FastWorldTravel.TravelFailed" xml:space="preserve">
-        <source>跨大区传送失败：{0}</source>
-        <target>Cross-data-center travel failed: {0}</target>
-      </trans-unit>
       <trans-unit id="Feature.FastWorldTravel.DtrTooltip" xml:space="preserve">
         <source>左键：打开快捷跨界传送；
 右键：返回原始服务器。</source>
@@ -9225,6 +9217,10 @@ Reported winning number: {3}</target>
         <source>导入</source>
         <target>Import</target>
       </trans-unit>
+      <trans-unit id="Feature.LootRollHistory.ImportConflict" xml:space="preserve">
+        <source>同一编号 {0} 的记录内容不同，已取消导入。</source>
+        <target>Records with ID {0} have different contents. Import canceled.</target>
+      </trans-unit>
       <trans-unit id="Feature.LootRollHistory.Imported" xml:space="preserve">
         <source>{0:yyyy-MM-dd HH:mm:ss} {1} 已从剪贴板导入</source>
         <target>{0:yyyy-MM-dd HH:mm:ss} {1} imported from clipboard</target>
@@ -9282,8 +9278,8 @@ Reported winning number: {3}</target>
         <target>Need</target>
       </trans-unit>
       <trans-unit id="Feature.LootRollHistory.NoNewRecords" xml:space="preserve">
-        <source>没有可新增的记录，内容可能已存在或超出保留范围。</source>
-        <target>No new records to add. They may already exist or fall outside the retention period.</target>
+        <source>没有需要新增的记录。</source>
+        <target>There are no new records to add.</target>
       </trans-unit>
       <trans-unit id="Feature.LootRollHistory.NoPending" xml:space="preserve">
         <source>无</source>
@@ -9708,14 +9704,14 @@ Buy Selected: buys only checked listings, regardless of the price limit.</target
         <target>Red</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.WorldPrices.Help.Travel" xml:space="preserve">
-        <source>左键：查看服务器对应报价；右键：前往目标服务器。（跨大区需安装 DCTravelerX）</source>
-        <target>Left-click: view listings for that World. Right-click: travel there. Data center travel requires DCTravelerX.</target>
+        <source>左键：查看服务器对应报价；右键：前往目标服务器。</source>
+        <target>Left-click: view listings for that World. Right-click: travel there.</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.WorldPrices.View" xml:space="preserve">
         <source>左键：查看 {0} 报价；
-右键：前往 {0}。（跨大区需安装 DCTravelerX）</source>
+右键：前往 {0}。</source>
         <target>Left-click: view listings for {0}.
-Right-click: travel to {0}. Data center travel requires DCTravelerX.</target>
+Right-click: travel to {0}.</target>
       </trans-unit>
       <trans-unit id="Feature.MaxGrandCompanyRank.RankUnavailable" xml:space="preserve">
         <source>当前客户端数据中不存在 17 级军衔。</source>
@@ -14825,13 +14821,53 @@ and add a text hint.</target>
         <source>复制名称</source>
         <target>Copy Name</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.Exchange" xml:space="preserve">
+        <source>用于兑换</source>
+        <target>Exchange For</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.Affordable" xml:space="preserve">
+        <source>可换数量</source>
+        <target>Affordable</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.AffordableHelp" xml:space="preserve">
+        <source>按当前角色背包中的货币计算可兑换的次数。</source>
+        <target>How many times the currency in your current character's inventory can cover this exchange.</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.Condition" xml:space="preserve">
+        <source>兑换条件</source>
+        <target>Requirements</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.Item" xml:space="preserve">
+        <source>获得物品</source>
+        <target>Item</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.Affordable" xml:space="preserve">
+        <source>可兑换</source>
+        <target>Affordable</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.All" xml:space="preserve">
+        <source>全部</source>
+        <target>All</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.Locked" xml:space="preserve">
+        <source>未满足条件</source>
+        <target>Requirements Not Met</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.Uncollected" xml:space="preserve">
+        <source>未收集</source>
+        <target>Not Collected</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Search" xml:space="preserve">
+        <source>搜索兑换物品</source>
+        <target>Search items</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.MarketBoard" xml:space="preserve">
         <source>市场板</source>
         <target>Market Board</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Owned" xml:space="preserve">
-        <source>持有情况:</source>
-        <target>Ownership:</target>
+        <source>持有</source>
+        <target>Owned</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Owned.Empty" xml:space="preserve">
         <source>未持有</source>
@@ -14852,8 +14888,8 @@ Retrieval is unsupported for inventory, equipped items, market listings, housing
         <target>Level {0} or higher</target>
       </trans-unit>
       <trans-unit id="ItemInfo.ShopSources" xml:space="preserve">
-        <source>商店获取途径：</source>
-        <target>Shop Sources:</target>
+        <source>获取途径</source>
+        <target>Sources</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Source.Currency" xml:space="preserve">
         <source>货币</source>
@@ -14878,6 +14914,26 @@ Retrieval is unsupported for inventory, equipped items, market listings, housing
       <trans-unit id="ItemInfo.Title" xml:space="preserve">
         <source>物品信息</source>
         <target>Item Information</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Achievement" xml:space="preserve">
+        <source>需要成就：{0}</source>
+        <target>Requires achievement: {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Complete" xml:space="preserve">
+        <source>已完成</source>
+        <target>Completed</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Incomplete" xml:space="preserve">
+        <source>未完成</source>
+        <target>Not completed</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Quest" xml:space="preserve">
+        <source>需要完成任务：{0}</source>
+        <target>Requires quest: {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Unknown" xml:space="preserve">
+        <source>成就进度尚未载入，打开成就窗口后更新。</source>
+        <target>Achievement progress is not loaded yet. Open the Achievements window to update it.</target>
       </trans-unit>
       <trans-unit id="ItemManagementDescription" xml:space="preserve">
         <source>自动记忆丢弃的物品，再次手动丢弃时自动确认；批量处理时向附近金币商人出售可售卖物品，未能出售时保留，不可售卖物品则丢弃。</source>
@@ -14928,8 +14984,8 @@ Retrieval is unsupported for inventory, equipped items, market listings, housing
         <target>Icon</target>
       </trans-unit>
       <trans-unit id="ItemSearch.BlindBox.DropPool" xml:space="preserve">
-        <source>盲盒预览：{0}</source>
-        <target>Loot box preview: {0}</target>
+        <source>盲盒内容</source>
+        <target>Loot Box Contents</target>
       </trans-unit>
       <trans-unit id="ItemSearch.BlindBox.Status.NotObtained" xml:space="preserve">
         <source>未获取</source>
@@ -16101,6 +16157,10 @@ Click Confirm to prevent repeated reminders.</target>
         <source>类型</source>
         <target>Type</target>
       </trans-unit>
+      <trans-unit id="Monitor.Ledger.Import.Conflict" xml:space="preserve">
+        <source>交易 ID {0} 对应不同记录，本次未导入。</source>
+        <target>Transaction ID {0} refers to conflicting records. Nothing was imported.</target>
+      </trans-unit>
       <trans-unit id="Monitor.Ledger.Import.Failed" xml:space="preserve">
         <source>导入收支记录失败</source>
         <target>Failed to import transaction records</target>
@@ -17149,10 +17209,6 @@ The token is saved in Windows Credential Manager, not plugin configuration. If s
         <source>BossMod Reborn</source>
         <target>BossMod Reborn</target>
       </trans-unit>
-      <trans-unit id="Requirements.Plugin.DCTravelerX" xml:space="preserve">
-        <source>DCTravelerX</source>
-        <target>DCTravelerX</target>
-      </trans-unit>
       <trans-unit id="Requirements.Plugin.ItemVendorLocation" xml:space="preserve">
         <source>Item Vendor Location</source>
         <target>Item Vendor Location</target>
@@ -17196,10 +17252,6 @@ The token is saved in Windows Credential Manager, not plugin configuration. If s
       <trans-unit id="Requirements.Reason.BossMod" xml:space="preserve">
         <source>提供战斗机制提示和自动避让，需启用 BossMod Reborn AI ON。</source>
         <target>Provides mechanic guidance and automatic avoidance. Requires BossMod Reborn AI ON.</target>
-      </trans-unit>
-      <trans-unit id="Requirements.Reason.DCTravelerX" xml:space="preserve">
-        <source>所有跨大区功能的前置插件。</source>
-        <target>Required for all data center travel features.</target>
       </trans-unit>
       <trans-unit id="Requirements.Reason.DuplicateTooltip" xml:space="preserve">
         <source>悬浮窗绘制内容重复，请择一使用。</source>
@@ -17619,6 +17671,30 @@ and World shows your current World. Select each display scope separately.</targe
         <source>界面</source>
         <target>Interface</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.Group.DisplayFormat" xml:space="preserve">
+        <source>显示与格式</source>
+        <target>Display &amp; Format</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Group.AppearanceWindow" xml:space="preserve">
+        <source>外观与窗口</source>
+        <target>Appearance &amp; Window</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Group.InteractionFeatures" xml:space="preserve">
+        <source>交互与功能</source>
+        <target>Interaction &amp; Features</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Group.LauncherIcon" xml:space="preserve">
+        <source>悬浮图标</source>
+        <target>Floating Icon</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.FontAndSize" xml:space="preserve">
+        <source>字体 / 字号</source>
+        <target>Font / Size</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.FeatureToggles" xml:space="preserve">
+        <source>功能开关</source>
+        <target>Feature Toggles</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.Language" xml:space="preserve">
         <source>显示语言</source>
         <target>Display Language</target>
@@ -17724,8 +17800,8 @@ and World shows your current World. Select each display scope separately.</targe
         <target>Plugin Configuration</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.PluginConfig.Open" xml:space="preserve">
-        <source>打开文件夹</source>
-        <target>Open Folder</target>
+        <source>配置文件夹</source>
+        <target>Config Folder</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.RecommendedFeatures" xml:space="preserve">
         <source>推荐功能</source>
@@ -19157,10 +19233,6 @@ Time remaining: {2}</target>
         <source>1.19 旧版商人销售记录：Syneyhil／利姆萨·罗敏萨 Fieldcraft Ward (1,1)；Grillairmais／格里达尼亚 Fieldcraft Den (1,1)；Tetetoka／乌尔达哈 Fieldcraft Row (2,1)。现版商店已不再出售，以上为 1.x 旧地图坐标。国际服的可交易遗留物仍可能由玩家转让，国服没有 1.x 继承物品。</source>
         <target>Version 1.19 vendor records: Syneyhil / Limsa Lominsa Fieldcraft Ward (1,1); Grillairmais / Gridania Fieldcraft Den (1,1); Tetetoka / Ul'dah Fieldcraft Row (2,1). Current shops no longer sell these items; coordinates refer to old 1.x maps. Tradable legacy items may still be transferred between global-version players; the Chinese version has no inherited 1.x items.</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoLogin.DataCenterUnavailable" xml:space="preserve">
-        <source>DCTravelerX 登录接口未就绪，已停止自动登录。</source>
-        <target>DCTravelerX login interface is not ready. Auto Login stopped.</target>
-      </trans-unit>
       <trans-unit id="Feature.NearbyPlayerGuard.Range" xml:space="preserve">
         <source>玩家检测范围</source>
         <target>Player Detection Range</target>
@@ -19338,8 +19410,8 @@ Time remaining: {2}</target>
         <target>Better Party Finder</target>
       </trans-unit>
       <trans-unit id="Feature.PartyFinderInDuty.Description" xml:space="preserve">
-        <source>在副本内查看队员招募，预览国服各大区的公开招募，并隐藏指定副本的招募。</source>
-        <target>View Party Finder inside duties, preview public listings across Chinese data centers, and hide listings for selected duties.</target>
+        <source>在副本内预览国服公开队员招募，并隐藏指定副本的招募。</source>
+        <target>Preview public CN Party Finder listings inside duties and hide listings for selected duties.</target>
       </trans-unit>
       <trans-unit id="Feature.PartyFinderInDuty.HiddenOnly" xml:space="preserve">
         <source>仅看已隐藏</source>
@@ -22736,6 +22808,10 @@ Allowlist: Commend only in selected duties.</target>
       <trans-unit id="Transfer.ImportFileSucceeded" xml:space="preserve">
         <source>信息已从 {0} 导入。</source>
         <target>Information was imported from {0}.</target>
+      </trans-unit>
+      <trans-unit id="Transfer.ImportHistoryLimit" xml:space="preserve">
+        <source>导入将超出记录保留上限，已取消导入。</source>
+        <target>Import would exceed the history limit. Import canceled.</target>
       </trans-unit>
       <trans-unit id="Transfer.OpenLinkFailed" xml:space="preserve">
         <source>信息已复制到剪切板，但未能打开链接，请手动打开。</source>

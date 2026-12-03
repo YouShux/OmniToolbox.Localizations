@@ -2751,8 +2751,8 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <target>검색 결과 가속</target>
       </trans-unit>
       <trans-unit id="FastWorldTravelDescription" xml:space="preserve">
-        <source>提供快捷跨大区传送，并支持通过 DTR 信息栏或命令选择目标服务器。跨大区需安装并启用 DCTravelerX。</source>
-        <target>데이터 센터 간 빠른 이동을 제공하고 DTR 정보 표시줄이나 명령어로 대상 서버를 선택할 수 있습니다. 데이터 센터를 이동하려면 DCTravelerX를 설치하고 활성화해야 합니다.</target>
+        <source>提供快捷跨界传送，并支持通过 DTR 信息栏或命令选择目标服务器。</source>
+        <target>서버 간 빠른 이동을 제공하고 DTR 정보 표시줄이나 명령어로 대상 서버를 선택할 수 있습니다.</target>
       </trans-unit>
       <trans-unit id="FastWorldTravelTitle" xml:space="preserve">
         <source>快捷跨界传送</source>
@@ -8010,14 +8010,6 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <source>快捷传送至指定服务器</source>
         <target>지정한 서버로 빠른 이동</target>
       </trans-unit>
-      <trans-unit id="Feature.FastWorldTravel.DCTravelerNotStarted" xml:space="preserve">
-        <source>DCTravelerX 未启动！</source>
-        <target>DCTravelerX가 실행되지 않았습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FastWorldTravel.TravelFailed" xml:space="preserve">
-        <source>跨大区传送失败：{0}</source>
-        <target>데이터 센터 이동 실패: {0}</target>
-      </trans-unit>
       <trans-unit id="Feature.FastWorldTravel.DtrTooltip" xml:space="preserve">
         <source>左键：打开快捷跨界传送；
 右键：返回原始服务器。</source>
@@ -9225,6 +9217,10 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <source>导入</source>
         <target>가져오기</target>
       </trans-unit>
+      <trans-unit id="Feature.LootRollHistory.ImportConflict" xml:space="preserve">
+        <source>同一编号 {0} 的记录内容不同，已取消导入。</source>
+        <target>ID가 {0}인 기록의 내용이 달라 가져오기를 취소했습니다.</target>
+      </trans-unit>
       <trans-unit id="Feature.LootRollHistory.Imported" xml:space="preserve">
         <source>{0:yyyy-MM-dd HH:mm:ss} {1} 已从剪贴板导入</source>
         <target>{0:yyyy-MM-dd HH:mm:ss} {1} 클립보드에서 가져왔습니다.</target>
@@ -9282,8 +9278,8 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <target>선입찰</target>
       </trans-unit>
       <trans-unit id="Feature.LootRollHistory.NoNewRecords" xml:space="preserve">
-        <source>没有可新增的记录，内容可能已存在或超出保留范围。</source>
-        <target>추가할 수 있는 기록이 없습니다. 이미 있는 내용이거나 보관 범위를 벗어났을 수 있습니다.</target>
+        <source>没有需要新增的记录。</source>
+        <target>새로 추가할 기록이 없습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.LootRollHistory.NoPending" xml:space="preserve">
         <source>无</source>
@@ -9708,14 +9704,14 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <target>빨강</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.WorldPrices.Help.Travel" xml:space="preserve">
-        <source>左键：查看服务器对应报价；右键：前往目标服务器。（跨大区需安装 DCTravelerX）</source>
-        <target>왼쪽 클릭: 해당 서버 출품 보기; 오른쪽 클릭: 대상 서버로 이동. (데이터 센터 이동에는 DCTravelerX 필요)</target>
+        <source>左键：查看服务器对应报价；右键：前往目标服务器。</source>
+        <target>왼쪽 클릭: 해당 서버 출품 보기; 오른쪽 클릭: 대상 서버로 이동.</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.WorldPrices.View" xml:space="preserve">
         <source>左键：查看 {0} 报价；
-右键：前往 {0}。（跨大区需安装 DCTravelerX）</source>
+右键：前往 {0}。</source>
         <target>왼쪽 클릭: {0} 출품 보기;
-오른쪽 클릭: {0}(으)로 이동. (데이터 센터 이동에는 DCTravelerX 필요)</target>
+오른쪽 클릭: {0}(으)로 이동.</target>
       </trans-unit>
       <trans-unit id="Feature.MaxGrandCompanyRank.RankUnavailable" xml:space="preserve">
         <source>当前客户端数据中不存在 17 级军衔。</source>
@@ -14825,13 +14821,53 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <source>复制名称</source>
         <target>이름 복사</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.Exchange" xml:space="preserve">
+        <source>用于兑换</source>
+        <target>교환처</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.Affordable" xml:space="preserve">
+        <source>可换数量</source>
+        <target>교환 가능 수</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.AffordableHelp" xml:space="preserve">
+        <source>按当前角色背包中的货币计算可兑换的次数。</source>
+        <target>현재 캐릭터가 보유한 화폐로 교환할 수 있는 횟수입니다.</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.Condition" xml:space="preserve">
+        <source>兑换条件</source>
+        <target>교환 조건</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.Item" xml:space="preserve">
+        <source>获得物品</source>
+        <target>획득 아이템</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.Affordable" xml:space="preserve">
+        <source>可兑换</source>
+        <target>교환 가능</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.All" xml:space="preserve">
+        <source>全部</source>
+        <target>전체</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.Locked" xml:space="preserve">
+        <source>未满足条件</source>
+        <target>조건 미달성</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.Uncollected" xml:space="preserve">
+        <source>未收集</source>
+        <target>미수집</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Search" xml:space="preserve">
+        <source>搜索兑换物品</source>
+        <target>교환품 검색</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.MarketBoard" xml:space="preserve">
         <source>市场板</source>
         <target>장터</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Owned" xml:space="preserve">
-        <source>持有情况:</source>
-        <target>보유 현황:</target>
+        <source>持有</source>
+        <target>보유</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Owned.Empty" xml:space="preserve">
         <source>未持有</source>
@@ -14852,8 +14888,8 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>{0}레벨 이상</target>
       </trans-unit>
       <trans-unit id="ItemInfo.ShopSources" xml:space="preserve">
-        <source>商店获取途径：</source>
-        <target>상점 획득처:</target>
+        <source>获取途径</source>
+        <target>획득처</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Source.Currency" xml:space="preserve">
         <source>货币</source>
@@ -14878,6 +14914,26 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
       <trans-unit id="ItemInfo.Title" xml:space="preserve">
         <source>物品信息</source>
         <target>아이템 정보</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Achievement" xml:space="preserve">
+        <source>需要成就：{0}</source>
+        <target>업적 필요: {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Complete" xml:space="preserve">
+        <source>已完成</source>
+        <target>달성 완료</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Incomplete" xml:space="preserve">
+        <source>未完成</source>
+        <target>미달성</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Quest" xml:space="preserve">
+        <source>需要完成任务：{0}</source>
+        <target>퀘스트 완료 필요: {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Unknown" xml:space="preserve">
+        <source>成就进度尚未载入，打开成就窗口后更新。</source>
+        <target>업적 진행도를 아직 불러오지 않았습니다. 업적 창을 열면 갱신됩니다.</target>
       </trans-unit>
       <trans-unit id="ItemManagementDescription" xml:space="preserve">
         <source>自动记忆丢弃的物品，再次手动丢弃时自动确认；批量处理时向附近金币商人出售可售卖物品，未能出售时保留，不可售卖物品则丢弃。</source>
@@ -14928,8 +14984,8 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>아이콘</target>
       </trans-unit>
       <trans-unit id="ItemSearch.BlindBox.DropPool" xml:space="preserve">
-        <source>盲盒预览：{0}</source>
-        <target>무작위 상자 미리보기: {0}</target>
+        <source>盲盒内容</source>
+        <target>무작위 상자 내용물</target>
       </trans-unit>
       <trans-unit id="ItemSearch.BlindBox.Status.NotObtained" xml:space="preserve">
         <source>未获取</source>
@@ -16101,6 +16157,10 @@ NPC 상점만 사용: NPC 상점에서만 보충합니다.
         <source>类型</source>
         <target>유형</target>
       </trans-unit>
+      <trans-unit id="Monitor.Ledger.Import.Conflict" xml:space="preserve">
+        <source>交易 ID {0} 对应不同记录，本次未导入。</source>
+        <target>거래 ID {0}의 기록 내용이 서로 달라 가져오기를 취소했습니다.</target>
+      </trans-unit>
       <trans-unit id="Monitor.Ledger.Import.Failed" xml:space="preserve">
         <source>导入收支记录失败</source>
         <target>수입/지출 기록 가져오기 실패</target>
@@ -17149,10 +17209,6 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
         <source>BossMod Reborn</source>
         <target>BossMod Reborn</target>
       </trans-unit>
-      <trans-unit id="Requirements.Plugin.DCTravelerX" xml:space="preserve">
-        <source>DCTravelerX</source>
-        <target>DCTravelerX</target>
-      </trans-unit>
       <trans-unit id="Requirements.Plugin.ItemVendorLocation" xml:space="preserve">
         <source>Item Vendor Location</source>
         <target>Item Vendor Location</target>
@@ -17196,10 +17252,6 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
       <trans-unit id="Requirements.Reason.BossMod" xml:space="preserve">
         <source>提供战斗机制提示和自动避让，需启用 BossMod Reborn AI ON。</source>
         <target>전투 기믹 안내와 자동 회피를 제공합니다. BossMod Reborn AI ON을 활성화해야 합니다.</target>
-      </trans-unit>
-      <trans-unit id="Requirements.Reason.DCTravelerX" xml:space="preserve">
-        <source>所有跨大区功能的前置插件。</source>
-        <target>모든 데이터 센터 간 이동 기능에 필요한 플러그인입니다.</target>
       </trans-unit>
       <trans-unit id="Requirements.Reason.DuplicateTooltip" xml:space="preserve">
         <source>悬浮窗绘制内容重复，请择一使用。</source>
@@ -17619,6 +17671,30 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
         <source>界面</source>
         <target>인터페이스</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.Group.DisplayFormat" xml:space="preserve">
+        <source>显示与格式</source>
+        <target>표시 및 형식</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Group.AppearanceWindow" xml:space="preserve">
+        <source>外观与窗口</source>
+        <target>외관 및 창</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Group.InteractionFeatures" xml:space="preserve">
+        <source>交互与功能</source>
+        <target>조작 및 기능</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Group.LauncherIcon" xml:space="preserve">
+        <source>悬浮图标</source>
+        <target>플로팅 아이콘</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.FontAndSize" xml:space="preserve">
+        <source>字体 / 字号</source>
+        <target>글꼴 / 크기</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.FeatureToggles" xml:space="preserve">
+        <source>功能开关</source>
+        <target>기능 스위치</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.Language" xml:space="preserve">
         <source>显示语言</source>
         <target>표시 언어</target>
@@ -17724,8 +17800,8 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
         <target>플러그인 설정</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.PluginConfig.Open" xml:space="preserve">
-        <source>打开文件夹</source>
-        <target>폴더 열기</target>
+        <source>配置文件夹</source>
+        <target>설정 폴더</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.RecommendedFeatures" xml:space="preserve">
         <source>推荐功能</source>
@@ -19157,10 +19233,6 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
         <source>1.19 旧版商人销售记录：Syneyhil／利姆萨·罗敏萨 Fieldcraft Ward (1,1)；Grillairmais／格里达尼亚 Fieldcraft Den (1,1)；Tetetoka／乌尔达哈 Fieldcraft Row (2,1)。现版商店已不再出售，以上为 1.x 旧地图坐标。国际服的可交易遗留物仍可能由玩家转让，国服没有 1.x 继承物品。</source>
         <target>1.19 당시 상인 판매 기록: Syneyhil/림사 로민사 Fieldcraft Ward (1,1); Grillairmais/그리다니아 Fieldcraft Den (1,1); Tetetoka/울다하 Fieldcraft Row (2,1). 현재 상점에서는 판매하지 않으며 위 좌표는 1.x의 옛 지도 기준입니다. 글로벌 서버에 남은 거래 가능 아이템은 플레이어 간 양도할 수 있으나 중국 서버에는 1.x 계승 아이템이 없습니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoLogin.DataCenterUnavailable" xml:space="preserve">
-        <source>DCTravelerX 登录接口未就绪，已停止自动登录。</source>
-        <target>DCTravelerX 로그인 인터페이스가 준비되지 않아 자동 로그인을 중지했습니다.</target>
-      </trans-unit>
       <trans-unit id="Feature.NearbyPlayerGuard.Range" xml:space="preserve">
         <source>玩家检测范围</source>
         <target>플레이어 감지 범위</target>
@@ -19338,8 +19410,8 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
         <target>파티원 모집 개선</target>
       </trans-unit>
       <trans-unit id="Feature.PartyFinderInDuty.Description" xml:space="preserve">
-        <source>在副本内查看队员招募，预览国服各大区的公开招募，并隐藏指定副本的招募。</source>
-        <target>임무 안에서 파티원 모집을 확인하고 중국 서버 각 데이터 센터의 공개 모집을 미리 보며 지정한 임무의 모집을 숨깁니다.</target>
+        <source>在副本内预览国服公开队员招募，并隐藏指定副本的招募。</source>
+        <target>임무 안에서 중국 서버의 공개 파티원 모집을 미리 보고 지정한 임무의 모집을 숨깁니다.</target>
       </trans-unit>
       <trans-unit id="Feature.PartyFinderInDuty.HiddenOnly" xml:space="preserve">
         <source>仅看已隐藏</source>
@@ -22736,6 +22808,10 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
       <trans-unit id="Transfer.ImportFileSucceeded" xml:space="preserve">
         <source>信息已从 {0} 导入。</source>
         <target>{0}에서 정보를 가져왔습니다.</target>
+      </trans-unit>
+      <trans-unit id="Transfer.ImportHistoryLimit" xml:space="preserve">
+        <source>导入将超出记录保留上限，已取消导入。</source>
+        <target>기록 보관 한도를 초과하여 가져오기를 취소했습니다.</target>
       </trans-unit>
       <trans-unit id="Transfer.OpenLinkFailed" xml:space="preserve">
         <source>信息已复制到剪切板，但未能打开链接，请手动打开。</source>

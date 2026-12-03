@@ -2751,8 +2751,8 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
         <target>検索結果の高速表示</target>
       </trans-unit>
       <trans-unit id="FastWorldTravelDescription" xml:space="preserve">
-        <source>提供快捷跨大区传送，并支持通过 DTR 信息栏或命令选择目标服务器。跨大区需安装并启用 DCTravelerX。</source>
-        <target>データセンター間を素早く移動でき、DTR 情報バーやコマンドから移動先を選べます。データセンター間移動には DCTravelerX のインストールと有効化が必要です。</target>
+        <source>提供快捷跨界传送，并支持通过 DTR 信息栏或命令选择目标服务器。</source>
+        <target>ワールド間を素早く移動でき、DTR 情報バーやコマンドから移動先を選べます。</target>
       </trans-unit>
       <trans-unit id="FastWorldTravelTitle" xml:space="preserve">
         <source>快捷跨界传送</source>
@@ -8010,14 +8010,6 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
         <source>快捷传送至指定服务器</source>
         <target>指定ワールドへ素早くテレポ</target>
       </trans-unit>
-      <trans-unit id="Feature.FastWorldTravel.DCTravelerNotStarted" xml:space="preserve">
-        <source>DCTravelerX 未启动！</source>
-        <target>DCTravelerX が起動していません！</target>
-      </trans-unit>
-      <trans-unit id="Feature.FastWorldTravel.TravelFailed" xml:space="preserve">
-        <source>跨大区传送失败：{0}</source>
-        <target>データセンタートラベルに失敗しました：{0}</target>
-      </trans-unit>
       <trans-unit id="Feature.FastWorldTravel.DtrTooltip" xml:space="preserve">
         <source>左键：打开快捷跨界传送；
 右键：返回原始服务器。</source>
@@ -9225,6 +9217,10 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
         <source>导入</source>
         <target>インポート</target>
       </trans-unit>
+      <trans-unit id="Feature.LootRollHistory.ImportConflict" xml:space="preserve">
+        <source>同一编号 {0} 的记录内容不同，已取消导入。</source>
+        <target>同じ ID {0} の記録で内容が異なるため、インポートを中止しました。</target>
+      </trans-unit>
       <trans-unit id="Feature.LootRollHistory.Imported" xml:space="preserve">
         <source>{0:yyyy-MM-dd HH:mm:ss} {1} 已从剪贴板导入</source>
         <target>{0:yyyy-MM-dd HH:mm:ss} {1} をクリップボードからインポートしました</target>
@@ -9282,8 +9278,8 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
         <target>NEED</target>
       </trans-unit>
       <trans-unit id="Feature.LootRollHistory.NoNewRecords" xml:space="preserve">
-        <source>没有可新增的记录，内容可能已存在或超出保留范围。</source>
-        <target>追加できる記録はありません。すでに登録済みか、保持範囲外の可能性があります。</target>
+        <source>没有需要新增的记录。</source>
+        <target>追加する記録はありません。</target>
       </trans-unit>
       <trans-unit id="Feature.LootRollHistory.NoPending" xml:space="preserve">
         <source>无</source>
@@ -9708,14 +9704,14 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
         <target>赤</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.WorldPrices.Help.Travel" xml:space="preserve">
-        <source>左键：查看服务器对应报价；右键：前往目标服务器。（跨大区需安装 DCTravelerX）</source>
-        <target>左クリック：ワールドの出品を確認。右クリック：そのワールドへ移動。（DC 間移動には DCTravelerX が必要）</target>
+        <source>左键：查看服务器对应报价；右键：前往目标服务器。</source>
+        <target>左クリック：ワールドの出品を確認。右クリック：そのワールドへ移動。</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.WorldPrices.View" xml:space="preserve">
         <source>左键：查看 {0} 报价；
-右键：前往 {0}。（跨大区需安装 DCTravelerX）</source>
+右键：前往 {0}。</source>
         <target>左クリック：{0} の出品を確認。
-右クリック：{0} へ移動。（DC 間移動には DCTravelerX が必要）</target>
+右クリック：{0} へ移動。</target>
       </trans-unit>
       <trans-unit id="Feature.MaxGrandCompanyRank.RankUnavailable" xml:space="preserve">
         <source>当前客户端数据中不存在 17 级军衔。</source>
@@ -14825,13 +14821,53 @@ Universalis のデータを使用するため、プレイヤーのアップロ�
         <source>复制名称</source>
         <target>名前をコピー</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.Exchange" xml:space="preserve">
+        <source>用于兑换</source>
+        <target>交換先</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.Affordable" xml:space="preserve">
+        <source>可换数量</source>
+        <target>交換可能数</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.AffordableHelp" xml:space="preserve">
+        <source>按当前角色背包中的货币计算可兑换的次数。</source>
+        <target>現在のキャラクターの所持通貨で交換できる回数です。</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.Condition" xml:space="preserve">
+        <source>兑换条件</source>
+        <target>交換条件</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Column.Item" xml:space="preserve">
+        <source>获得物品</source>
+        <target>入手アイテム</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.Affordable" xml:space="preserve">
+        <source>可兑换</source>
+        <target>交換可能</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.All" xml:space="preserve">
+        <source>全部</source>
+        <target>すべて</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.Locked" xml:space="preserve">
+        <source>未满足条件</source>
+        <target>条件未達成</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Filter.Uncollected" xml:space="preserve">
+        <source>未收集</source>
+        <target>未収集</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Exchange.Search" xml:space="preserve">
+        <source>搜索兑换物品</source>
+        <target>交換品を検索</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.MarketBoard" xml:space="preserve">
         <source>市场板</source>
         <target>マーケットボード</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Owned" xml:space="preserve">
-        <source>持有情况:</source>
-        <target>所持状況:</target>
+        <source>持有</source>
+        <target>所持</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Owned.Empty" xml:space="preserve">
         <source>未持有</source>
@@ -14852,8 +14888,8 @@ Universalis のデータを使用するため、プレイヤーのアップロ�
         <target>レベル {0} 以上</target>
       </trans-unit>
       <trans-unit id="ItemInfo.ShopSources" xml:space="preserve">
-        <source>商店获取途径：</source>
-        <target>ショップでの入手方法：</target>
+        <source>获取途径</source>
+        <target>入手方法</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Source.Currency" xml:space="preserve">
         <source>货币</source>
@@ -14878,6 +14914,26 @@ Universalis のデータを使用するため、プレイヤーのアップロ�
       <trans-unit id="ItemInfo.Title" xml:space="preserve">
         <source>物品信息</source>
         <target>アイテム情報</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Achievement" xml:space="preserve">
+        <source>需要成就：{0}</source>
+        <target>アチーブメント「{0}」が必要</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Complete" xml:space="preserve">
+        <source>已完成</source>
+        <target>達成済み</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Incomplete" xml:space="preserve">
+        <source>未完成</source>
+        <target>未達成</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Quest" xml:space="preserve">
+        <source>需要完成任务：{0}</source>
+        <target>クエスト「{0}」のコンプリートが必要</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Unlock.Unknown" xml:space="preserve">
+        <source>成就进度尚未载入，打开成就窗口后更新。</source>
+        <target>アチーブメントの進捗が未読み込みです。アチーブメント画面を開くと更新されます。</target>
       </trans-unit>
       <trans-unit id="ItemManagementDescription" xml:space="preserve">
         <source>自动记忆丢弃的物品，再次手动丢弃时自动确认；批量处理时向附近金币商人出售可售卖物品，未能出售时保留，不可售卖物品则丢弃。</source>
@@ -14928,8 +14984,8 @@ Universalis のデータを使用するため、プレイヤーのアップロ�
         <target>アイコン</target>
       </trans-unit>
       <trans-unit id="ItemSearch.BlindBox.DropPool" xml:space="preserve">
-        <source>盲盒预览：{0}</source>
-        <target>ランダムボックスの内容：{0}</target>
+        <source>盲盒内容</source>
+        <target>ランダムボックスの内容</target>
       </trans-unit>
       <trans-unit id="ItemSearch.BlindBox.Status.NotObtained" xml:space="preserve">
         <source>未获取</source>
@@ -16101,6 +16157,10 @@ NPC ショップのみ：NPC ショップからのみ補充します。
         <source>类型</source>
         <target>種類</target>
       </trans-unit>
+      <trans-unit id="Monitor.Ledger.Import.Conflict" xml:space="preserve">
+        <source>交易 ID {0} 对应不同记录，本次未导入。</source>
+        <target>取引ID {0} の記録内容が一致しないため、インポートを中止しました。</target>
+      </trans-unit>
       <trans-unit id="Monitor.Ledger.Import.Failed" xml:space="preserve">
         <source>导入收支记录失败</source>
         <target>収支記録のインポートに失敗しました</target>
@@ -17149,10 +17209,6 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <source>BossMod Reborn</source>
         <target>BossMod Reborn</target>
       </trans-unit>
-      <trans-unit id="Requirements.Plugin.DCTravelerX" xml:space="preserve">
-        <source>DCTravelerX</source>
-        <target>DCTravelerX</target>
-      </trans-unit>
       <trans-unit id="Requirements.Plugin.ItemVendorLocation" xml:space="preserve">
         <source>Item Vendor Location</source>
         <target>Item Vendor Location</target>
@@ -17196,10 +17252,6 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       <trans-unit id="Requirements.Reason.BossMod" xml:space="preserve">
         <source>提供战斗机制提示和自动避让，需启用 BossMod Reborn AI ON。</source>
         <target>ギミック案内と自動回避を提供します。BossMod Reborn の AI ON が必要です。</target>
-      </trans-unit>
-      <trans-unit id="Requirements.Reason.DCTravelerX" xml:space="preserve">
-        <source>所有跨大区功能的前置插件。</source>
-        <target>DC 間移動を使うすべての機能に必要です。</target>
       </trans-unit>
       <trans-unit id="Requirements.Reason.DuplicateTooltip" xml:space="preserve">
         <source>悬浮窗绘制内容重复，请择一使用。</source>
@@ -17619,6 +17671,30 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <source>界面</source>
         <target>インターフェース</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.Group.DisplayFormat" xml:space="preserve">
+        <source>显示与格式</source>
+        <target>表示と書式</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Group.AppearanceWindow" xml:space="preserve">
+        <source>外观与窗口</source>
+        <target>外観とウィンドウ</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Group.InteractionFeatures" xml:space="preserve">
+        <source>交互与功能</source>
+        <target>操作と機能</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Group.LauncherIcon" xml:space="preserve">
+        <source>悬浮图标</source>
+        <target>フローティングアイコン</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.FontAndSize" xml:space="preserve">
+        <source>字体 / 字号</source>
+        <target>フォント / サイズ</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.FeatureToggles" xml:space="preserve">
+        <source>功能开关</source>
+        <target>機能スイッチ</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.Language" xml:space="preserve">
         <source>显示语言</source>
         <target>表示言語</target>
@@ -17724,8 +17800,8 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <target>プラグイン設定</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.PluginConfig.Open" xml:space="preserve">
-        <source>打开文件夹</source>
-        <target>フォルダーを開く</target>
+        <source>配置文件夹</source>
+        <target>設定フォルダー</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.RecommendedFeatures" xml:space="preserve">
         <source>推荐功能</source>
@@ -19157,10 +19233,6 @@ NPC ショップの遠隔操作：経路案内と NPC ショップでの購入�
         <source>1.19 旧版商人销售记录：Syneyhil／利姆萨·罗敏萨 Fieldcraft Ward (1,1)；Grillairmais／格里达尼亚 Fieldcraft Den (1,1)；Tetetoka／乌尔达哈 Fieldcraft Row (2,1)。现版商店已不再出售，以上为 1.x 旧地图坐标。国际服的可交易遗留物仍可能由玩家转让，国服没有 1.x 继承物品。</source>
         <target>1.19 の旧商人の販売記録：Syneyhil／リムサ・ロミンサ Fieldcraft Ward (1,1)、Grillairmais／グリダニア Fieldcraft Den (1,1)、Tetetoka／ウルダハ Fieldcraft Row (2,1)。現行版では販売されておらず、座標は 1.x の旧マップです。グローバル版の取引可能な遺留品はプレイヤー間で譲渡できる場合がありますが、中国版には 1.x の引き継ぎアイテムはありません。</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoLogin.DataCenterUnavailable" xml:space="preserve">
-        <source>DCTravelerX 登录接口未就绪，已停止自动登录。</source>
-        <target>DCTravelerX のログインインターフェースが未準備のため、自動ログインを停止しました。</target>
-      </trans-unit>
       <trans-unit id="Feature.NearbyPlayerGuard.Range" xml:space="preserve">
         <source>玩家检测范围</source>
         <target>プレイヤー検知範囲</target>
@@ -19338,8 +19410,8 @@ NPC ショップの遠隔操作：経路案内と NPC ショップでの購入�
         <target>パーティ募集の改善</target>
       </trans-unit>
       <trans-unit id="Feature.PartyFinderInDuty.Description" xml:space="preserve">
-        <source>在副本内查看队员招募，预览国服各大区的公开招募，并隐藏指定副本的招募。</source>
-        <target>コンテンツ内でパーティ募集を表示し、中国版の各 DC の公開募集を確認できます。指定コンテンツの募集の非表示にも対応します。</target>
+        <source>在副本内预览国服公开队员招募，并隐藏指定副本的招募。</source>
+        <target>コンテンツ内で中国版の公開パーティ募集をプレビューし、指定コンテンツの募集を非表示にできます。</target>
       </trans-unit>
       <trans-unit id="Feature.PartyFinderInDuty.HiddenOnly" xml:space="preserve">
         <source>仅看已隐藏</source>
@@ -22736,6 +22808,10 @@ NPC ショップの遠隔操作：経路案内と NPC ショップでの購入�
       <trans-unit id="Transfer.ImportFileSucceeded" xml:space="preserve">
         <source>信息已从 {0} 导入。</source>
         <target>{0} から情報をインポートしました。</target>
+      </trans-unit>
+      <trans-unit id="Transfer.ImportHistoryLimit" xml:space="preserve">
+        <source>导入将超出记录保留上限，已取消导入。</source>
+        <target>記録の保存上限を超えるため、インポートを中止しました。</target>
       </trans-unit>
       <trans-unit id="Transfer.OpenLinkFailed" xml:space="preserve">
         <source>信息已复制到剪切板，但未能打开链接，请手动打开。</source>
