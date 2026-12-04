@@ -11612,7 +11612,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>每日销量 ({0}): </source>
       </trans-unit>
       <trans-unit id="ItemTooltip.Market.History.OriginalWorldPrefix" xml:space="preserve">
-        <source>  本服 (</source>
+        <source>  原始服务器 (</source>
       </trans-unit>
       <trans-unit id="ItemTooltip.Market.History.RegionPrefix" xml:space="preserve">
         <source>  最近购买 (</source>
@@ -11624,7 +11624,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>  最低价格 (</source>
       </trans-unit>
       <trans-unit id="ItemTooltip.Market.OriginalWorldQuote" xml:space="preserve">
-        <source>  本服 (</source>
+        <source>  原始服务器 (</source>
       </trans-unit>
       <trans-unit id="ItemTooltip.Market.PriceHeader" xml:space="preserve">
         <source>市场价格:</source>
@@ -11685,6 +11685,21 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       </trans-unit>
       <trans-unit id="ItemTooltip.ShopSellingPrice" xml:space="preserve">
         <source>商店获取：{0}</source>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.ShopSource" xml:space="preserve">
+        <source>商店获取：{0}</source>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Source.Header" xml:space="preserve">
+        <source>获取途径:</source>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Source.More" xml:space="preserve">
+        <source>{0} 等 {1} 个途径</source>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Source.MoreFooter" xml:space="preserve">
+        <source>另有 {0} 个获取途径</source>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Source.Owned" xml:space="preserve">
+        <source>（持有 {0}）</source>
       </trans-unit>
       <trans-unit id="ItemTooltipRemarkDescription" xml:space="preserve">
         <source>给物品悬浮窗添加一行自定义备注，支持右键物品快速编辑和统一备注颜色。</source>
@@ -13117,10 +13132,10 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <source>最近购买：</source>
       </trans-unit>
       <trans-unit id="Settings.Market.Scope.Help" xml:space="preserve">
-        <source>全服显示当前所在地区所有服务器的市场数据（并在最低价/最近购买中标注具体服务器），本服显示角色原始服务器数据，可按需勾选对照。</source>
+        <source>全服显示当前所在地区所有服务器的市场数据（并在最低价/最近购买中标注具体服务器），原始服务器显示角色原始服务器数据，可按需勾选对照。</source>
       </trans-unit>
       <trans-unit id="Settings.Market.Scope.OriginalWorld" xml:space="preserve">
-        <source>本服</source>
+        <source>原始服务器</source>
       </trans-unit>
       <trans-unit id="Settings.Market.Scope.Region" xml:space="preserve">
         <source>全服</source>
@@ -17430,6 +17445,474 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       <trans-unit id="Feature.MarketPurchase.Browser.Monitor.Help" xml:space="preserve">
         <source>左键：设置市场价格监控；
 右键：跳转到物品监控界面。</source>
+      </trans-unit>
+      <trans-unit id="AutoMemoryCleanupTitle" xml:space="preserve">
+        <source>自动内存清理</source>
+      </trans-unit>
+      <trans-unit id="AutoMemoryCleanupDescription" xml:space="preserve">
+        <source>按所选方案自动回收游戏托管堆与进程工作集，并支持管理员模式下的系统级缓存清理；默认避开战斗与过场动画以减少掉帧风险。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.StatusProcess" xml:space="preserve">
+        <source>游戏进程工作集：{0}（托管堆：{1}）</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.StatusSystem" xml:space="preserve">
+        <source>系统物理内存：{0}%（已用 {1} / 共 {2}） · {3}</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.StatusLastResult" xml:space="preserve">
+        <source>上次清理（{0}）：进程释放 {1}，系统释放 {2}，耗时 {3}</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.StatusRunning" xml:space="preserve">
+        <source>正在后台清理内存…</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.StatusAdminAvailable" xml:space="preserve">
+        <source>管理员权限可用（支持系统级清理）</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.StatusAdminUnavailable" xml:space="preserve">
+        <source>普通权限（仅执行本进程清理）</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.StatusAdminNotice" xml:space="preserve">
+        <source>当前游戏未以管理员身份运行，系统级缓存清理项将自动跳过，仅执行游戏本进程清理。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.StatusError" xml:space="preserve">
+        <source>内存清理失败：{0}</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.PresetSection" xml:space="preserve">
+        <source>清理方案：</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Preset.SafeLight" xml:space="preserve">
+        <source>安全轻量（推荐）</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Preset.SafeLight.Help" xml:space="preserve">
+        <source>无需管理员权限。仅在切图完成或窗口切入后台且非战斗时回收托管堆并修剪游戏工作集，冷却 5 分钟，几乎不影响游戏流畅度。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Preset.Balanced" xml:space="preserve">
+        <source>智能均衡</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Preset.Balanced.Help" xml:space="preserve">
+        <source>无需管理员权限。系统内存达到 85%、游戏进程工作集超过 4096 MB、每隔 30 分钟或切图后清理本进程内存，自动跳过战斗与过场动画，冷却 60 秒。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Preset.SystemDeep" xml:space="preserve">
+        <source>深度系统清理</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Preset.SystemDeep.Help" xml:space="preserve">
+        <source>在智能均衡的基础上追加系统文件缓存、低优先级待机列表、注册表缓存与内存页合并（避开易卡顿项）。需要管理员权限；普通权限下自动回退为本进程清理。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Preset.Custom" xml:space="preserve">
+        <source>自定义方案</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Preset.Custom.Help" xml:space="preserve">
+        <source>手动配置触发阈值、定时间隔、避开场景与具体清理项。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.CleanNow" xml:space="preserve">
+        <source>立即清理</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.NotifyOnCleanup" xml:space="preserve">
+        <source>自动清理后通知</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.NotifyOnCleanup.Help" xml:space="preserve">
+        <source>自动触发清理完成后弹出释放统计通知；手动点击“立即清理”始终提示结果。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.TriggerSection" xml:space="preserve">
+        <source>触发条件：</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.CleanOnThreshold" xml:space="preserve">
+        <source>系统内存占用达到</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.CleanOnThreshold.Help" xml:space="preserve">
+        <source>当整机物理内存占用率达到或超过该百分比时触发清理。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.CleanOnProcessLimit" xml:space="preserve">
+        <source>游戏进程工作集超过</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.CleanOnProcessLimit.Help" xml:space="preserve">
+        <source>当当前游戏进程工作集达到或超过该容量（MB）时触发清理。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.CleanOnInterval" xml:space="preserve">
+        <source>每隔固定时间清理</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.CleanOnInterval.Help" xml:space="preserve">
+        <source>距离上次清理达到设定分钟数后触发清理。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.IntervalUnit" xml:space="preserve">
+        <source>分钟</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.CleanOnTerritoryChange" xml:space="preserve">
+        <source>切换地图后清理</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.CleanOnTerritoryChange.Help" xml:space="preserve">
+        <source>地图切换加载完成后短暂等待并执行清理，适合回收上一张地图残留的冷内存。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.CleanOnBackground" xml:space="preserve">
+        <source>切入后台时清理</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.CleanOnBackground.Help" xml:space="preserve">
+        <source>游戏窗口从前台切换到后台时触发清理，避免影响前台游玩帧率。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Cooldown" xml:space="preserve">
+        <source>最短冷却</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Cooldown.Help" xml:space="preserve">
+        <source>两次自动清理之间的最短间隔，防止内存持续高于阈值时反复触发清理导致卡顿。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.GuardSection" xml:space="preserve">
+        <source>安全避让：</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.SkipInCombat" xml:space="preserve">
+        <source>战斗中跳过</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.SkipInCombat.Help" xml:space="preserve">
+        <source>处于战斗状态时推迟自动清理，避免缺页中断引发掉帧。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.SkipInDuty" xml:space="preserve">
+        <source>副本中跳过</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.SkipInDuty.Help" xml:space="preserve">
+        <source>身处副本期间不执行自动清理。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.SkipInCutscene" xml:space="preserve">
+        <source>过场动画中跳过</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.SkipInCutscene.Help" xml:space="preserve">
+        <source>观看剧情过场动画期间推迟自动清理。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.RegionSection" xml:space="preserve">
+        <source>进程清理区域：</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.ManagedHeapGC" xml:space="preserve">
+        <source>托管堆回收（GC / LOH）</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.ManagedHeapGC.Help" xml:space="preserve">
+        <source>无需管理员权限。对 Dalamud 与插件的 .NET 托管堆执行压缩式全代回收并整理大对象堆。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.ProcessWorkingSet" xml:space="preserve">
+        <source>游戏进程工作集</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.ProcessWorkingSet.Help" xml:space="preserve">
+        <source>无需管理员权限。调用 SetProcessWorkingSetSizeEx 修剪当前游戏进程自身的冷物理页，不影响其他程序。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.SystemWorkingSets" xml:space="preserve">
+        <source>全系统工作集</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.SystemWorkingSets.Help" xml:space="preserve">
+        <source>需要管理员权限。清空系统内所有进程的工作集（MemoryEmptyWorkingSets），释放幅度大但前台程序重新访问页面时可能有轻微卡顿。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.SystemFileCache" xml:space="preserve">
+        <source>系统文件缓存</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.SystemFileCache.Help" xml:space="preserve">
+        <source>需要管理员权限。清理 Windows 系统文件缓存工作集（SystemFileCacheInformationEx）。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.StandbyPriority0List" xml:space="preserve">
+        <source>低优先级待机列表</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.StandbyPriority0List.Help" xml:space="preserve">
+        <source>需要管理员权限。仅清理优先级为 0 的待机内存页（MemoryPurgeLowPriorityStandbyList），较完整待机列表更温和。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.RegistryCache" xml:space="preserve">
+        <source>注册表缓存</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.RegistryCache.Help" xml:space="preserve">
+        <source>需要管理员权限（Windows 8.1+）。刷新并回收内核注册表配置单元缓存。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.CombineMemoryLists" xml:space="preserve">
+        <source>合并重复内存页</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.CombineMemoryLists.Help" xml:space="preserve">
+        <source>需要管理员权限（Windows 10+）。调用内核页合并扫描并去重相同内容的物理内存页。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.StandbyList" xml:space="preserve">
+        <source>完整待机列表（易卡顿）</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.StandbyList.Help" xml:space="preserve">
+        <source>需要管理员权限。清空全部待机缓存页（MemoryPurgeStandbyList），游戏重新读取资源时会触发大量磁盘/缺页读取，容易导致明显掉帧或卡顿，不建议常规开启。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.ModifiedList" xml:space="preserve">
+        <source>已修改页列表（易卡顿）</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.Region.ModifiedList.Help" xml:space="preserve">
+        <source>需要管理员权限。强制将已修改物理页刷写至磁盘/页面文件（MemoryFlushModifiedList），执行期间可能引发磁盘 I/O 峰值和画面短暂冻结。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.NotifyResult" xml:space="preserve">
+        <source>内存清理完成：进程工作集释放 {0}，托管堆释放 {1}（耗时 {2}）。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.NotifyResultWithSystem" xml:space="preserve">
+        <source>内存清理完成：进程工作集释放 {0}，系统物理内存释放 {1}（耗时 {2}）。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.NotifyNoRegion" xml:space="preserve">
+        <source>当前方案未勾选任何清理区域，未执行清理。</source>
+      </trans-unit>
+      <trans-unit id="FrameOptimizationTitle" xml:space="preserve">
+        <source>画面与帧率优化</source>
+      </trans-unit>
+      <trans-unit id="FrameOptimizationDescription" xml:space="preserve">
+        <source>针对 NVIDIA 显卡锁定 DLSS 渲染分辨率、启用 UI 前 CAS 锐化与 Reflex 低延迟帧步调，并自动托管冲突的客户端画质选项；选择优化方案即可生效。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusHardware" xml:space="preserve">
+        <source>当前显卡：{0} · {1}</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusHardwareDetecting" xml:space="preserve">
+        <source>正在检测显卡与 DLSS 环境…</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusNoDLSSFile" xml:space="preserve">
+        <source>未检测到 nvngx_dlss.dll</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusNonRTX" xml:space="preserve">
+        <source>未检测到 NVIDIA RTX 显卡：DLSS 画质锁定不会生效；若为非 NVIDIA 显卡，Reflex 与帧率上限也将自动跳过。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusConflict" xml:space="preserve">
+        <source>检测到已加载冲突插件 {0}：已自动停用本模块钩子以避免重复注入，请先在插件列表中卸载后再启用。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusHooksFailed" xml:space="preserve">
+        <source>当前客户端版本未能匹配全部 DLSS 钩子，已安全降级为仅观察模式，未修改渲染行为。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusDLSSActive" xml:space="preserve">
+        <source>DLSS：{0}x{1} → {2}x{3}（{4:0.0}% · {5}）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusDLSSWaiting" xml:space="preserve">
+        <source>等待 DLSS 画面帧（当前未开启 DLSS，或正处于登录界面/加载界面）。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusDLSSStable" xml:space="preserve">
+        <source>稳定锁定</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusDLSSVarying" xml:space="preserve">
+        <source>动态变化</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusPacing" xml:space="preserve">
+        <source>帧率：{0} FPS · Reflex：{1} · 帧上限：{2} · {3}</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusCapAuto" xml:space="preserve">
+        <source>{0:0.##} FPS（自动）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusCapManual" xml:space="preserve">
+        <source>{0:0.##} FPS（手动）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusCapOff" xml:space="preserve">
+        <source>无上限</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusRefreshLockOn" xml:space="preserve">
+        <source>{0:0.##} Hz（刷新率锁生效）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusGSync" xml:space="preserve">
+        <source>{0:0.##} Hz（G-Sync）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFixedRefresh" xml:space="preserve">
+        <source>{0:0.##} Hz（固定刷新率）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.PresetSection" xml:space="preserve">
+        <source>优化方案：</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality" xml:space="preserve">
+        <source>极致画质（DLAA）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality.Help" xml:space="preserve">
+        <source>100% 原生分辨率 DLAA 抗锯齿并锁定不掉分辨率，配 25% 轻度锐化、Reflex 开启、自动帧率上限与游戏设置托管；画质最锐利，显卡负载最高。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Quality" xml:space="preserve">
+        <source>画质优先（推荐）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Quality.Help" xml:space="preserve">
+        <source>67% 分辨率 DLSS 质量档并锁定不掉分辨率，配 35% CAS 锐化、Reflex 开启、自动帧率上限与游戏设置托管；2K/4K 观感接近 DLAA 且更流畅。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Balanced" xml:space="preserve">
+        <source>均衡流畅</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Balanced.Help" xml:space="preserve">
+        <source>58% 分辨率 DLSS 平衡档并锁定，配 35% CAS 锐化、Reflex 开启与自动帧率上限；适合 4K 屏幕或兼顾高刷与清晰度。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Performance" xml:space="preserve">
+        <source>帧率优先</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Performance.Help" xml:space="preserve">
+        <source>50% 分辨率 DLSS 性能档并锁定，配 40% CAS 锐化、Reflex + Boost 加速与自动帧率上限；适合高刷电竞屏或中端显卡。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.UltraPerformance" xml:space="preserve">
+        <source>极限性能</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.UltraPerformance.Help" xml:space="preserve">
+        <source>33% 分辨率 DLSS 超高性能档并锁定，配 45% CAS 锐化与 Reflex + Boost；适合入门级 RTX 显卡或极限帧率需求。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.SmoothnessOnly" xml:space="preserve">
+        <source>仅低延迟与帧步调</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.SmoothnessOnly.Help" xml:space="preserve">
+        <source>不干预游戏原本的 DLSS/FSR 分辨率，仅启用 NVIDIA Reflex、自动帧率上限、无边框刷新率锁与多屏刷新率修复。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Custom" xml:space="preserve">
+        <source>自定义方案</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Custom.Help" xml:space="preserve">
+        <source>手动细调 DLSS 档位、自定义比例、锐化强度、DLSS 模型预设、Reflex、帧上限与游戏设置托管项。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ActionReapply" xml:space="preserve">
+        <source>重新应用画面</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ActionReapply.Help" xml:space="preserve">
+        <source>请求游戏重建一次渲染目标以立即应用当前 DLSS 档位与模型预设（画面会短暂闪烁一次）。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ActionResetHistory" xml:space="preserve">
+        <source>重置 DLSS 历史帧</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ActionResetHistory.Help" xml:space="preserve">
+        <source>在下一帧强制重置 DLSS 时域历史缓冲，可用于消除偶发残影。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ActionRestoreGameSettings" xml:space="preserve">
+        <source>恢复游戏原始设置</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ActionRestoreGameSettings.Help" xml:space="preserve">
+        <source>关闭自动托管并将已修改的游戏画质缩放、帧率限制与径向模糊还原为启用前的值。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.NotifyRestored" xml:space="preserve">
+        <source>已将托管的游戏系统设置恢复为原始值。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.SectionDLSS" xml:space="preserve">
+        <source>DLSS 画质：</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSSMode" xml:space="preserve">
+        <source>分辨率档位</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSSMode.Help" xml:space="preserve">
+        <source>指定 DLSS 内部渲染比例；搭配“锁定分辨率”可避免转动视角时画面突然变糊。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Mode.DLAA" xml:space="preserve">
+        <source>DLAA（100%）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Mode.Quality" xml:space="preserve">
+        <source>质量（67%）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Mode.Balanced" xml:space="preserve">
+        <source>平衡（58%）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Mode.Performance" xml:space="preserve">
+        <source>性能（50%）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Mode.UltraPerformance" xml:space="preserve">
+        <source>超高性能（33%）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Mode.Custom" xml:space="preserve">
+        <source>自定义比例</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Mode.GameDefault" xml:space="preserve">
+        <source>交由游戏默认</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.CustomScale" xml:space="preserve">
+        <source>自定义渲染比例</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.CustomScale.Help" xml:space="preserve">
+        <source>在 33% 至 100% 之间自由指定 DLSS 渲染分辨率比例，拖动松手后重建画面生效。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.LockResolution" xml:space="preserve">
+        <source>锁定当前分辨率</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.LockResolution.Help" xml:space="preserve">
+        <source>将动态分辨率上下限锁死为目标值，防止镜头移动或显卡负载波动时游戏主动降低分辨率导致发糊。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Sharpness" xml:space="preserve">
+        <source>CAS 锐化</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Sharpness.Off" xml:space="preserve">
+        <source>关闭</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Sharpness.Help" xml:space="preserve">
+        <source>在游戏绘制 UI 之前对 DLSS 输出画面执行 AMD 对比度自适应锐化（不影响文字与图标），推荐 25%–50%。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ModelPreset" xml:space="preserve">
+        <source>DLSS 模型预设</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ModelPreset.Help" xml:space="preserve">
+        <source>覆写传给 NGX 的 DLSS 神经网络模型预设；游戏默认请求旧版 CNN（C），推荐保持 NVIDIA 默认或 K/J Transformer。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Model.NvidiaDefault" xml:space="preserve">
+        <source>NVIDIA 推荐默认</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Model.K" xml:space="preserve">
+        <source>K - Transformer</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Model.J" xml:space="preserve">
+        <source>J - Transformer</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Model.M" xml:space="preserve">
+        <source>M - 二代 Transformer</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Model.L" xml:space="preserve">
+        <source>L - 二代 Transformer</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Model.F" xml:space="preserve">
+        <source>F - CNN</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Model.Game" xml:space="preserve">
+        <source>游戏原始预设（C）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.SectionPacing" xml:space="preserve">
+        <source>低延迟与帧步调：</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ReflexMode" xml:space="preserve">
+        <source>NVIDIA Reflex</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ReflexMode.Help" xml:space="preserve">
+        <source>通过 NVAPI 启用 Reflex 低延迟同步，减少渲染队列堆积与操作延迟；Boost 会额外保持较高 GPU 频率。切到后台时自动让位给后台限帧。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Reflex.Off" xml:space="preserve">
+        <source>关闭</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Reflex.On" xml:space="preserve">
+        <source>开启</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Reflex.Boost" xml:space="preserve">
+        <source>开启 + 增强</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameCapAuto" xml:space="preserve">
+        <source>自动帧率上限</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameCapAuto.Help" xml:space="preserve">
+        <source>按当前显示器刷新率、G-Sync 状态与 Smooth Motion 倍率自动计算精准的 Reflex 帧上限（G-Sync 下自动留出安全余量，固定刷新率下对齐刷新率）。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameCapManual" xml:space="preserve">
+        <source>手动帧上限（FPS）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameCapManual.Help" xml:space="preserve">
+        <source>输入 20–1000 之间的目标屏幕帧率，填 0 表示不限帧。若开启了 Smooth Motion，游戏渲染帧率会自动按倍率折半。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.RefreshLock" xml:space="preserve">
+        <source>无边框刷新率锁</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.RefreshLock.Help" xml:space="preserve">
+        <source>在无边框窗口且未开启 G-Sync 时，按 DWM 垂直同步相位微调提交时机，减少合成器丢帧与微卡顿。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FixRefreshRate" xml:space="preserve">
+        <source>修正多屏刷新率</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FixRefreshRate.Help" xml:space="preserve">
+        <source>游戏启动时默认读取主屏刷新率；开启后自动修正为游戏窗口当前所在显示器的真实刷新率，停用时还原。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.SectionGameSettings" xml:space="preserve">
+        <source>游戏设置托管：</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.AutoGameSettings" xml:space="preserve">
+        <source>自动应用推荐游戏设置</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.AutoGameSettings.Help" xml:space="preserve">
+        <source>打开游戏系统设置界面时自动暂停覆盖，并备份你原有的设置值；关闭本模块或点击“恢复游戏原始设置”时自动还原。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ManageUpscaling" xml:space="preserve">
+        <source>自动切换为 NVIDIA DLSS</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ManageUpscaling.Help" xml:space="preserve">
+        <source>检测到 RTX 显卡时将游戏内画质缩放自动切换为 NVIDIA DLSS，否则 DLSS 分辨率锁定无法生效。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ManageFrameLimit" xml:space="preserve">
+        <source>自动关闭游戏自带帧率限制</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ManageFrameLimit.Help" xml:space="preserve">
+        <source>当 Reflex 帧上限生效时，将游戏自带的 V-Sync 帧率限制设为“无”，避免与 Reflex 限帧互相冲突。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ManageRadialBlur" xml:space="preserve">
+        <source>自动关闭径向模糊</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ManageRadialBlur.Help" xml:space="preserve">
+        <source>关闭镜头移动时的径向模糊效果，避免掩盖 DLSS 固定分辨率带来的清晰度提升。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMemoryCleanup.RegionSystemSection" xml:space="preserve">
+        <source>系统清理区域（需管理员权限）：</source>
       </trans-unit>
     </body>
   </file>
