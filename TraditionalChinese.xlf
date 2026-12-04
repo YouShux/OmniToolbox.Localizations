@@ -203,8 +203,8 @@
         <target>自動修理</target>
       </trans-unit>
       <trans-unit id="AutoRetainerDescription" xml:space="preserve">
-        <source>自动收取并重复雇员探险、取出雇员金币，并在上架时按压价金额自动改价。</source>
-        <target>自動收取并重復雇員探險、取出雇員金幣，并在上架時按壓價金額自動改價。</target>
+        <source>自动收取/派遣雇员探险，支持切号处理、市场板改价、水晶自动上架、物品合并及一键存取金币等功能。</source>
+        <target>自動收取/派遣雇員探險，支持切號處理、市場板改價、水晶自動上架、物品合并及一鍵存取金幣等功能。</target>
       </trans-unit>
       <trans-unit id="AutoRetainerTitle" xml:space="preserve">
         <source>自动雇员</source>
@@ -7634,13 +7634,13 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRepair.Mode.Help" xml:space="preserve">
         <source>自行修理：自己修，备齐暗物质；
+委托玩家修理：目标在自身45米范围内时，自动委托对方完成修理，需双方都开启“自动修理”；
 NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
-自行修理优先：优先判断自身是否具备修理条件，如暗物质不足，修理等级不符合等情况时，寻找最近NPC修理装备；
-委托玩家修理：目标在自身45米范围内时，自动委托对方完成修理，需双方都开启“自动修理”。</source>
+自行修理优先：优先自行修理；若无法自行修理（如暗物质不足、修理等级不够），则尝试委托45米范围内的已添加玩家修理；若玩家不在范围内，则前往最近NPC修理。</source>
         <target>自行修理：自己修，備齊暗物質；
+委托玩家修理：目標在自身45米范圍內時，自動委托對方完成修理，需雙方都開啟“自動修理”；
 NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
-自行修理優先：優先判斷自身是否具備修理條件，如暗物質不足，修理等級不符合等情況時，尋找最近NPC修理裝備；
-委托玩家修理：目標在自身45米范圍內時，自動委托對方完成修理，需雙方都開啟“自動修理”。</target>
+自行修理優先：優先自行修理；若無法自行修理（如暗物質不足、修理等級不夠），則嘗試委托45米范圍內的已添加玩家修理；若玩家不在范圍內，則前往最近NPC修理。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRepair.NearbyNPC" xml:space="preserve">
         <source>NPC修理</source>
@@ -13672,6 +13672,12 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>配置当前品质的市场价格监控</source>
         <target>配置當前品質的市場價格監控</target>
       </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Browser.Monitor.Help" xml:space="preserve">
+        <source>左键：设置市场价格监控；
+右键：跳转到物品监控界面。</source>
+        <target>左鍵：設置市場價格監控；
+右鍵：跳轉到物品監控界面。</target>
+      </trans-unit>
       <trans-unit id="Feature.MarketPurchase.Browser.MonitorPrice" xml:space="preserve">
         <source>监控价格</source>
         <target>監控價格</target>
@@ -13741,13 +13747,13 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>單價</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.Help" xml:space="preserve">
-        <source>自动确认购买：开启后点击清单直接购买，不需要勾选和点击购买选中按钮；
+        <source>自动确认购买：点击清单直接购买，不需要勾选和点击购买选中按钮；
 价格限制：只影响批量购买的计算，不影响清单显示，也不影响自动确认购买/购买选中；
-批量购买：计算当前品质及价格限制内，最划算的购买方式，比如我只需要购买2个物品（填写目标数量和确认右上角品质按钮），单价最便宜的物品卖了99个，第二便宜的卖了5个，这时优先买花钱最少的（交易5个）！
+批量购买：计算当前品质及价格限制内，最划算的购买方式，比如我只需要购买2个物品（填写目标数量和确认右上角品质按钮），单价最便宜的物品卖了99个，第二便宜的卖了5个，这时优先买花钱最少的（交易5个）；
 购买选中：只购买勾选的物品，不受价格限制影响；</source>
-        <target>自動確認購買：開啟后點擊清單直接購買，不需要勾選和點擊購買選中按鈕；
+        <target>自動確認購買：點擊清單直接購買，不需要勾選和點擊購買選中按鈕；
 價格限制：只影響批量購買的計算，不影響清單顯示，也不影響自動確認購買/購買選中；
-批量購買：計算當前品質及價格限制內，最劃算的購買方式，比如我只需要購買2個物品（填寫目標數量和確認右上角品質按鈕），單價最便宜的物品賣了99個，第二便宜的賣了5個，這時優先買花錢最少的（交易5個）！
+批量購買：計算當前品質及價格限制內，最劃算的購買方式，比如我只需要購買2個物品（填寫目標數量和確認右上角品質按鈕），單價最便宜的物品賣了99個，第二便宜的賣了5個，這時優先買花錢最少的（交易5個）；
 購買選中：只購買勾選的物品，不受價格限制影響；</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.History.Empty" xml:space="preserve">
@@ -13945,6 +13951,10 @@ Mount（坐騎）、Retainer（雇員）等。</target>
       <trans-unit id="Feature.MarketPurchase.WorldPrices.Help.Red" xml:space="preserve">
         <source>红色</source>
         <target>紅色</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.WorldPrices.Help.Summary" xml:space="preserve">
+        <source>最低价格显示 {0}；最高价格显示 {1}；原始服务器显示 {2}。</source>
+        <target>最低價格顯示 {0}；最高價格顯示 {1}；原始服務器顯示 {2}。</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.WorldPrices.Help.Travel" xml:space="preserve">
         <source>左键：查看服务器对应报价；右键：前往目标服务器。</source>
@@ -15402,6 +15412,34 @@ Ctrl+右鍵：播放收藏的音樂。</target>
         <source>仅未收录时显示</source>
         <target>僅未收錄時顯示</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.PatchSummary.Empty" xml:space="preserve">
+        <source>当前暂无版本摘要。</source>
+        <target>當前暫無版本摘要。</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.PatchSummary.FetchFailed" xml:space="preserve">
+        <source>版本摘要获取失败，可点击刷新重试。已有数据可能过期，内容请以官网更新笔记为准。</source>
+        <target>版本摘要獲取失敗，可點擊刷新重試。已有數據可能過期，內容請以官網更新筆記為準。</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.PatchSummary.Loading" xml:space="preserve">
+        <source>正在获取版本摘要…</source>
+        <target>正在獲取版本摘要…</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.PatchSummary.OfficialCategory" xml:space="preserve">
+        <source>版本更新笔记</source>
+        <target>版本更新筆記</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.PatchSummary.OfficialSource" xml:space="preserve">
+        <source>国服官网更新笔记</source>
+        <target>國服官網更新筆記</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.PatchSummary.OpenLink" xml:space="preserve">
+        <source>点击定位到对应内容。</source>
+        <target>點擊定位到對應內容。</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.PatchSummary.TitleWithSource" xml:space="preserve">
+        <source>版本摘要（{0}）</source>
+        <target>版本摘要（{0}）</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PinLoadedPlugins" xml:space="preserve">
         <source>置顶显示已启动插件</source>
         <target>置頂顯示已啟動插件</target>
@@ -15568,21 +15606,29 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>结束时间：{0}</source>
         <target>結束時間：{0}</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.EndsBeforeLabel" xml:space="preserve">
+        <source>结束时间：</source>
+        <target>結束時間：</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.EndsIn" xml:space="preserve">
         <source>结束还有</source>
         <target>結束還有</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.FetchFailed" xml:space="preserve">
-        <source>活动日历获取失败，可点击刷新重试。已有数据可能过期，活动时间请以官网公告为准。</source>
-        <target>活動日歷獲取失敗，可點擊刷新重試。已有數據可能過期，活動時間請以官網公告為準。</target>
+        <source>活动提醒获取失败，可点击刷新重试。已有数据可能过期，活动时间请以官网公告为准。</source>
+        <target>活動提醒獲取失敗，可點擊刷新重試。已有數據可能過期，活動時間請以官網公告為準。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.Loading" xml:space="preserve">
-        <source>正在获取活动日历…</source>
-        <target>正在獲取活動日歷…</target>
+        <source>正在获取活动提醒…</source>
+        <target>正在獲取活動提醒…</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.OfficialSource" xml:space="preserve">
         <source>国服官网活动中心·北京时间</source>
         <target>國服官網活動中心·北京時間</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.OngoingStatus" xml:space="preserve">
+        <source>正在进行</source>
+        <target>正在進行</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.OpenWebsite" xml:space="preserve">
         <source>点击打开活动官网。</source>
@@ -15605,8 +15651,12 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>開始還有</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.TitleWithSource" xml:space="preserve">
-        <source>季节活动日历（{0}）</source>
-        <target>季節活動日歷（{0}）</target>
+        <source>活动提醒（{0}）</source>
+        <target>活動提醒（{0}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.VersionTag" xml:space="preserve">
+        <source>版本 {0}</source>
+        <target>版本 {0}</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.WikiSource" xml:space="preserve">
         <source>灰机 Wiki·北京时间</source>
@@ -15936,6 +15986,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>在线状态</source>
         <target>在線狀態</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.WidgetPatchSummary" xml:space="preserve">
+        <source>版本摘要</source>
+        <target>版本摘要</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.WidgetPluginList" xml:space="preserve">
         <source>插件收纳</source>
         <target>插件收納</target>
@@ -15953,8 +16007,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>雇員</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.WidgetSeasonalCalendar" xml:space="preserve">
-        <source>季节活动日历</source>
-        <target>季節活動日歷</target>
+        <source>活动提醒</source>
+        <target>活動提醒</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.WidgetSeparator" xml:space="preserve">
         <source>分隔符</source>
@@ -19164,6 +19218,208 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>物品动画锁移除</source>
         <target>物品動畫鎖移除</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.Action.ClearPreview" xml:space="preserve">
+        <source>清理试穿</source>
+        <target>清理試穿</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Action.RefreshMarket" xml:space="preserve">
+        <source>刷新市场</source>
+        <target>刷新市場</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Action.TryOnItem" xml:space="preserve">
+        <source>试穿物品</source>
+        <target>試穿物品</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Action.TryOnOrClear" xml:space="preserve">
+        <source>试穿/清理</source>
+        <target>試穿/清理</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Action.TryOnOrClear.Help" xml:space="preserve">
+        <source>左键：试穿预览当前物品；
+右键：清理试穿残留。</source>
+        <target>左鍵：試穿預覽當前物品；
+右鍵：清理試穿殘留。</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.AutoAttack" xml:space="preserve">
+        <source>物理自动攻击</source>
+        <target>物理自動攻擊</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.Block" xml:space="preserve">
+        <source>格挡性能/发动</source>
+        <target>格擋性能/發動</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.CanConvertMateria" xml:space="preserve">
+        <source>精制魔晶石</source>
+        <target>精制魔晶石</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.CanProject" xml:space="preserve">
+        <source>武具投影</source>
+        <target>武具投影</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.CannotSell" xml:space="preserve">
+        <source>不可出售</source>
+        <target>不可出售</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.Cap" xml:space="preserve">
+        <source>镶嵌上限</source>
+        <target>鑲嵌上限</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.Category" xml:space="preserve">
+        <source>分类</source>
+        <target>分類</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.CombatAndMateria" xml:space="preserve">
+        <source>装备属性与魔晶石</source>
+        <target>裝備屬性與魔晶石</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.ConsumableEffects" xml:space="preserve">
+        <source>使用效果</source>
+        <target>使用效果</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.DamageMag" xml:space="preserve">
+        <source>魔法基本性能</source>
+        <target>魔法基本性能</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.DamagePhys" xml:space="preserve">
+        <source>物理基本性能</source>
+        <target>物理基本性能</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.DefenseMag" xml:space="preserve">
+        <source>魔法防御力</source>
+        <target>魔法防御力</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.DefensePhys" xml:space="preserve">
+        <source>物理防御力</source>
+        <target>物理防御力</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.Delay" xml:space="preserve">
+        <source>攻击间隔</source>
+        <target>攻擊間隔</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.Description" xml:space="preserve">
+        <source>物品描述</source>
+        <target>物品描述</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.Desynth" xml:space="preserve">
+        <source>道具分解</source>
+        <target>道具分解</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.Detail" xml:space="preserve">
+        <source>内容</source>
+        <target>內容</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.Field" xml:space="preserve">
+        <source>项目</source>
+        <target>項目</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.GCSeals" xml:space="preserve">
+        <source>稀有品筹备</source>
+        <target>稀有品籌備</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.MateriaFixed" xml:space="preserve">
+        <source>魔晶石孔：{0}（不可禁断）</source>
+        <target>魔晶石孔：{0}（不可禁斷）</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.MateriaNone" xml:space="preserve">
+        <source>无魔晶石孔</source>
+        <target>無魔晶石孔</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.MateriaOvermeld" xml:space="preserve">
+        <source>魔晶石孔：{0}（允许禁断）</source>
+        <target>魔晶石孔：{0}（允許禁斷）</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.MeldRoom" xml:space="preserve">
+        <source>可镶嵌</source>
+        <target>可鑲嵌</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.Patch" xml:space="preserve">
+        <source>实装版本</source>
+        <target>實裝版本</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.PersonalRemark" xml:space="preserve">
+        <source>个人备注（同步原生提示）</source>
+        <target>個人備注（同步原生提示）</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.QuickFacts" xml:space="preserve">
+        <source>速查档案</source>
+        <target>速查檔案</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.RemarkHint" xml:space="preserve">
+        <source>输入私人备忘，留空保存可清除...</source>
+        <target>輸入私人備忘，留空保存可清除...</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.Repair" xml:space="preserve">
+        <source>修理条件</source>
+        <target>修理條件</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.SaveRemark" xml:space="preserve">
+        <source>保存备注</source>
+        <target>保存備注</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.SellPrice" xml:space="preserve">
+        <source>出售价格</source>
+        <target>出售價格</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.StackSize" xml:space="preserve">
+        <source>堆叠上限</source>
+        <target>堆疊上限</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.Stat" xml:space="preserve">
+        <source>属性</source>
+        <target>屬性</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.Undyeable" xml:space="preserve">
+        <source>不可染色</source>
+        <target>不可染色</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Attr.Value" xml:space="preserve">
+        <source>数值</source>
+        <target>數值</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Badge.Armoire" xml:space="preserve">
+        <source>可存收藏柜</source>
+        <target>可存收藏柜</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Badge.Desynth" xml:space="preserve">
+        <source>分解 {0} {1}</source>
+        <target>分解 {0} {1}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Badge.DesynthLevel" xml:space="preserve">
+        <source>分解 {0}</source>
+        <target>分解 {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Badge.DyeSlots" xml:space="preserve">
+        <source>{0} 染色槽</source>
+        <target>{0} 染色槽</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Badge.GCSeals" xml:space="preserve">
+        <source>军票 {0}</source>
+        <target>軍票 {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Badge.GlamourDresser" xml:space="preserve">
+        <source>可存投影台</source>
+        <target>可存投影臺</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Badge.ItemLevel" xml:space="preserve">
+        <source>品级 {0}</source>
+        <target>品級 {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Badge.MarketMin" xml:space="preserve">
+        <source>板子最低 {0}</source>
+        <target>板子最低 {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Badge.Owned" xml:space="preserve">
+        <source>已持有 {0}</source>
+        <target>已持有 {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Badge.SellPrice" xml:space="preserve">
+        <source>收购 {0}</source>
+        <target>收購 {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Common.View" xml:space="preserve">
+        <source>查看</source>
+        <target>查看</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.CopyId" xml:space="preserve">
         <source>复制 ID</source>
         <target>復制 ID</target>
@@ -19171,6 +19427,70 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemInfo.CopyName" xml:space="preserve">
         <source>复制名称</source>
         <target>復制名稱</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.Book" xml:space="preserve">
+        <source>秘籍：{0}</source>
+        <target>秘籍：{0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.CopyMissing" xml:space="preserve">
+        <source>复制缺料清单</source>
+        <target>復制缺料清單</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.Difficulty" xml:space="preserve">
+        <source>难度 {0}</source>
+        <target>難度 {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.Durability" xml:space="preserve">
+        <source>耐久 {0}</source>
+        <target>耐久 {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.JobLevel" xml:space="preserve">
+        <source>职业 / 等级</source>
+        <target>職業 / 等級</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.Material" xml:space="preserve">
+        <source>材料</source>
+        <target>材料</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.Need" xml:space="preserve">
+        <source>需要</source>
+        <target>需要</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.Owned" xml:space="preserve">
+        <source>持有</source>
+        <target>持有</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.Quality" xml:space="preserve">
+        <source>品质 {0}</source>
+        <target>品質 {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.QuickSynthNo" xml:space="preserve">
+        <source>不可简易制作</source>
+        <target>不可簡易制作</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.QuickSynthYes" xml:space="preserve">
+        <source>可简易制作</source>
+        <target>可簡易制作</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.ReqControl" xml:space="preserve">
+        <source>加工 ≥ {0}</source>
+        <target>加工 ≥ {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.ReqCraft" xml:space="preserve">
+        <source>作业 ≥ {0}</source>
+        <target>作業 ≥ {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.ResultItem" xml:space="preserve">
+        <source>成品</source>
+        <target>成品</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.Shortfall" xml:space="preserve">
+        <source>缺少</source>
+        <target>缺少</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.UsedInTitle" xml:space="preserve">
+        <source>作为材料可用于制作（{0}）</source>
+        <target>作為材料可用于制作（{0}）</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Exchange" xml:space="preserve">
         <source>用于兑换</source>
@@ -19212,6 +19532,70 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>搜索兑换物品</source>
         <target>搜索兌換物品</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.Header.AddMonitor" xml:space="preserve">
+        <source>+ 监控</source>
+        <target>+ 監控</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Header.ItemMonitor" xml:space="preserve">
+        <source>物品监控</source>
+        <target>物品監控</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Header.ItemMonitor.Help" xml:space="preserve">
+        <source>左键：添加到物品监控中进行补货；
+再次左键：取消对应物品的监控；
+右键：跳转到物品监控界面。</source>
+        <target>左鍵：添加到物品監控中進行補貨；
+再次左鍵：取消對應物品的監控；
+右鍵：跳轉到物品監控界面。</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Header.Monitored" xml:space="preserve">
+        <source>已监控</source>
+        <target>已監控</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Header.RemoveMonitor.Help" xml:space="preserve">
+        <source>点击取消监控此物品</source>
+        <target>點擊取消監控此物品</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Lang.Column.Language" xml:space="preserve">
+        <source>语言</source>
+        <target>語言</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Lang.Column.Name" xml:space="preserve">
+        <source>名称</source>
+        <target>名稱</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Lang.Copy" xml:space="preserve">
+        <source>复制</source>
+        <target>復制</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Lang.DE" xml:space="preserve">
+        <source>德文</source>
+        <target>德文</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Lang.EN" xml:space="preserve">
+        <source>英文</source>
+        <target>英文</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Lang.FR" xml:space="preserve">
+        <source>法文</source>
+        <target>法文</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Lang.Failed" xml:space="preserve">
+        <source>外文名称拉取失败，请检查网络后重试。</source>
+        <target>外文名稱拉取失敗，請檢查網絡后重試。</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Lang.JA" xml:space="preserve">
+        <source>日文</source>
+        <target>日文</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Lang.Loading" xml:space="preserve">
+        <source>正在拉取各语言名称...</source>
+        <target>正在拉取各語言名稱...</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Lang.ZH" xml:space="preserve">
+        <source>中文</source>
+        <target>中文</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.MarketBoard" xml:space="preserve">
         <source>市场板</source>
         <target>市場板</target>
@@ -19234,21 +19618,109 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>需開啟自動存取物品功能。按現有取貨流程，將當前角色各個存儲位置中的該物品取回背包。
 背包、已裝備、市場在售、住宅倉庫和其他角色的記錄不支持取貨。</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.Rail.Actions" xml:space="preserve">
+        <source>功能</source>
+        <target>功能</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Rail.ChatLink" xml:space="preserve">
+        <source>发链接</source>
+        <target>發鏈接</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Rail.CopyIdShort" xml:space="preserve">
+        <source>复制ID</source>
+        <target>復制ID</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Rail.CopyNameShort" xml:space="preserve">
+        <source>复制名称</source>
+        <target>復制名稱</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Rail.ExternalSearch" xml:space="preserve">
+        <source>站外搜索</source>
+        <target>站外搜索</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Rail.Favorite" xml:space="preserve">
+        <source>加入收藏</source>
+        <target>加入收藏</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Rail.Favorited" xml:space="preserve">
+        <source>已收藏</source>
+        <target>已收藏</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Rail.OpenDetail" xml:space="preserve">
+        <source>打开详情</source>
+        <target>打開詳情</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.RequiredLevel" xml:space="preserve">
         <source>{0}级或更高</source>
         <target>{0}級或更高</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.SameModel.Current" xml:space="preserve">
+        <source>当前</source>
+        <target>當前</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.SameModel.Dye" xml:space="preserve">
+        <source>染色</source>
+        <target>染色</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.SameModel.Item" xml:space="preserve">
+        <source>同模型装备</source>
+        <target>同模型裝備</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.SameModel.Level" xml:space="preserve">
+        <source>品级</source>
+        <target>品級</target>
       </trans-unit>
       <trans-unit id="ItemInfo.ShopSources" xml:space="preserve">
         <source>获取途径</source>
         <target>獲取途徑</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.Source.Column.Category" xml:space="preserve">
+        <source>分类</source>
+        <target>分類</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Source.Column.Detail" xml:space="preserve">
+        <source>说明</source>
+        <target>說明</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Source.Column.Source" xml:space="preserve">
+        <source>来源</source>
+        <target>來源</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.Source.Currency" xml:space="preserve">
         <source>货币</source>
         <target>貨幣</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.Source.CurrencyClickHelp" xml:space="preserve">
+        <source>点击货币图标与数量可直接跳转查看该货币详情。</source>
+        <target>點擊貨幣圖標與數量可直接跳轉查看該貨幣詳情。</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.Source.CurrencyHelp" xml:space="preserve">
         <source>兑换价格/当前数量</source>
         <target>兌換價格/當前數量</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Source.CurrencyTooltip" xml:space="preserve">
+        <source>{0}  需要 {1} / 持有 {2}（点击查看详情）</source>
+        <target>{0}  需要 {1} / 持有 {2}（點擊查看詳情）</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Source.OpenAchievement" xml:space="preserve">
+        <source>查看成就</source>
+        <target>查看成就</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Source.OpenDuty" xml:space="preserve">
+        <source>打开副本</source>
+        <target>打開副本</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Source.OpenQuest" xml:space="preserve">
+        <source>查看任务</source>
+        <target>查看任務</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Source.OpenRecipe" xml:space="preserve">
+        <source>打开配方</source>
+        <target>打開配方</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Source.OpenTarget" xml:space="preserve">
+        <source>打开</source>
+        <target>打開</target>
       </trans-unit>
       <trans-unit id="ItemInfo.SourceSort.Default" xml:space="preserve">
         <source>默认</source>
@@ -19261,6 +19733,22 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemInfo.Summary" xml:space="preserve">
         <source>ID: {0} | 物品品级: {1}</source>
         <target>ID: {0} | 物品品級: {1}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Tab.Attributes" xml:space="preserve">
+        <source>属性</source>
+        <target>屬性</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Tab.Craft" xml:space="preserve">
+        <source>制作</source>
+        <target>制作</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Tab.Multilingual" xml:space="preserve">
+        <source>多语言</source>
+        <target>多語言</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Tab.SameModel" xml:space="preserve">
+        <source>同模型</source>
+        <target>同模型</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Title" xml:space="preserve">
         <source>物品信息</source>
@@ -19285,6 +19773,34 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemInfo.Unlock.Unknown" xml:space="preserve">
         <source>成就进度尚未载入，打开成就窗口后更新。</source>
         <target>成就進度尚未載入，打開成就窗口后更新。</target>
+      </trans-unit>
+      <trans-unit id="ItemLink.Garland" xml:space="preserve">
+        <source>Garland Tools</source>
+        <target>Garland Tools</target>
+      </trans-unit>
+      <trans-unit id="ItemLink.Glamour" xml:space="preserve">
+        <source>光之收藏家</source>
+        <target>光之收藏家</target>
+      </trans-unit>
+      <trans-unit id="ItemLink.HuijiWiki" xml:space="preserve">
+        <source>最终幻想XIV中文维基</source>
+        <target>最終幻想XIV中文維基</target>
+      </trans-unit>
+      <trans-unit id="ItemLink.LessPlatforms" xml:space="preserve">
+        <source>收起平台</source>
+        <target>收起平臺</target>
+      </trans-unit>
+      <trans-unit id="ItemLink.MorePlatforms" xml:space="preserve">
+        <source>更多平台</source>
+        <target>更多平臺</target>
+      </trans-unit>
+      <trans-unit id="ItemLink.Teamcraft" xml:space="preserve">
+        <source>Teamcraft</source>
+        <target>Teamcraft</target>
+      </trans-unit>
+      <trans-unit id="ItemLink.Universalis" xml:space="preserve">
+        <source>Universalis</source>
+        <target>Universalis</target>
       </trans-unit>
       <trans-unit id="ItemManagementDescription" xml:space="preserve">
         <source>自动记忆丢弃的物品，再次手动丢弃时自动确认；批量处理时向附近金币商人出售可售卖物品，未能出售时保留，不可售卖物品则丢弃。</source>
@@ -19815,12 +20331,12 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>每日銷量 ({0}): </target>
       </trans-unit>
       <trans-unit id="ItemTooltip.Market.History.OriginalWorldPrefix" xml:space="preserve">
-        <source>  原始服务器 (</source>
-        <target>  原始服務器 (</target>
+        <source>  本服 (</source>
+        <target>  本服 (</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.Market.History.RegionPrefix" xml:space="preserve">
-        <source>  {0} (</source>
-        <target>  {0} (</target>
+        <source>  最近购买 (</source>
+        <target>  最近購買 (</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.Market.HistoryHeader" xml:space="preserve">
         <source>交易记录:</source>
@@ -19831,8 +20347,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>  最低價格 (</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.Market.OriginalWorldQuote" xml:space="preserve">
-        <source>  原始服务器 (</source>
-        <target>  原始服務器 (</target>
+        <source>  本服 (</source>
+        <target>  本服 (</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.Market.PriceHeader" xml:space="preserve">
         <source>市场价格:</source>
@@ -22250,33 +22766,17 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>最近购买：</source>
         <target>最近購買：</target>
       </trans-unit>
-      <trans-unit id="Settings.Market.Scope.DataCenter" xml:space="preserve">
-        <source>大区</source>
-        <target>大區</target>
-      </trans-unit>
       <trans-unit id="Settings.Market.Scope.Help" xml:space="preserve">
-        <source>以国服为例，地区服显示国服所有服务器数据，原始服务器显示角色原始服务器数据。
-日服、台服等同样属于地区服，价格显示会自动切换！</source>
-        <target>以國服為例，地區服顯示國服所有服務器數據，原始服務器顯示角色原始服務器數據。
-日服、臺服等同樣屬于地區服，價格顯示會自動切換！</target>
+        <source>全服显示当前所在地区所有服务器的市场数据（并在最低价/最近购买中标注具体服务器），本服显示角色原始服务器数据，可按需勾选对照。</source>
+        <target>全服顯示當前所在地區所有服務器的市場數據（并在最低價/最近購買中標注具體服務器），本服顯示角色原始服務器數據，可按需勾選對照。</target>
       </trans-unit>
       <trans-unit id="Settings.Market.Scope.OriginalWorld" xml:space="preserve">
-        <source>原始服务器</source>
-        <target>原始服務器</target>
+        <source>本服</source>
+        <target>本服</target>
       </trans-unit>
       <trans-unit id="Settings.Market.Scope.Region" xml:space="preserve">
-        <source>地区服</source>
-        <target>地區服</target>
-      </trans-unit>
-      <trans-unit id="Settings.Market.Scope.World" xml:space="preserve">
-        <source>服务器</source>
-        <target>服務器</target>
-      </trans-unit>
-      <trans-unit id="Settings.Market.StatisticsScope.Help" xml:space="preserve">
-        <source>以国服为例，地区服显示国服数据，大区显示当前所在的大区，
-服务器显示当前所在的服务器，可分别勾选显示范围。</source>
-        <target>以國服為例，地區服顯示國服數據，大區顯示當前所在的大區，
-服務器顯示當前所在的服務器，可分別勾選顯示范圍。</target>
+        <source>全服</source>
+        <target>全服</target>
       </trans-unit>
       <trans-unit id="Settings.TargetPreview.Barding" xml:space="preserve">
         <source>陆行鸟装甲</source>
