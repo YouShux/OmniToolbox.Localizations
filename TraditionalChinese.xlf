@@ -11,8 +11,8 @@
         <target>技能詠唱與復唱縮減</target>
       </trans-unit>
       <trans-unit id="AetheryteModelReplacementDescription" xml:space="preserve">
-        <source>以太之光换装，切换区域重新后生效！</source>
-        <target>以太之光換裝，切換區域重新后生效！</target>
+        <source>给指定的以太之光替换不同模型，配置好后切换区域生效！</source>
+        <target>給指定的以太之光替換不同模型，配置好后切換區域生效！</target>
       </trans-unit>
       <trans-unit id="AetheryteModelReplacementTitle" xml:space="preserve">
         <source>以太之光模型替换</source>
@@ -147,8 +147,8 @@
         <target>自動魔光鍵影</target>
       </trans-unit>
       <trans-unit id="AutoLoginDescription" xml:space="preserve">
-        <source>在标题界面自动登录已配置的角色</source>
-        <target>在標題界面自動登錄已配置的角色</target>
+        <source>在标题界面自动登录已配置的角色，角色掉线后会自动重新登录。</source>
+        <target>在標題界面自動登錄已配置的角色，角色掉線后會自動重新登錄。</target>
       </trans-unit>
       <trans-unit id="AutoLoginTitle" xml:space="preserve">
         <source>自动登录</source>
@@ -163,8 +163,8 @@
         <target>自動精制魔晶石</target>
       </trans-unit>
       <trans-unit id="AutoMemoryCleanupDescription" xml:space="preserve">
-        <source>自动释放插件运行产生的冗余内存，并可按方案清理游戏与系统闲置缓存；默认避开战斗与过场动画，减少长时间游玩后的内存占用。</source>
-        <target>自動釋放插件運行產生的冗余內存，并可按方案清理游戲與系統閑置緩存；默認避開戰斗與過場動畫，減少長時間游玩后的內存占用。</target>
+        <source>自动释放插件运行产生的冗余内存，并可按方案清理游戏与系统闲置缓存，减少长时间游玩后的内存占用。</source>
+        <target>自動釋放插件運行產生的冗余內存，并可按方案清理游戲與系統閑置緩存，減少長時間游玩后的內存占用。</target>
       </trans-unit>
       <trans-unit id="AutoMemoryCleanupTitle" xml:space="preserve">
         <source>自动内存清理</source>
@@ -1962,6 +1962,26 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>/omni aetheryte</source>
         <target>/omni aetheryte</target>
       </trans-unit>
+      <trans-unit id="Command.antiforcemove.Applied" xml:space="preserve">
+        <source>已开启临时免疫强制移动，切换区域时清除。</source>
+        <target>已開啟臨時免疫強制移動，切換區域時清除。</target>
+      </trans-unit>
+      <trans-unit id="Command.antiforcemove.Cleared" xml:space="preserve">
+        <source>已清除临时免疫强制移动。</source>
+        <target>已清除臨時免疫強制移動。</target>
+      </trans-unit>
+      <trans-unit id="Command.antiforcemove.Description" xml:space="preserve">
+        <source>临时开启或关闭免疫强制移动（不检测玩家和PVP），重复输入或切换区域时清除。</source>
+        <target>臨時開啟或關閉免疫強制移動（不檢測玩家和PVP），重復輸入或切換區域時清除。</target>
+      </trans-unit>
+      <trans-unit id="Command.antiforcemove.Name" xml:space="preserve">
+        <source>临时免疫强制移动</source>
+        <target>臨時免疫強制移動</target>
+      </trans-unit>
+      <trans-unit id="Command.antiforcemove.Usage" xml:space="preserve">
+        <source>/omni antiforcemove</source>
+        <target>/omni antiforcemove</target>
+      </trans-unit>
       <trans-unit id="Command.antiknockback.Applied" xml:space="preserve">
         <source>已开启临时防击退，切换区域时清除。</source>
         <target>已開啟臨時防擊退，切換區域時清除。</target>
@@ -2351,8 +2371,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>/omni ishgardrestoration</target>
       </trans-unit>
       <trans-unit id="Command.island.Description" xml:space="preserve">
-        <source>打开无人岛管理；enter 自动前往无人岛</source>
-        <target>打開無人島管理；enter 自動前往無人島</target>
+        <source>打开无人岛管理；加“进入”自动前往无人岛</source>
+        <target>打開無人島管理；加“進入”自動前往無人島</target>
       </trans-unit>
       <trans-unit id="Command.island.Name" xml:space="preserve">
         <source>自动无人岛</source>
@@ -2563,8 +2583,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>重新登錄</target>
       </trans-unit>
       <trans-unit id="Command.relogin.Usage" xml:space="preserve">
-        <source>/omni relogin &lt;角色名@世界名&gt;</source>
-        <target>/omni relogin &lt;角色名@世界名&gt;</target>
+        <source>/omni relogin &lt;角色名@服务器&gt;</source>
+        <target>/omni relogin &lt;角色名@服務器&gt;</target>
       </trans-unit>
       <trans-unit id="Command.repair.Description" xml:space="preserve">
         <source>按当前设置一键修理装备</source>
@@ -3344,6 +3364,26 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>黑名單：除表格勾選地圖外，其他地圖均啟用自動接受復活。
 白名單：僅在表格勾選地圖中啟用自動接受復活。</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoAntiForceMove.CommandTemporary" xml:space="preserve">
+        <source>临时开启或关闭免疫强制移动（不检测玩家和PVP），重复输入或切换区域时清除。</source>
+        <target>臨時開啟或關閉免疫強制移動（不檢測玩家和PVP），重復輸入或切換區域時清除。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoAntiForceMove.Description" xml:space="preserve">
+        <source>屏蔽自身遭遇的步行类强制移动效果。</source>
+        <target>屏蔽自身遭遇的步行類強制移動效果。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoAntiForceMove.DisableInPVP" xml:space="preserve">
+        <source>在 PVP 区域内禁用</source>
+        <target>在 PVP 區域內禁用</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoAntiForceMove.DisableWhenPlayersAround" xml:space="preserve">
+        <source>周围有玩家时禁用</source>
+        <target>周圍有玩家時禁用</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoAntiForceMove.Title" xml:space="preserve">
+        <source>自动免疫强制移动</source>
+        <target>自動免疫強制移動</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoAntiKnockback.CommandTemporary" xml:space="preserve">
         <source>临时开启或关闭防击退（不检测玩家和PVP），重复输入或切换区域时清除。</source>
         <target>臨時開啟或關閉防擊退（不檢測玩家和PVP），重復輸入或切換區域時清除。</target>
@@ -3389,8 +3429,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>退本延遲</target>
       </trans-unit>
       <trans-unit id="Feature.AutoBoboFarm.MissingRequired" xml:space="preserve">
-        <source>请先启用排本自动切换职业和自动确认参加任务。</source>
-        <target>請先啟用排本自動切換職業和自動確認參加任務。</target>
+        <source>请先启用自动最优队员推荐、排本自动切换职业和自动确认参加任务。</source>
+        <target>請先啟用自動最優隊員推薦、排本自動切換職業和自動確認參加任務。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoBoboFarm.NavigationFailed" xml:space="preserve">
         <source>未能到达战斗位置，已停止。</source>
@@ -4483,8 +4523,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>角色名</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.Column.World" xml:space="preserve">
-        <source>世界名</source>
-        <target>世界名</target>
+        <source>服务器</source>
+        <target>服務器</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.CurrentSuffix" xml:space="preserve">
         <source>{0}（当前）</source>
@@ -6461,8 +6501,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>角色名</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogin.Column.World" xml:space="preserve">
-        <source>世界名</source>
-        <target>世界名</target>
+        <source>服务器</source>
+        <target>服務器</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogin.CommandDescription" xml:space="preserve">
         <source>重新登录到配置的目标角色</source>
@@ -6496,14 +6536,6 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>立即清理</source>
         <target>立即清理</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoMemoryCleanup.CleanOnBackground" xml:space="preserve">
-        <source>切入后台时清理</source>
-        <target>切入后臺時清理</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoMemoryCleanup.CleanOnBackground.Help" xml:space="preserve">
-        <source>游戏窗口切到后台时自动清理一次，不影响前台游玩流畅度。</source>
-        <target>游戲窗口切到后臺時自動清理一次，不影響前臺游玩流暢度。</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.CleanOnInterval" xml:space="preserve">
         <source>每隔固定时间清理</source>
         <target>每隔固定時間清理</target>
@@ -6536,14 +6568,6 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>当整台电脑的物理内存占用率达到该百分比时自动清理。</source>
         <target>當整臺電腦的物理內存占用率達到該百分比時自動清理。</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoMemoryCleanup.Cooldown" xml:space="preserve">
-        <source>最短间隔</source>
-        <target>最短間隔</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoMemoryCleanup.Cooldown.Help" xml:space="preserve">
-        <source>两次自动清理之间的最短等待时间，避免内存较高时反复触发导致掉帧。</source>
-        <target>兩次自動清理之間的最短等待時間，避免內存較高時反復觸發導致掉幀。</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.GuardSection" xml:space="preserve">
         <source>场景避让：</source>
         <target>場景避讓：</target>
@@ -6573,8 +6597,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>內存清理完成：游戲釋放 {0}，系統釋放 {1}（耗時 {2}）。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.Preset.Balanced" xml:space="preserve">
-        <source>均衡释放</source>
-        <target>均衡釋放</target>
+        <source>均衡释放（推荐）</source>
+        <target>均衡釋放（推薦）</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.Preset.Balanced.Help" xml:space="preserve">
         <source>无需管理员权限。在清理插件运行内存的基础上，同步腾出游戏长时间未使用的冷内存；当系统内存达到 85%、游戏占用超过 4096 MB、每隔 30 分钟或切换地图后自动触发，默认避开战斗与过场动画。提示：游戏后续重新读取这些数据时占用会自然回升，属于正常现象。</source>
@@ -6589,32 +6613,24 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>自由組合自動觸發條件、避讓場景與具體清理內容。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.Preset.SafeLight" xml:space="preserve">
-        <source>轻量安全（推荐）</source>
-        <target>輕量安全（推薦）</target>
+        <source>轻量安全</source>
+        <target>輕量安全</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.Preset.SafeLight.Help" xml:space="preserve">
-        <source>无需管理员权限。只回收插件与框架留下的闲置运行内存，不压缩游戏常规缓存，因此不会出现清理后立刻回涨或卡顿；适合 16 GB 以上内存日常长期开启。切图完成或切到后台时自动触发，冷却 5 分钟。</source>
-        <target>無需管理員權限。只回收插件與框架留下的閑置運行內存，不壓縮游戲常規緩存，因此不會出現清理后立刻回漲或卡頓；適合 16 GB 以上內存日常長期開啟。切圖完成或切到后臺時自動觸發，冷卻 5 分鐘。</target>
+        <source>无需管理员权限。只回收插件与框架留下的闲置运行内存，不压缩游戏常规缓存，因此不会出现清理后立刻回涨或卡顿；适合 16 GB 以上内存日常长期开启。切换地图后或每隔 30 分钟自动触发，默认避开战斗与过场动画。</source>
+        <target>無需管理員權限。只回收插件與框架留下的閑置運行內存，不壓縮游戲常規緩存，因此不會出現清理后立刻回漲或卡頓；適合 16 GB 以上內存日常長期開啟。切換地圖后或每隔 30 分鐘自動觸發，默認避開戰斗與過場動畫。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.Preset.SystemDeep" xml:space="preserve">
         <source>深度系统清理</source>
         <target>深度系統清理</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.Preset.SystemDeep.Help" xml:space="preserve">
-        <source>在均衡释放基础上，额外清理 Windows 系统文件缓存、低优先级待机缓存与重复内存页（已自动排除易引起卡顿的高风险项）。需以管理员身份启动游戏才生效，普通权限下会自动降级为仅清理游戏。</source>
-        <target>在均衡釋放基礎上，額外清理 Windows 系統文件緩存、低優先級待機緩存與重復內存頁（已自動排除易引起卡頓的高風險項）。需以管理員身份啟動游戲才生效，普通權限下會自動降級為僅清理游戲。</target>
+        <source>在均衡释放基础上，额外清理 Windows 系统文件缓存与低优先级待机缓存（已排除耗时长或易引起卡顿的高风险项）。需以管理员身份启动游戏才生效，普通权限下会自动降级为仅清理游戏。</source>
+        <target>在均衡釋放基礎上，額外清理 Windows 系統文件緩存與低優先級待機緩存（已排除耗時長或易引起卡頓的高風險項）。需以管理員身份啟動游戲才生效，普通權限下會自動降級為僅清理游戲。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.PresetSection" xml:space="preserve">
         <source>清理方案：</source>
         <target>清理方案：</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoMemoryCleanup.Region.CombineMemoryLists" xml:space="preserve">
-        <source>合并重复内存页</source>
-        <target>合并重復內存頁</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoMemoryCleanup.Region.CombineMemoryLists.Help" xml:space="preserve">
-        <source>需要管理员权限。扫描并合并内容完全相同的物理内存页，无损节省空间。</source>
-        <target>需要管理員權限。掃描并合并內容完全相同的物理內存頁，無損節省空間。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.Region.ManagedHeapGC" xml:space="preserve">
         <source>插件运行内存回收</source>
@@ -6631,14 +6647,6 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoMemoryCleanup.Region.ProcessWorkingSet.Help" xml:space="preserve">
         <source>无需管理员权限。将游戏长时间未访问的冷数据移出物理内存以快速腾出空间；当游戏再次用到这些数据时占用会自然回升，属正常机制。</source>
         <target>無需管理員權限。將游戲長時間未訪問的冷數據移出物理內存以快速騰出空間；當游戲再次用到這些數據時占用會自然回升，屬正常機制。</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoMemoryCleanup.Region.RegistryCache" xml:space="preserve">
-        <source>系统配置缓存</source>
-        <target>系統配置緩存</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoMemoryCleanup.Region.RegistryCache.Help" xml:space="preserve">
-        <source>需要管理员权限。刷新并释放系统注册表占用的闲置缓存。</source>
-        <target>需要管理員權限。刷新并釋放系統注冊表占用的閑置緩存。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.Region.StandbyPriority0List" xml:space="preserve">
         <source>低优先级待机缓存</source>
@@ -7901,8 +7909,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>角色名</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRepair.Column.World" xml:space="preserve">
-        <source>世界名</source>
-        <target>世界名</target>
+        <source>服务器</source>
+        <target>服務器</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRepair.Empty" xml:space="preserve">
         <source>暂无委托对象，右键目标玩家或在聊天框右键玩家名即可添加。</source>
@@ -9699,8 +9707,8 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>角色名</target>
       </trans-unit>
       <trans-unit id="Feature.BatchFriendRemoval.Column.World" xml:space="preserve">
-        <source>世界名</source>
-        <target>世界名</target>
+        <source>服务器</source>
+        <target>服務器</target>
       </trans-unit>
       <trans-unit id="Feature.BatchFriendRemoval.Confirm" xml:space="preserve">
         <source>删除所选好友</source>
@@ -11984,10 +11992,6 @@ DOT/HOT 效果平均每 {0:F1} 點提高 0.1%。</target>
         <source>深宫无敌模式</source>
         <target>深宮無敵模式</target>
       </trans-unit>
-      <trans-unit id="Feature.DesynthesisEnhancement.Add" xml:space="preserve">
-        <source>添加</source>
-        <target>添加</target>
-      </trans-unit>
       <trans-unit id="Feature.DesynthesisEnhancement.Column.Skill" xml:space="preserve">
         <source>分解技能</source>
         <target>分解技能</target>
@@ -12000,21 +12004,13 @@ DOT/HOT 效果平均每 {0:F1} 點提高 0.1%。</target>
         <source>全分解成普通品质道具</source>
         <target>全分解成普通品質道具</target>
       </trans-unit>
-      <trans-unit id="Feature.DesynthesisEnhancement.LockCustomItems" xml:space="preserve">
-        <source>自定义锁定物品</source>
-        <target>自定義鎖定物品</target>
-      </trans-unit>
-      <trans-unit id="Feature.DesynthesisEnhancement.LockCustomItems.Help" xml:space="preserve">
-        <source>保护游戏分解列表中的手动选择及 Omni 批量分解，不影响其他插件的分解操作。</source>
-        <target>保護游戲分解列表中的手動選擇及 Omni 批量分解，不影響其他插件的分解操作。</target>
-      </trans-unit>
       <trans-unit id="Feature.DesynthesisEnhancement.LockGearsetItems" xml:space="preserve">
         <source>锁定套装物品</source>
         <target>鎖定套裝物品</target>
       </trans-unit>
       <trans-unit id="Feature.DesynthesisEnhancement.NoCandidates" xml:space="preserve">
-        <source>当前列表没有可继续分解的物品；已按设置跳过 HQ、套装及自定义锁定物品。</source>
-        <target>當前列表沒有可繼續分解的物品；已按設置跳過 HQ、套裝及自定義鎖定物品。</target>
+        <source>当前列表没有可继续分解的物品；已按设置跳过 HQ、套装及自定义排除物品。</source>
+        <target>當前列表沒有可繼續分解的物品；已按設置跳過 HQ、套裝及自定義排除物品。</target>
       </trans-unit>
       <trans-unit id="Feature.DesynthesisEnhancement.SkipHQ" xml:space="preserve">
         <source>跳过HQ</source>
@@ -12247,8 +12243,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>添加收藏</target>
       </trans-unit>
       <trans-unit id="Feature.DutyLootPreview.Link" xml:space="preserve">
-        <source>发送物品链接</source>
-        <target>發送物品鏈接</target>
+        <source>展示物品</source>
+        <target>展示物品</target>
       </trans-unit>
       <trans-unit id="Feature.DutyLootPreview.Recipes" xml:space="preserve">
         <source>搜索使用该素材的配方</source>
@@ -12832,29 +12828,13 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>倒计时期间，如果食物效果剩余时间小于等于设定值，就发送提醒。</source>
         <target>倒計時期間，如果食物效果剩余時間小于等于設定值，就發送提醒。</target>
       </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.ActionReapply" xml:space="preserve">
-        <source>重新应用画面</source>
-        <target>重新應用畫面</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.ActionReapply.Help" xml:space="preserve">
-        <source>立即重建一次画面输出，使最新的超分辨率比例与模型预设马上生效（画面会短暂闪烁一下）。</source>
-        <target>立即重建一次畫面輸出，使最新的超分辨率比例與模型預設馬上生效（畫面會短暫閃爍一下）。</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.ActionRestoreGameSettings" xml:space="preserve">
-        <source>恢复游戏原始设置</source>
-        <target>恢復游戲原始設置</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.ActionRestoreGameSettings.Help" xml:space="preserve">
-        <source>停止托管并将之前自动调整的游戏图像设置还原为开启本功能前的状态。</source>
-        <target>停止托管并將之前自動調整的游戲圖像設置還原為開啟本功能前的狀態。</target>
-      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.AutoGameSettings" xml:space="preserve">
         <source>自动应用推荐游戏设置</source>
         <target>自動應用推薦游戲設置</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.AutoGameSettings.Help" xml:space="preserve">
-        <source>自动调整下方勾选的冲突画质项，并提前备份你的原设置；打开游戏“系统设置”窗口时自动暂停覆盖，关闭本模块或点击“恢复游戏原始设置”时自动还原。</source>
-        <target>自動調整下方勾選的沖突畫質項，并提前備份你的原設置；打開游戲“系統設置”窗口時自動暫停覆蓋，關閉本模塊或點擊“恢復游戲原始設置”時自動還原。</target>
+        <source>自动调整下方勾选的冲突画质项，并提前备份你的原设置；打开游戏“系统设置”窗口时自动暂停覆盖，取消勾选或关闭本功能时自动还原。</source>
+        <target>自動調整下方勾選的沖突畫質項，并提前備份你的原設置；打開游戲“系統設置”窗口時自動暫停覆蓋，取消勾選或關閉本功能時自動還原。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.CustomScale" xml:space="preserve">
         <source>自定义渲染比例</source>
@@ -12984,49 +12964,53 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>对应 NVIDIA App 的“DLSS 优设 - 模型预设”。推荐选择“NVIDIA 推荐”自动匹配驱动最优模型；预设 M/L 为新一代 Transformer（画质更稳），预设 K/J 为标准 Transformer，预设 F 为传统 CNN。</source>
         <target>對應 NVIDIA App 的“DLSS 優設 - 模型預設”。推薦選擇“NVIDIA 推薦”自動匹配驅動最優模型；預設 M/L 為新一代 Transformer（畫質更穩），預設 K/J 為標準 Transformer，預設 F 為傳統 CNN。</target>
       </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.NotifyRestored" xml:space="preserve">
-        <source>已将托管的游戏图像设置恢复为原始值。</source>
-        <target>已將托管的游戲圖像設置恢復為原始值。</target>
-      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.Balanced" xml:space="preserve">
         <source>均衡流畅</source>
         <target>均衡流暢</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.Balanced.Help" xml:space="preserve">
-        <source>58% 渲染比例（DLSS 平衡模式）并锁定分辨率，搭配 Reflex 低延迟与自动最高帧率（默认关闭额外锐化）；适合 4K 屏幕或追求更稳定帧时间的日常游玩。</source>
-        <target>58% 渲染比例（DLSS 平衡模式）并鎖定分辨率，搭配 Reflex 低延遲與自動最高幀率（默認關閉額外銳化）；適合 4K 屏幕或追求更穩定幀時間的日常游玩。</target>
+        <source>58% 渲染比例（DLSS 平衡模式）并锁定分辨率，模型预设采用“NVIDIA 推荐”（自动匹配最优 Transformer 模型），搭配 Reflex 开启 + 增强与自动最高帧率，默认关闭额外锐化；适合 4K 或高刷屏稳帧游玩。</source>
+        <target>58% 渲染比例（DLSS 平衡模式）并鎖定分辨率，模型預設采用“NVIDIA 推薦”（自動匹配最優 Transformer 模型），搭配 Reflex 開啟 + 增強與自動最高幀率，默認關閉額外銳化；適合 4K 或高刷屏穩幀游玩。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.Custom" xml:space="preserve">
         <source>自定义方案</source>
         <target>自定義方案</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.Custom.Help" xml:space="preserve">
-        <source>自由调整 DLSS 超分辨率模式、模型预设、画面锐化、低延迟模式、最高帧率与游戏设置托管。</source>
-        <target>自由調整 DLSS 超分辨率模式、模型預設、畫面銳化、低延遲模式、最高幀率與游戲設置托管。</target>
+        <source>自由调整 DLSS 超分辨率模式、模型预设、画面锐化、低延迟模式、最高帧率与游戏设置托管。
+
+1. 想开原生 DLSS 帧生成？对不起，哪怕 7.0 画质升级了还是祖传 DX11，驱动面板直接三行冷冰冰的「不受支持的」；
+2. 退一步开老黄给 DX11 准备的驱动级 AI 插帧（Smooth Motion）？一进游戏跟卫月渲染线程打架，满屏幕插件窗口高频爆闪，不知道的还以为在海都蹦迪；
+3. 本来不服气想自己写插件接一套帧生成进去，扒完底层气笑了——得在进程里硬搭一套 DX11 转 DX12 桥接器、建隐藏窗口偷换交换链、再单独抠一层 UI 掩码防重影，五千行 C++ 起步。别人家游戏开插帧是点一下鼠标的事，在 FF14 开插帧堪比给引擎做心脏搭桥。</source>
+        <target>自由調整 DLSS 超分辨率模式、模型預設、畫面銳化、低延遲模式、最高幀率與游戲設置托管。
+
+1. 想開原生 DLSS 幀生成？對不起，哪怕 7.0 畫質升級了還是祖傳 DX11，驅動面板直接三行冷冰冰的「不受支持的」；
+2. 退一步開老黃給 DX11 準備的驅動級 AI 插幀（Smooth Motion）？一進游戲跟衛月渲染線程打架，滿屏幕插件窗口高頻爆閃，不知道的還以為在海都蹦迪；
+3. 本來不服氣想自己寫插件接一套幀生成進去，扒完底層氣笑了——得在進程里硬搭一套 DX11 轉 DX12 橋接器、建隱藏窗口偷換交換鏈、再單獨摳一層 UI 掩碼防重影，五千行 C++ 起步。別人家游戲開插幀是點一下鼠標的事，在 FF14 開插幀堪比給引擎做心臟搭橋。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.Performance" xml:space="preserve">
         <source>帧率优先</source>
         <target>幀率優先</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.Performance.Help" xml:space="preserve">
-        <source>50% 渲染比例（DLSS 性能模式）并锁定分辨率，搭配 Reflex 开启 + 增强与自动最高帧率（默认关闭额外锐化）；适合高刷新率显示器或中端 RTX 显卡。</source>
-        <target>50% 渲染比例（DLSS 性能模式）并鎖定分辨率，搭配 Reflex 開啟 + 增強與自動最高幀率（默認關閉額外銳化）；適合高刷新率顯示器或中端 RTX 顯卡。</target>
+        <source>50% 渲染比例（DLSS 性能模式）并锁定分辨率，模型预设采用“NVIDIA 推荐”（自动匹配最优 Transformer 模型），搭配 Reflex 开启 + 增强与自动最高帧率，默认关闭额外锐化；适合高刷新率显示器或中端 RTX 显卡。</source>
+        <target>50% 渲染比例（DLSS 性能模式）并鎖定分辨率，模型預設采用“NVIDIA 推薦”（自動匹配最優 Transformer 模型），搭配 Reflex 開啟 + 增強與自動最高幀率，默認關閉額外銳化；適合高刷新率顯示器或中端 RTX 顯卡。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.Quality" xml:space="preserve">
         <source>画质优先（推荐）</source>
         <target>畫質優先（推薦）</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.Quality.Help" xml:space="preserve">
-        <source>67% 渲染比例（DLSS 质量模式）并锁定不降分辨率，搭配 Reflex 低延迟与自动最高帧率（默认关闭额外锐化）；兼顾 2K/4K 清晰度与流畅度，大多数玩家首选。</source>
-        <target>67% 渲染比例（DLSS 質量模式）并鎖定不降分辨率，搭配 Reflex 低延遲與自動最高幀率（默認關閉額外銳化）；兼顧 2K/4K 清晰度與流暢度，大多數玩家首選。</target>
+        <source>67% 渲染比例（DLSS 质量模式）并锁定不降分辨率，模型预设采用“NVIDIA 推荐”（自动匹配最优 Transformer 模型），搭配 Reflex 开启 + 增强与自动最高帧率，默认关闭额外锐化；兼顾 2K/4K 清晰度与稳定帧率。</source>
+        <target>67% 渲染比例（DLSS 質量模式）并鎖定不降分辨率，模型預設采用“NVIDIA 推薦”（自動匹配最優 Transformer 模型），搭配 Reflex 開啟 + 增強與自動最高幀率，默認關閉額外銳化；兼顧 2K/4K 清晰度與穩定幀率。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality" xml:space="preserve">
         <source>极致画质（DLAA）</source>
         <target>極致畫質（DLAA）</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality.Help" xml:space="preserve">
-        <source>100% 原生分辨率 DLAA 抗锯齿并锁定清晰度，搭配 Reflex 低延迟与自动最高帧率（默认关闭额外锐化以减少显卡开销）；画面最清晰，适合性能充裕的 RTX 显卡。</source>
-        <target>100% 原生分辨率 DLAA 抗鋸齒并鎖定清晰度，搭配 Reflex 低延遲與自動最高幀率（默認關閉額外銳化以減少顯卡開銷）；畫面最清晰，適合性能充裕的 RTX 顯卡。</target>
+        <source>100% 原生分辨率 DLAA 抗锯齿并锁定清晰度，模型预设采用“NVIDIA 推荐”（替换游戏旧版预设 C，自动匹配最优 Transformer 模型），搭配 Reflex 开启与自动最高帧率，默认关闭额外锐化；画面最清晰，适合性能充裕的 RTX 显卡。</source>
+        <target>100% 原生分辨率 DLAA 抗鋸齒并鎖定清晰度，模型預設采用“NVIDIA 推薦”（替換游戲舊版預設 C，自動匹配最優 Transformer 模型），搭配 Reflex 開啟與自動最高幀率，默認關閉額外銳化；畫面最清晰，適合性能充裕的 RTX 顯卡。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.PresetSection" xml:space="preserve">
         <source>优化方案：</source>
@@ -13120,6 +13104,10 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>{0:0.##} Hz（固定刷新率）</source>
         <target>{0:0.##} Hz（固定刷新率）</target>
       </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFrameTime" xml:space="preserve">
+        <source>（{0:0.0} / P99 {1:0.0} ms）</source>
+        <target>（{0:0.0} / P99 {1:0.0} ms）</target>
+      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusGSync" xml:space="preserve">
         <source>{0:0.##} Hz（G-Sync）</source>
         <target>{0:0.##} Hz（G-Sync）</target>
@@ -13145,8 +13133,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>未檢測到 NVIDIA RTX 顯卡：DLSS 畫質優化不會生效；非 NVIDIA 顯卡時 Reflex 低延遲與自動幀率上限也將跳過。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusPacing" xml:space="preserve">
-        <source>当前帧率：{0} FPS · 低延迟：{1} · 最高帧率：{2} · {3}</source>
-        <target>當前幀率：{0} FPS · 低延遲：{1} · 最高幀率：{2} · {3}</target>
+        <source>当前帧率：{0} FPS{4} · 低延迟：{1} · 最高帧率：{2} · {3}</source>
+        <target>當前幀率：{0} FPS{4} · 低延遲：{1} · 最高幀率：{2} · {3}</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusRefreshLockOn" xml:space="preserve">
         <source>{0:0.##} Hz（无边框同步优化中）</source>
@@ -19531,8 +19519,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>食物提醒</target>
       </trans-unit>
       <trans-unit id="FrameOptimizationDescription" xml:space="preserve">
-        <source>针对 NVIDIA RTX 显卡锁定 DLSS 超分辨率比例与模型预设，并提供画面锐化、Reflex 低延迟与智能最高帧率控制；选择方案即可生效。</source>
-        <target>針對 NVIDIA RTX 顯卡鎖定 DLSS 超分辨率比例與模型預設，并提供畫面銳化、Reflex 低延遲與智能最高幀率控制；選擇方案即可生效。</target>
+        <source>针对 NVIDIA RTX 显卡锁定 DLSS 超分辨率比例与模型预设，并提供画面锐化、Reflex 低延迟与智能最高帧率控制。</source>
+        <target>針對 NVIDIA RTX 顯卡鎖定 DLSS 超分辨率比例與模型預設，并提供畫面銳化、Reflex 低延遲與智能最高幀率控制。</target>
       </trans-unit>
       <trans-unit id="FrameOptimizationTitle" xml:space="preserve">
         <source>画面与帧率优化</source>
@@ -20171,8 +20159,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>功能</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Rail.ChatLink" xml:space="preserve">
-        <source>发链接</source>
-        <target>發鏈接</target>
+        <source>展示物品</source>
+        <target>展示物品</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Rail.CopyIdShort" xml:space="preserve">
         <source>复制ID</source>
@@ -20469,10 +20457,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>物品</target>
       </trans-unit>
       <trans-unit id="ItemSearch.Column.Item.Help" xml:space="preserve">
-        <source>右键物品列表显示更多操作项目；
-右键其他列表固定切换悬浮窗。</source>
-        <target>右鍵物品列表顯示更多操作項目；
-右鍵其他列表固定切換懸浮窗。</target>
+        <source>左键打开物品详情，Ctrl + 左键展示物品；
+右键切换固定悬浮窗。</source>
+        <target>左鍵打開物品詳情，Ctrl + 左鍵展示物品；
+右鍵切換固定懸浮窗。</target>
       </trans-unit>
       <trans-unit id="ItemSearch.Column.Location" xml:space="preserve">
         <source>位置</source>
@@ -20511,8 +20499,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>復制物品名稱</target>
       </trans-unit>
       <trans-unit id="ItemSearch.Context.InsertLink" xml:space="preserve">
-        <source>展示物品链接</source>
-        <target>展示物品鏈接</target>
+        <source>展示物品</source>
+        <target>展示物品</target>
       </trans-unit>
       <trans-unit id="ItemSearch.Context.OpenGarland" xml:space="preserve">
         <source>在 Garland 中查看</source>
@@ -23246,6 +23234,14 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>角色数据缓存</source>
         <target>角色數據緩存</target>
       </trans-unit>
+      <trans-unit id="Settings.ImagePreview.Bardings" xml:space="preserve">
+        <source>陆行鸟装甲</source>
+        <target>陸行鳥裝甲</target>
+      </trans-unit>
+      <trans-unit id="Settings.ImagePreview.Bestiary" xml:space="preserve">
+        <source>魔兽图鉴</source>
+        <target>魔獸圖鑒</target>
+      </trans-unit>
       <trans-unit id="Settings.ImagePreview.ExchangeRewards" xml:space="preserve">
         <source>低保</source>
         <target>低保</target>
@@ -23262,9 +23258,17 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>时尚配饰</source>
         <target>時尚配飾</target>
       </trans-unit>
+      <trans-unit id="Settings.ImagePreview.FieldNotes" xml:space="preserve">
+        <source>战果记录</source>
+        <target>戰果記錄</target>
+      </trans-unit>
       <trans-unit id="Settings.ImagePreview.Hairstyles" xml:space="preserve">
         <source>发型</source>
         <target>發型</target>
+      </trans-unit>
+      <trans-unit id="Settings.ImagePreview.MahjongVoices" xml:space="preserve">
+        <source>方城金句集</source>
+        <target>方城金句集</target>
       </trans-unit>
       <trans-unit id="Settings.ImagePreview.Minions" xml:space="preserve">
         <source>宠物</source>
@@ -23273,6 +23277,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Settings.ImagePreview.Mounts" xml:space="preserve">
         <source>坐骑</source>
         <target>坐騎</target>
+      </trans-unit>
+      <trans-unit id="Settings.ImagePreview.OccultRecords" xml:space="preserve">
+        <source>调查记录</source>
+        <target>調查記錄</target>
       </trans-unit>
       <trans-unit id="Settings.ImagePreview.Paintings" xml:space="preserve">
         <source>风景画</source>
@@ -23285,6 +23293,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Settings.ImagePreview.Scale" xml:space="preserve">
         <source>预览缩放</source>
         <target>預覽縮放</target>
+      </trans-unit>
+      <trans-unit id="Settings.ImagePreview.SoulShards" xml:space="preserve">
+        <source>灵魂碎晶</source>
+        <target>靈魂碎晶</target>
       </trans-unit>
       <trans-unit id="Settings.ImagePreview.Title" xml:space="preserve">
         <source>图片预览：</source>
@@ -23394,10 +23406,6 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>食物/药品期望计算</source>
         <target>食物/藥品期望計算</target>
       </trans-unit>
-      <trans-unit id="Settings.Tooltip.ShowDutySource" xml:space="preserve">
-        <source>副本获取</source>
-        <target>副本獲取</target>
-      </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowFadedOrchestrionProgress" xml:space="preserve">
         <source>可制作的陈旧乐谱</source>
         <target>可制作的陳舊樂譜</target>
@@ -23422,9 +23430,9 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>版本号</source>
         <target>版本號</target>
       </trans-unit>
-      <trans-unit id="Settings.Tooltip.ShowShopSource" xml:space="preserve">
-        <source>商店获取</source>
-        <target>商店獲取</target>
+      <trans-unit id="Settings.Tooltip.ShowSources" xml:space="preserve">
+        <source>获取途径</source>
+        <target>獲取途徑</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.Title" xml:space="preserve">
         <source>悬浮窗：</source>
@@ -23652,7 +23660,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
 自动跳过对话：自动点击普通对话窗口；
 自动跳过过场动画：自动跳过动画；
 自动确认区域通行：自动确认已识别的免费区域传送；
-更快的搜索结果：加速市场板、制作笔记和部队箱搜索。</source>
+更快的搜索结果：加速市场板、制作笔记和部队箱搜索；
+自动内存清理：自动回收插件冗余内存与游戏闲置缓存。</source>
         <target>物品價格查詢：顯示市場價格、請求報價；
 物品查詢：顯示持有數量、存放位置等信息；
 物品預覽：補充物品信息、圖片及目標外觀預覽；
@@ -23666,7 +23675,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
 自動跳過對話：自動點擊普通對話窗口；
 自動跳過過場動畫：自動跳過動畫；
 自動確認區域通行：自動確認已識別的免費區域傳送；
-更快的搜索結果：加速市場板、制作筆記和部隊箱搜索。</target>
+更快的搜索結果：加速市場板、制作筆記和部隊箱搜索；
+自動內存清理：自動回收插件冗余內存與游戲閑置緩存。</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.ResetSize" xml:space="preserve">
         <source>默认设置</source>
