@@ -1758,18 +1758,6 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <source>/omni armoirecheck</source>
         <target>/omni armoirecheck</target>
       </trans-unit>
-      <trans-unit id="Command.autodeepdungeon.Description" xml:space="preserve">
-        <source>打开自动深层迷宫窗口，或开始指定迷宫</source>
-        <target>자동 딥 던전 창을 열거나 지정한 던전을 시작합니다.</target>
-      </trans-unit>
-      <trans-unit id="Command.autodeepdungeon.Name" xml:space="preserve">
-        <source>自动深层迷宫</source>
-        <target>딥 던전 자동 진행</target>
-      </trans-unit>
-      <trans-unit id="Command.autodeepdungeon.Usage" xml:space="preserve">
-        <source>/omni autodeepdungeon [potd|hoh|eo|pt]</source>
-        <target>/omni autodeepdungeon [potd|hoh|eo|pt]</target>
-      </trans-unit>
       <trans-unit id="Command.autoduty.Description" xml:space="preserve">
         <source>打开自动副本窗口</source>
         <target>자동 임무 창 열기</target>
@@ -2507,7 +2495,7 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <target>/omni tree</target>
       </trans-unit>
       <trans-unit id="Command.worldtravel.Description" xml:space="preserve">
-        <source>打开跨界传送窗口或前往指定世界</source>
+        <source>打开跨界传送窗口或前往指定服务器</source>
         <target>서버 이동 창을 열거나 지정한 서버로 이동합니다.</target>
       </trans-unit>
       <trans-unit id="Command.worldtravel.Name" xml:space="preserve">
@@ -2519,8 +2507,8 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <target>서버 이동 창 열기</target>
       </trans-unit>
       <trans-unit id="Command.worldtravel.Usage" xml:space="preserve">
-        <source>/omni worldtravel [世界名]</source>
-        <target>/omni worldtravel [서버 이름]</target>
+        <source>/omni worldtravel [服务器]</source>
+        <target>/omni worldtravel [서버]</target>
       </trans-unit>
       <trans-unit id="Common.Action" xml:space="preserve">
         <source>操作</source>
@@ -3218,6 +3206,14 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <source>角色名</source>
         <target>캐릭터 이름</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Column.Party" xml:space="preserve">
+        <source>组队</source>
+        <target>파티</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Column.Teleport" xml:space="preserve">
+        <source>传送</source>
+        <target>텔레포</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.Column.World" xml:space="preserve">
         <source>服务器</source>
         <target>서버</target>
@@ -3227,16 +3223,16 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <target>{0} (현재)</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.Description" xml:space="preserve">
-        <source>按玩家配置自动接受或拒绝收到的组队邀请。</source>
-        <target>플레이어별 설정에 따라 수신한 파티 초대를 자동으로 수락하거나 거절합니다.</target>
+        <source>右键玩家目标或聊天框玩家名时，按配置自动接受或拒绝收到的组队与传送邀请。</source>
+        <target>대상 플레이어나 채팅창의 플레이어 이름을 우클릭해 설정하면, 수신한 파티 초대와 텔레포 권유를 자동으로 수락하거나 거절합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.Empty" xml:space="preserve">
         <source>暂无配置，右键目标玩家或在聊天框右键玩家名即可添加。</source>
         <target>설정된 플레이어가 없습니다. 대상 플레이어나 채팅창의 플레이어 이름을 우클릭해 추가하세요.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.Menu" xml:space="preserve">
-        <source>自动处理组队邀请</source>
-        <target>파티 초대 자동 처리</target>
+        <source>自动处理邀请</source>
+        <target>초대 자동 처리</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.NotLoggedIn" xml:space="preserve">
         <source>请先登录角色后再查看当前角色的配置。</source>
@@ -3251,12 +3247,20 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <target>{0}의 파티 초대를 자동으로 거절했습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.Notify.RuleSet" xml:space="preserve">
-        <source>已将 {0} 设为{1}组队邀请。</source>
-        <target>{0}의 파티 초대를 {1}(으)로 설정했습니다.</target>
+        <source>已将 {0} 设为{1}邀请。</source>
+        <target>{0}의 초대를 {1}(으)로 설정했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Notify.TeleportAccepted" xml:space="preserve">
+        <source>已自动接受来自 {0} 的传送邀请。</source>
+        <target>{0}의 텔레포 권유를 자동으로 수락했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Notify.TeleportDeclined" xml:space="preserve">
+        <source>已自动拒绝来自 {0} 的传送邀请。</source>
+        <target>{0}의 텔레포 권유를 자동으로 거절했습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.Title" xml:space="preserve">
-        <source>自动处理组队邀请</source>
-        <target>파티 초대 자동 처리</target>
+        <source>自动处理邀请</source>
+        <target>초대 자동 처리</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHideModel.Beasts" xml:space="preserve">
         <source>魔兽</source>
@@ -8002,6 +8006,18 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <source>快捷传送至指定服务器</source>
         <target>지정한 서버로 빠른 이동</target>
       </trans-unit>
+      <trans-unit id="Feature.FastWorldTravel.DisplayMode" xml:space="preserve">
+        <source>显示模式：</source>
+        <target>표시 모드:</target>
+      </trans-unit>
+      <trans-unit id="Feature.FastWorldTravel.DisplayMode.Classic" xml:space="preserve">
+        <source>怀旧</source>
+        <target>클래식</target>
+      </trans-unit>
+      <trans-unit id="Feature.FastWorldTravel.DisplayMode.New" xml:space="preserve">
+        <source>新版</source>
+        <target>신버전</target>
+      </trans-unit>
       <trans-unit id="Feature.FastWorldTravel.DtrTooltip" xml:space="preserve">
         <source>左键：打开快捷跨界传送；
 右键：返回原始服务器。</source>
@@ -9293,6 +9309,10 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <source>放弃</source>
         <target>포기</target>
       </trans-unit>
+      <trans-unit id="Feature.LootRollHistory.Passed" xml:space="preserve">
+        <source>已放弃</source>
+        <target>포기함</target>
+      </trans-unit>
       <trans-unit id="Feature.LootRollHistory.Pending" xml:space="preserve">
         <source>未 Roll</source>
         <target>미입찰</target>
@@ -9300,6 +9320,20 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
       <trans-unit id="Feature.LootRollHistory.PendingHint" xml:space="preserve">
         <source>未记录到选择消息</source>
         <target>선택 메시지 기록 없음</target>
+      </trans-unit>
+      <trans-unit id="Feature.LootRollHistory.PersonalLoot" xml:space="preserve">
+        <source>个人战利品</source>
+        <target>개인 전리품</target>
+      </trans-unit>
+      <trans-unit id="Feature.LootRollHistory.PersonalRecordInfo" xml:space="preserve">
+        <source>物品：{0}
+类型：个人战利品
+区域：{1}
+时间：{2}</source>
+        <target>아이템: {0}
+유형: 개인 전리품
+지역: {1}
+시간: {2}</target>
       </trans-unit>
       <trans-unit id="Feature.LootRollHistory.Player" xml:space="preserve">
         <source>玩家</source>
@@ -12628,7 +12662,7 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>알 수 없는 상태</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.UnknownWorld" xml:space="preserve">
-        <source>未知世界</source>
+        <source>未知服务器</source>
         <target>알 수 없는 서버</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Unmute" xml:space="preserve">
@@ -15148,7 +15182,7 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>Garland에서 보기</target>
       </trans-unit>
       <trans-unit id="ItemSearch.Context.OpenMarket" xml:space="preserve">
-        <source>在跨世界市场中查看</source>
+        <source>在跨服市场中查看</source>
         <target>서버 간 장터에서 보기</target>
       </trans-unit>
       <trans-unit id="ItemSearch.Context.OpenWiki" xml:space="preserve">
@@ -17486,6 +17520,10 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
       <trans-unit id="Settings.ImagePreview.FieldNotes" xml:space="preserve">
         <source>战果记录</source>
         <target>전과기록장</target>
+      </trans-unit>
+      <trans-unit id="Settings.ImagePreview.Glasses" xml:space="preserve">
+        <source>眼镜</source>
+        <target>얼굴 소품</target>
       </trans-unit>
       <trans-unit id="Settings.ImagePreview.Hairstyles" xml:space="preserve">
         <source>发型</source>
@@ -19933,454 +19971,6 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
         <source>黑名单内的区域不自动上坐骑；白名单模式仅在勾选区域自动上坐骑。</source>
         <target>차단 목록의 지역에서는 탈것을 자동으로 타지 않으며, 허용 목록 모드에서는 선택한 지역에서만 자동으로 탑승합니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Title" xml:space="preserve">
-        <source>自动深层迷宫</source>
-        <target>딥 던전 자동 진행</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Description" xml:space="preserve">
-        <source>自动进入深层迷宫，探索楼层、战斗、收集宝箱并循环挑战。</source>
-        <target>딥 던전에 자동 입장하여 층 탐색, 전투, 보물상자 수집과 반복 도전을 진행합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.CommandOpen" xml:space="preserve">
-        <source>打开自动深层迷宫窗口</source>
-        <target>딥 던전 자동 진행 창 열기</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Start" xml:space="preserve">
-        <source>启动</source>
-        <target>실행</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Stop" xml:space="preserve">
-        <source>停止</source>
-        <target>중지</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Dungeon" xml:space="preserve">
-        <source>深层迷宫</source>
-        <target>딥 던전</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Slot" xml:space="preserve">
-        <source>存档槽位</source>
-        <target>저장 슬롯</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Target" xml:space="preserve">
-        <source>目标楼层</source>
-        <target>목표 층</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Cycles" xml:space="preserve">
-        <source>完成次数</source>
-        <target>완료 횟수</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.CyclesHelp" xml:space="preserve">
-        <source>从第 1 层推进至目标楼层后计为完成一次；填 0 持续循环。失败重开受连续失败上限约束，仅清理本流程拥有的存档。</source>
-        <target>1층에서 목표 층까지 진행하면 1회 완료로 계산합니다. 0을 입력하면 계속 반복합니다. 실패 후 재시작은 연속 실패 상한을 따르며 이 과정에서 사용하는 저장 데이터만 정리합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Gold" xml:space="preserve">
-        <source>收集金宝箱</source>
-        <target>금 보물상자 수집</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Silver" xml:space="preserve">
-        <source>收集银宝箱</source>
-        <target>은 보물상자 수집</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Bronze" xml:space="preserve">
-        <source>收集铜宝箱</source>
-        <target>동 보물상자 수집</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Potion" xml:space="preserve">
-        <source>自动使用恢复药剂</source>
-        <target>회복약 자동 사용</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Threshold" xml:space="preserve">
-        <source>恢复阈值</source>
-        <target>회복 기준</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Hybrid" xml:space="preserve">
-        <source>短距移动优化</source>
-        <target>단거리 이동 최적화</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.HybridHelp" xml:space="preserve">
-        <source>在普通楼层尝试短距移动；危险区交由 BossMod Reborn 处理。首领战使用战斗插件。</source>
-        <target>일반 층에서 단거리 이동을 시도합니다. 위험 구역은 BossMod Reborn이 처리하고 보스전은 전투 플러그인을 사용합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Reserves" xml:space="preserve">
-        <source>道具保留（0–3）</source>
-        <target>아이템 보유 수량(0–3)</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error" xml:space="preserve">
-        <source>错误码：{0}</source>
-        <target>오류 코드: {0}</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Stopped" xml:space="preserve">
-        <source>已停止</source>
-        <target>중지됨</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.ApproachingEntry" xml:space="preserve">
-        <source>前往入口</source>
-        <target>입구로 이동</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Entering" xml:space="preserve">
-        <source>进入迷宫</source>
-        <target>딥 던전 입장</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Exploring" xml:space="preserve">
-        <source>探索楼层</source>
-        <target>층 탐색</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Settling" xml:space="preserve">
-        <source>结算楼层</source>
-        <target>층 결과 정산</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Leaving" xml:space="preserve">
-        <source>退出迷宫</source>
-        <target>딥 던전 퇴장</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Deleting" xml:space="preserve">
-        <source>重置本次存档</source>
-        <target>이번 저장 데이터 초기화</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Failed" xml:space="preserve">
-        <source>已中止</source>
-        <target>중단됨</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Completed" xml:space="preserve">
-        <source>已完成</source>
-        <target>완료</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Inspecting" xml:space="preserve">
-        <source>核对存档</source>
-        <target>저장 데이터 확인</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.ReservesHelp" xml:space="preserve">
-        <source>设置自动使用时的保留数量；部分道具在危急状态或首领战中会忽略此限制。死者宫殿高层准备会额外保留关键道具。</source>
-        <target>자동 사용 시 남길 수량을 설정합니다. 일부 아이템은 위급 상황이나 보스전에서 이 제한을 무시합니다. 망자의 궁전 고층 준비 시 핵심 아이템을 추가로 남깁니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.MagicStoneReserves" xml:space="preserve">
-        <source>魔石</source>
-        <target>마석</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.DemicloneReserves" xml:space="preserve">
-        <source>亚灵复制体</source>
-        <target>데미클론</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.IncenseReserves" xml:space="preserve">
-        <source>杜松香</source>
-        <target>노간주나무 향</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.ErrorContext" xml:space="preserve">
-        <source>出错阶段：{0}　区域：{1}　楼层：{2}　坐标：{3}</source>
-        <target>오류 단계: {0}　지역: {1}　층: {2}　좌표: {3}</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.UnknownError" xml:space="preserve">
-        <source>发生未识别的阻塞，请保留错误码以便排查。</source>
-        <target>알 수 없는 진행 차단이 발생했습니다. 원인 확인을 위해 오류 코드를 보관하세요.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.UnknownPosition" xml:space="preserve">
-        <source>位置不可用</source>
-        <target>위치 사용 불가</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.busy" xml:space="preserve">
-        <source>已有深层迷宫流程正在运行。</source>
-        <target>이미 딥 던전을 진행 중입니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.combat_control_failed" xml:space="preserve">
-        <source>无法接管或恢复 BossMod Reborn 的移动控制。</source>
-        <target>BossMod Reborn의 이동 제어를 넘겨받거나 복구할 수 없습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.combat_position_failed" xml:space="preserve">
-        <source>未找到可攻击站位，已停止。请检查高度与目标遮挡。</source>
-        <target>공격 가능한 위치를 찾지 못하여 중지했습니다. 높이와 대상 가림 여부를 확인하세요.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.CreatedSaveUnverified" xml:space="preserve">
-        <source>未能确认新存档属于本次流程，已停止操作。</source>
-        <target>새 저장 데이터가 이번 진행의 것인지 확인하지 못하여 중지했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.death_unconfirmed" xml:space="preserve">
-        <source>角色已倒地，但尚未收到挑战失败确认。</source>
-        <target>캐릭터가 전투불능 상태지만 도전 실패를 아직 확인하지 못했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.dependency_lost" xml:space="preserve">
-        <source>导航或战斗插件不可用，流程已停止。</source>
-        <target>길찾기 또는 전투 플러그인을 사용할 수 없어 중지했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.dungeon_locked" xml:space="preserve">
-        <source>目标深层迷宫尚未解锁。</source>
-        <target>대상 딥 던전이 아직 개방되지 않았습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.duty_failed" xml:space="preserve">
-        <source>本次深层迷宫挑战失败。</source>
-        <target>이번 딥 던전 도전에 실패했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.DutyMismatch" xml:space="preserve">
-        <source>实际进入的迷宫与所选目标不一致。</source>
-        <target>실제로 입장한 딥 던전이 선택한 대상과 다릅니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.entry_travel_failed" xml:space="preserve">
-        <source>无法前往深层迷宫入口。</source>
-        <target>딥 던전 입구로 이동할 수 없습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.floor_no_progress" xml:space="preserve">
-        <source>当前楼层长时间没有推进。</source>
-        <target>현재 층에서 오랫동안 진행하지 못했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.FlowChanged" xml:space="preserve">
-        <source>入场或存档操作状态与预期不一致。</source>
-        <target>입장 또는 저장 데이터 조작 상태가 예상과 다릅니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.identity_changed" xml:space="preserve">
-        <source>角色、职业或队伍状态发生变化。</source>
-        <target>캐릭터, 클래스/잡 또는 파티 상태가 바뀌었습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.invalid_dungeon" xml:space="preserve">
-        <source>未识别所选深层迷宫。</source>
-        <target>선택한 딥 던전을 인식하지 못했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.InvalidFloor" xml:space="preserve">
-        <source>所选起始楼层无效。</source>
-        <target>선택한 시작 층이 올바르지 않습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.InvalidSlot" xml:space="preserve">
-        <source>所选存档槽位无效。</source>
-        <target>선택한 저장 슬롯이 올바르지 않습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.item_use_unconfirmed" xml:space="preserve">
-        <source>未能确认魔陶器使用成功。</source>
-        <target>마토기 사용 성공을 확인하지 못했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.layout_unavailable" xml:space="preserve">
-        <source>未能读取当前楼层布局。</source>
-        <target>현재 층 구조를 읽지 못했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.mechanic_state_unavailable" xml:space="preserve">
-        <source>无法读取 BossMod Reborn 危险区状态。</source>
-        <target>BossMod Reborn 위험 구역 상태를 읽을 수 없습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.module_unavailable" xml:space="preserve">
-        <source>功能尚未启用、权限不可用或正在停止。</source>
-        <target>기능이 비활성화되어 있거나 권한을 사용할 수 없거나 중지 중입니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.native_error" xml:space="preserve">
-        <source>游戏接口调用失败，流程已停止。</source>
-        <target>게임 인터페이스 호출에 실패하여 중지했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.navigation_busy" xml:space="preserve">
-        <source>导航正在被其他任务使用。</source>
-        <target>다른 작업에서 길찾기를 사용 중입니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.navigation_not_ready" xml:space="preserve">
-        <source>导航网格尚未准备完成。</source>
-        <target>길찾기 메시가 아직 준비되지 않았습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.navigation_taken_over" xml:space="preserve">
-        <source>导航已被其他任务接管。</source>
-        <target>다른 작업이 길찾기 제어를 가져갔습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.navigation_unavailable" xml:space="preserve">
-        <source>导航未启用、插件不可用或正在执行其他任务。</source>
-        <target>길찾기가 비활성화되어 있거나 플러그인을 사용할 수 없거나 다른 작업을 실행 중입니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.OwnerChanged" xml:space="preserve">
-        <source>存档操作期间角色发生变化。</source>
-        <target>저장 데이터 조작 중 캐릭터가 바뀌었습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.path_failed" xml:space="preserve">
-        <source>多次寻路失败，无法到达目标。</source>
-        <target>길찾기에 여러 번 실패하여 대상에 도착할 수 없습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.save_busy" xml:space="preserve">
-        <source>其他任务正在处理深层迷宫存档。</source>
-        <target>다른 작업에서 딥 던전 저장 데이터를 처리 중입니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.save_identity_missing" xml:space="preserve">
-        <source>未取得本次存档的身份信息。</source>
-        <target>이번 저장 데이터의 식별 정보를 얻지 못했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.save_ownership_missing" xml:space="preserve">
-        <source>无法确认当前存档属于本次流程。</source>
-        <target>현재 저장 데이터가 이번 진행의 것인지 확인할 수 없습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.SaveMismatch" xml:space="preserve">
-        <source>当前存档与预期记录不一致。</source>
-        <target>현재 저장 데이터가 예상 기록과 다릅니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.SaveNotEmpty" xml:space="preserve">
-        <source>所选槽位已有存档，请选择空槽位。</source>
-        <target>선택한 슬롯에 저장 데이터가 있습니다. 빈 슬롯을 선택하세요.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.SaveOwnershipMissing" xml:space="preserve">
-        <source>未确认存档归属，无法继续操作。</source>
-        <target>저장 데이터 소속을 확인하지 못하여 계속 진행할 수 없습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.solo_outside_required" xml:space="preserve">
-        <source>请在副本外或对应深层迷宫内以单人状态开始。</source>
-        <target>임무 밖이나 해당 딥 던전 안에서 혼자 시작하세요.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.stage_timeout" xml:space="preserve">
-        <source>当前操作等待超时。</source>
-        <target>현재 작업 대기 시간이 초과되었습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.stone_use_unconfirmed" xml:space="preserve">
-        <source>未能确认魔石使用成功。</source>
-        <target>마석 사용 성공을 확인하지 못했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.UIFlowTimeout" xml:space="preserve">
-        <source>入场或存档界面等待超时。</source>
-        <target>입장 또는 저장 데이터 창 대기 시간이 초과되었습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.unexpected_confirmation" xml:space="preserve">
-        <source>出现非预期确认框，已停止操作。</source>
-        <target>예상하지 않은 확인 창이 나타나 작업을 중지했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.unexpected_exit" xml:space="preserve">
-        <source>尚未确认挑战结束，角色已离开迷宫。</source>
-        <target>도전 종료를 확인하기 전에 캐릭터가 딥 던전을 떠났습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.UnexpectedPrompt" xml:space="preserve">
-        <source>出现非预期游戏对话，已停止操作。</source>
-        <target>예상하지 않은 게임 대화가 나타나 작업을 중지했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.UnsupportedDungeon" xml:space="preserve">
-        <source>未找到该迷宫的有效入场流程。</source>
-        <target>이 딥 던전의 유효한 입장 절차를 찾지 못했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.wrong_dungeon" xml:space="preserve">
-        <source>当前迷宫与本次挑战目标不一致。</source>
-        <target>현재 딥 던전이 이번 도전 대상과 다릅니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Preparing" xml:space="preserve">
-        <source>正在开启深宫无敌模式</source>
-        <target>딥 던전 무적 모드 켜는 중</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.deep_dungeon_mode_unavailable" xml:space="preserve">
-        <source>无法开启“深宫无敌模式”，请检查该功能的可用状态。</source>
-        <target>'딥 던전 무적 모드'를 켤 수 없습니다. 기능의 사용 가능 상태를 확인하세요.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.potion_use_unconfirmed" xml:space="preserve">
-        <source>未能确认恢复药剂使用成功。</source>
-        <target>회복약 사용 성공을 확인하지 못했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.settlement_unconfirmed" xml:space="preserve">
-        <source>未能确认楼层结算完成。</source>
-        <target>층 결과 정산 완료를 확인하지 못했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.terminal_reward_missing" xml:space="preserve">
-        <source>未找到顶层结算目标。</source>
-        <target>최상층 결과 정산 대상을 찾지 못했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.terminal_reward_unconfirmed" xml:space="preserve">
-        <source>未能确认顶层奖励领取或出口处理完成。</source>
-        <target>최상층 보상 수령 또는 출구 처리 완료를 확인하지 못했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.transformation_control_failed" xml:space="preserve">
-        <source>无法切换或恢复变身战斗控制。</source>
-        <target>변신 전투 제어를 전환하거나 복구할 수 없습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.transformation_unconfirmed" xml:space="preserve">
-        <source>使用道具后未能确认变身状态。</source>
-        <target>아이템 사용 후 변신 상태를 확인하지 못했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.final_transfer_unconfirmed" xml:space="preserve">
-        <source>未能确认第 99 层最终传送，已停止并保留存档。</source>
-        <target>99층 최종 이동을 확인하지 못하여 중지하고 저장 데이터를 유지했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.combat_job_required" xml:space="preserve">
-        <source>当前职业须为战斗职业。</source>
-        <target>현재 클래스/잡은 전투직이어야 합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.job_level_low" xml:space="preserve">
-        <source>当前职业等级不足以进入所选迷宫。</source>
-        <target>현재 클래스/잡 레벨로는 선택한 딥 던전에 입장할 수 없습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.potion_supply_empty" xml:space="preserve">
-        <source>所选迷宫的恢复药不足，请补充或关闭自动使用恢复药。</source>
-        <target>선택한 딥 던전의 회복약이 부족합니다. 보충하거나 회복약 자동 사용을 끄세요.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.EntryCancellationRace" xml:space="preserve">
-        <source>入场请求已发送，停止无法保证撤回；请检查当前入场状态。</source>
-        <target>입장 요청을 보냈으며 중지해도 취소를 보장할 수 없습니다. 현재 입장 상태를 확인하세요.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.SaveDeletionAlreadySent" xml:space="preserve">
-        <source>删除请求已确认发送，停止无法撤回；请检查绑定槽位。</source>
-        <target>삭제 요청 전송을 확인했으며 중지해도 취소할 수 없습니다. 연결된 슬롯을 확인하세요.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.consecutive_failures" xml:space="preserve">
-        <source>连续失败已达到设置上限，流程已停止；请查看最近一次失败的位置和日志。</source>
-        <target>연속 실패가 설정한 상한에 도달하여 중지했습니다. 최근 실패 위치와 로그를 확인하세요.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.combat_manual_required" xml:space="preserve">
-        <source>当前首领包含需要人工完成的战斗步骤，已停止并保留进度。</source>
-        <target>현재 보스에 수동으로 완료해야 하는 단계가 있어 중지하고 진행도를 유지했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.combat_targeting_unsupported" xml:space="preserve">
-        <source>当前战斗接口无法同时保证机制选敌与输出隔离，已停止并保留进度。</source>
-        <target>현재 전투 인터페이스에서 기믹 대상 선택과 공격 제어를 동시에 분리할 수 없어 중지하고 진행도를 유지했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.boss_module_missing" xml:space="preserve">
-        <source>当前首领未检测到可用的 BossMod Reborn 机制模块，流程已停止。</source>
-        <target>현재 보스에 사용할 수 있는 BossMod Reborn 기믹 모듈을 감지하지 못하여 중지했습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Collapse" xml:space="preserve">
-        <source>收起</source>
-        <target>접기</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.DebugLogging" xml:space="preserve">
-        <source>Debug 日志</source>
-        <target>디버그 로그</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.DebugLoggingHelp" xml:space="preserve">
-        <source>记录入场、过层、失败重开、循环及祭坛判定，写入 Dalamud 日志；关闭后仍记录错误。</source>
-        <target>입장, 층 이동, 실패 후 재시작, 반복과 제단 판단을 Dalamud 로그에 기록합니다. 꺼도 오류는 기록합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Expand" xml:space="preserve">
-        <source>展开</source>
-        <target>펼치기</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.RunSummary" xml:space="preserve">
-        <source>{0}　楼层 {1}/{2}　完成 {3} 次　失败 {4} 次</source>
-        <target>{0}　층 {1}/{2}　완료 {3}회　실패 {4}회</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Configuration" xml:space="preserve">
-        <source>运行设置</source>
-        <target>실행 설정</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.MaximumConsecutiveFailures" xml:space="preserve">
-        <source>连续失败上限</source>
-        <target>연속 실패 상한</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.MaximumConsecutiveFailuresHelp" xml:space="preserve">
-        <source>死亡或路线恢复耗尽计为一次失败；达到上限后停止。成功完成一次目标循环后清零，补给耗尽、依赖丢失或存档身份不明时立即停止。</source>
-        <target>사망하거나 경로 복구 횟수를 소진하면 1회 실패로 계산하며 상한에 도달하면 중지합니다. 목표 반복을 한 번 성공하면 초기화합니다. 보급품 소진, 의존성 상실 또는 저장 데이터 식별 불가 시 즉시 중지합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.NavigationSummary" xml:space="preserve">
-        <source>目标：{0}　路线恢复 {1}/3　连续失败 {2}/{3}</source>
-        <target>대상: {0}　경로 복구 {1}/3　연속 실패 {2}/{3}</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.NoNavigationTarget" xml:space="preserve">
-        <source>等待目标</source>
-        <target>대상 대기</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.ReadinessReady" xml:space="preserve">
-        <source>启动所需接口与当前职业循环可用。</source>
-        <target>시작에 필요한 인터페이스와 현재 직업 전투 설정을 사용할 수 있습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.CapabilityNotice" xml:space="preserve">
-        <source>表中状态仅表示插件是否加载；能否开始还取决于接口、职业循环和移动控制检查。</source>
-        <target>표의 상태는 플러그인 로드 여부만 뜻합니다. 실제 시작 가능 여부는 인터페이스, 직업 전투 설정과 이동 제어 확인에 따라 달라집니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.CombatCoverageHelp" xml:space="preserve">
-        <source>死者宫殿 180 层仍有人工爆发要求；妖宫 99 层目前无法同时保证机制选敌与输出隔离，这些阶段会停止并保留进度。AEAssist 变身前停止状态无法确认时不继续切换。以上流程尚未经游戏通关实测。</source>
-        <target>망자의 궁전 180층은 여전히 수동 화력 집중이 필요합니다. 노르브란트 순례길 99층은 현재 기믹 대상 선택과 공격 제어를 동시에 분리할 수 없어 이 단계에서는 중지하고 진행도를 유지합니다. AEAssist의 변신 전 중지 상태를 확인할 수 없으면 전환을 계속하지 않습니다. 위 과정은 아직 게임 내 완주로 검증하지 않았습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.PomanderReserves" xml:space="preserve">
-        <source>魔陶器</source>
-        <target>마토기</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.FailureDetails" xml:space="preserve">
-        <source>故障详情</source>
-        <target>오류 상세</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.CapabilityStatus" xml:space="preserve">
-        <source>启动能力</source>
-        <target>시작 가능 여부</target>
-      </trans-unit>
       <trans-unit id="HideNotificationPopupsTitle" xml:space="preserve">
         <source>隐藏提示弹窗</source>
         <target>안내 팝업 숨기기</target>
@@ -22368,7 +21958,7 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
         <target>텔레포 및 길찾기</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanDifferentWorldInstance" xml:space="preserve">
-        <source>请先切换至记录所在的世界与分线。</source>
+        <source>请先切换至记录所在的服务器与分线。</source>
         <target>먼저 기록이 있는 서버와 인스턴스로 이동하세요.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanActions" xml:space="preserve">
@@ -22396,7 +21986,7 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
         <target>일부 지도나 순찰 지점을 완료하지 못했습니다. 탐색 기록을 확인하세요.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanInterrupted" xml:space="preserve">
-        <source>扫描因进入战斗或意外切换世界、分线而停止。</source>
+        <source>扫描因进入战斗或意外切换服务器、分线而停止。</source>
         <target>전투 시작 또는 예상하지 않은 서버/인스턴스 이동으로 탐색을 중지했습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanRecordLimit" xml:space="preserve">
@@ -22460,6 +22050,186 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
       <trans-unit id="Feature.AutoHunt.ScanHPHelp" xml:space="preserve">
         <source>血量为最近目击值，状态、坐标非实时，-- 表示未知。</source>
         <target>HP는 마지막 목격 값입니다. 상태와 좌표는 실시간이 아니며 --는 알 수 없음을 뜻합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareAlive" xml:space="preserve">
+        <source>存活</source>
+        <target>생존</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareCooldown" xml:space="preserve">
+        <source>冷却中</source>
+        <target>쿨다운</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareInferredCooldown" xml:space="preserve">
+        <source>推测冷却</source>
+        <target>추정 쿨다운</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareWindowOpen" xml:space="preserve">
+        <source>已开窗</source>
+        <target>출현 가능</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareDueExpected" xml:space="preserve">
+        <source>预期已刷</source>
+        <target>출현 예상</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareMaxed" xml:space="preserve">
+        <source>必触期</source>
+        <target>확정 기간</target>
+      </trans-unit>
+      <trans-unit id="HuntBroadcastTitle" xml:space="preserve">
+        <source>狩猎播报</source>
+        <target>마물 알림</target>
+      </trans-unit>
+      <trans-unit id="HuntBroadcastDescription" xml:space="preserve">
+        <source>实时播报“国服”全服务器的 S、SS、SS 随从与 A 怪的刷新和击杀信息，并对外提供狩猎数据 IPC。</source>
+        <target>중국 서버 전체의 S, SS, SS 부하, A급 마물 출현 및 처치 정보를 실시간으로 알리고 외부용 마물 데이터 IPC를 제공합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.RankSS" xml:space="preserve">
+        <source>SS 怪</source>
+        <target>SS급</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.RankSSMinion" xml:space="preserve">
+        <source>SS随从</source>
+        <target>SS부하</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.RankS" xml:space="preserve">
+        <source>S 怪</source>
+        <target>S급</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.RankA" xml:space="preserve">
+        <source>A 怪</source>
+        <target>A급</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.RankHelp" xml:space="preserve">
+        <source>默认仅订阅 S / SS / SS 随从推送流以节省流量；勾选 A 怪后将同时接收 A 怪的发现与击杀播报。</source>
+        <target>트래픽 절약을 위해 기본값은 S / SS / SS 부하 스트림만 구독합니다. A급을 선택하면 A급 출현 및 처치 알림도 수신합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.NotifySpawn" xml:space="preserve">
+        <source>刷新播报</source>
+        <target>출현 알림</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.NotifyKill" xml:space="preserve">
+        <source>已击杀播报</source>
+        <target>처치 알림</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.ShowHP" xml:space="preserve">
+        <source>显示血量</source>
+        <target>HP 표시</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.CurrentWorldOnly" xml:space="preserve">
+        <source>仅当前服务器</source>
+        <target>현재 서버만</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.MuteInDuty" xml:space="preserve">
+        <source>副本中静默</source>
+        <target>임무 중 음소거</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.Channel" xml:space="preserve">
+        <source>聊天频道</source>
+        <target>채팅 채널</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.ChannelEcho" xml:space="preserve">
+        <source>默语</source>
+        <target>혼잣말</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.ChannelSystem" xml:space="preserve">
+        <source>系统消息</source>
+        <target>시스템</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.ChannelNotice" xml:space="preserve">
+        <source>系统通知</source>
+        <target>공지</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.ChannelDebug" xml:space="preserve">
+        <source>调试</source>
+        <target>디버그</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.Sound" xml:space="preserve">
+        <source>提示音</source>
+        <target>알림음</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.SoundNone" xml:space="preserve">
+        <source>无</source>
+        <target>없음</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.TestSound" xml:space="preserve">
+        <source>试听提示音</source>
+        <target>알림음 미리듣기</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.TestBroadcast" xml:space="preserve">
+        <source>测试播报</source>
+        <target>테스트 알림</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.CustomTargets" xml:space="preserve">
+        <source>自定义通知目标</source>
+        <target>사용자 지정 알림 대상</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.CustomTargetsHelp" xml:space="preserve">
+        <source>仅列出 A、S、SS 与 SS 随从。取消勾选即可屏蔽该怪物的聊天框播报；未开启上方对应级别时选项会灰显。</source>
+        <target>A, S, SS 및 SS 부하만 표시됩니다. 체크를 해제하면 해당 마물의 채팅 알림이 차단됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.SearchPrompt" xml:space="preserve">
+        <source>搜索怪物或地图</source>
+        <target>마물 또는 지역 검색</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.SelectAll" xml:space="preserve">
+        <source>全选</source>
+        <target>전체 선택</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.ClearAll" xml:space="preserve">
+        <source>清空</source>
+        <target>전체 해제</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.KilledSuffix" xml:space="preserve">
+        <source>已击杀</source>
+        <target>처치됨</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.StreamConnected" xml:space="preserve">
+        <source>实时播报已连接</source>
+        <target>실시간 스트림 연결됨</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.StreamDisconnected" xml:space="preserve">
+        <source>实时播报未连接（启用模块并登录后自动连接）</source>
+        <target>실시간 스트림 미연결 (모듈 활성화 및 로그인 시 자동 연결)</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.StatusLive" xml:space="preserve">
+        <source>实时</source>
+        <target>실시간</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.StatusDisconnected" xml:space="preserve">
+        <source>断线</source>
+        <target>연결 끊김</target>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.CNOnlyNotice" xml:space="preserve">
+        <source>狩猎播报当前仅支持国服。</source>
+        <target>마물 알림은 현재 중국 서버만 지원합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareCooldownRemaining" xml:space="preserve">
+        <source>冷却 {0}</source>
+        <target>쿨다운 {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareInferredRemaining" xml:space="preserve">
+        <source>推测 {0}</source>
+        <target>추정 {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareRefresh" xml:space="preserve">
+        <source>刷新共享数据</source>
+        <target>공유 데이터 새로고침</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareSourceTag" xml:space="preserve">
+        <source>共享</source>
+        <target>공유</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareTooltipAlive" xml:space="preserve">
+        <source>共享目击 · {0} · 附近玩家 {1}</source>
+        <target>공유 목격 · {0} · 주변 플레이어 {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareTooltipWindow" xml:space="preserve">
+        <source>预估刷新窗口：{0} ~ {1}</source>
+        <target>예상 재출현 시간: {0} ~ {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareTooltipKilled" xml:space="preserve">
+        <source>最近击杀：{0}</source>
+        <target>최근 처치: {0}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.InstanceTravelFailed" xml:space="preserve">
         <source>切换分线失败，请确认以太之光与目标分线可用。</source>
@@ -23322,8 +23092,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>파티원은 먼저 임무 자동 수락을 활성화하세요.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.StartOutside" xml:space="preserve">
-        <source>请在副本外开始，以便记录完整的三场战斗。</source>
-        <target>세 전투를 모두 기록하려면 임무 밖에서 시작하세요.</target>
+        <source>请在副本外或深读商客奇谭内开始。</source>
+        <target>임무 밖이나 상객기담(심화) 내부에서 시작해 주세요.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.EarlyExit" xml:space="preserve">
         <source>已提前离本，本轮未计入。</source>
@@ -24498,6 +24268,136 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.AutoMemoryCleanup.NotifyResultGC" xml:space="preserve">
         <source>内存清理完成：插件内存释放 {0}（耗时 {1}）。</source>
         <target>메모리 정리 완료: 플러그인 해제 {0} ({1}).</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.vnavmesh_original_enabled" xml:space="preserve">
+        <source>当前启用的是原版 vnavmesh，此功能需要切换为 vnavmesh CN。</source>
+        <target>현재 원본 vnavmesh가 활성화되어 있습니다. 이 기능을 사용하려면 vnavmesh CN으로 전환해야 합니다.</target>
+      </trans-unit>
+      <trans-unit id="Command.switchvnav.Usage" xml:space="preserve">
+        <source>/omni switchvnav [cn|original]</source>
+        <target>/omni switchvnav [cn|original]</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Title" xml:space="preserve">
+        <source>自动切换 vnavmesh</source>
+        <target>vnavmesh 자동 전환</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.PopupNotify" xml:space="preserve">
+        <source>弹窗提醒</source>
+        <target>팝업 알림</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.ChatNotify" xml:space="preserve">
+        <source>聊天框提醒</source>
+        <target>채팅창 알림</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.ToggleNow" xml:space="preserve">
+        <source>一键切换</source>
+        <target>지금 전환</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Switching" xml:space="preserve">
+        <source>正在切换...</source>
+        <target>전환 중...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.CurrentStatus" xml:space="preserve">
+        <source>当前版本：{0}</source>
+        <target>현재 버전: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.VariantCN" xml:space="preserve">
+        <source>vnavmesh CN</source>
+        <target>vnavmesh CN</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.VariantOriginal" xml:space="preserve">
+        <source>原版 vnavmesh</source>
+        <target>원본 vnavmesh</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.VariantNone" xml:space="preserve">
+        <source>未启用</source>
+        <target>비활성화됨</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.SwitchedTo" xml:space="preserve">
+        <source>已切换为 {0}。</source>
+        <target>{0}(으)로 전환했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.AutoSwitchedToCN" xml:space="preserve">
+        <source>检测到启动需求，已自动切换为 {0}。</source>
+        <target>실행 감지로 인해 자동으로 {0}(으)로 전환했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.AlreadyActive" xml:space="preserve">
+        <source>当前已启用 {0}，无需切换。</source>
+        <target>이미 {0}이(가) 활성화되어 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.TargetNotInstalled" xml:space="preserve">
+        <source>未检测到已安装的 {0}，请先在卫月插件库同时安装原版 vnavmesh 与 vnavmesh CN。</source>
+        <target>{0}이(가) 설치되어 있지 않습니다. Dalamud에서 원본 vnavmesh와 vnavmesh CN을 모두 설치해 주세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Busy" xml:space="preserve">
+        <source>正在切换 vnavmesh，请稍候。</source>
+        <target>vnavmesh 전환이 이미 진행 중입니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Failed" xml:space="preserve">
+        <source>切换为 {0} 失败：{1}</source>
+        <target>{0} 전환 실패: {1}</target>
+      </trans-unit>
+      <trans-unit id="Command.switchvnav.Name" xml:space="preserve">
+        <source>自动切换vnavmesh</source>
+        <target>switchvnav</target>
+      </trans-unit>
+      <trans-unit id="Command.switchvnav.Description" xml:space="preserve">
+        <source>一键在原版与 CN 之间切换，可附加 cn 或 original 指定目标版本</source>
+        <target>원본과 CN 버전을 전환합니다 (cn 또는 original로 대상 지정 가능)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Description" xml:space="preserve">
+        <source>自动类功能启动时自动切换为 vnavmesh CN，并提供命令一键切换。</source>
+        <target>자동화 기능 시작 시 자동으로 vnavmesh CN으로 전환하며, 명령어로 한 번에 전환할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.CommandHelp" xml:space="preserve">
+        <source>一键在原版与 CN 之间切换，可附加 cn 或 original 指定目标版本</source>
+        <target>원본과 CN 버전을 전환합니다 (cn 또는 original로 대상 지정 가능)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.AutoOnAutomation" xml:space="preserve">
+        <source>自动类功能自动切换</source>
+        <target>자동화 기능 자동 전환</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.AutoOnAutomation.Help" xml:space="preserve">
+        <source>自动类功能启动时自动切换为 vnavmesh CN</source>
+        <target>자동화 기능 시작 시 자동으로 vnavmesh CN으로 전환합니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.SetupNow" xml:space="preserve">
+        <source>一键配置vna</source>
+        <target>원클릭 설정</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Configuring" xml:space="preserve">
+        <source>正在配置...</source>
+        <target>설정 중...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Confirm" xml:space="preserve">
+        <source>确认</source>
+        <target>확인</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Cancel" xml:space="preserve">
+        <source>取消</source>
+        <target>취소</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.SetupSuccess" xml:space="preserve">
+        <source>已完成双版本 vnavmesh 配置（原版 {0} / CN {1}），当前已启用 vnavmesh CN。</source>
+        <target>두 버전의 vnavmesh 설정을 완료했습니다(원본 {0} / CN {1}). 현재 vnavmesh CN이 활성화되어 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.SetupFailed" xml:space="preserve">
+        <source>一键配置 vnavmesh 失败：{0}</source>
+        <target>vnavmesh 원클릭 설정 실패: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.SetupConfirmTitle" xml:space="preserve">
+        <source>确认一键配置 vnavmesh 吗？</source>
+        <target>vnavmesh를 원클릭으로 설정하시겠습니까?</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.SetupConfirmDescription" xml:space="preserve">
+        <source>将依次执行以下操作：
+1. 检查并添加/启用原版 vnavmesh 与 vnavmesh CN 的插件库链。
+2. 刷新插件库，先安装或更新原版 vnavmesh 至最新版，再安装或更新 vnavmesh CN 至最新版。
+3. 完成后仅保持启用 vnavmesh CN（原版保持停用），避免双版本冲突。</source>
+        <target>다음 작업을 순서대로 진행합니다:
+1. 원본 vnavmesh 및 vnavmesh CN 저장소를 확인하고 추가/활성화합니다.
+2. 저장소를 새로 고친 뒤 원본 vnavmesh를 최신 버전으로 설치/업데이트하고, 이어서 vnavmesh CN을 최신 버전으로 설치/업데이트합니다.
+3. 완료 후 충돌을 방지하기 위해 vnavmesh CN만 활성화(원본 비활성화) 상태로 유지합니다.</target>
       </trans-unit>
     </body>
   </file>

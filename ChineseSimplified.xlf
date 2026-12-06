@@ -1316,15 +1316,6 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
       <trans-unit id="Command.armoirecheck.Usage" xml:space="preserve">
         <source>/omni armoirecheck</source>
       </trans-unit>
-      <trans-unit id="Command.autodeepdungeon.Description" xml:space="preserve">
-        <source>打开自动深层迷宫窗口，或开始指定迷宫</source>
-      </trans-unit>
-      <trans-unit id="Command.autodeepdungeon.Name" xml:space="preserve">
-        <source>自动深层迷宫</source>
-      </trans-unit>
-      <trans-unit id="Command.autodeepdungeon.Usage" xml:space="preserve">
-        <source>/omni autodeepdungeon [potd|hoh|eo|pt]</source>
-      </trans-unit>
       <trans-unit id="Command.autoduty.Description" xml:space="preserve">
         <source>打开自动副本窗口</source>
       </trans-unit>
@@ -1878,7 +1869,7 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
         <source>/omni tree</source>
       </trans-unit>
       <trans-unit id="Command.worldtravel.Description" xml:space="preserve">
-        <source>打开跨界传送窗口或前往指定世界</source>
+        <source>打开跨界传送窗口或前往指定服务器</source>
       </trans-unit>
       <trans-unit id="Command.worldtravel.Name" xml:space="preserve">
         <source>快捷跨界传送</source>
@@ -1887,7 +1878,7 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
         <source>打开跨界传送窗口</source>
       </trans-unit>
       <trans-unit id="Command.worldtravel.Usage" xml:space="preserve">
-        <source>/omni worldtravel [世界名]</source>
+        <source>/omni worldtravel [服务器]</source>
       </trans-unit>
       <trans-unit id="Common.Action" xml:space="preserve">
         <source>操作</source>
@@ -2409,6 +2400,12 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
       <trans-unit id="Feature.AutoHandlePartyInvite.Column.CharacterName" xml:space="preserve">
         <source>角色名</source>
       </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Column.Party" xml:space="preserve">
+        <source>组队</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Column.Teleport" xml:space="preserve">
+        <source>传送</source>
+      </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.Column.World" xml:space="preserve">
         <source>服务器</source>
       </trans-unit>
@@ -2416,13 +2413,13 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
         <source>{0}（当前）</source>
       </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.Description" xml:space="preserve">
-        <source>按玩家配置自动接受或拒绝收到的组队邀请。</source>
+        <source>右键玩家目标或聊天框玩家名时，按配置自动接受或拒绝收到的组队与传送邀请。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.Empty" xml:space="preserve">
         <source>暂无配置，右键目标玩家或在聊天框右键玩家名即可添加。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.Menu" xml:space="preserve">
-        <source>自动处理组队邀请</source>
+        <source>自动处理邀请</source>
       </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.NotLoggedIn" xml:space="preserve">
         <source>请先登录角色后再查看当前角色的配置。</source>
@@ -2434,10 +2431,16 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
         <source>已自动拒绝来自 {0} 的组队邀请。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.Notify.RuleSet" xml:space="preserve">
-        <source>已将 {0} 设为{1}组队邀请。</source>
+        <source>已将 {0} 设为{1}邀请。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Notify.TeleportAccepted" xml:space="preserve">
+        <source>已自动接受来自 {0} 的传送邀请。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHandlePartyInvite.Notify.TeleportDeclined" xml:space="preserve">
+        <source>已自动拒绝来自 {0} 的传送邀请。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoHandlePartyInvite.Title" xml:space="preserve">
-        <source>自动处理组队邀请</source>
+        <source>自动处理邀请</source>
       </trans-unit>
       <trans-unit id="Feature.AutoHideModel.Beasts" xml:space="preserve">
         <source>魔兽</source>
@@ -5974,6 +5977,15 @@ Mount（坐骑）、Retainer（雇员）等。</source>
       <trans-unit id="Feature.FastWorldTravel.CommandDescription" xml:space="preserve">
         <source>快捷传送至指定服务器</source>
       </trans-unit>
+      <trans-unit id="Feature.FastWorldTravel.DisplayMode" xml:space="preserve">
+        <source>显示模式：</source>
+      </trans-unit>
+      <trans-unit id="Feature.FastWorldTravel.DisplayMode.Classic" xml:space="preserve">
+        <source>怀旧</source>
+      </trans-unit>
+      <trans-unit id="Feature.FastWorldTravel.DisplayMode.New" xml:space="preserve">
+        <source>新版</source>
+      </trans-unit>
       <trans-unit id="Feature.FastWorldTravel.DtrTooltip" xml:space="preserve">
         <source>左键：打开快捷跨界传送；
 右键：返回原始服务器。</source>
@@ -6927,11 +6939,23 @@ Mount（坐骑）、Retainer（雇员）等。</source>
       <trans-unit id="Feature.LootRollHistory.Pass" xml:space="preserve">
         <source>放弃</source>
       </trans-unit>
+      <trans-unit id="Feature.LootRollHistory.Passed" xml:space="preserve">
+        <source>已放弃</source>
+      </trans-unit>
       <trans-unit id="Feature.LootRollHistory.Pending" xml:space="preserve">
         <source>未 Roll</source>
       </trans-unit>
       <trans-unit id="Feature.LootRollHistory.PendingHint" xml:space="preserve">
         <source>未记录到选择消息</source>
+      </trans-unit>
+      <trans-unit id="Feature.LootRollHistory.PersonalLoot" xml:space="preserve">
+        <source>个人战利品</source>
+      </trans-unit>
+      <trans-unit id="Feature.LootRollHistory.PersonalRecordInfo" xml:space="preserve">
+        <source>物品：{0}
+类型：个人战利品
+区域：{1}
+时间：{2}</source>
       </trans-unit>
       <trans-unit id="Feature.LootRollHistory.Player" xml:space="preserve">
         <source>玩家</source>
@@ -9409,7 +9433,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>未知状态</source>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.UnknownWorld" xml:space="preserve">
-        <source>未知世界</source>
+        <source>未知服务器</source>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Unmute" xml:space="preserve">
         <source>解除禁言</source>
@@ -11282,7 +11306,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>在 Garland 中查看</source>
       </trans-unit>
       <trans-unit id="ItemSearch.Context.OpenMarket" xml:space="preserve">
-        <source>在跨世界市场中查看</source>
+        <source>在跨服市场中查看</source>
       </trans-unit>
       <trans-unit id="ItemSearch.Context.OpenWiki" xml:space="preserve">
         <source>在 Wiki 中查看</source>
@@ -13029,6 +13053,9 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       <trans-unit id="Settings.ImagePreview.FieldNotes" xml:space="preserve">
         <source>战果记录</source>
       </trans-unit>
+      <trans-unit id="Settings.ImagePreview.Glasses" xml:space="preserve">
+        <source>眼镜</source>
+      </trans-unit>
       <trans-unit id="Settings.ImagePreview.Hairstyles" xml:space="preserve">
         <source>发型</source>
       </trans-unit>
@@ -14601,342 +14628,6 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       <trans-unit id="Feature.AutoMount.WorkMode.Help" xml:space="preserve">
         <source>黑名单内的区域不自动上坐骑；白名单模式仅在勾选区域自动上坐骑。</source>
       </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Title" xml:space="preserve">
-        <source>自动深层迷宫</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Description" xml:space="preserve">
-        <source>自动进入深层迷宫，探索楼层、战斗、收集宝箱并循环挑战。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.CommandOpen" xml:space="preserve">
-        <source>打开自动深层迷宫窗口</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Start" xml:space="preserve">
-        <source>启动</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Stop" xml:space="preserve">
-        <source>停止</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Dungeon" xml:space="preserve">
-        <source>深层迷宫</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Slot" xml:space="preserve">
-        <source>存档槽位</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Target" xml:space="preserve">
-        <source>目标楼层</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Cycles" xml:space="preserve">
-        <source>完成次数</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.CyclesHelp" xml:space="preserve">
-        <source>从第 1 层推进至目标楼层后计为完成一次；填 0 持续循环。失败重开受连续失败上限约束，仅清理本流程拥有的存档。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Gold" xml:space="preserve">
-        <source>收集金宝箱</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Silver" xml:space="preserve">
-        <source>收集银宝箱</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Bronze" xml:space="preserve">
-        <source>收集铜宝箱</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Potion" xml:space="preserve">
-        <source>自动使用恢复药剂</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Threshold" xml:space="preserve">
-        <source>恢复阈值</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Hybrid" xml:space="preserve">
-        <source>短距移动优化</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.HybridHelp" xml:space="preserve">
-        <source>在普通楼层尝试短距移动；危险区交由 BossMod Reborn 处理。首领战使用战斗插件。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Reserves" xml:space="preserve">
-        <source>道具保留（0–3）</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error" xml:space="preserve">
-        <source>错误码：{0}</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Stopped" xml:space="preserve">
-        <source>已停止</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.ApproachingEntry" xml:space="preserve">
-        <source>前往入口</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Entering" xml:space="preserve">
-        <source>进入迷宫</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Exploring" xml:space="preserve">
-        <source>探索楼层</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Settling" xml:space="preserve">
-        <source>结算楼层</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Leaving" xml:space="preserve">
-        <source>退出迷宫</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Deleting" xml:space="preserve">
-        <source>重置本次存档</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Failed" xml:space="preserve">
-        <source>已中止</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Completed" xml:space="preserve">
-        <source>已完成</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Inspecting" xml:space="preserve">
-        <source>核对存档</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.ReservesHelp" xml:space="preserve">
-        <source>设置自动使用时的保留数量；部分道具在危急状态或首领战中会忽略此限制。死者宫殿高层准备会额外保留关键道具。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.MagicStoneReserves" xml:space="preserve">
-        <source>魔石</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.DemicloneReserves" xml:space="preserve">
-        <source>亚灵复制体</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.IncenseReserves" xml:space="preserve">
-        <source>杜松香</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.ErrorContext" xml:space="preserve">
-        <source>出错阶段：{0}　区域：{1}　楼层：{2}　坐标：{3}</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.UnknownError" xml:space="preserve">
-        <source>发生未识别的阻塞，请保留错误码以便排查。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.UnknownPosition" xml:space="preserve">
-        <source>位置不可用</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.busy" xml:space="preserve">
-        <source>已有深层迷宫流程正在运行。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.combat_control_failed" xml:space="preserve">
-        <source>无法接管或恢复 BossMod Reborn 的移动控制。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.combat_position_failed" xml:space="preserve">
-        <source>未找到可攻击站位，已停止。请检查高度与目标遮挡。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.CreatedSaveUnverified" xml:space="preserve">
-        <source>未能确认新存档属于本次流程，已停止操作。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.death_unconfirmed" xml:space="preserve">
-        <source>角色已倒地，但尚未收到挑战失败确认。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.dependency_lost" xml:space="preserve">
-        <source>导航或战斗插件不可用，流程已停止。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.dungeon_locked" xml:space="preserve">
-        <source>目标深层迷宫尚未解锁。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.duty_failed" xml:space="preserve">
-        <source>本次深层迷宫挑战失败。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.DutyMismatch" xml:space="preserve">
-        <source>实际进入的迷宫与所选目标不一致。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.entry_travel_failed" xml:space="preserve">
-        <source>无法前往深层迷宫入口。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.floor_no_progress" xml:space="preserve">
-        <source>当前楼层长时间没有推进。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.FlowChanged" xml:space="preserve">
-        <source>入场或存档操作状态与预期不一致。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.identity_changed" xml:space="preserve">
-        <source>角色、职业或队伍状态发生变化。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.invalid_dungeon" xml:space="preserve">
-        <source>未识别所选深层迷宫。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.InvalidFloor" xml:space="preserve">
-        <source>所选起始楼层无效。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.InvalidSlot" xml:space="preserve">
-        <source>所选存档槽位无效。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.item_use_unconfirmed" xml:space="preserve">
-        <source>未能确认魔陶器使用成功。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.layout_unavailable" xml:space="preserve">
-        <source>未能读取当前楼层布局。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.mechanic_state_unavailable" xml:space="preserve">
-        <source>无法读取 BossMod Reborn 危险区状态。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.module_unavailable" xml:space="preserve">
-        <source>功能尚未启用、权限不可用或正在停止。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.native_error" xml:space="preserve">
-        <source>游戏接口调用失败，流程已停止。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.navigation_busy" xml:space="preserve">
-        <source>导航正在被其他任务使用。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.navigation_not_ready" xml:space="preserve">
-        <source>导航网格尚未准备完成。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.navigation_taken_over" xml:space="preserve">
-        <source>导航已被其他任务接管。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.navigation_unavailable" xml:space="preserve">
-        <source>导航未启用、插件不可用或正在执行其他任务。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.OwnerChanged" xml:space="preserve">
-        <source>存档操作期间角色发生变化。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.path_failed" xml:space="preserve">
-        <source>多次寻路失败，无法到达目标。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.save_busy" xml:space="preserve">
-        <source>其他任务正在处理深层迷宫存档。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.save_identity_missing" xml:space="preserve">
-        <source>未取得本次存档的身份信息。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.save_ownership_missing" xml:space="preserve">
-        <source>无法确认当前存档属于本次流程。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.SaveMismatch" xml:space="preserve">
-        <source>当前存档与预期记录不一致。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.SaveNotEmpty" xml:space="preserve">
-        <source>所选槽位已有存档，请选择空槽位。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.SaveOwnershipMissing" xml:space="preserve">
-        <source>未确认存档归属，无法继续操作。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.solo_outside_required" xml:space="preserve">
-        <source>请在副本外或对应深层迷宫内以单人状态开始。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.stage_timeout" xml:space="preserve">
-        <source>当前操作等待超时。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.stone_use_unconfirmed" xml:space="preserve">
-        <source>未能确认魔石使用成功。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.UIFlowTimeout" xml:space="preserve">
-        <source>入场或存档界面等待超时。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.unexpected_confirmation" xml:space="preserve">
-        <source>出现非预期确认框，已停止操作。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.unexpected_exit" xml:space="preserve">
-        <source>尚未确认挑战结束，角色已离开迷宫。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.UnexpectedPrompt" xml:space="preserve">
-        <source>出现非预期游戏对话，已停止操作。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.UnsupportedDungeon" xml:space="preserve">
-        <source>未找到该迷宫的有效入场流程。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.wrong_dungeon" xml:space="preserve">
-        <source>当前迷宫与本次挑战目标不一致。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Preparing" xml:space="preserve">
-        <source>正在开启深宫无敌模式</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.deep_dungeon_mode_unavailable" xml:space="preserve">
-        <source>无法开启“深宫无敌模式”，请检查该功能的可用状态。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.potion_use_unconfirmed" xml:space="preserve">
-        <source>未能确认恢复药剂使用成功。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.settlement_unconfirmed" xml:space="preserve">
-        <source>未能确认楼层结算完成。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.terminal_reward_missing" xml:space="preserve">
-        <source>未找到顶层结算目标。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.terminal_reward_unconfirmed" xml:space="preserve">
-        <source>未能确认顶层奖励领取或出口处理完成。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.transformation_control_failed" xml:space="preserve">
-        <source>无法切换或恢复变身战斗控制。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.transformation_unconfirmed" xml:space="preserve">
-        <source>使用道具后未能确认变身状态。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.final_transfer_unconfirmed" xml:space="preserve">
-        <source>未能确认第 99 层最终传送，已停止并保留存档。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.combat_job_required" xml:space="preserve">
-        <source>当前职业须为战斗职业。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.job_level_low" xml:space="preserve">
-        <source>当前职业等级不足以进入所选迷宫。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.potion_supply_empty" xml:space="preserve">
-        <source>所选迷宫的恢复药不足，请补充或关闭自动使用恢复药。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.EntryCancellationRace" xml:space="preserve">
-        <source>入场请求已发送，停止无法保证撤回；请检查当前入场状态。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.SaveDeletionAlreadySent" xml:space="preserve">
-        <source>删除请求已确认发送，停止无法撤回；请检查绑定槽位。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.consecutive_failures" xml:space="preserve">
-        <source>连续失败已达到设置上限，流程已停止；请查看最近一次失败的位置和日志。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.combat_manual_required" xml:space="preserve">
-        <source>当前首领包含需要人工完成的战斗步骤，已停止并保留进度。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.combat_targeting_unsupported" xml:space="preserve">
-        <source>当前战斗接口无法同时保证机制选敌与输出隔离，已停止并保留进度。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Error.boss_module_missing" xml:space="preserve">
-        <source>当前首领未检测到可用的 BossMod Reborn 机制模块，流程已停止。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Collapse" xml:space="preserve">
-        <source>收起</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.DebugLogging" xml:space="preserve">
-        <source>Debug 日志</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.DebugLoggingHelp" xml:space="preserve">
-        <source>记录入场、过层、失败重开、循环及祭坛判定，写入 Dalamud 日志；关闭后仍记录错误。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Expand" xml:space="preserve">
-        <source>展开</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.RunSummary" xml:space="preserve">
-        <source>{0}　楼层 {1}/{2}　完成 {3} 次　失败 {4} 次</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.Configuration" xml:space="preserve">
-        <source>运行设置</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.MaximumConsecutiveFailures" xml:space="preserve">
-        <source>连续失败上限</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.MaximumConsecutiveFailuresHelp" xml:space="preserve">
-        <source>死亡或路线恢复耗尽计为一次失败；达到上限后停止。成功完成一次目标循环后清零，补给耗尽、依赖丢失或存档身份不明时立即停止。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.NavigationSummary" xml:space="preserve">
-        <source>目标：{0}　路线恢复 {1}/3　连续失败 {2}/{3}</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.NoNavigationTarget" xml:space="preserve">
-        <source>等待目标</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.ReadinessReady" xml:space="preserve">
-        <source>启动所需接口与当前职业循环可用。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.CapabilityNotice" xml:space="preserve">
-        <source>表中状态仅表示插件是否加载；能否开始还取决于接口、职业循环和移动控制检查。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.CombatCoverageHelp" xml:space="preserve">
-        <source>死者宫殿 180 层仍有人工爆发要求；妖宫 99 层目前无法同时保证机制选敌与输出隔离，这些阶段会停止并保留进度。AEAssist 变身前停止状态无法确认时不继续切换。以上流程尚未经游戏通关实测。</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.PomanderReserves" xml:space="preserve">
-        <source>魔陶器</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.FailureDetails" xml:space="preserve">
-        <source>故障详情</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoDeepDungeon.CapabilityStatus" xml:space="preserve">
-        <source>启动能力</source>
-      </trans-unit>
       <trans-unit id="HideNotificationPopupsTitle" xml:space="preserve">
         <source>隐藏提示弹窗</source>
       </trans-unit>
@@ -16286,7 +15977,7 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <source>传送并导航</source>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanDifferentWorldInstance" xml:space="preserve">
-        <source>请先切换至记录所在的世界与分线。</source>
+        <source>请先切换至记录所在的服务器与分线。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanActions" xml:space="preserve">
         <source>操作</source>
@@ -16307,7 +15998,7 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <source>部分地图或巡查点未完成，请查看扫描记录。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanInterrupted" xml:space="preserve">
-        <source>扫描因进入战斗或意外切换世界、分线而停止。</source>
+        <source>扫描因进入战斗或意外切换服务器、分线而停止。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanRecordLimit" xml:space="preserve">
         <source>扫描记录已达 32768 条上限，扫描已停止；已有记录已保留。</source>
@@ -16354,6 +16045,141 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanHPHelp" xml:space="preserve">
         <source>血量为最近目击值，状态、坐标非实时，-- 表示未知。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareAlive" xml:space="preserve">
+        <source>存活</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareCooldown" xml:space="preserve">
+        <source>冷却中</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareInferredCooldown" xml:space="preserve">
+        <source>推测冷却</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareWindowOpen" xml:space="preserve">
+        <source>已开窗</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareDueExpected" xml:space="preserve">
+        <source>预期已刷</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareMaxed" xml:space="preserve">
+        <source>必触期</source>
+      </trans-unit>
+      <trans-unit id="HuntBroadcastTitle" xml:space="preserve">
+        <source>狩猎播报</source>
+      </trans-unit>
+      <trans-unit id="HuntBroadcastDescription" xml:space="preserve">
+        <source>实时播报“国服”全服务器的 S、SS、SS 随从与 A 怪的刷新和击杀信息，并对外提供狩猎数据 IPC。</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.RankSS" xml:space="preserve">
+        <source>SS 怪</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.RankSSMinion" xml:space="preserve">
+        <source>SS随从</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.RankS" xml:space="preserve">
+        <source>S 怪</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.RankA" xml:space="preserve">
+        <source>A 怪</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.RankHelp" xml:space="preserve">
+        <source>默认仅订阅 S / SS / SS 随从推送流以节省流量；勾选 A 怪后将同时接收 A 怪的发现与击杀播报。</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.NotifySpawn" xml:space="preserve">
+        <source>刷新播报</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.NotifyKill" xml:space="preserve">
+        <source>已击杀播报</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.ShowHP" xml:space="preserve">
+        <source>显示血量</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.CurrentWorldOnly" xml:space="preserve">
+        <source>仅当前服务器</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.MuteInDuty" xml:space="preserve">
+        <source>副本中静默</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.Channel" xml:space="preserve">
+        <source>聊天频道</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.ChannelEcho" xml:space="preserve">
+        <source>默语</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.ChannelSystem" xml:space="preserve">
+        <source>系统消息</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.ChannelNotice" xml:space="preserve">
+        <source>系统通知</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.ChannelDebug" xml:space="preserve">
+        <source>调试</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.Sound" xml:space="preserve">
+        <source>提示音</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.SoundNone" xml:space="preserve">
+        <source>无</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.TestSound" xml:space="preserve">
+        <source>试听提示音</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.TestBroadcast" xml:space="preserve">
+        <source>测试播报</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.CustomTargets" xml:space="preserve">
+        <source>自定义通知目标</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.CustomTargetsHelp" xml:space="preserve">
+        <source>仅列出 A、S、SS 与 SS 随从。取消勾选即可屏蔽该怪物的聊天框播报；未开启上方对应级别时选项会灰显。</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.SearchPrompt" xml:space="preserve">
+        <source>搜索怪物或地图</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.SelectAll" xml:space="preserve">
+        <source>全选</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.ClearAll" xml:space="preserve">
+        <source>清空</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.KilledSuffix" xml:space="preserve">
+        <source>已击杀</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.StreamConnected" xml:space="preserve">
+        <source>实时播报已连接</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.StreamDisconnected" xml:space="preserve">
+        <source>实时播报未连接（启用模块并登录后自动连接）</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.StatusLive" xml:space="preserve">
+        <source>实时</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.StatusDisconnected" xml:space="preserve">
+        <source>断线</source>
+      </trans-unit>
+      <trans-unit id="Feature.HuntBroadcast.CNOnlyNotice" xml:space="preserve">
+        <source>狩猎播报当前仅支持国服。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareCooldownRemaining" xml:space="preserve">
+        <source>冷却 {0}</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareInferredRemaining" xml:space="preserve">
+        <source>推测 {0}</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareRefresh" xml:space="preserve">
+        <source>刷新共享数据</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareSourceTag" xml:space="preserve">
+        <source>共享</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareTooltipAlive" xml:space="preserve">
+        <source>共享目击 · {0} · 附近玩家 {1}</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareTooltipWindow" xml:space="preserve">
+        <source>预估刷新窗口：{0} ~ {1}</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.ShareTooltipKilled" xml:space="preserve">
+        <source>最近击杀：{0}</source>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.InstanceTravelFailed" xml:space="preserve">
         <source>切换分线失败，请确认以太之光与目标分线可用。</source>
@@ -16981,7 +16807,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>队员请先启用自动确认参加任务。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.StartOutside" xml:space="preserve">
-        <source>请在副本外开始，以便记录完整的三场战斗。</source>
+        <source>请在副本外或深读商客奇谭内开始。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.EarlyExit" xml:space="preserve">
         <source>已提前离本，本轮未计入。</source>
@@ -17858,6 +17684,102 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.NotifyResultGC" xml:space="preserve">
         <source>内存清理完成：插件内存释放 {0}（耗时 {1}）。</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.vnavmesh_original_enabled" xml:space="preserve">
+        <source>当前启用的是原版 vnavmesh，此功能需要切换为 vnavmesh CN。</source>
+      </trans-unit>
+      <trans-unit id="Command.switchvnav.Usage" xml:space="preserve">
+        <source>/omni switchvnav [cn|original]</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Title" xml:space="preserve">
+        <source>自动切换 vnavmesh</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.PopupNotify" xml:space="preserve">
+        <source>弹窗提醒</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.ChatNotify" xml:space="preserve">
+        <source>聊天框提醒</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.ToggleNow" xml:space="preserve">
+        <source>一键切换</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Switching" xml:space="preserve">
+        <source>正在切换...</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.CurrentStatus" xml:space="preserve">
+        <source>当前版本：{0}</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.VariantCN" xml:space="preserve">
+        <source>vnavmesh CN</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.VariantOriginal" xml:space="preserve">
+        <source>原版 vnavmesh</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.VariantNone" xml:space="preserve">
+        <source>未启用</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.SwitchedTo" xml:space="preserve">
+        <source>已切换为 {0}。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.AutoSwitchedToCN" xml:space="preserve">
+        <source>检测到启动需求，已自动切换为 {0}。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.AlreadyActive" xml:space="preserve">
+        <source>当前已启用 {0}，无需切换。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.TargetNotInstalled" xml:space="preserve">
+        <source>未检测到已安装的 {0}，请先在卫月插件库同时安装原版 vnavmesh 与 vnavmesh CN。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Busy" xml:space="preserve">
+        <source>正在切换 vnavmesh，请稍候。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Failed" xml:space="preserve">
+        <source>切换为 {0} 失败：{1}</source>
+      </trans-unit>
+      <trans-unit id="Command.switchvnav.Name" xml:space="preserve">
+        <source>自动切换vnavmesh</source>
+      </trans-unit>
+      <trans-unit id="Command.switchvnav.Description" xml:space="preserve">
+        <source>一键在原版与 CN 之间切换，可附加 cn 或 original 指定目标版本</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Description" xml:space="preserve">
+        <source>自动类功能启动时自动切换为 vnavmesh CN，并提供命令一键切换。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.CommandHelp" xml:space="preserve">
+        <source>一键在原版与 CN 之间切换，可附加 cn 或 original 指定目标版本</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.AutoOnAutomation" xml:space="preserve">
+        <source>自动类功能自动切换</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.AutoOnAutomation.Help" xml:space="preserve">
+        <source>自动类功能启动时自动切换为 vnavmesh CN</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.SetupNow" xml:space="preserve">
+        <source>一键配置vna</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Configuring" xml:space="preserve">
+        <source>正在配置...</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Confirm" xml:space="preserve">
+        <source>确认</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Cancel" xml:space="preserve">
+        <source>取消</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.SetupSuccess" xml:space="preserve">
+        <source>已完成双版本 vnavmesh 配置（原版 {0} / CN {1}），当前已启用 vnavmesh CN。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.SetupFailed" xml:space="preserve">
+        <source>一键配置 vnavmesh 失败：{0}</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.SetupConfirmTitle" xml:space="preserve">
+        <source>确认一键配置 vnavmesh 吗？</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.SetupConfirmDescription" xml:space="preserve">
+        <source>将依次执行以下操作：
+1. 检查并添加/启用原版 vnavmesh 与 vnavmesh CN 的插件库链。
+2. 刷新插件库，先安装或更新原版 vnavmesh 至最新版，再安装或更新 vnavmesh CN 至最新版。
+3. 完成后仅保持启用 vnavmesh CN（原版保持停用），避免双版本冲突。</source>
       </trans-unit>
     </body>
   </file>
