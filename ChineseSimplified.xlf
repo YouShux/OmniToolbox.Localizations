@@ -1992,10 +1992,10 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
         <source>屏蔽生产、采集及钓鱼动画资源，并在周围有玩家时暂停。</source>
       </trans-unit>
       <trans-unit id="CraftGatherFishingNoAnimationTitle" xml:space="preserve">
-        <source>生产／采集／钓鱼无后摇</source>
+        <source>生产/采集/钓鱼无后摇</source>
       </trans-unit>
       <trans-unit id="CrossWorldPartySwitchDescription" xml:space="preserve">
-        <source>在小队队员窗口增加“变跨服组队”按钮，通过私密招募将 2～7 人本服小队快速转为跨服小队。</source>
+        <source>在小队队员窗口增加“变跨服组队”按钮，将2~7人服务器内小队转换为跨服小队。</source>
       </trans-unit>
       <trans-unit id="CrossWorldPartySwitchTitle" xml:space="preserve">
         <source>快捷变跨服组队</source>
@@ -3776,6 +3776,27 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
       <trans-unit id="Feature.AutoSortItems.Order.Descending" xml:space="preserve">
         <source>降序</source>
       </trans-unit>
+      <trans-unit id="Feature.AutoSortItems.SaddlebagMergeButton" xml:space="preserve">
+        <source>陆行鸟鞍囊自动合并按钮</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSortItems.SaddlebagMergeButtonHelp" xml:space="preserve">
+        <source>在陆行鸟鞍囊左下角添加自动合并按钮，点击后将背包中与鞍囊重复的物品移入已解锁的鞍囊并自动整理。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSortItems.SaddlebagMergeCompleted" xml:space="preserve">
+        <source>陆行鸟鞍囊自动合并已完成。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSortItems.SaddlebagMergeNoMatches" xml:space="preserve">
+        <source>背包中没有可合并到陆行鸟鞍囊的重复物品。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSortItems.SaddlebagMergePartial" xml:space="preserve">
+        <source>部分重复物品无法移入陆行鸟鞍囊，其余已完成合并。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSortItems.SaddlebagMergeTooltip" xml:space="preserve">
+        <source>将背包中与鞍囊重复的物品移入已解锁的陆行鸟鞍囊，完成后自动整理。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSortItems.SaddlebagMergeUnconfirmed" xml:space="preserve">
+        <source>未能确认物品转移，已停止陆行鸟鞍囊自动合并。</source>
+      </trans-unit>
       <trans-unit id="Feature.AutoSortItems.SortArmouryOnJobChange" xml:space="preserve">
         <source>更换职业时整理兵装库</source>
       </trans-unit>
@@ -4422,7 +4443,7 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
 
 副本预设始终使用副本等级；自定义装等默认按当前最高支持等级计算，启用“等级同步”后按同步装等所属等级档计算。目前仅支持 50、60、70、80、90、100级属性公式。
 
-计算结果将自动缓存；游戏数据或计算规则更新后，旧缓存将在下次计算时自动更新；计算过程大概 {0}~5min，耗时：坦克＞输出＞治疗</source>
+计算结果将自动缓存；游戏数据或计算规则更新后，旧缓存将在下次计算时自动更新；计算过程大概 {0}~5min，耗时：坦克>输出>治疗</source>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.SearchTooLarge" xml:space="preserve">
         <source>候选状态超出精确计算预算，已停止计算，未生成启发式结果。</source>
@@ -5646,9 +5667,7 @@ DOT/HOT 效果平均每 {0:F1} 点提高 0.1%。</source>
         <source>变跨服组队</source>
       </trans-unit>
       <trans-unit id="Feature.CrossWorldPartySwitch.ButtonTooltip" xml:space="preserve">
-        <source>变为跨服小队
-通过私密招募将当前 2～7 人服务器内小队转换为跨服小队。
-※仅队长可用，转换时全队会收到招募与跨服系统提示。</source>
+        <source>当前2~7人服务器内小队转换为跨服小队。</source>
       </trans-unit>
       <trans-unit id="Feature.CrossWorldPartySwitch.Error.Timeout" xml:space="preserve">
         <source>转换跨服小队超时，请检查当前队员招募状态。</source>
@@ -7817,10 +7836,10 @@ Mount（坐骑）、Retainer（雇员）等。</source>
         <source>时间标识</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.ClockLabelsChinese" xml:space="preserve">
-        <source>中文（艾／本／服）</source>
+        <source>中文（艾/本/服）</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.ClockLabelsEnglish" xml:space="preserve">
-        <source>英文（ET／LT／ST）</source>
+        <source>英文（ET/LT/ST）</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.ClockLocal" xml:space="preserve">
         <source>本地时间</source>
@@ -9159,16 +9178,16 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>治疗</source>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Board.Role3" xml:space="preserve">
-        <source>防护／治疗</source>
+        <source>防护/治疗</source>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Board.Role4" xml:space="preserve">
         <source>进攻</source>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Board.Role5" xml:space="preserve">
-        <source>防护／进攻</source>
+        <source>防护/进攻</source>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Board.Role6" xml:space="preserve">
-        <source>治疗／进攻</source>
+        <source>治疗/进攻</source>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Board.Role7" xml:space="preserve">
         <source>不限职能</source>
@@ -12470,7 +12489,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>跳过事件中的动作时间轴、表情播放与等待，可能同时影响交互中的角色动作。</source>
       </trans-unit>
       <trans-unit id="NPCEventActionRemovalTitle" xml:space="preserve">
-        <source>NPC／事件动作移除</source>
+        <source>NPC/事件动作移除</source>
       </trans-unit>
       <trans-unit id="ObsAutoRecordingDescription" xml:space="preserve">
         <source>倒计时自动录制，团灭时自动保存。</source>
@@ -14173,7 +14192,7 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <source>1.x 历史商店</source>
       </trans-unit>
       <trans-unit id="Collection.Source.Equipment.LegacyGatheringShopDetail" xml:space="preserve">
-        <source>1.19 旧版商人销售记录：Syneyhil／利姆萨·罗敏萨 Fieldcraft Ward (1,1)；Grillairmais／格里达尼亚 Fieldcraft Den (1,1)；Tetetoka／乌尔达哈 Fieldcraft Row (2,1)。现版商店已不再出售，以上为 1.x 旧地图坐标。国际服的可交易遗留物仍可能由玩家转让，国服没有 1.x 继承物品。</source>
+        <source>1.19 旧版商人销售记录：Syneyhil/利姆萨·罗敏萨 Fieldcraft Ward (1,1)；Grillairmais/格里达尼亚 Fieldcraft Den (1,1)；Tetetoka/乌尔达哈 Fieldcraft Row (2,1)。现版商店已不再出售，以上为 1.x 旧地图坐标。国际服的可交易遗留物仍可能由玩家转让，国服没有 1.x 继承物品。</source>
       </trans-unit>
       <trans-unit id="Feature.NearbyPlayerGuard.Range" xml:space="preserve">
         <source>玩家检测范围</source>
@@ -14438,7 +14457,7 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <source>补货</source>
       </trans-unit>
       <trans-unit id="Monitor.Action.ReminderAndRestock" xml:space="preserve">
-        <source>提醒＋补货</source>
+        <source>提醒+补货</source>
       </trans-unit>
       <trans-unit id="Monitor.Batch.Select" xml:space="preserve">
         <source>选择</source>
@@ -14501,7 +14520,7 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <source>按货币余额兑换</source>
       </trans-unit>
       <trans-unit id="Monitor.Restock.QuantityColumn" xml:space="preserve">
-        <source>当前／累计</source>
+        <source>当前/累计</source>
       </trans-unit>
       <trans-unit id="Monitor.Restock.GoalColumn" xml:space="preserve">
         <source>目标</source>
@@ -14534,7 +14553,7 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <source>市场低价购买</source>
       </trans-unit>
       <trans-unit id="Monitor.Restock.MixedMarketPurchase" xml:space="preserve">
-        <source>＋低价购买</source>
+        <source>+低价购买</source>
       </trans-unit>
       <trans-unit id="Monitor.Restock.MarketQuantityAll" xml:space="preserve">
         <source>全部低价数量</source>
@@ -16772,10 +16791,13 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>自动深读商客奇谭</source>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Description" xml:space="preserve">
-        <source>自动完成深读商客奇谭的排本、战斗、开箱与退本，并按设定轮数循环，支持 2～4 人小队。</source>
+        <source>自动完成深读商客奇谭的排本、战斗、开箱与退本，并按设定轮数循环，支持 2~4 人小队。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Runs" xml:space="preserve">
         <source>目标轮数</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.RunProgress" xml:space="preserve">
+        <source>轮数进度</source>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Start" xml:space="preserve">
         <source>开始</source>
@@ -16815,7 +16837,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>当前为 队员模式，跟随队长完成目标轮数。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Party" xml:space="preserve">
-        <source>需要 2～4 人固定小队，且全员队伍信息可用。</source>
+        <source>需要 2~4 人固定小队，且全员队伍信息可用。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Busy" xml:space="preserve">
         <source>请先停止其他自动化和导航。</source>
