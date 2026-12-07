@@ -2659,12 +2659,12 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <target>제작, 채집과 낚시 동작 리소스를 차단합니다. 주변에 다른 플레이어가 있으면 일시정지합니다.</target>
       </trans-unit>
       <trans-unit id="CraftGatherFishingNoAnimationTitle" xml:space="preserve">
-        <source>生产／采集／钓鱼无后摇</source>
+        <source>生产/采集/钓鱼无后摇</source>
         <target>제작/채집/낚시 후딜레이 제거</target>
       </trans-unit>
       <trans-unit id="CrossWorldPartySwitchDescription" xml:space="preserve">
-        <source>在小队队员窗口增加“变跨服组队”按钮，通过私密招募将 2～7 人本服小队快速转为跨服小队。</source>
-        <target>파티원 창에 "크로스월드" 버튼을 추가하여 임시 비공개 모집으로 2~7명 월드 내 파티를 크로스월드 파티로 전환합니다.</target>
+        <source>在小队队员窗口增加“变跨服组队”按钮，将2~7人服务器内小队转换为跨服小队。</source>
+        <target>파티원 창에 "크로스월드" 버튼을 추가하여 2~7명의 월드 내 파티를 크로스월드 파티로 전환합니다.</target>
       </trans-unit>
       <trans-unit id="CrossWorldPartySwitchTitle" xml:space="preserve">
         <source>快捷变跨服组队</source>
@@ -5046,6 +5046,34 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <source>降序</source>
         <target>내림차순</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoSortItems.SaddlebagMergeButton" xml:space="preserve">
+        <source>陆行鸟鞍囊自动合并按钮</source>
+        <target>초코보 가방 자동 합치기 버튼</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSortItems.SaddlebagMergeButtonHelp" xml:space="preserve">
+        <source>在陆行鸟鞍囊左下角添加自动合并按钮，点击后将背包中与鞍囊重复的物品移入已解锁的鞍囊并自动整理。</source>
+        <target>초코보 가방 왼쪽 아래에 버튼을 추가해 소지품에서 가방과 중복되는 아이템을 해금된 가방으로 옮기고 자동 정리합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSortItems.SaddlebagMergeCompleted" xml:space="preserve">
+        <source>陆行鸟鞍囊自动合并已完成。</source>
+        <target>초코보 가방 자동 합치기를 완료했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSortItems.SaddlebagMergeNoMatches" xml:space="preserve">
+        <source>背包中没有可合并到陆行鸟鞍囊的重复物品。</source>
+        <target>소지품에 초코보 가방으로 합칠 중복 아이템이 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSortItems.SaddlebagMergePartial" xml:space="preserve">
+        <source>部分重复物品无法移入陆行鸟鞍囊，其余已完成合并。</source>
+        <target>일부 중복 아이템을 초코보 가방으로 옮기지 못했습니다. 나머지 아이템은 합쳤습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSortItems.SaddlebagMergeTooltip" xml:space="preserve">
+        <source>将背包中与鞍囊重复的物品移入已解锁的陆行鸟鞍囊，完成后自动整理。</source>
+        <target>소지품에서 가방과 중복되는 아이템을 해금된 초코보 가방으로 옮긴 뒤 자동으로 정리합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSortItems.SaddlebagMergeUnconfirmed" xml:space="preserve">
+        <source>未能确认物品转移，已停止陆行鸟鞍囊自动合并。</source>
+        <target>아이템 이동을 확인하지 못해 초코보 가방 자동 합치기를 중지했습니다.</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoSortItems.SortArmouryOnJobChange" xml:space="preserve">
         <source>更换职业时整理兵装库</source>
         <target>클래스/잡 변경 시 장비함 정렬</target>
@@ -5907,7 +5935,7 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
 
 副本预设始终使用副本等级；自定义装等默认按当前最高支持等级计算，启用“等级同步”后按同步装等所属等级档计算。目前仅支持 50、60、70、80、90、100级属性公式。
 
-计算结果将自动缓存；游戏数据或计算规则更新后，旧缓存将在下次计算时自动更新；计算过程大概 {0}~5min，耗时：坦克＞输出＞治疗</source>
+计算结果将自动缓存；游戏数据或计算规则更新后，旧缓存将在下次计算时自动更新；计算过程大概 {0}~5min，耗时：坦克>输出>治疗</source>
         <target>동기화 아이템 레벨보다 높은 장비는 능력치 상한을 적용하며 마테리아는 무효가 됩니다. 그 외 장비는 원래 능력치와 마테리아를 유지하고 음식은 동기화의 영향을 받지 않습니다.
 
 공략 진행: 현재 장비 시기의 영웅 난이도 획득 장비, 교환 장비, 전용 보강 장비와 이후 버전 장비를 제외합니다. 그 외 현재 개방된 장비는 모두 획득할 수 있다고 가정하며 주간 제한은 계산하지 않습니다.
@@ -5918,7 +5946,7 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
 
 임무 프리셋은 항상 임무 레벨을 사용합니다. 사용자 지정 아이템 레벨은 기본적으로 현재 지원하는 최고 레벨로 계산하고, '레벨 조율'을 켜면 동기화 아이템 레벨에 해당하는 레벨 구간으로 계산합니다. 현재 50, 60, 70, 80, 90, 100레벨 능력치 공식만 지원합니다.
 
-계산 결과는 자동으로 캐시됩니다. 게임 데이터나 계산 규칙이 바뀌면 다음 계산에서 기존 캐시를 갱신합니다. 계산 시간은 약 {0}~5min이며 방어 역할＞공격 역할＞회복 역할 순으로 오래 걸립니다.</target>
+계산 결과는 자동으로 캐시됩니다. 게임 데이터나 계산 규칙이 바뀌면 다음 계산에서 기존 캐시를 갱신합니다. 계산 시간은 약 {0}~5min이며 방어 역할>공격 역할>회복 역할 순으로 오래 걸립니다.</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.SearchTooLarge" xml:space="preserve">
         <source>候选状态超出精确计算预算，已停止计算，未生成启发式结果。</source>
@@ -7561,12 +7589,8 @@ DOT/HOT 효과가 평균 {0:F1}마다 0.1% 증가합니다.</target>
         <target>크로스월드</target>
       </trans-unit>
       <trans-unit id="Feature.CrossWorldPartySwitch.ButtonTooltip" xml:space="preserve">
-        <source>变为跨服小队
-通过私密招募将当前 2～7 人服务器内小队转换为跨服小队。
-※仅队长可用，转换时全队会收到招募与跨服系统提示。</source>
-        <target>크로스월드 파티로 전환
-임시 비공개 파티 모집을 통해 현재 2~7명의 월드 내 파티를 크로스월드 파티로 전환합니다.
-※ 파티장만 사용할 수 있으며, 전환 시 파티원 전체에게 모집 및 크로스월드 시스템 메시지가 표시됩니다.</target>
+        <source>当前2~7人服务器内小队转换为跨服小队。</source>
+        <target>현재 2~7명의 월드 내 파티를 크로스월드 파티로 전환합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.CrossWorldPartySwitch.Error.Timeout" xml:space="preserve">
         <source>转换跨服小队超时，请检查当前队员招募状态。</source>
@@ -10490,12 +10514,12 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <target>시간 표기</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.ClockLabelsChinese" xml:space="preserve">
-        <source>中文（艾／本／服）</source>
-        <target>중국어(艾／本／服)</target>
+        <source>中文（艾/本/服）</source>
+        <target>중국어(艾/本/服)</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.ClockLabelsEnglish" xml:space="preserve">
-        <source>英文（ET／LT／ST）</source>
-        <target>영어(ET／LT／ST)</target>
+        <source>英文（ET/LT/ST）</source>
+        <target>영어(ET/LT/ST)</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.ClockLocal" xml:space="preserve">
         <source>本地时间</source>
@@ -12296,7 +12320,7 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>회복</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Board.Role3" xml:space="preserve">
-        <source>防护／治疗</source>
+        <source>防护/治疗</source>
         <target>방어/회복</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Board.Role4" xml:space="preserve">
@@ -12304,11 +12328,11 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>공격</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Board.Role5" xml:space="preserve">
-        <source>防护／进攻</source>
+        <source>防护/进攻</source>
         <target>방어/공격</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Board.Role6" xml:space="preserve">
-        <source>治疗／进攻</source>
+        <source>治疗/进攻</source>
         <target>회복/공격</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Board.Role7" xml:space="preserve">
@@ -16740,7 +16764,7 @@ NPC 상점만 사용: NPC 상점에서만 보충합니다.
         <target>이벤트의 동작 타임라인, 감정 표현 재생과 대기를 건너뜁니다. 상호작용 중인 캐릭터의 동작에도 영향을 줄 수 있습니다.</target>
       </trans-unit>
       <trans-unit id="NPCEventActionRemovalTitle" xml:space="preserve">
-        <source>NPC／事件动作移除</source>
+        <source>NPC/事件动作移除</source>
         <target>NPC/이벤트 동작 제거</target>
       </trans-unit>
       <trans-unit id="ObsAutoRecordingDescription" xml:space="preserve">
@@ -19362,7 +19386,7 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
         <target>1.x 과거 상점</target>
       </trans-unit>
       <trans-unit id="Collection.Source.Equipment.LegacyGatheringShopDetail" xml:space="preserve">
-        <source>1.19 旧版商人销售记录：Syneyhil／利姆萨·罗敏萨 Fieldcraft Ward (1,1)；Grillairmais／格里达尼亚 Fieldcraft Den (1,1)；Tetetoka／乌尔达哈 Fieldcraft Row (2,1)。现版商店已不再出售，以上为 1.x 旧地图坐标。国际服的可交易遗留物仍可能由玩家转让，国服没有 1.x 继承物品。</source>
+        <source>1.19 旧版商人销售记录：Syneyhil/利姆萨·罗敏萨 Fieldcraft Ward (1,1)；Grillairmais/格里达尼亚 Fieldcraft Den (1,1)；Tetetoka/乌尔达哈 Fieldcraft Row (2,1)。现版商店已不再出售，以上为 1.x 旧地图坐标。国际服的可交易遗留物仍可能由玩家转让，国服没有 1.x 继承物品。</source>
         <target>1.19 당시 상인 판매 기록: Syneyhil/림사 로민사 Fieldcraft Ward (1,1); Grillairmais/그리다니아 Fieldcraft Den (1,1); Tetetoka/울다하 Fieldcraft Row (2,1). 현재 상점에서는 판매하지 않으며 위 좌표는 1.x의 옛 지도 기준입니다. 글로벌 서버에 남은 거래 가능 아이템은 플레이어 간 양도할 수 있으나 중국 서버에는 1.x 계승 아이템이 없습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.NearbyPlayerGuard.Range" xml:space="preserve">
@@ -19716,7 +19740,7 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
         <target>보충</target>
       </trans-unit>
       <trans-unit id="Monitor.Action.ReminderAndRestock" xml:space="preserve">
-        <source>提醒＋补货</source>
+        <source>提醒+补货</source>
         <target>알림+보충</target>
       </trans-unit>
       <trans-unit id="Monitor.Batch.Select" xml:space="preserve">
@@ -19800,7 +19824,7 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
         <target>화폐 잔액으로 교환</target>
       </trans-unit>
       <trans-unit id="Monitor.Restock.QuantityColumn" xml:space="preserve">
-        <source>当前／累计</source>
+        <source>当前/累计</source>
         <target>현재/누적</target>
       </trans-unit>
       <trans-unit id="Monitor.Restock.GoalColumn" xml:space="preserve">
@@ -19846,7 +19870,7 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
         <target>장터 저가 구매</target>
       </trans-unit>
       <trans-unit id="Monitor.Restock.MixedMarketPurchase" xml:space="preserve">
-        <source>＋低价购买</source>
+        <source>+低价购买</source>
         <target>+저가 구매</target>
       </trans-unit>
       <trans-unit id="Monitor.Restock.MarketQuantityAll" xml:space="preserve">
@@ -23044,12 +23068,16 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>상급 상인의 이야기 자동 공략</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Description" xml:space="preserve">
-        <source>自动完成深读商客奇谭的排本、战斗、开箱与退本，并按设定轮数循环，支持 2～4 人小队。</source>
+        <source>自动完成深读商客奇谭的排本、战斗、开箱与退本，并按设定轮数循环，支持 2~4 人小队。</source>
         <target>상객 기담(이문) 신청, 전투, 보물상자 개봉 및 퇴장을 설정한 횟수만큼 자동으로 반복합니다. 2~4인 파티를 지원합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Runs" xml:space="preserve">
         <source>目标轮数</source>
         <target>목표 완료 횟수</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoMerchantsTale.RunProgress" xml:space="preserve">
+        <source>轮数进度</source>
+        <target>완료 진행도</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Start" xml:space="preserve">
         <source>开始</source>
@@ -23104,7 +23132,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>현재 파티원 모드입니다. 파티장을 따라 목표 횟수를 완료합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Party" xml:space="preserve">
-        <source>需要 2～4 人固定小队，且全员队伍信息可用。</source>
+        <source>需要 2~4 人固定小队，且全员队伍信息可用。</source>
         <target>2~4인 고정 파티이며 모든 파티원의 정보를 불러온 상태여야 합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Busy" xml:space="preserve">
