@@ -24459,6 +24459,110 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
 2. 저장소를 새로 고친 뒤 원본 vnavmesh를 최신 버전으로 설치/업데이트하고, 이어서 vnavmesh CN을 최신 버전으로 설치/업데이트합니다.
 3. 완료 후 충돌을 방지하기 위해 vnavmesh CN만 활성화(원본 비활성화) 상태로 유지합니다.</target>
       </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Title" xml:space="preserve">
+        <source>点卡保护</source>
+        <target>정량제 보호</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Description" xml:space="preserve">
+        <source>长时间无操作时弹出确认窗口，超时未响应自动返回标题画面或退出游戏。</source>
+        <target>장시간 조작이 없으면 확인 창을 띄우고, 응답이 없을 시 자동으로 타이틀 화면으로 돌아가거나 게임을 종료합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action" xml:space="preserve">
+        <source>超时操作：</source>
+        <target>시간 초과 동작:</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action.ReturnToTitle" xml:space="preserve">
+        <source>返回标题画面</source>
+        <target>타이틀 화면으로</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action.ExitGame" xml:space="preserve">
+        <source>退出游戏</source>
+        <target>게임 종료</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.IdleMinutes" xml:space="preserve">
+        <source>闲置时间</source>
+        <target>유휴 시간</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.IdleMinutes.Help" xml:space="preserve">
+        <source>在副本外、非战斗且非切图状态下，连续无键鼠/手柄操作、无角色移动或咏唱达到设定时长后弹出确认窗口；进入战斗或副本会自动暂停计时。</source>
+        <target>임무 밖·비전투·지역 이동 중이 아닌 상태에서 키보드/마우스/게임패드 조작, 이동, 시전 없이 설정 시간이 지나면 확인 창을 띄웁니다. 전투나 임무에 진입하면 자동으로 일시 중지됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ConfirmSeconds" xml:space="preserve">
+        <source>确认倒计时</source>
+        <target>확인 카운트다운</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ConfirmSeconds.Help" xml:space="preserve">
+        <source>超时未响应将自动执行所选操作。</source>
+        <target>응답이 없으면 선택한 동작을 자동 실행합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Preview" xml:space="preserve">
+        <source>预览弹窗</source>
+        <target>팝업 미리보기</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.StatusLabel" xml:space="preserve">
+        <source>当前状态：</source>
+        <target>현재 상태:</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.PointCard" xml:space="preserve">
+        <source>点卡计费中（上次记录约剩 {0}），保护已就绪</source>
+        <target>정량제 이용 중(마지막 기록 약 {0} 남음) — 보호 대기 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.MonthlyCard" xml:space="preserve">
+        <source>月卡生效中（约剩 {0}），已自动跳过保护</source>
+        <target>정액제 이용 중(약 {0} 남음) — 보호 자동 건너뜀</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.NoPaidTime" xml:space="preserve">
+        <source>未检测到有效点卡或月卡余额，已跳过保护</source>
+        <target>유효한 정액제/정량제 잔여 시간이 감지되지 않아 건너뜀</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.Unknown" xml:space="preserve">
+        <source>未读取到点月卡状态，请返回一次角色选择界面以完成读取</source>
+        <target>이용권 상태를 아직 읽지 못했습니다. 캐릭터 선택 화면으로 한 번 돌아가 읽어주세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.IdleProgress" xml:space="preserve">
+        <source>当前已闲置 {0} / 触发阈值 {1}</source>
+        <target>현재 유휴 {0} / 기준 {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Suppressed" xml:space="preserve">
+        <source>当前处于战斗、副本或切图状态，已暂停闲置计时</source>
+        <target>전투, 임무 또는 지역 이동 중이어서 유휴 측정을 일시 중지했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.WindowTitle" xml:space="preserve">
+        <source>点卡保护</source>
+        <target>정량제 보호</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.PromptMessage" xml:space="preserve">
+        <source>已连续 {0} 分钟无操作，将在 {1} 后自动{2}。</source>
+        <target>{0}분 동안 조작이 없었습니다. {1} 후 자동으로 "{2}"을(를) 실행합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.StayOnline" xml:space="preserve">
+        <source>我还在（取消）</source>
+        <target>자리 있음 (취소)</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ExecuteNow" xml:space="preserve">
+        <source>立即{0}</source>
+        <target>지금 {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Executing" xml:space="preserve">
+        <source>正在执行：{0}...</source>
+        <target>실행 중: {0}...</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationDaysHours" xml:space="preserve">
+        <source>{0}天{1}小时</source>
+        <target>{0}일 {1}시간</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationHoursMinutes" xml:space="preserve">
+        <source>{0}小时{1}分钟</source>
+        <target>{0}시간 {1}분</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationMinutes" xml:space="preserve">
+        <source>{0}分钟</source>
+        <target>{0}분</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationMinutesSeconds" xml:space="preserve">
+        <source>{0}分{1}</source>
+        <target>{0}분 {1}</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

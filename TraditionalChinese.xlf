@@ -18846,6 +18846,110 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>副本内悄悄话</source>
         <target>副本內悄悄話</target>
       </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action" xml:space="preserve">
+        <source>超时操作：</source>
+        <target>超時操作：</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action.ExitGame" xml:space="preserve">
+        <source>退出游戏</source>
+        <target>退出游戲</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action.ReturnToTitle" xml:space="preserve">
+        <source>返回标题画面</source>
+        <target>返回標題畫面</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ConfirmSeconds" xml:space="preserve">
+        <source>确认倒计时</source>
+        <target>確認倒計時</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ConfirmSeconds.Help" xml:space="preserve">
+        <source>超时未响应将自动执行所选操作。</source>
+        <target>超時未響應將自動執行所選操作。</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Description" xml:space="preserve">
+        <source>长时间无操作时弹出确认窗口，超时未响应自动返回标题画面或退出游戏。</source>
+        <target>長時間無操作時彈出確認窗口，超時未響應自動返回標題畫面或退出游戲。</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationDaysHours" xml:space="preserve">
+        <source>{0}天{1}小时</source>
+        <target>{0}天{1}小時</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationHoursMinutes" xml:space="preserve">
+        <source>{0}小时{1}分钟</source>
+        <target>{0}小時{1}分鐘</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationMinutes" xml:space="preserve">
+        <source>{0}分钟</source>
+        <target>{0}分鐘</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationMinutesSeconds" xml:space="preserve">
+        <source>{0}分{1}</source>
+        <target>{0}分{1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ExecuteNow" xml:space="preserve">
+        <source>立即{0}</source>
+        <target>立即{0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Executing" xml:space="preserve">
+        <source>正在执行：{0}...</source>
+        <target>正在執行：{0}...</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.IdleMinutes" xml:space="preserve">
+        <source>闲置时间</source>
+        <target>閑置時間</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.IdleMinutes.Help" xml:space="preserve">
+        <source>在副本外、非战斗且非切图状态下，连续无键鼠/手柄操作、无角色移动或咏唱达到设定时长后弹出确认窗口；进入战斗或副本会自动暂停计时。</source>
+        <target>在副本外、非戰斗且非切圖狀態下，連續無鍵鼠/手柄操作、無角色移動或詠唱達到設定時長后彈出確認窗口；進入戰斗或副本會自動暫停計時。</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.IdleProgress" xml:space="preserve">
+        <source>当前已闲置 {0} / 触发阈值 {1}</source>
+        <target>當前已閑置 {0} / 觸發閾值 {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Preview" xml:space="preserve">
+        <source>预览弹窗</source>
+        <target>預覽彈窗</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.PromptMessage" xml:space="preserve">
+        <source>已连续 {0} 分钟无操作，将在 {1} 后自动{2}。</source>
+        <target>已連續 {0} 分鐘無操作，將在 {1} 后自動{2}。</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.MonthlyCard" xml:space="preserve">
+        <source>月卡生效中（约剩 {0}），已自动跳过保护</source>
+        <target>月卡生效中（約剩 {0}），已自動跳過保護</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.NoPaidTime" xml:space="preserve">
+        <source>未检测到有效点卡或月卡余额，已跳过保护</source>
+        <target>未檢測到有效點卡或月卡余額，已跳過保護</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.PointCard" xml:space="preserve">
+        <source>点卡计费中（上次记录约剩 {0}），保护已就绪</source>
+        <target>點卡計費中（上次記錄約剩 {0}），保護已就緒</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.Unknown" xml:space="preserve">
+        <source>未读取到点月卡状态，请返回一次角色选择界面以完成读取</source>
+        <target>未讀取到點月卡狀態，請返回一次角色選擇界面以完成讀取</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.StatusLabel" xml:space="preserve">
+        <source>当前状态：</source>
+        <target>當前狀態：</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.StayOnline" xml:space="preserve">
+        <source>我还在（取消）</source>
+        <target>我還在（取消）</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Suppressed" xml:space="preserve">
+        <source>当前处于战斗、副本或切图状态，已暂停闲置计时</source>
+        <target>當前處于戰斗、副本或切圖狀態，已暫停閑置計時</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Title" xml:space="preserve">
+        <source>点卡保护</source>
+        <target>點卡保護</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.WindowTitle" xml:space="preserve">
+        <source>点卡保护</source>
+        <target>點卡保護</target>
+      </trans-unit>
       <trans-unit id="Feature.TimelineConverter.Cleanup" xml:space="preserve">
         <source>清理备份</source>
         <target>清理備份</target>

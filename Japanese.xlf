@@ -24459,6 +24459,110 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
 2. リポジトリを更新し、まずオリジナル版 vnavmesh を最新版へ導入・更新した後、vnavmesh CN を最新版へ導入・更新します。
 3. 完了後は競合を防ぐため、vnavmesh CN のみ有効（オリジナル版は無効）にします。</target>
       </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Title" xml:space="preserve">
+        <source>点卡保护</source>
+        <target>ポイントカード保護</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Description" xml:space="preserve">
+        <source>长时间无操作时弹出确认窗口，超时未响应自动返回标题画面或退出游戏。</source>
+        <target>一定時間操作がないと確認ウィンドウを表示し、応答がない場合は自動でタイトル画面へ戻るかゲームを終了します。</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action" xml:space="preserve">
+        <source>超时操作：</source>
+        <target>タイムアウト時の動作:</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action.ReturnToTitle" xml:space="preserve">
+        <source>返回标题画面</source>
+        <target>タイトルへ戻る</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action.ExitGame" xml:space="preserve">
+        <source>退出游戏</source>
+        <target>ゲームを終了</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.IdleMinutes" xml:space="preserve">
+        <source>闲置时间</source>
+        <target>放置時間</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.IdleMinutes.Help" xml:space="preserve">
+        <source>在副本外、非战斗且非切图状态下，连续无键鼠/手柄操作、无角色移动或咏唱达到设定时长后弹出确认窗口；进入战斗或副本会自动暂停计时。</source>
+        <target>コンテンツ外・非戦闘中・エリア移動中でない状態で、キーボード／マウス／コントローラー操作や移動・詠唱が設定時間ない場合に確認ウィンドウを表示します。戦闘やコンテンツ突入時は自動で一時停止します。</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ConfirmSeconds" xml:space="preserve">
+        <source>确认倒计时</source>
+        <target>確認カウントダウン</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ConfirmSeconds.Help" xml:space="preserve">
+        <source>超时未响应将自动执行所选操作。</source>
+        <target>応答がない場合、設定した動作を自動実行します。</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Preview" xml:space="preserve">
+        <source>预览弹窗</source>
+        <target>ポップアップ確認</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.StatusLabel" xml:space="preserve">
+        <source>当前状态：</source>
+        <target>現在の状態:</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.PointCard" xml:space="preserve">
+        <source>点卡计费中（上次记录约剩 {0}），保护已就绪</source>
+        <target>ポイントカード利用中（前回記録 残り約{0}）・保護待機中</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.MonthlyCard" xml:space="preserve">
+        <source>月卡生效中（约剩 {0}），已自动跳过保护</source>
+        <target>月額有効中（残り約{0}）・保護を自動スキップ中</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.NoPaidTime" xml:space="preserve">
+        <source>未检测到有效点卡或月卡余额，已跳过保护</source>
+        <target>有効な月額・ポイント残高が検出されないためスキップ中</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.Unknown" xml:space="preserve">
+        <source>未读取到点月卡状态，请返回一次角色选择界面以完成读取</source>
+        <target>利用状況が未取得です。一度キャラクター選択画面へ戻って読み取ってください</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.IdleProgress" xml:space="preserve">
+        <source>当前已闲置 {0} / 触发阈值 {1}</source>
+        <target>現在の放置時間 {0} / 発動条件 {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Suppressed" xml:space="preserve">
+        <source>当前处于战斗、副本或切图状态，已暂停闲置计时</source>
+        <target>戦闘中・コンテンツ中・エリア移動中のため計測を一時停止中</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.WindowTitle" xml:space="preserve">
+        <source>点卡保护</source>
+        <target>ポイントカード保護</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.PromptMessage" xml:space="preserve">
+        <source>已连续 {0} 分钟无操作，将在 {1} 后自动{2}。</source>
+        <target>{0}分間操作がありません。{1}後に自動で「{2}」を実行します。</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.StayOnline" xml:space="preserve">
+        <source>我还在（取消）</source>
+        <target>離席していません（キャンセル）</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ExecuteNow" xml:space="preserve">
+        <source>立即{0}</source>
+        <target>今すぐ{0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Executing" xml:space="preserve">
+        <source>正在执行：{0}...</source>
+        <target>実行中: {0}...</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationDaysHours" xml:space="preserve">
+        <source>{0}天{1}小时</source>
+        <target>{0}日{1}時間</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationHoursMinutes" xml:space="preserve">
+        <source>{0}小时{1}分钟</source>
+        <target>{0}時間{1}分</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationMinutes" xml:space="preserve">
+        <source>{0}分钟</source>
+        <target>{0}分</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationMinutesSeconds" xml:space="preserve">
+        <source>{0}分{1}</source>
+        <target>{0}分{1}</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

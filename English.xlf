@@ -24459,6 +24459,110 @@ Right-click: Open the Item Monitor tab.</target>
 2. Refresh repositories, install or update original vnavmesh to the latest version first, then install or update vnavmesh CN to the latest version.
 3. Keep only vnavmesh CN enabled afterwards (original stays disabled) to avoid conflicts.</target>
       </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Title" xml:space="preserve">
+        <source>点卡保护</source>
+        <target>Time Card Guard</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Description" xml:space="preserve">
+        <source>长时间无操作时弹出确认窗口，超时未响应自动返回标题画面或退出游戏。</source>
+        <target>Shows a confirmation window after prolonged inactivity and automatically returns to the title screen or exits the game if no response is received.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action" xml:space="preserve">
+        <source>超时操作：</source>
+        <target>Timeout Action:</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action.ReturnToTitle" xml:space="preserve">
+        <source>返回标题画面</source>
+        <target>Return to Title</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action.ExitGame" xml:space="preserve">
+        <source>退出游戏</source>
+        <target>Exit Game</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.IdleMinutes" xml:space="preserve">
+        <source>闲置时间</source>
+        <target>Idle Time</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.IdleMinutes.Help" xml:space="preserve">
+        <source>在副本外、非战斗且非切图状态下，连续无键鼠/手柄操作、无角色移动或咏唱达到设定时长后弹出确认窗口；进入战斗或副本会自动暂停计时。</source>
+        <target>Triggers outside duties, combat, and area transitions when no keyboard, mouse, gamepad, movement, or casting activity is detected for the set duration. Entering combat or a duty pauses and resets the timer.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ConfirmSeconds" xml:space="preserve">
+        <source>确认倒计时</source>
+        <target>Confirm Countdown</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ConfirmSeconds.Help" xml:space="preserve">
+        <source>超时未响应将自动执行所选操作。</source>
+        <target>Automatically executes the selected action if no response is received before the countdown ends.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Preview" xml:space="preserve">
+        <source>预览弹窗</source>
+        <target>Preview Popup</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.StatusLabel" xml:space="preserve">
+        <source>当前状态：</source>
+        <target>Status:</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.PointCard" xml:space="preserve">
+        <source>点卡计费中（上次记录约剩 {0}），保护已就绪</source>
+        <target>Time card active ({0} last recorded) — guard ready</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.MonthlyCard" xml:space="preserve">
+        <source>月卡生效中（约剩 {0}），已自动跳过保护</source>
+        <target>Monthly pass active (~{0} left) — guard skipped</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.NoPaidTime" xml:space="preserve">
+        <source>未检测到有效点卡或月卡余额，已跳过保护</source>
+        <target>No active time card or monthly pass detected — guard skipped</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Status.Unknown" xml:space="preserve">
+        <source>未读取到点月卡状态，请返回一次角色选择界面以完成读取</source>
+        <target>Subscription status not yet recorded. Return to character select once to read it.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.IdleProgress" xml:space="preserve">
+        <source>当前已闲置 {0} / 触发阈值 {1}</source>
+        <target>Idle {0} / threshold {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Suppressed" xml:space="preserve">
+        <source>当前处于战斗、副本或切图状态，已暂停闲置计时</source>
+        <target>Idle timer paused during combat, duty, or area transition</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.WindowTitle" xml:space="preserve">
+        <source>点卡保护</source>
+        <target>Time Card Guard</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.PromptMessage" xml:space="preserve">
+        <source>已连续 {0} 分钟无操作，将在 {1} 后自动{2}。</source>
+        <target>No activity for {0} min. Automatically executing "{2}" in {1}.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.StayOnline" xml:space="preserve">
+        <source>我还在（取消）</source>
+        <target>I'm Here (Cancel)</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ExecuteNow" xml:space="preserve">
+        <source>立即{0}</source>
+        <target>{0} Now</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Executing" xml:space="preserve">
+        <source>正在执行：{0}...</source>
+        <target>Executing: {0}...</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationDaysHours" xml:space="preserve">
+        <source>{0}天{1}小时</source>
+        <target>{0}d {1}h</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationHoursMinutes" xml:space="preserve">
+        <source>{0}小时{1}分钟</source>
+        <target>{0}h {1}m</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationMinutes" xml:space="preserve">
+        <source>{0}分钟</source>
+        <target>{0} min</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.DurationMinutesSeconds" xml:space="preserve">
+        <source>{0}分{1}</source>
+        <target>{0}m {1}</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
