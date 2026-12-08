@@ -206,14 +206,6 @@
         <source>后台聊天框提醒</source>
         <target>백그라운드 채팅 알림</target>
       </trans-unit>
-      <trans-unit id="BackgroundFPSLimitDescription" xml:space="preserve">
-        <source>当游戏处于后台时，自动限制最大帧速率。</source>
-        <target>게임이 백그라운드에 있으면 최대 프레임률을 자동으로 제한합니다.</target>
-      </trans-unit>
-      <trans-unit id="BackgroundFPSLimitTitle" xml:space="preserve">
-        <source>限制后台帧率</source>
-        <target>백그라운드 프레임률 제한</target>
-      </trans-unit>
       <trans-unit id="BatchFriendRemovalDescription" xml:space="preserve">
         <source>自动读取好友名单，批量选取并删除。</source>
         <target>친구 목록을 자동으로 불러와 여러 명을 선택하고 삭제합니다.</target>
@@ -4038,14 +4030,6 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <source>所需捕兽道具不足。</source>
         <target>필요한 포획 도구가 부족합니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoIslandSanctuary.Capture.Minutes" xml:space="preserve">
-        <source>{0}分钟</source>
-        <target>{0}분</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoIslandSanctuary.Capture.MinutesSeconds" xml:space="preserve">
-        <source>{0}分钟{1}秒</source>
-        <target>{0}분 {1}초</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.Name" xml:space="preserve">
         <source>名称</source>
         <target>이름</target>
@@ -4093,10 +4077,6 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.ScheduleUnavailable" xml:space="preserve">
         <source>暂无法预测</source>
         <target>아직 예측할 수 없음</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoIslandSanctuary.Capture.Seconds" xml:space="preserve">
-        <source>{0}秒</source>
-        <target>{0}초</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.Size" xml:space="preserve">
         <source>体型</source>
@@ -5474,14 +5454,6 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <source>悄悄话</source>
         <target>귓속말</target>
       </trans-unit>
-      <trans-unit id="Feature.BackgroundFPSLimit.Help" xml:space="preserve">
-        <source>默认 30 帧，可设置范围 20 至 无限制。</source>
-        <target>기본값은 30프레임이며 20부터 제한 없음까지 설정할 수 있습니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.BackgroundFPSLimit.Target" xml:space="preserve">
-        <source>限制帧率</source>
-        <target>프레임률 제한</target>
-      </trans-unit>
       <trans-unit id="Feature.BatchFriendRemoval.Cancel" xml:space="preserve">
         <source>取消</source>
         <target>취소</target>
@@ -5935,7 +5907,7 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
 
 副本预设始终使用副本等级；自定义装等默认按当前最高支持等级计算，启用“等级同步”后按同步装等所属等级档计算。目前仅支持 50、60、70、80、90、100级属性公式。
 
-计算结果将自动缓存；游戏数据或计算规则更新后，旧缓存将在下次计算时自动更新；计算过程大概 {0}~5min，耗时：坦克>输出>治疗</source>
+计算结果将自动缓存；游戏数据或计算规则更新后，旧缓存将在下次计算时自动更新；计算过程大概 {0}~{1}，耗时：坦克>输出>治疗</source>
         <target>동기화 아이템 레벨보다 높은 장비는 능력치 상한을 적용하며 마테리아는 무효가 됩니다. 그 외 장비는 원래 능력치와 마테리아를 유지하고 음식은 동기화의 영향을 받지 않습니다.
 
 공략 진행: 현재 장비 시기의 영웅 난이도 획득 장비, 교환 장비, 전용 보강 장비와 이후 버전 장비를 제외합니다. 그 외 현재 개방된 장비는 모두 획득할 수 있다고 가정하며 주간 제한은 계산하지 않습니다.
@@ -5946,7 +5918,7 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
 
 임무 프리셋은 항상 임무 레벨을 사용합니다. 사용자 지정 아이템 레벨은 기본적으로 현재 지원하는 최고 레벨로 계산하고, '레벨 조율'을 켜면 동기화 아이템 레벨에 해당하는 레벨 구간으로 계산합니다. 현재 50, 60, 70, 80, 90, 100레벨 능력치 공식만 지원합니다.
 
-계산 결과는 자동으로 캐시됩니다. 게임 데이터나 계산 규칙이 바뀌면 다음 계산에서 기존 캐시를 갱신합니다. 계산 시간은 약 {0}~5min이며 방어 역할>공격 역할>회복 역할 순으로 오래 걸립니다.</target>
+계산 결과는 자동으로 캐시됩니다. 게임 데이터나 계산 규칙이 바뀌면 다음 계산에서 기존 캐시를 갱신합니다. 계산 시간은 약 {0}~{1}이며 방어 역할>공격 역할>회복 역할 순으로 오래 걸립니다.</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.SearchTooLarge" xml:space="preserve">
         <source>候选状态超出精确计算预算，已停止计算，未生成启发式结果。</source>
@@ -6977,8 +6949,8 @@ DOT/HOT 효과가 평균 {0:F1}마다 0.1% 증가합니다.</target>
         <target>현재 위치 갱신 opcode를 읽을 수 없습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.CastWhileMoving.RemainingCastTime" xml:space="preserve">
-        <source>移动读条剩余时间（秒）</source>
-        <target>이동 시전 잔여 시간(초)</target>
+        <source>移动读条剩余时间</source>
+        <target>이동 시전 잔여 시간</target>
       </trans-unit>
       <trans-unit id="Feature.ChatFrameOptimization.AutoSaveLogs" xml:space="preserve">
         <source>聊天记录自动保存</source>
@@ -7941,8 +7913,8 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <target>연결된 상태</target>
       </trans-unit>
       <trans-unit id="Feature.DuplicateStatusPrevention.OverlapThreshold" xml:space="preserve">
-        <source>重叠阈值（秒）</source>
-        <target>중복 기준(초)</target>
+        <source>重叠阈值</source>
+        <target>중복 기준</target>
       </trans-unit>
       <trans-unit id="Feature.DuplicateStatusPrevention.OverlapThreshold.Help" xml:space="preserve">
         <source>开启对应的技能后，该技能 BUFF 剩余时间小于阈值时才能使用出来！</source>
@@ -8468,10 +8440,6 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <source>恢复默认</source>
         <target>기본값 복원</target>
       </trans-unit>
-      <trans-unit id="Feature.FoodReminder.Seconds" xml:space="preserve">
-        <source>秒</source>
-        <target>초</target>
-      </trans-unit>
       <trans-unit id="Feature.FoodReminder.TargetNameMode" xml:space="preserve">
         <source>提醒对象类型：</source>
         <target>알림 대상 유형:</target>
@@ -8722,8 +8690,8 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <target>현재 캐릭터의 주택 기록이 없습니다. 알림을 받을 주택에 한 번 입장하여 데이터를 다시 수집하세요.</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.EstimatedRemaining" xml:space="preserve">
-        <source>预计剩余：{0} 天</source>
-        <target>예상 잔여 기간: {0}일</target>
+        <source>预计剩余：{0}</source>
+        <target>예상 잔여 기간: {0}</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.FreeCompanyHouse" xml:space="preserve">
         <source>部队房</source>
@@ -8738,8 +8706,8 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <target>부대 주택 알림</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.HouseExpired" xml:space="preserve">
-        <source>{0}记录已经超过 {1} 天，请进入一次{0}重新获取数据。</source>
-        <target>{0} 기록이 {1}일 이상 지났습니다. {0}에 한 번 입장하여 데이터를 다시 수집하세요.</target>
+        <source>{0}记录已经超过 {1}，请进入一次{0}重新获取数据。</source>
+        <target>{0} 기록이 {1} 이상 지났습니다. {0}에 한 번 입장하여 데이터를 다시 수집하세요.</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.HouseMissing" xml:space="preserve">
         <source>{0}还没有记录进入时间，请进入一次{0}重新获取数据。</source>
@@ -8783,13 +8751,13 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.RecordSummary" xml:space="preserve">
         <source>上次进入：{0:yyyy-MM-dd HH:mm}
-预计剩余：{1} 天</source>
+预计剩余：{1}</source>
         <target>마지막 입장: {0:yyyy-MM-dd HH:mm}
-예상 잔여 기간: {1}일</target>
+예상 잔여 기간: {1}</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.RemainingMessage" xml:space="preserve">
-        <source>{0} 预计 {1} 天后和你说拜拜！</source>
-        <target>{0}, 약 {1}일 뒤에 철거됩니다!</target>
+        <source>{0} 预计 {1} 后和你说拜拜！</source>
+        <target>{0}, 약 {1} 뒤에 철거됩니다!</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.Title" xml:space="preserve">
         <source>房屋到期提醒</source>
@@ -10676,8 +10644,8 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <target>합계</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CurrencyUpdateTime" xml:space="preserve">
-        <source>更新时间: {0}小时{1}分后[{2}]</source>
-        <target>갱신: {0}시간 {1}분 후[{2}]</target>
+        <source>更新时间: {0} 后[{1}]</source>
+        <target>갱신: {0} 후[{1}]</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CurrencyWeekly" xml:space="preserve">
         <source>本周</source>
@@ -11414,10 +11382,6 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
       <trans-unit id="Feature.MultiToolbar.SearchWidget" xml:space="preserve">
         <source>搜索组件...</source>
         <target>위젯 검색...</target>
-      </trans-unit>
-      <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.Countdown" xml:space="preserve">
-        <source>{0} 天 {1} 时 {2} 分 {3} 秒</source>
-        <target>{0}일 {1}시간 {2}분 {3}초</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.Empty" xml:space="preserve">
         <source>当前暂无活动倒计时。</source>
@@ -12299,14 +12263,6 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <source>实时</source>
         <target>실시간</target>
       </trans-unit>
-      <trans-unit id="Feature.OmniWorldChat.Board.RemainingDays" xml:space="preserve">
-        <source>剩余{0}天{1}小时</source>
-        <target>{0}일 {1}시간 남음</target>
-      </trans-unit>
-      <trans-unit id="Feature.OmniWorldChat.Board.RemainingMinutes" xml:space="preserve">
-        <source>剩余{0}分</source>
-        <target>{0}분 남음</target>
-      </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Board.Role0" xml:space="preserve">
         <source>不招募</source>
         <target>모집 안 함</target>
@@ -12482,16 +12438,16 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>발언 제한</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.MuteHours" xml:space="preserve">
-        <source>禁言时间（小时）</source>
-        <target>발언 제한 시간(시간)</target>
+        <source>禁言时间（{0}）</source>
+        <target>발언 제한 시간({0})</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Muted" xml:space="preserve">
         <source>你已被禁言，期间可以查看频道消息，不能发送消息。</source>
         <target>발언이 제한되었습니다. 제한 중에는 메시지를 볼 수 있지만 보낼 수는 없습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.MutedHours" xml:space="preserve">
-        <source>已被禁言{0}小时</source>
-        <target>{0}시간 동안 발언 제한</target>
+        <source>已被禁言 {0}</source>
+        <target>{0} 동안 발언 제한</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Name" xml:space="preserve">
         <source>名字</source>
@@ -12981,13 +12937,69 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <source>缩放</source>
         <target>배율</target>
       </trans-unit>
-      <trans-unit id="Feature.ReadyCheck.Seconds" xml:space="preserve">
-        <source>秒</source>
-        <target>초</target>
+      <trans-unit id="Feature.RealItemIcon.EmoteBooks" xml:space="preserve">
+        <source>演技教材</source>
+        <target>연기 교본</target>
       </trans-unit>
       <trans-unit id="Feature.RealItemIcon.FacewearGlasses" xml:space="preserve">
         <source>面部配饰：眼镜</source>
         <target>얼굴 소품: 안경</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.FreeCompanyChest" xml:space="preserve">
+        <source>部队箱</source>
+        <target>부대 금고</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Hairstyles" xml:space="preserve">
+        <source>发型样式</source>
+        <target>헤어 카탈로그</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Inventory" xml:space="preserve">
+        <source>背包</source>
+        <target>소지품</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.ItemTooltip" xml:space="preserve">
+        <source>物品悬浮窗</source>
+        <target>아이템 정보창</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Mail" xml:space="preserve">
+        <source>邮件</source>
+        <target>모그레터</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.MarketBoard" xml:space="preserve">
+        <source>市场布告板</source>
+        <target>장터 게시판</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.MountWhistles" xml:space="preserve">
+        <source>坐骑角笛</source>
+        <target>탈것 호루라기</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.RealIcons" xml:space="preserve">
+        <source>真实图标：</source>
+        <target>실제 아이콘:</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Retainer" xml:space="preserve">
+        <source>雇员仓库</source>
+        <target>집사 소지품</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.RetainerMarket" xml:space="preserve">
+        <source>雇员上架</source>
+        <target>집사 출품</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Saddlebag" xml:space="preserve">
+        <source>陆行鸟鞍囊</source>
+        <target>초코보 가방</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Scope" xml:space="preserve">
+        <source>显示范围：</source>
+        <target>표시 범위:</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Shops" xml:space="preserve">
+        <source>商店</source>
+        <target>상점</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.TryonGlasses" xml:space="preserve">
+        <source>面部配饰试穿</source>
+        <target>얼굴 소품 미리보기</target>
       </trans-unit>
       <trans-unit id="Feature.RecruitmentBoard.InvalidInput" xml:space="preserve">
         <source>招募名称需为 1 至 20 字，留言需为 1 至 500 字。</source>
@@ -13076,14 +13088,6 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
       <trans-unit id="Feature.SkillMonitor.Custom.Invalid" xml:space="preserve">
         <source>技能 ID 无效，或该技能没有可监控的图标和复唱时间。</source>
         <target>기술 ID가 잘못되었거나 감시할 아이콘 및 재사용 대기 시간이 없는 기술입니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.SkillMonitor.Duration.Minutes" xml:space="preserve">
-        <source>{0}分</source>
-        <target>{0}분</target>
-      </trans-unit>
-      <trans-unit id="Feature.SkillMonitor.Duration.Seconds" xml:space="preserve">
-        <source>{0}秒</source>
-        <target>{0}초</target>
       </trans-unit>
       <trans-unit id="Feature.SkillMonitor.GeneralPosition" xml:space="preserve">
         <source>通用技能显示</source>
@@ -13354,8 +13358,8 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
 전선 3구역 CE(마도 노동자 제외)</target>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.Flow.DeathReturnCountdown" xml:space="preserve">
-        <source>角色已死亡，{0} 秒后尝试返回</source>
-        <target>캐릭터가 사망했습니다. {0}초 후 귀환을 시도합니다.</target>
+        <source>角色已死亡，{0} 后尝试返回</source>
+        <target>캐릭터가 사망했습니다. {0} 후 귀환을 시도합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.Flow.DeathWaitForEventEnd" xml:space="preserve">
         <source>角色已死亡，等待「{0}」结束后开始返回倒计时</source>
@@ -14079,17 +14083,9 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <source>停止</source>
         <target>중지</target>
       </trans-unit>
-      <trans-unit id="Feature.SpecialScenarioExplorer.MinutesFormat" xml:space="preserve">
-        <source>%d 分钟</source>
-        <target>%d분</target>
-      </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.PopulationFormat" xml:space="preserve">
         <source>%d 人</source>
         <target>%d명</target>
-      </trans-unit>
-      <trans-unit id="Feature.SpecialScenarioExplorer.SecondsFormat" xml:space="preserve">
-        <source>%d 秒</source>
-        <target>%d초</target>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.StatusFailed" xml:space="preserve">
         <source>执行失败</source>
@@ -15569,18 +15565,6 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <source>位置:</source>
         <target>위치:</target>
       </trans-unit>
-      <trans-unit id="ItemTooltip.Market.Age.Days" xml:space="preserve">
-        <source>{0}天前</source>
-        <target>{0}일 전</target>
-      </trans-unit>
-      <trans-unit id="ItemTooltip.Market.Age.Hours" xml:space="preserve">
-        <source>{0}小时前</source>
-        <target>{0}시간 전</target>
-      </trans-unit>
-      <trans-unit id="ItemTooltip.Market.Age.Minutes" xml:space="preserve">
-        <source>{0}分钟前</source>
-        <target>{0}분 전</target>
-      </trans-unit>
       <trans-unit id="ItemTooltip.Market.Age.Now" xml:space="preserve">
         <source>刚刚</source>
         <target>방금</target>
@@ -16380,8 +16364,8 @@ NPC 상점만 사용: NPC 상점에서만 보충합니다.
         <target>백업 중...</target>
       </trans-unit>
       <trans-unit id="Monitor.Ledger.Settings.BackupInterval" xml:space="preserve">
-        <source>备份间隔（小时）</source>
-        <target>백업 간격(시간)</target>
+        <source>备份间隔</source>
+        <target>백업 간격</target>
       </trans-unit>
       <trans-unit id="Monitor.Ledger.Settings.BackupMaximum" xml:space="preserve">
         <source>最大备份数</source>
@@ -16736,12 +16720,12 @@ NPC 상점만 사용: NPC 상점에서만 보충합니다.
         <target>알림을 연기했습니다. {0} 후에 알림을 다시 시작합니다.</target>
       </trans-unit>
       <trans-unit id="Monitor.Warning.SnoozeRemaining" xml:space="preserve">
-        <source>延迟提醒剩余时间：{0:N0} 秒</source>
-        <target>나중에 알림까지 남은 시간: {0:N0}초</target>
+        <source>延迟提醒剩余时间：{0}</source>
+        <target>나중에 알림까지 남은 시간: {0}</target>
       </trans-unit>
       <trans-unit id="Monitor.WarningSnoozeSeconds" xml:space="preserve">
-        <source>延迟提醒（秒）</source>
-        <target>알림 지연(초)</target>
+        <source>延迟提醒</source>
+        <target>알림 지연</target>
       </trans-unit>
       <trans-unit id="MoreMinimapInformationDescription" xml:space="preserve">
         <source>在小地图和展开地图上显示各类信息。</source>
@@ -17216,8 +17200,8 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
         <target>준비 확인</target>
       </trans-unit>
       <trans-unit id="RealItemIconDescription" xml:space="preserve">
-        <source>移除原生图标，显示物品真实图标。</source>
-        <target>기본 아이콘 대신 실제 아이템 아이콘을 표시합니다.</target>
+        <source>在商店、背包、雇员、邮件与市场布告板等界面显示物品真实图标，并支持替换眼镜、发型样式、坐骑角笛与演技教材的通用图标。</source>
+        <target>상점, 소지품, 집사, 모그레터, 장터 게시판 등에서 실제 아이템 아이콘을 표시하고, 안경·헤어 카탈로그·탈것 호루라기·연기 교본의 공용 아이콘을 교체합니다.</target>
       </trans-unit>
       <trans-unit id="RealItemIconTitle" xml:space="preserve">
         <source>真实物品图标</source>
@@ -19013,10 +18997,6 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
         <source>用于测试功能权限，没有可留空。</source>
         <target>시험 기능 권한에 사용합니다. 없으면 비워 두세요.</target>
       </trans-unit>
-      <trans-unit id="Verification.Notification.Days" xml:space="preserve">
-        <source>{0} 天</source>
-        <target>{0}일</target>
-      </trans-unit>
       <trans-unit id="Verification.Notification.Details" xml:space="preserve">
         <source>凭证类型：{0}
 过期时间：{1}
@@ -19086,8 +19066,8 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
         <target>인증 상태 새로고침</target>
       </trans-unit>
       <trans-unit id="Verification.RefreshCooldown" xml:space="preserve">
-        <source>请在 {0} 秒后刷新</source>
-        <target>{0}초 후 새로고침하세요.</target>
+        <source>请在 {0} 后刷新</source>
+        <target>{0} 후 새로고침하세요.</target>
       </trans-unit>
       <trans-unit id="Verification.RefreshFailed" xml:space="preserve">
         <source>刷新验证失败，请查看插件日志</source>
@@ -23897,10 +23877,6 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>距离上次清理达到设定分钟数后自动清理一次。</source>
         <target>마지막 정리 후 설정한 분이 지나면 자동 정리합니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoMemoryCleanup.IntervalUnit" xml:space="preserve">
-        <source>分钟</source>
-        <target>분</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.CleanOnTerritoryChange" xml:space="preserve">
         <source>切换地图后清理</source>
         <target>지역 이동 후 정리</target>
@@ -24042,8 +24018,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>현재 FPS: {0}{4} · 저지연: {1} · 최대 FPS: {2} · {3}</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusFrameTime" xml:space="preserve">
-        <source>（{0:0.0} / P99 {1:0.0} ms）</source>
-        <target> ({0:0.0} / P99 {1:0.0} ms)</target>
+        <source>（{0:0.0} / P99 {1}）</source>
+        <target> ({0:0.0} / P99 {1})</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusCapAuto" xml:space="preserve">
         <source>{0:0.##} FPS（自动）</source>
@@ -24464,8 +24440,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>정량제 보호</target>
       </trans-unit>
       <trans-unit id="Feature.TimeCardGuard.Description" xml:space="preserve">
-        <source>长时间无操作时弹出确认窗口，超时未响应自动返回标题画面或退出游戏。</source>
-        <target>장시간 조작이 없으면 확인 창을 띄우고, 응답이 없을 시 자동으로 타이틀 화면으로 돌아가거나 게임을 종료합니다.</target>
+        <source>长时间无操作时弹出确认窗口，超时未响应自动返回标题画面、退出游戏或关闭电脑。</source>
+        <target>장시간 조작이 없으면 확인 창을 띄우고, 응답이 없으면 자동으로 타이틀 화면으로 이동하거나 게임 종료 또는 컴퓨터 종료를 실행합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.TimeCardGuard.Action" xml:space="preserve">
         <source>超时操作：</source>
@@ -24532,8 +24508,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>정량제 보호</target>
       </trans-unit>
       <trans-unit id="Feature.TimeCardGuard.PromptMessage" xml:space="preserve">
-        <source>已连续 {0} 分钟无操作，将在 {1} 后自动{2}。</source>
-        <target>{0}분 동안 조작이 없었습니다. {1} 후 자동으로 "{2}"을(를) 실행합니다.</target>
+        <source>已连续 {0} 无操作，将在 {1} 后自动{2}。</source>
+        <target>{0} 동안 조작이 없었습니다. {1} 후 자동으로 "{2}"을(를) 실행합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.TimeCardGuard.StayOnline" xml:space="preserve">
         <source>我还在（取消）</source>
@@ -24547,21 +24523,109 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>正在执行：{0}...</source>
         <target>실행 중: {0}...</target>
       </trans-unit>
-      <trans-unit id="Feature.TimeCardGuard.DurationDaysHours" xml:space="preserve">
-        <source>{0}天{1}小时</source>
-        <target>{0}일 {1}시간</target>
+      <trans-unit id="Settings.Ui.CommandDisplayMode.Help">
+        <source>控制界面与帮助中 /omni 命令的显示语言（中文或英文）；聊天框输入中英文命令均可生效。更改后立即生效。</source>
+        <target>UI와 도움말에 표시되는 /omni 명령어의 표시 언어(중국어 또는 영어)를 설정합니다. 채팅 입력에서는 중국어와 영어 명령어 모두 사용할 수 있습니다. 변경 즉시 적용됩니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.TimeCardGuard.DurationHoursMinutes" xml:space="preserve">
-        <source>{0}小时{1}分钟</source>
-        <target>{0}시간 {1}분</target>
+      <trans-unit id="Settings.Ui.NumberDisplayMode.Help">
+        <source>控制界面中数字与时间单位的显示格式：中文模式使用中文计数与中文时间单位（如 1万、10分钟、30秒），标准模式使用千分位与英文时间单位（如 10,000、10 min、30 s）。更改后立即生效。</source>
+        <target>UI의 숫자와 시간 단위 표시 형식을 설정합니다. 중국어 모드는 중국어 표기와 시간 단위(예: 1万, 10分钟, 30秒)를, 표준 모드는 천 단위 구분 기호와 영문 시간 단위(예: 10,000, 10 min, 30 s)를 사용합니다. 변경 즉시 적용됩니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.TimeCardGuard.DurationMinutes" xml:space="preserve">
-        <source>{0}分钟</source>
-        <target>{0}분</target>
+      <trans-unit id="Feature.OmniWorldChat.Board.Remaining">
+        <source>剩余 {0}</source>
+        <target>{0} 남음</target>
       </trans-unit>
-      <trans-unit id="Feature.TimeCardGuard.DurationMinutesSeconds" xml:space="preserve">
-        <source>{0}分{1}</source>
-        <target>{0}분 {1}</target>
+      <trans-unit id="ItemTooltip.Market.Age.Ago">
+        <source>{0}前</source>
+        <target>{0} 전</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action.ShutdownComputer">
+        <source>自动关机</source>
+        <target>자동 종료</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ActionPrompt.ShutdownComputer">
+        <source>关闭电脑</source>
+        <target>컴퓨터 종료</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.PromptNote.ReturnToTitle">
+        <source>返回标题画面后本次将暂停自动登录，直至下次手动登录。</source>
+        <target>타이틀 화면으로 돌아간 후 다음 수동 로그인 전까지 자동 로그인을 일시 중지합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.PromptNote.ShutdownComputer">
+        <source>将先退出游戏并在 {0} 后关闭电脑，请确保其他工作已保存。</source>
+        <target>게임을 먼저 종료한 뒤 {0} 후 컴퓨터를 종료합니다. 다른 작업이 저장되었는지 확인하세요.</target>
+      </trans-unit>
+      <trans-unit id="BackgroundPowerSaverTitle" xml:space="preserve">
+        <source>后台省电</source>
+        <target>백그라운드 절전</target>
+      </trans-unit>
+      <trans-unit id="BackgroundPowerSaverDescription" xml:space="preserve">
+        <source>游戏切到后台时自动限制帧率，并可选择关闭3D场景渲染以大幅降低显卡与处理器功耗。</source>
+        <target>게임이 백그라운드로 전환되면 프레임률을 자동 제한하고, 필요 시 3D 장면 렌더링을 꺼 GPU·CPU 전력 소모를 크게 줄입니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ModeSection" xml:space="preserve">
+        <source>省电模式：</source>
+        <target>절전 모드:</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Mode.Disable3DRender" xml:space="preserve">
+        <source>极速省电（关闭 3D 渲染）</source>
+        <target>최대 절전 (3D 렌더링 끄기)</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Mode.Disable3DRender.Help" xml:space="preserve">
+        <source>切到后台后跳过 3D 场景渲染并锁定后台帧率，最大幅度降低显卡与处理器功耗；游戏界面、铭牌、自动生产、寻路与自动打本逻辑照常运转，切回前台立即恢复画面。</source>
+        <target>백그라운드에서 3D 장면 렌더링을 건너뛰고 프레임률을 제한해 GPU·CPU 전력 소모를 최대로 줄입니다. UI, 이름표, 자동 제작, 길찾기, 자동 임무 로직은 정상 작동하며 창으로 돌아오면 화면이 즉시 복구됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Mode.FrameLimitOnly" xml:space="preserve">
+        <source>仅限帧（保留画面）</source>
+        <target>프레임 제한만 (화면 유지)</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Mode.FrameLimitOnly.Help" xml:space="preserve">
+        <source>切到后台后保留 3D 游戏画面，仅通过休眠锁定后台帧率；适合副屏观察画面，省电幅度弱于极速省电。</source>
+        <target>3D 화면을 유지한 채 백그라운드 프레임률만 제한합니다. 보조 모니터로 화면을 확인할 때 적합하며, 절전 효과는 3D 렌더링 끄기보다 적습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.TargetFPS" xml:space="preserve">
+        <source>后台帧率限制</source>
+        <target>백그라운드 FPS 제한</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.TargetFPS.Help" xml:space="preserve">
+        <source>可设置范围 15–40 FPS，默认 30 FPS（仅在后台生效；关闭 3D 渲染模式依赖此上限防止主循环空转耗电）。
+
+为什么默认 30 帧：
+后台限帧会同步降低游戏主循环（位移采样、技能冷却、AI 反应与界面轮询）的更新频率；30 帧既能明显省电，又能稳定覆盖自动打本与各类日常挂机。
+
+不同场景参考：
+• 自动打本 / 战斗 / 寻路：建议 ≥ 25–30 帧（推荐 30 帧）。低于 20 帧时单帧位移过大，精准停点与拐弯容易过冲卡死，技能冷却与躲避反应也会明显变慢。
+• 自动生产 / 定点采集 / 挂雇员：建议 15–20 帧（追求单步更快响应可设 25–30 帧）。生产与定点采集主要受服务端回包与动作时长限制，15–20 帧即可稳定运行。
+• 纯挂机发呆 / 等排本 / 夜间待机：15 帧即可兼顾低功耗与切回前台的恢复手感。</source>
+        <target>설정 범위는 15–40 FPS, 기본값은 30 FPS입니다 (백그라운드에서만 적용; 3D 렌더링 끄기 모드에서 메인 루프 공회전으로 인한 CPU 전력 소모를 방지합니다).
+
+기본 30 FPS 이유:
+백그라운드 제한은 이동 판정, 쿨타임, AI 반응, UI 갱신을 포함한 메인 루프 주기를 함께 낮춥니다. 30 FPS는 절전 효과와 자동 임무·일반 자동화의 안정성을 균형 있게 챙기는 기본값입니다.
+
+상황별 권장 프레임률:
+• 자동 임무 / 전투 / 길찾기: 25–30 FPS 이상 권장 (30 FPS 추천). 20 FPS 미만에서는 프레임당 이동 거리가 커져 경유지 이탈·끼임이 생기기 쉽고 쿨타임 및 회피 반응도 느려집니다.
+• 자동 제작 / 고정 채집 / 집사: 15–20 FPS로 안정 작동합니다 (더 빠른 단계 반응을 원하면 25–30 FPS). 서버 응답과 고정 모션 시간이 주된 병목이므로 낮은 프레임으로도 충분합니다.
+• 단순 대기 / 매칭 대기 / 야간 방치: 15 FPS면 낮은 전력과 매끄러운 창 복귀를 모두 챙길 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.PauseDuringLoading" xml:space="preserve">
+        <source>过图加载时临时放宽</source>
+        <target>로딩 중 임시 완화</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.PauseDuringLoading.Help" xml:space="preserve">
+        <source>切换地图或进出副本加载期间临时放宽后台限帧，避免低帧率拉长过图等待时间。</source>
+        <target>지역 이동이나 임무 출입 로딩 중 백그라운드 프레임 제한을 잠시 완화해 로딩 지연 현상을 줄입니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ShowBlackScreenNotice" xml:space="preserve">
+        <source>黑屏时显示省电提示条</source>
+        <target>검은 화면에 절전 안내 표시</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ShowBlackScreenNotice.Help" xml:space="preserve">
+        <source>关闭 3D 渲染期间，在游戏画面顶部显示一条不拦截操作的提示条，避免副屏看到纯黑画面误以为游戏卡死。</source>
+        <target>3D 렌더링이 꺼진 동안 입력을 가로채지 않는 안내 배너를 상단에 표시해 검은 화면을 프리징으로 오해하지 않도록 합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.BannerText" xml:space="preserve">
+        <source>后台省电中：已关闭 3D 渲染（目标 {0} FPS），切回游戏窗口后自动恢复</source>
+        <target>백그라운드 절전 중: 3D 렌더링 꺼짐 (목표 {0} FPS) — 게임 창으로 돌아오면 자동 복구</target>
       </trans-unit>
     </body>
   </file>

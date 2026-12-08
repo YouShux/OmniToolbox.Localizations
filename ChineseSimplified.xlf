@@ -155,12 +155,6 @@
       <trans-unit id="BackgroundChatReminderTitle" xml:space="preserve">
         <source>后台聊天框提醒</source>
       </trans-unit>
-      <trans-unit id="BackgroundFPSLimitDescription" xml:space="preserve">
-        <source>当游戏处于后台时，自动限制最大帧速率。</source>
-      </trans-unit>
-      <trans-unit id="BackgroundFPSLimitTitle" xml:space="preserve">
-        <source>限制后台帧率</source>
-      </trans-unit>
       <trans-unit id="BatchFriendRemovalDescription" xml:space="preserve">
         <source>自动读取好友名单，批量选取并删除。</source>
       </trans-unit>
@@ -3023,12 +3017,6 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.InsufficientStock" xml:space="preserve">
         <source>所需捕兽道具不足。</source>
       </trans-unit>
-      <trans-unit id="Feature.AutoIslandSanctuary.Capture.Minutes" xml:space="preserve">
-        <source>{0}分钟</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoIslandSanctuary.Capture.MinutesSeconds" xml:space="preserve">
-        <source>{0}分钟{1}秒</source>
-      </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.Name" xml:space="preserve">
         <source>名称</source>
       </trans-unit>
@@ -3064,9 +3052,6 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.ScheduleUnavailable" xml:space="preserve">
         <source>暂无法预测</source>
-      </trans-unit>
-      <trans-unit id="Feature.AutoIslandSanctuary.Capture.Seconds" xml:space="preserve">
-        <source>{0}秒</source>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.Size" xml:space="preserve">
         <source>体型</source>
@@ -4097,12 +4082,6 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
       <trans-unit id="Feature.BackgroundChatReminder.Tell" xml:space="preserve">
         <source>悄悄话</source>
       </trans-unit>
-      <trans-unit id="Feature.BackgroundFPSLimit.Help" xml:space="preserve">
-        <source>默认 30 帧，可设置范围 20 至 无限制。</source>
-      </trans-unit>
-      <trans-unit id="Feature.BackgroundFPSLimit.Target" xml:space="preserve">
-        <source>限制帧率</source>
-      </trans-unit>
       <trans-unit id="Feature.BatchFriendRemoval.Cancel" xml:space="preserve">
         <source>取消</source>
       </trans-unit>
@@ -4443,7 +4422,7 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
 
 副本预设始终使用副本等级；自定义装等默认按当前最高支持等级计算，启用“等级同步”后按同步装等所属等级档计算。目前仅支持 50、60、70、80、90、100级属性公式。
 
-计算结果将自动缓存；游戏数据或计算规则更新后，旧缓存将在下次计算时自动更新；计算过程大概 {0}~5min，耗时：坦克>输出>治疗</source>
+计算结果将自动缓存；游戏数据或计算规则更新后，旧缓存将在下次计算时自动更新；计算过程大概 {0}~{1}，耗时：坦克>输出>治疗</source>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.SearchTooLarge" xml:space="preserve">
         <source>候选状态超出精确计算预算，已停止计算，未生成启发式结果。</source>
@@ -5210,7 +5189,7 @@ DOT/HOT 效果平均每 {0:F1} 点提高 0.1%。</source>
         <source>无法读取当前位置更新操作码。</source>
       </trans-unit>
       <trans-unit id="Feature.CastWhileMoving.RemainingCastTime" xml:space="preserve">
-        <source>移动读条剩余时间（秒）</source>
+        <source>移动读条剩余时间</source>
       </trans-unit>
       <trans-unit id="Feature.ChatFrameOptimization.AutoSaveLogs" xml:space="preserve">
         <source>聊天记录自动保存</source>
@@ -5929,7 +5908,7 @@ Mount（坐骑）、Retainer（雇员）等。</source>
         <source>关联状态</source>
       </trans-unit>
       <trans-unit id="Feature.DuplicateStatusPrevention.OverlapThreshold" xml:space="preserve">
-        <source>重叠阈值（秒）</source>
+        <source>重叠阈值</source>
       </trans-unit>
       <trans-unit id="Feature.DuplicateStatusPrevention.OverlapThreshold.Help" xml:space="preserve">
         <source>开启对应的技能后，该技能 BUFF 剩余时间小于阈值时才能使用出来！</source>
@@ -6323,9 +6302,6 @@ Mount（坐骑）、Retainer（雇员）等。</source>
       <trans-unit id="Feature.FoodReminder.Reset" xml:space="preserve">
         <source>恢复默认</source>
       </trans-unit>
-      <trans-unit id="Feature.FoodReminder.Seconds" xml:space="preserve">
-        <source>秒</source>
-      </trans-unit>
       <trans-unit id="Feature.FoodReminder.TargetNameMode" xml:space="preserve">
         <source>提醒对象类型：</source>
       </trans-unit>
@@ -6502,7 +6478,7 @@ Mount（坐骑）、Retainer（雇员）等。</source>
         <source>当前角色还没有房屋记录，请进入一次需要提醒的房屋重新获取数据。</source>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.EstimatedRemaining" xml:space="preserve">
-        <source>预计剩余：{0} 天</source>
+        <source>预计剩余：{0}</source>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.FreeCompanyHouse" xml:space="preserve">
         <source>部队房</source>
@@ -6514,7 +6490,7 @@ Mount（坐骑）、Retainer（雇员）等。</source>
         <source>部队房提醒</source>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.HouseExpired" xml:space="preserve">
-        <source>{0}记录已经超过 {1} 天，请进入一次{0}重新获取数据。</source>
+        <source>{0}记录已经超过 {1}，请进入一次{0}重新获取数据。</source>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.HouseMissing" xml:space="preserve">
         <source>{0}还没有记录进入时间，请进入一次{0}重新获取数据。</source>
@@ -6548,10 +6524,10 @@ Mount（坐骑）、Retainer（雇员）等。</source>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.RecordSummary" xml:space="preserve">
         <source>上次进入：{0:yyyy-MM-dd HH:mm}
-预计剩余：{1} 天</source>
+预计剩余：{1}</source>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.RemainingMessage" xml:space="preserve">
-        <source>{0} 预计 {1} 天后和你说拜拜！</source>
+        <source>{0} 预计 {1} 后和你说拜拜！</source>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.Title" xml:space="preserve">
         <source>房屋到期提醒</source>
@@ -7957,7 +7933,7 @@ Mount（坐骑）、Retainer（雇员）等。</source>
         <source>总数</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CurrencyUpdateTime" xml:space="preserve">
-        <source>更新时间: {0}小时{1}分后[{2}]</source>
+        <source>更新时间: {0} 后[{1}]</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CurrencyWeekly" xml:space="preserve">
         <source>本周</source>
@@ -8503,9 +8479,6 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SearchWidget" xml:space="preserve">
         <source>搜索组件...</source>
-      </trans-unit>
-      <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.Countdown" xml:space="preserve">
-        <source>{0} 天 {1} 时 {2} 分 {3} 秒</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.Empty" xml:space="preserve">
         <source>当前暂无活动倒计时。</source>
@@ -9162,12 +9135,6 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       <trans-unit id="Feature.OmniWorldChat.Board.Realtime" xml:space="preserve">
         <source>实时</source>
       </trans-unit>
-      <trans-unit id="Feature.OmniWorldChat.Board.RemainingDays" xml:space="preserve">
-        <source>剩余{0}天{1}小时</source>
-      </trans-unit>
-      <trans-unit id="Feature.OmniWorldChat.Board.RemainingMinutes" xml:space="preserve">
-        <source>剩余{0}分</source>
-      </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Board.Role0" xml:space="preserve">
         <source>不招募</source>
       </trans-unit>
@@ -9298,13 +9265,13 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>禁言</source>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.MuteHours" xml:space="preserve">
-        <source>禁言时间（小时）</source>
+        <source>禁言时间（{0}）</source>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Muted" xml:space="preserve">
         <source>你已被禁言，期间可以查看频道消息，不能发送消息。</source>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.MutedHours" xml:space="preserve">
-        <source>已被禁言{0}小时</source>
+        <source>已被禁言 {0}</source>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Name" xml:space="preserve">
         <source>名字</source>
@@ -9665,11 +9632,53 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       <trans-unit id="Feature.ReadyCheck.Scale" xml:space="preserve">
         <source>缩放</source>
       </trans-unit>
-      <trans-unit id="Feature.ReadyCheck.Seconds" xml:space="preserve">
-        <source>秒</source>
+      <trans-unit id="Feature.RealItemIcon.EmoteBooks" xml:space="preserve">
+        <source>演技教材</source>
       </trans-unit>
       <trans-unit id="Feature.RealItemIcon.FacewearGlasses" xml:space="preserve">
         <source>面部配饰：眼镜</source>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.FreeCompanyChest" xml:space="preserve">
+        <source>部队箱</source>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Hairstyles" xml:space="preserve">
+        <source>发型样式</source>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Inventory" xml:space="preserve">
+        <source>背包</source>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.ItemTooltip" xml:space="preserve">
+        <source>物品悬浮窗</source>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Mail" xml:space="preserve">
+        <source>邮件</source>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.MarketBoard" xml:space="preserve">
+        <source>市场布告板</source>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.MountWhistles" xml:space="preserve">
+        <source>坐骑角笛</source>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.RealIcons" xml:space="preserve">
+        <source>真实图标：</source>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Retainer" xml:space="preserve">
+        <source>雇员仓库</source>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.RetainerMarket" xml:space="preserve">
+        <source>雇员上架</source>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Saddlebag" xml:space="preserve">
+        <source>陆行鸟鞍囊</source>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Scope" xml:space="preserve">
+        <source>显示范围：</source>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Shops" xml:space="preserve">
+        <source>商店</source>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.TryonGlasses" xml:space="preserve">
+        <source>面部配饰试穿</source>
       </trans-unit>
       <trans-unit id="Feature.RecruitmentBoard.InvalidInput" xml:space="preserve">
         <source>招募名称需为 1 至 20 字，留言需为 1 至 500 字。</source>
@@ -9736,12 +9745,6 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       </trans-unit>
       <trans-unit id="Feature.SkillMonitor.Custom.Invalid" xml:space="preserve">
         <source>技能 ID 无效，或该技能没有可监控的图标和复唱时间。</source>
-      </trans-unit>
-      <trans-unit id="Feature.SkillMonitor.Duration.Minutes" xml:space="preserve">
-        <source>{0}分</source>
-      </trans-unit>
-      <trans-unit id="Feature.SkillMonitor.Duration.Seconds" xml:space="preserve">
-        <source>{0}秒</source>
       </trans-unit>
       <trans-unit id="Feature.SkillMonitor.GeneralPosition" xml:space="preserve">
         <source>通用技能显示</source>
@@ -9943,7 +9946,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
 战线三层 CE（魔导劳工除外）</source>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.Flow.DeathReturnCountdown" xml:space="preserve">
-        <source>角色已死亡，{0} 秒后尝试返回</source>
+        <source>角色已死亡，{0} 后尝试返回</source>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.Flow.DeathWaitForEventEnd" xml:space="preserve">
         <source>角色已死亡，等待「{0}」结束后开始返回倒计时</source>
@@ -10481,14 +10484,8 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       <trans-unit id="Feature.SpecialScenarioExplorer.Stop" xml:space="preserve">
         <source>停止</source>
       </trans-unit>
-      <trans-unit id="Feature.SpecialScenarioExplorer.MinutesFormat" xml:space="preserve">
-        <source>%d 分钟</source>
-      </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.PopulationFormat" xml:space="preserve">
         <source>%d 人</source>
-      </trans-unit>
-      <trans-unit id="Feature.SpecialScenarioExplorer.SecondsFormat" xml:space="preserve">
-        <source>%d 秒</source>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.StatusFailed" xml:space="preserve">
         <source>执行失败</source>
@@ -11596,15 +11593,6 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       <trans-unit id="ItemTooltip.Locations" xml:space="preserve">
         <source>位置:</source>
       </trans-unit>
-      <trans-unit id="ItemTooltip.Market.Age.Days" xml:space="preserve">
-        <source>{0}天前</source>
-      </trans-unit>
-      <trans-unit id="ItemTooltip.Market.Age.Hours" xml:space="preserve">
-        <source>{0}小时前</source>
-      </trans-unit>
-      <trans-unit id="ItemTooltip.Market.Age.Minutes" xml:space="preserve">
-        <source>{0}分钟前</source>
-      </trans-unit>
       <trans-unit id="ItemTooltip.Market.Age.Now" xml:space="preserve">
         <source>刚刚</source>
       </trans-unit>
@@ -12201,7 +12189,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>正在备份...</source>
       </trans-unit>
       <trans-unit id="Monitor.Ledger.Settings.BackupInterval" xml:space="preserve">
-        <source>备份间隔（小时）</source>
+        <source>备份间隔</source>
       </trans-unit>
       <trans-unit id="Monitor.Ledger.Settings.BackupMaximum" xml:space="preserve">
         <source>最大备份数</source>
@@ -12468,10 +12456,10 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>已延期，将在 {0} 后恢复提醒。</source>
       </trans-unit>
       <trans-unit id="Monitor.Warning.SnoozeRemaining" xml:space="preserve">
-        <source>延迟提醒剩余时间：{0:N0} 秒</source>
+        <source>延迟提醒剩余时间：{0}</source>
       </trans-unit>
       <trans-unit id="Monitor.WarningSnoozeSeconds" xml:space="preserve">
-        <source>延迟提醒（秒）</source>
+        <source>延迟提醒</source>
       </trans-unit>
       <trans-unit id="MoreMinimapInformationDescription" xml:space="preserve">
         <source>在小地图和展开地图上显示各类信息。</source>
@@ -12827,7 +12815,7 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <source>准备确认</source>
       </trans-unit>
       <trans-unit id="RealItemIconDescription" xml:space="preserve">
-        <source>移除原生图标，显示物品真实图标。</source>
+        <source>在商店、背包、雇员、邮件与市场布告板等界面显示物品真实图标，并支持替换眼镜、发型样式、坐骑角笛与演技教材的通用图标。</source>
       </trans-unit>
       <trans-unit id="RealItemIconTitle" xml:space="preserve">
         <source>真实物品图标</source>
@@ -13913,9 +13901,6 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       <trans-unit id="Verification.Note.Test.Description" xml:space="preserve">
         <source>用于测试功能权限，没有可留空。</source>
       </trans-unit>
-      <trans-unit id="Verification.Notification.Days" xml:space="preserve">
-        <source>{0} 天</source>
-      </trans-unit>
       <trans-unit id="Verification.Notification.Details" xml:space="preserve">
         <source>凭证类型：{0}
 过期时间：{1}
@@ -13967,7 +13952,7 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <source>刷新验证状态</source>
       </trans-unit>
       <trans-unit id="Verification.RefreshCooldown" xml:space="preserve">
-        <source>请在 {0} 秒后刷新</source>
+        <source>请在 {0} 后刷新</source>
       </trans-unit>
       <trans-unit id="Verification.RefreshFailed" xml:space="preserve">
         <source>刷新验证失败，请查看插件日志</source>
@@ -17408,9 +17393,6 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       <trans-unit id="Feature.AutoMemoryCleanup.CleanOnInterval.Help" xml:space="preserve">
         <source>距离上次清理达到设定分钟数后自动清理一次。</source>
       </trans-unit>
-      <trans-unit id="Feature.AutoMemoryCleanup.IntervalUnit" xml:space="preserve">
-        <source>分钟</source>
-      </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.CleanOnTerritoryChange" xml:space="preserve">
         <source>切换地图后清理</source>
       </trans-unit>
@@ -17517,7 +17499,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>当前帧率：{0} FPS{4} · 低延迟：{1} · 最高帧率：{2} · {3}</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusFrameTime" xml:space="preserve">
-        <source>（{0:0.0} / P99 {1:0.0} ms）</source>
+        <source>（{0:0.0} / P99 {1}）</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusCapAuto" xml:space="preserve">
         <source>{0:0.##} FPS（自动）</source>
@@ -17830,7 +17812,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>点卡保护</source>
       </trans-unit>
       <trans-unit id="Feature.TimeCardGuard.Description" xml:space="preserve">
-        <source>长时间无操作时弹出确认窗口，超时未响应自动返回标题画面或退出游戏。</source>
+        <source>长时间无操作时弹出确认窗口，超时未响应自动返回标题画面、退出游戏或关闭电脑。</source>
       </trans-unit>
       <trans-unit id="Feature.TimeCardGuard.Action" xml:space="preserve">
         <source>超时操作：</source>
@@ -17881,7 +17863,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>点卡保护</source>
       </trans-unit>
       <trans-unit id="Feature.TimeCardGuard.PromptMessage" xml:space="preserve">
-        <source>已连续 {0} 分钟无操作，将在 {1} 后自动{2}。</source>
+        <source>已连续 {0} 无操作，将在 {1} 后自动{2}。</source>
       </trans-unit>
       <trans-unit id="Feature.TimeCardGuard.StayOnline" xml:space="preserve">
         <source>我还在（取消）</source>
@@ -17892,17 +17874,87 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       <trans-unit id="Feature.TimeCardGuard.Executing" xml:space="preserve">
         <source>正在执行：{0}...</source>
       </trans-unit>
-      <trans-unit id="Feature.TimeCardGuard.DurationDaysHours" xml:space="preserve">
-        <source>{0}天{1}小时</source>
+      <trans-unit id="Settings.Ui.CommandDisplayMode.Help">
+        <source>控制界面与帮助中 /omni 命令的显示语言（中文或英文）；聊天框输入中英文命令均可生效。更改后立即生效。</source>
+        <target>控制界面与帮助中 /omni 命令的显示语言（中文或英文）；聊天框输入中英文命令均可生效。更改后立即生效。</target>
       </trans-unit>
-      <trans-unit id="Feature.TimeCardGuard.DurationHoursMinutes" xml:space="preserve">
-        <source>{0}小时{1}分钟</source>
+      <trans-unit id="Settings.Ui.NumberDisplayMode.Help">
+        <source>控制界面中数字与时间单位的显示格式：中文模式使用中文计数与中文时间单位（如 1万、10分钟、30秒），标准模式使用千分位与英文时间单位（如 10,000、10 min、30 s）。更改后立即生效。</source>
+        <target>控制界面中数字与时间单位的显示格式：中文模式使用中文计数与中文时间单位（如 1万、10分钟、30秒），标准模式使用千分位与英文时间单位（如 10,000、10 min、30 s）。更改后立即生效。</target>
       </trans-unit>
-      <trans-unit id="Feature.TimeCardGuard.DurationMinutes" xml:space="preserve">
-        <source>{0}分钟</source>
+      <trans-unit id="Feature.OmniWorldChat.Board.Remaining">
+        <source>剩余 {0}</source>
+        <target>剩余 {0}</target>
       </trans-unit>
-      <trans-unit id="Feature.TimeCardGuard.DurationMinutesSeconds" xml:space="preserve">
-        <source>{0}分{1}</source>
+      <trans-unit id="ItemTooltip.Market.Age.Ago">
+        <source>{0}前</source>
+        <target>{0}前</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action.ShutdownComputer">
+        <source>自动关机</source>
+        <target>自动关机</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ActionPrompt.ShutdownComputer">
+        <source>关闭电脑</source>
+        <target>关闭电脑</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.PromptNote.ReturnToTitle">
+        <source>返回标题画面后本次将暂停自动登录，直至下次手动登录。</source>
+        <target>返回标题画面后本次将暂停自动登录，直至下次手动登录。</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.PromptNote.ShutdownComputer">
+        <source>将先退出游戏并在 {0} 后关闭电脑，请确保其他工作已保存。</source>
+        <target>将先退出游戏并在 {0} 后关闭电脑，请确保其他工作已保存。</target>
+      </trans-unit>
+      <trans-unit id="BackgroundPowerSaverTitle" xml:space="preserve">
+        <source>后台省电</source>
+      </trans-unit>
+      <trans-unit id="BackgroundPowerSaverDescription" xml:space="preserve">
+        <source>游戏切到后台时自动限制帧率，并可选择关闭3D场景渲染以大幅降低显卡与处理器功耗。</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ModeSection" xml:space="preserve">
+        <source>省电模式：</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Mode.Disable3DRender" xml:space="preserve">
+        <source>极速省电（关闭 3D 渲染）</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Mode.Disable3DRender.Help" xml:space="preserve">
+        <source>切到后台后跳过 3D 场景渲染并锁定后台帧率，最大幅度降低显卡与处理器功耗；游戏界面、铭牌、自动生产、寻路与自动打本逻辑照常运转，切回前台立即恢复画面。</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Mode.FrameLimitOnly" xml:space="preserve">
+        <source>仅限帧（保留画面）</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Mode.FrameLimitOnly.Help" xml:space="preserve">
+        <source>切到后台后保留 3D 游戏画面，仅通过休眠锁定后台帧率；适合副屏观察画面，省电幅度弱于极速省电。</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.TargetFPS" xml:space="preserve">
+        <source>后台帧率限制</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.TargetFPS.Help" xml:space="preserve">
+        <source>可设置范围 15–40 FPS，默认 30 FPS（仅在后台生效；关闭 3D 渲染模式依赖此上限防止主循环空转耗电）。
+
+为什么默认 30 帧：
+后台限帧会同步降低游戏主循环（位移采样、技能冷却、AI 反应与界面轮询）的更新频率；30 帧既能明显省电，又能稳定覆盖自动打本与各类日常挂机。
+
+不同场景参考：
+• 自动打本 / 战斗 / 寻路：建议 ≥ 25–30 帧（推荐 30 帧）。低于 20 帧时单帧位移过大，精准停点与拐弯容易过冲卡死，技能冷却与躲避反应也会明显变慢。
+• 自动生产 / 定点采集 / 挂雇员：建议 15–20 帧（追求单步更快响应可设 25–30 帧）。生产与定点采集主要受服务端回包与动作时长限制，15–20 帧即可稳定运行。
+• 纯挂机发呆 / 等排本 / 夜间待机：15 帧即可兼顾低功耗与切回前台的恢复手感。</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.PauseDuringLoading" xml:space="preserve">
+        <source>过图加载时临时放宽</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.PauseDuringLoading.Help" xml:space="preserve">
+        <source>切换地图或进出副本加载期间临时放宽后台限帧，避免低帧率拉长过图等待时间。</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ShowBlackScreenNotice" xml:space="preserve">
+        <source>黑屏时显示省电提示条</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ShowBlackScreenNotice.Help" xml:space="preserve">
+        <source>关闭 3D 渲染期间，在游戏画面顶部显示一条不拦截操作的提示条，避免副屏看到纯黑画面误以为游戏卡死。</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.BannerText" xml:space="preserve">
+        <source>后台省电中：已关闭 3D 渲染（目标 {0} FPS），切回游戏窗口后自动恢复</source>
       </trans-unit>
     </body>
   </file>

@@ -206,14 +206,6 @@
         <source>后台聊天框提醒</source>
         <target>Background Chat Alerts</target>
       </trans-unit>
-      <trans-unit id="BackgroundFPSLimitDescription" xml:space="preserve">
-        <source>当游戏处于后台时，自动限制最大帧速率。</source>
-        <target>Automatically limit the maximum frame rate while the game is in the background.</target>
-      </trans-unit>
-      <trans-unit id="BackgroundFPSLimitTitle" xml:space="preserve">
-        <source>限制后台帧率</source>
-        <target>Background Frame Rate Limit</target>
-      </trans-unit>
       <trans-unit id="BatchFriendRemovalDescription" xml:space="preserve">
         <source>自动读取好友名单，批量选取并删除。</source>
         <target>Load the friend list and select multiple friends to remove.</target>
@@ -4038,14 +4030,6 @@ Mutually exclusive with Auto Purchase.</target>
         <source>所需捕兽道具不足。</source>
         <target>Insufficient capture tools.</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoIslandSanctuary.Capture.Minutes" xml:space="preserve">
-        <source>{0}分钟</source>
-        <target>{0} min</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoIslandSanctuary.Capture.MinutesSeconds" xml:space="preserve">
-        <source>{0}分钟{1}秒</source>
-        <target>{0} min {1} sec</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.Name" xml:space="preserve">
         <source>名称</source>
         <target>Name</target>
@@ -4093,10 +4077,6 @@ Mutually exclusive with Auto Purchase.</target>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.ScheduleUnavailable" xml:space="preserve">
         <source>暂无法预测</source>
         <target>Prediction unavailable</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoIslandSanctuary.Capture.Seconds" xml:space="preserve">
-        <source>{0}秒</source>
-        <target>{0} sec</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.Size" xml:space="preserve">
         <source>体型</source>
@@ -5474,14 +5454,6 @@ When automatic crystal listing is disabled, crystals on the market board partici
         <source>悄悄话</source>
         <target>Tell</target>
       </trans-unit>
-      <trans-unit id="Feature.BackgroundFPSLimit.Help" xml:space="preserve">
-        <source>默认 30 帧，可设置范围 20 至 无限制。</source>
-        <target>Defaults to 30 FPS. Adjustable from 20 FPS to unlimited.</target>
-      </trans-unit>
-      <trans-unit id="Feature.BackgroundFPSLimit.Target" xml:space="preserve">
-        <source>限制帧率</source>
-        <target>Frame Rate Limit</target>
-      </trans-unit>
       <trans-unit id="Feature.BatchFriendRemoval.Cancel" xml:space="preserve">
         <source>取消</source>
         <target>Cancel</target>
@@ -5935,7 +5907,7 @@ Alternative sets help when the optimal equipment is difficult to obtain, but may
 
 副本预设始终使用副本等级；自定义装等默认按当前最高支持等级计算，启用“等级同步”后按同步装等所属等级档计算。目前仅支持 50、60、70、80、90、100级属性公式。
 
-计算结果将自动缓存；游戏数据或计算规则更新后，旧缓存将在下次计算时自动更新；计算过程大概 {0}~5min，耗时：坦克>输出>治疗</source>
+计算结果将自动缓存；游戏数据或计算规则更新后，旧缓存将在下次计算时自动更新；计算过程大概 {0}~{1}，耗时：坦克>输出>治疗</source>
         <target>Equipment above the synced item level uses attribute caps and loses materia effects. Other equipment retains its attributes and materia; food is unaffected by sync.
 
 Progression: excludes Savage drops, exchange gear, exclusive augmented gear from the current equipment tier, and later-patch equipment. Other equipment already available in the current patch is considered obtainable, without weekly limits.
@@ -5946,7 +5918,7 @@ Expected damage includes the standard 5% main attribute bonus for a full party, 
 
 Duty presets always use the duty's level. Custom item levels default to the highest supported level; enabling Level Sync instead uses the level tier associated with the synced item level. Only level 50, 60, 70, 80, 90, and 100 formulas are supported.
 
-Results are cached automatically. Old caches are refreshed during the next calculation after game data or calculation rules change. Calculations take approximately {0}–5 min; tanks take longer than DPS, followed by healers.</target>
+Results are cached automatically. Old caches are refreshed during the next calculation after game data or calculation rules change. Calculations take approximately {0}–{1}; tanks take longer than DPS, followed by healers.</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.SearchTooLarge" xml:space="preserve">
         <source>候选状态超出精确计算预算，已停止计算，未生成启发式结果。</source>
@@ -6977,8 +6949,8 @@ Find icon IDs in the Display IDs icon browser.</target>
         <target>Unable to read the position update opcode.</target>
       </trans-unit>
       <trans-unit id="Feature.CastWhileMoving.RemainingCastTime" xml:space="preserve">
-        <source>移动读条剩余时间（秒）</source>
-        <target>Move While Casting Threshold (Seconds)</target>
+        <source>移动读条剩余时间</source>
+        <target>Move While Casting Threshold</target>
       </trans-unit>
       <trans-unit id="Feature.ChatFrameOptimization.AutoSaveLogs" xml:space="preserve">
         <source>聊天记录自动保存</source>
@@ -7941,8 +7913,8 @@ Mount (mounts), Retainer (retainers), and others.</target>
         <target>Associated Status</target>
       </trans-unit>
       <trans-unit id="Feature.DuplicateStatusPrevention.OverlapThreshold" xml:space="preserve">
-        <source>重叠阈值（秒）</source>
-        <target>Overlap Threshold (Seconds)</target>
+        <source>重叠阈值</source>
+        <target>Overlap Threshold</target>
       </trans-unit>
       <trans-unit id="Feature.DuplicateStatusPrevention.OverlapThreshold.Help" xml:space="preserve">
         <source>开启对应的技能后，该技能 BUFF 剩余时间小于阈值时才能使用出来！</source>
@@ -8468,10 +8440,6 @@ Right-click: return to your Home World.</target>
         <source>恢复默认</source>
         <target>Restore Default</target>
       </trans-unit>
-      <trans-unit id="Feature.FoodReminder.Seconds" xml:space="preserve">
-        <source>秒</source>
-        <target>Seconds</target>
-      </trans-unit>
       <trans-unit id="Feature.FoodReminder.TargetNameMode" xml:space="preserve">
         <source>提醒对象类型：</source>
         <target>Reminder Target Type:</target>
@@ -8722,8 +8690,8 @@ Allowlist: enable food reminders only on selected maps.</target>
         <target>This character has no housing records. Enter a house you want reminders for to record its data.</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.EstimatedRemaining" xml:space="preserve">
-        <source>预计剩余：{0} 天</source>
-        <target>Estimated remaining: {0} days</target>
+        <source>预计剩余：{0}</source>
+        <target>Estimated remaining: {0}</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.FreeCompanyHouse" xml:space="preserve">
         <source>部队房</source>
@@ -8738,8 +8706,8 @@ Allowlist: enable food reminders only on selected maps.</target>
         <target>Free Company Estate Reminders</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.HouseExpired" xml:space="preserve">
-        <source>{0}记录已经超过 {1} 天，请进入一次{0}重新获取数据。</source>
-        <target>The {0} record is more than {1} days old. Enter {0} again to refresh the data.</target>
+        <source>{0}记录已经超过 {1}，请进入一次{0}重新获取数据。</source>
+        <target>The {0} record is more than {1} old. Enter {0} again to refresh the data.</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.HouseMissing" xml:space="preserve">
         <source>{0}还没有记录进入时间，请进入一次{0}重新获取数据。</source>
@@ -8783,13 +8751,13 @@ Allowlist: enable food reminders only on selected maps.</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.RecordSummary" xml:space="preserve">
         <source>上次进入：{0:yyyy-MM-dd HH:mm}
-预计剩余：{1} 天</source>
+预计剩余：{1}</source>
         <target>Last entered: {0:yyyy-MM-dd HH:mm}
-Estimated remaining: {1} days</target>
+Estimated remaining: {1}</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.RemainingMessage" xml:space="preserve">
-        <source>{0} 预计 {1} 天后和你说拜拜！</source>
-        <target>{0} may be demolished in approximately {1} days!</target>
+        <source>{0} 预计 {1} 后和你说拜拜！</source>
+        <target>{0} may be demolished in approximately {1}!</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.Title" xml:space="preserve">
         <source>房屋到期提醒</source>
@@ -10676,8 +10644,8 @@ Right-click: edit command container settings.</target>
         <target>Total</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CurrencyUpdateTime" xml:space="preserve">
-        <source>更新时间: {0}小时{1}分后[{2}]</source>
-        <target>Updates in {0} hr {1} min [{2}]</target>
+        <source>更新时间: {0} 后[{1}]</source>
+        <target>Updates in {0} [{1}]</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CurrencyWeekly" xml:space="preserve">
         <source>本周</source>
@@ -11414,10 +11382,6 @@ Right-click: interact with a summoning bell immediately. Disabled when other pla
       <trans-unit id="Feature.MultiToolbar.SearchWidget" xml:space="preserve">
         <source>搜索组件...</source>
         <target>Search widgets...</target>
-      </trans-unit>
-      <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.Countdown" xml:space="preserve">
-        <source>{0} 天 {1} 时 {2} 分 {3} 秒</source>
-        <target>{0} d {1} hr {2} min {3} sec</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SeasonalCalendar.Empty" xml:space="preserve">
         <source>当前暂无活动倒计时。</source>
@@ -12299,14 +12263,6 @@ Static recruitment remains available for 14 days while you form a static.</targe
         <source>实时</source>
         <target>Live</target>
       </trans-unit>
-      <trans-unit id="Feature.OmniWorldChat.Board.RemainingDays" xml:space="preserve">
-        <source>剩余{0}天{1}小时</source>
-        <target>{0} days {1} hours remaining</target>
-      </trans-unit>
-      <trans-unit id="Feature.OmniWorldChat.Board.RemainingMinutes" xml:space="preserve">
-        <source>剩余{0}分</source>
-        <target>{0} min remaining</target>
-      </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Board.Role0" xml:space="preserve">
         <source>不招募</source>
         <target>Not Recruiting</target>
@@ -12482,16 +12438,16 @@ Status: {3}</target>
         <target>Mute Member</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.MuteHours" xml:space="preserve">
-        <source>禁言时间（小时）</source>
-        <target>Mute Duration (Hours)</target>
+        <source>禁言时间（{0}）</source>
+        <target>Mute Duration ({0})</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Muted" xml:space="preserve">
         <source>你已被禁言，期间可以查看频道消息，不能发送消息。</source>
         <target>You are muted. You can read channel messages but cannot send them.</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.MutedHours" xml:space="preserve">
-        <source>已被禁言{0}小时</source>
-        <target>Muted for {0} hours</target>
+        <source>已被禁言 {0}</source>
+        <target>Muted for {0}</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.Name" xml:space="preserve">
         <source>名字</source>
@@ -12981,13 +12937,69 @@ DPS with dispel: Bard</target>
         <source>缩放</source>
         <target>Scale</target>
       </trans-unit>
-      <trans-unit id="Feature.ReadyCheck.Seconds" xml:space="preserve">
-        <source>秒</source>
-        <target>Seconds</target>
+      <trans-unit id="Feature.RealItemIcon.EmoteBooks" xml:space="preserve">
+        <source>演技教材</source>
+        <target>Ballroom Etiquette</target>
       </trans-unit>
       <trans-unit id="Feature.RealItemIcon.FacewearGlasses" xml:space="preserve">
         <source>面部配饰：眼镜</source>
         <target>Facewear: Glasses</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.FreeCompanyChest" xml:space="preserve">
+        <source>部队箱</source>
+        <target>Company Chest</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Hairstyles" xml:space="preserve">
+        <source>发型样式</source>
+        <target>Modern Aesthetics</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Inventory" xml:space="preserve">
+        <source>背包</source>
+        <target>Inventory</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.ItemTooltip" xml:space="preserve">
+        <source>物品悬浮窗</source>
+        <target>Item Tooltip</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Mail" xml:space="preserve">
+        <source>邮件</source>
+        <target>Mail</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.MarketBoard" xml:space="preserve">
+        <source>市场布告板</source>
+        <target>Market Board</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.MountWhistles" xml:space="preserve">
+        <source>坐骑角笛</source>
+        <target>Mount Whistles</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.RealIcons" xml:space="preserve">
+        <source>真实图标：</source>
+        <target>Actual Icons:</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Retainer" xml:space="preserve">
+        <source>雇员仓库</source>
+        <target>Retainer Inventory</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.RetainerMarket" xml:space="preserve">
+        <source>雇员上架</source>
+        <target>Retainer Listings</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Saddlebag" xml:space="preserve">
+        <source>陆行鸟鞍囊</source>
+        <target>Chocobo Saddlebag</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Scope" xml:space="preserve">
+        <source>显示范围：</source>
+        <target>Display Scope:</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.Shops" xml:space="preserve">
+        <source>商店</source>
+        <target>Shops</target>
+      </trans-unit>
+      <trans-unit id="Feature.RealItemIcon.TryonGlasses" xml:space="preserve">
+        <source>面部配饰试穿</source>
+        <target>Facewear Preview</target>
       </trans-unit>
       <trans-unit id="Feature.RecruitmentBoard.InvalidInput" xml:space="preserve">
         <source>招募名称需为 1 至 20 字，留言需为 1 至 500 字。</source>
@@ -13076,14 +13088,6 @@ DPS with dispel: Bard</target>
       <trans-unit id="Feature.SkillMonitor.Custom.Invalid" xml:space="preserve">
         <source>技能 ID 无效，或该技能没有可监控的图标和复唱时间。</source>
         <target>Invalid action ID, or the action has no monitorable icon and recast time.</target>
-      </trans-unit>
-      <trans-unit id="Feature.SkillMonitor.Duration.Minutes" xml:space="preserve">
-        <source>{0}分</source>
-        <target>{0} min</target>
-      </trans-unit>
-      <trans-unit id="Feature.SkillMonitor.Duration.Seconds" xml:space="preserve">
-        <source>{0}秒</source>
-        <target>{0} sec</target>
       </trans-unit>
       <trans-unit id="Feature.SkillMonitor.GeneralPosition" xml:space="preserve">
         <source>通用技能显示</source>
@@ -13354,8 +13358,8 @@ Weather-dependent sprites in Southern Front / Zadnor zone 3</target>
 CEs in Southern Front zone 3, excluding the magitek laborer</target>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.Flow.DeathReturnCountdown" xml:space="preserve">
-        <source>角色已死亡，{0} 秒后尝试返回</source>
-        <target>Character is KO'd. Attempting Return in {0} seconds.</target>
+        <source>角色已死亡，{0} 后尝试返回</source>
+        <target>Character is KO'd. Attempting Return in {0}.</target>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.Flow.DeathWaitForEventEnd" xml:space="preserve">
         <source>角色已死亡，等待「{0}」结束后开始返回倒计时</source>
@@ -14079,17 +14083,9 @@ Some living enemies in Zadnor zone 1</target>
         <source>停止</source>
         <target>Stop</target>
       </trans-unit>
-      <trans-unit id="Feature.SpecialScenarioExplorer.MinutesFormat" xml:space="preserve">
-        <source>%d 分钟</source>
-        <target>%d min</target>
-      </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.PopulationFormat" xml:space="preserve">
         <source>%d 人</source>
         <target>%d players</target>
-      </trans-unit>
-      <trans-unit id="Feature.SpecialScenarioExplorer.SecondsFormat" xml:space="preserve">
-        <source>%d 秒</source>
-        <target>%d sec</target>
       </trans-unit>
       <trans-unit id="Feature.SpecialScenarioExplorer.StatusFailed" xml:space="preserve">
         <source>执行失败</source>
@@ -15569,18 +15565,6 @@ Right-click to pin or unpin the tooltip.</target>
         <source>位置:</source>
         <target>Location:</target>
       </trans-unit>
-      <trans-unit id="ItemTooltip.Market.Age.Days" xml:space="preserve">
-        <source>{0}天前</source>
-        <target>{0} days ago</target>
-      </trans-unit>
-      <trans-unit id="ItemTooltip.Market.Age.Hours" xml:space="preserve">
-        <source>{0}小时前</source>
-        <target>{0} hours ago</target>
-      </trans-unit>
-      <trans-unit id="ItemTooltip.Market.Age.Minutes" xml:space="preserve">
-        <source>{0}分钟前</source>
-        <target>{0} minutes ago</target>
-      </trans-unit>
       <trans-unit id="ItemTooltip.Market.Age.Now" xml:space="preserve">
         <source>刚刚</source>
         <target>Just now</target>
@@ -16380,8 +16364,8 @@ Click Confirm to prevent repeated reminders.</target>
         <target>Backing up...</target>
       </trans-unit>
       <trans-unit id="Monitor.Ledger.Settings.BackupInterval" xml:space="preserve">
-        <source>备份间隔（小时）</source>
-        <target>Backup Interval (Hours)</target>
+        <source>备份间隔</source>
+        <target>Backup Interval</target>
       </trans-unit>
       <trans-unit id="Monitor.Ledger.Settings.BackupMaximum" xml:space="preserve">
         <source>最大备份数</source>
@@ -16736,12 +16720,12 @@ Click Confirm to prevent repeated reminders.</target>
         <target>Postponed. Reminders will resume in {0}.</target>
       </trans-unit>
       <trans-unit id="Monitor.Warning.SnoozeRemaining" xml:space="preserve">
-        <source>延迟提醒剩余时间：{0:N0} 秒</source>
-        <target>Reminder postponed for {0:N0} more seconds</target>
+        <source>延迟提醒剩余时间：{0}</source>
+        <target>Reminder postponed for {0} more</target>
       </trans-unit>
       <trans-unit id="Monitor.WarningSnoozeSeconds" xml:space="preserve">
-        <source>延迟提醒（秒）</source>
-        <target>Reminder Delay (Seconds)</target>
+        <source>延迟提醒</source>
+        <target>Reminder Delay</target>
       </trans-unit>
       <trans-unit id="MoreMinimapInformationDescription" xml:space="preserve">
         <source>在小地图和展开地图上显示各类信息。</source>
@@ -17216,8 +17200,8 @@ The token is saved in Windows Credential Manager, not plugin configuration. If s
         <target>Ready Check</target>
       </trans-unit>
       <trans-unit id="RealItemIconDescription" xml:space="preserve">
-        <source>移除原生图标，显示物品真实图标。</source>
-        <target>Replace default icons with the actual item icons.</target>
+        <source>在商店、背包、雇员、邮件与市场布告板等界面显示物品真实图标，并支持替换眼镜、发型样式、坐骑角笛与演技教材的通用图标。</source>
+        <target>Display actual item icons in shops, inventories, retainers, mail, and the Market Board, and replace generic icons for glasses, hairstyles, mount whistles, and Ballroom Etiquette items.</target>
       </trans-unit>
       <trans-unit id="RealItemIconTitle" xml:space="preserve">
         <source>真实物品图标</source>
@@ -19013,10 +18997,6 @@ Hold right-click to drag the icon</target>
         <source>用于测试功能权限，没有可留空。</source>
         <target>Used for test feature permissions. Leave blank if unavailable.</target>
       </trans-unit>
-      <trans-unit id="Verification.Notification.Days" xml:space="preserve">
-        <source>{0} 天</source>
-        <target>{0} days</target>
-      </trans-unit>
       <trans-unit id="Verification.Notification.Details" xml:space="preserve">
         <source>凭证类型：{0}
 过期时间：{1}
@@ -19086,8 +19066,8 @@ Time remaining: {2}</target>
         <target>Refresh Verification</target>
       </trans-unit>
       <trans-unit id="Verification.RefreshCooldown" xml:space="preserve">
-        <source>请在 {0} 秒后刷新</source>
-        <target>Refresh in {0} seconds</target>
+        <source>请在 {0} 后刷新</source>
+        <target>Refresh in {0}</target>
       </trans-unit>
       <trans-unit id="Verification.RefreshFailed" xml:space="preserve">
         <source>刷新验证失败，请查看插件日志</source>
@@ -23897,10 +23877,6 @@ Right-click: Open the Item Monitor tab.</target>
         <source>距离上次清理达到设定分钟数后自动清理一次。</source>
         <target>Trigger cleanup once the specified number of minutes has elapsed since the last cleanup.</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoMemoryCleanup.IntervalUnit" xml:space="preserve">
-        <source>分钟</source>
-        <target>min</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.CleanOnTerritoryChange" xml:space="preserve">
         <source>切换地图后清理</source>
         <target>Clean after zone change</target>
@@ -24042,8 +24018,8 @@ Right-click: Open the Item Monitor tab.</target>
         <target>FPS: {0}{4} · Low Latency: {1} · Max FPS: {2} · {3}</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusFrameTime" xml:space="preserve">
-        <source>（{0:0.0} / P99 {1:0.0} ms）</source>
-        <target> ({0:0.0} / P99 {1:0.0} ms)</target>
+        <source>（{0:0.0} / P99 {1}）</source>
+        <target> ({0:0.0} / P99 {1})</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusCapAuto" xml:space="preserve">
         <source>{0:0.##} FPS（自动）</source>
@@ -24464,8 +24440,8 @@ Right-click: Open the Item Monitor tab.</target>
         <target>Time Card Guard</target>
       </trans-unit>
       <trans-unit id="Feature.TimeCardGuard.Description" xml:space="preserve">
-        <source>长时间无操作时弹出确认窗口，超时未响应自动返回标题画面或退出游戏。</source>
-        <target>Shows a confirmation window after prolonged inactivity and automatically returns to the title screen or exits the game if no response is received.</target>
+        <source>长时间无操作时弹出确认窗口，超时未响应自动返回标题画面、退出游戏或关闭电脑。</source>
+        <target>Shows a confirmation window after extended inactivity, then automatically returns to the title screen, exits the game, or shuts down the PC if unanswered.</target>
       </trans-unit>
       <trans-unit id="Feature.TimeCardGuard.Action" xml:space="preserve">
         <source>超时操作：</source>
@@ -24532,8 +24508,8 @@ Right-click: Open the Item Monitor tab.</target>
         <target>Time Card Guard</target>
       </trans-unit>
       <trans-unit id="Feature.TimeCardGuard.PromptMessage" xml:space="preserve">
-        <source>已连续 {0} 分钟无操作，将在 {1} 后自动{2}。</source>
-        <target>No activity for {0} min. Automatically executing "{2}" in {1}.</target>
+        <source>已连续 {0} 无操作，将在 {1} 后自动{2}。</source>
+        <target>No activity for {0}. Automatically executing "{2}" in {1}.</target>
       </trans-unit>
       <trans-unit id="Feature.TimeCardGuard.StayOnline" xml:space="preserve">
         <source>我还在（取消）</source>
@@ -24547,21 +24523,109 @@ Right-click: Open the Item Monitor tab.</target>
         <source>正在执行：{0}...</source>
         <target>Executing: {0}...</target>
       </trans-unit>
-      <trans-unit id="Feature.TimeCardGuard.DurationDaysHours" xml:space="preserve">
-        <source>{0}天{1}小时</source>
-        <target>{0}d {1}h</target>
+      <trans-unit id="Settings.Ui.CommandDisplayMode.Help">
+        <source>控制界面与帮助中 /omni 命令的显示语言（中文或英文）；聊天框输入中英文命令均可生效。更改后立即生效。</source>
+        <target>Controls whether /omni commands in the UI and help are displayed in Chinese or English. Both Chinese and English commands work in chat. Takes effect immediately.</target>
       </trans-unit>
-      <trans-unit id="Feature.TimeCardGuard.DurationHoursMinutes" xml:space="preserve">
-        <source>{0}小时{1}分钟</source>
-        <target>{0}h {1}m</target>
+      <trans-unit id="Settings.Ui.NumberDisplayMode.Help">
+        <source>控制界面中数字与时间单位的显示格式：中文模式使用中文计数与中文时间单位（如 1万、10分钟、30秒），标准模式使用千分位与英文时间单位（如 10,000、10 min、30 s）。更改后立即生效。</source>
+        <target>Controls how numbers and time units are formatted in the UI: Chinese uses Chinese numerals and units (e.g., 1万, 10分钟, 30秒); Standard uses thousand separators and standard time units (e.g., 10,000, 10 min, 30 s). Takes effect immediately.</target>
       </trans-unit>
-      <trans-unit id="Feature.TimeCardGuard.DurationMinutes" xml:space="preserve">
-        <source>{0}分钟</source>
-        <target>{0} min</target>
+      <trans-unit id="Feature.OmniWorldChat.Board.Remaining">
+        <source>剩余 {0}</source>
+        <target>{0} remaining</target>
       </trans-unit>
-      <trans-unit id="Feature.TimeCardGuard.DurationMinutesSeconds" xml:space="preserve">
-        <source>{0}分{1}</source>
-        <target>{0}m {1}</target>
+      <trans-unit id="ItemTooltip.Market.Age.Ago">
+        <source>{0}前</source>
+        <target>{0} ago</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.Action.ShutdownComputer">
+        <source>自动关机</source>
+        <target>Shut Down PC</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.ActionPrompt.ShutdownComputer">
+        <source>关闭电脑</source>
+        <target>Shut Down PC</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.PromptNote.ReturnToTitle">
+        <source>返回标题画面后本次将暂停自动登录，直至下次手动登录。</source>
+        <target>Auto Login will pause after returning to the title screen until your next manual login.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TimeCardGuard.PromptNote.ShutdownComputer">
+        <source>将先退出游戏并在 {0} 后关闭电脑，请确保其他工作已保存。</source>
+        <target>The game will exit first and the computer will shut down in {0}. Make sure other work is saved.</target>
+      </trans-unit>
+      <trans-unit id="BackgroundPowerSaverTitle" xml:space="preserve">
+        <source>后台省电</source>
+        <target>Background Power Saver</target>
+      </trans-unit>
+      <trans-unit id="BackgroundPowerSaverDescription" xml:space="preserve">
+        <source>游戏切到后台时自动限制帧率，并可选择关闭3D场景渲染以大幅降低显卡与处理器功耗。</source>
+        <target>Automatically limits frame rate in the background and optionally disables 3D world rendering to significantly reduce GPU and CPU power consumption.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ModeSection" xml:space="preserve">
+        <source>省电模式：</source>
+        <target>Power Mode:</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Mode.Disable3DRender" xml:space="preserve">
+        <source>极速省电（关闭 3D 渲染）</source>
+        <target>Max Power Save (Disable 3D Render)</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Mode.Disable3DRender.Help" xml:space="preserve">
+        <source>切到后台后跳过 3D 场景渲染并锁定后台帧率，最大幅度降低显卡与处理器功耗；游戏界面、铭牌、自动生产、寻路与自动打本逻辑照常运转，切回前台立即恢复画面。</source>
+        <target>Skips 3D world rendering and caps frame rate in the background for maximum GPU and CPU power savings. UI, nameplates, crafting, navigation, and auto-duty continue normally and visuals restore immediately on focus.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Mode.FrameLimitOnly" xml:space="preserve">
+        <source>仅限帧（保留画面）</source>
+        <target>Frame Cap Only (Keep Visuals)</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Mode.FrameLimitOnly.Help" xml:space="preserve">
+        <source>切到后台后保留 3D 游戏画面，仅通过休眠锁定后台帧率；适合副屏观察画面，省电幅度弱于极速省电。</source>
+        <target>Keeps 3D rendering visible and only caps background frame rate. Useful for watching the game on a second monitor, with less power reduction than disabling 3D rendering.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.TargetFPS" xml:space="preserve">
+        <source>后台帧率限制</source>
+        <target>Background FPS Limit</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.TargetFPS.Help" xml:space="preserve">
+        <source>可设置范围 15–40 FPS，默认 30 FPS（仅在后台生效；关闭 3D 渲染模式依赖此上限防止主循环空转耗电）。
+
+为什么默认 30 帧：
+后台限帧会同步降低游戏主循环（位移采样、技能冷却、AI 反应与界面轮询）的更新频率；30 帧既能明显省电，又能稳定覆盖自动打本与各类日常挂机。
+
+不同场景参考：
+• 自动打本 / 战斗 / 寻路：建议 ≥ 25–30 帧（推荐 30 帧）。低于 20 帧时单帧位移过大，精准停点与拐弯容易过冲卡死，技能冷却与躲避反应也会明显变慢。
+• 自动生产 / 定点采集 / 挂雇员：建议 15–20 帧（追求单步更快响应可设 25–30 帧）。生产与定点采集主要受服务端回包与动作时长限制，15–20 帧即可稳定运行。
+• 纯挂机发呆 / 等排本 / 夜间待机：15 帧即可兼顾低功耗与切回前台的恢复手感。</source>
+        <target>Range 15–40 FPS, default 30 FPS (applies only in the background; disabling 3D rendering relies on this cap to keep the main loop from spinning CPU cores).
+
+Why 30 FPS by default:
+Background capping slows the entire game loop (movement sampling, cooldowns, AI reactions, and UI polling). 30 FPS saves substantial power while keeping auto-duty and general automation reliable.
+
+Recommended FPS by workload:
+• Auto-Duty / Combat / Navigation: ≥ 25–30 FPS (30 FPS recommended). Below 20 FPS, large per-frame movement steps can overshoot waypoints and stall pathing, while cooldowns and dodge reactions degrade.
+• Auto-Crafting / Stationary Gathering / Retainers: 15–20 FPS (25–30 FPS for slightly faster step response). These tasks are mostly bounded by server round-trips and fixed action durations.
+• Idle / Queue Waiting / Overnight AFK: 15 FPS balances minimal power draw with smooth focus recovery.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.PauseDuringLoading" xml:space="preserve">
+        <source>过图加载时临时放宽</source>
+        <target>Relax During Loading</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.PauseDuringLoading.Help" xml:space="preserve">
+        <source>切换地图或进出副本加载期间临时放宽后台限帧，避免低帧率拉长过图等待时间。</source>
+        <target>Temporarily relaxes background frame throttling during zone transitions so low FPS does not slow down loading screens.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ShowBlackScreenNotice" xml:space="preserve">
+        <source>黑屏时显示省电提示条</source>
+        <target>Show Notice Banner on Black Screen</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ShowBlackScreenNotice.Help" xml:space="preserve">
+        <source>关闭 3D 渲染期间，在游戏画面顶部显示一条不拦截操作的提示条，避免副屏看到纯黑画面误以为游戏卡死。</source>
+        <target>Displays a click-through status banner at the top of the game viewport while 3D rendering is paused so a black window is not mistaken for a freeze.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.BannerText" xml:space="preserve">
+        <source>后台省电中：已关闭 3D 渲染（目标 {0} FPS），切回游戏窗口后自动恢复</source>
+        <target>Background Power Saver active: 3D rendering paused ({0} FPS cap) — focus the game window to restore</target>
       </trans-unit>
     </body>
   </file>
