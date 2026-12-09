@@ -2367,12 +2367,12 @@ Stages marked "(One-time)": the quantity required once for the entire series, ra
         <target>/omni extractmateria</target>
       </trans-unit>
       <trans-unit id="Command.recommendedgear.Description" xml:space="preserve">
-        <source>一键穿戴游戏默认的最强装备</source>
-        <target>Equip the game's default recommended gear</target>
+        <source>按当前设置一键穿戴最强装备</source>
+        <target>Equip recommended gear using current settings</target>
       </trans-unit>
       <trans-unit id="Command.recommendedgear.Name" xml:space="preserve">
-        <source>自动推荐换装</source>
-        <target>Recommended Gear</target>
+        <source>穿戴最强装备</source>
+        <target>Equip Recommended Gear</target>
       </trans-unit>
       <trans-unit id="Command.recommendedgear.Usage" xml:space="preserve">
         <source>/omni recommendedgear</source>
@@ -5827,6 +5827,306 @@ Alternative sets help when the optimal equipment is difficult to obtain, but may
       <trans-unit id="Feature.BestInSlotGear.NoTargetTenacityMitigationSolution" xml:space="preserve">
         <source>在当前同步装等下，没有满足指定坚韧减伤的可行配装。</source>
         <target>No feasible gearset meets the specified Tenacity mitigation at this item level sync.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Apply" xml:space="preserve">
+        <source>应用</source>
+        <target>Apply</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Budget.EconomicPentameld" xml:space="preserve">
+        <source>T2 经济满禁断</source>
+        <target>T2 Budget Pentameld</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Budget.MaxPentameld" xml:space="preserve">
+        <source>T3 极限满禁断</source>
+        <target>T3 Max Pentameld</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Budget.NoOvermeld" xml:space="preserve">
+        <source>T0 无禁断</source>
+        <target>T0 Safe Slots Only</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Budget.ToolsSafeOnly" xml:space="preserve">
+        <source>T1 主副手不禁断</source>
+        <target>T1 Safe Tools Only</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.BudgetHelp" xml:space="preserve">
+        <source>离线禁断分级，不依赖实时物价。求解器按官方禁断成功率倒数计算离线碎石权重：T0 仅打安全孔；T1 左边与饰品满禁断、主副手仅安全孔；T2 优先用次级石凑尾数；T3 优先拉满属性。</source>
+        <target>Offline overmeld budget tier (no market prices). Uses inverse official overmeld rates as offline cost weight: T0 safe slots only; T1 pentameld armor/accessories with safe tools; T2 minimizes overmeld cost with remainder grades; T3 maximizes stats.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.BaseProgress" xml:space="preserve">
+        <source>100% 进展</source>
+        <target>100% Prog</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.BaseQuality" xml:space="preserve">
+        <source>100% 品质</source>
+        <target>100% Qual</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.Count" xml:space="preserve">
+        <source>数量</source>
+        <target>Count</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.Coverage" xml:space="preserve">
+        <source>覆盖 / 达标摘要</source>
+        <target>Coverage Summary</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.Effect" xml:space="preserve">
+        <source>节点特效 / 门槛</source>
+        <target>Node Bonus / Gate</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.Gap" xml:space="preserve">
+        <source>缺口</source>
+        <target>Gap</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.GapFood" xml:space="preserve">
+        <source>食物补齐建议</source>
+        <target>Food Fix</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.HardGate" xml:space="preserve">
+        <source>硬门槛</source>
+        <target>Required</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.Milestone" xml:space="preserve">
+        <source>GP 档位</source>
+        <target>GP Tier</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.Overmelds" xml:space="preserve">
+        <source>禁断孔</source>
+        <target>Overmelds</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.Plan" xml:space="preserve">
+        <source>方案</source>
+        <target>Plan</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.RecipeGroup" xml:space="preserve">
+        <source>配方分组</source>
+        <target>Recipe Group</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.Sample" xml:space="preserve">
+        <source>代表地点</source>
+        <target>Sample Area</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.Status" xml:space="preserve">
+        <source>达标状态</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Col.Threshold" xml:space="preserve">
+        <source>阈值线</source>
+        <target>Threshold</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Consumables.FoodAndMedicine" xml:space="preserve">
+        <source>食物 + 药水</source>
+        <target>Food + Draught</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Consumables.FoodOnly" xml:space="preserve">
+        <source>仅食物</source>
+        <target>Food Only</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Consumables.None" xml:space="preserve">
+        <source>无食药</source>
+        <target>No Consumables</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Eval.CraftHardGate" xml:space="preserve">
+        <source>EXD 硬门槛覆盖</source>
+        <target>EXD Hard Gates</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Eval.ExpertHardGate" xml:space="preserve">
+        <source>高难/专家硬门槛</source>
+        <target>Expert Gates</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Eval.GatherBaseBonus" xml:space="preserve">
+        <source>节点基础特效</source>
+        <target>Base Node Bonuses</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Eval.GatherHardGate" xml:space="preserve">
+        <source>鉴别硬门槛</source>
+        <target>Perception Gates</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Eval.GatherRisingBonus" xml:space="preserve">
+        <source>上升型高阶特效</source>
+        <target>Max Rising Bonuses</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Eval.QuickSynth" xml:space="preserve">
+        <source>简易制作覆盖</source>
+        <target>Quick Synth</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingExdDisclaimer" xml:space="preserve">
+        <source>说明：客户端 EXD 数据表不包含鱼王或普通鱼的获得力/鉴别力硬门槛，钓鱼配装以 GP 优先为主要目标；下方提供 GP 循环档位与可编辑社区参考线。</source>
+        <target>Note: Client EXD sheets do not define hard Gathering/Perception gates for normal or big fish. Fishing prioritizes GP; below are practical GP tiers and editable reference lines.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingMilestone.Basic" xml:space="preserve">
+        <source>基础提钩循环</source>
+        <target>Basic Rotation</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingMilestone.Endgame" xml:space="preserve">
+        <source>终局耐心/专一窗口</source>
+        <target>Endgame Patience / Identical</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingMilestone.HighGp" xml:space="preserve">
+        <source>高 GP 爆发窗口</source>
+        <target>High-GP Burst Window</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingMilestone.MaxGp" xml:space="preserve">
+        <source>极限 GP 满配线</source>
+        <target>Max-GP Endgame</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingMilestone.Rotation" xml:space="preserve">
+        <source>常规拍水 + 专一循环</source>
+        <target>Slap + Identical Rotation</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.IncludeRelic" xml:space="preserve">
+        <source>包含肝武主手</source>
+        <target>Include Relic Tools</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.IncludeRelicHelp" xml:space="preserve">
+        <source>开启后纳入宇宙探索/璀璨/天钢等无孔成长主手；未制作肝武时关闭以只计算可制作或票据主手。</source>
+        <target>Includes 0-slot relic tools (Cosmic/Splendorous/Skysteel). Disable if you only use crafted or scrip tools.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.IncludeSpecialist" xml:space="preserve">
+        <source>含专家之证</source>
+        <target>Include Specialist</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.IncludeSpecialistHelp" xml:space="preserve">
+        <source>计入专家之证属性（作业+20、加工+20、CP+15）。注意全生产职业最多同时持有 3 个专家之证。</source>
+        <target>Adds Soul of the Crafter (+20 Craftsmanship, +20 Control, +15 CP). Note: at most 3 crafters can be specialists at once.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Input.Budget" xml:space="preserve">
+        <source>禁断分级</source>
+        <target>Meld Tier</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Input.Consumables" xml:space="preserve">
+        <source>食药</source>
+        <target>Consumables</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Input.Objective" xml:space="preserve">
+        <source>计算模式</source>
+        <target>Mode</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.ManageTemplates" xml:space="preserve">
+        <source>管理模板</source>
+        <target>Templates</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.NoFood" xml:space="preserve">
+        <source>无食物</source>
+        <target>No Food</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.NoMedicine" xml:space="preserve">
+        <source>无药水</source>
+        <target>No Draught</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Objective.CustomTargets" xml:space="preserve">
+        <source>目标属性反推</source>
+        <target>Target Thresholds</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Objective.RecommendedSuite" xml:space="preserve">
+        <source>智能多方案</source>
+        <target>Recommended Suite</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.OnlyUnmet" xml:space="preserve">
+        <source>仅显示未达标项</source>
+        <target>Show Unmet Only</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Plan.CraftHighCms" xml:space="preserve">
+        <source>高作业均衡方案</source>
+        <target>High-Craftsmanship Balanced</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Plan.CraftHighControl" xml:space="preserve">
+        <source>满 CP 高加工方案</source>
+        <target>Max-CP High-Control</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Plan.CustomHeadroom" xml:space="preserve">
+        <source>达标高余量方案</source>
+        <target>Target + Max Headroom</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Plan.CustomMinCost" xml:space="preserve">
+        <source>目标最省禁断方案</source>
+        <target>Min-Cost Target Match</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Plan.FishSharedMax" xml:space="preserve">
+        <source>共享左边 + 极限钓竿</source>
+        <target>Shared Armor + Max Rod</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Plan.FishSharedSafe" xml:space="preserve">
+        <source>共享左边 + 安全孔钓竿</source>
+        <target>Shared Armor + Safe Rod</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Plan.FishSoloMax" xml:space="preserve">
+        <source>独立纯钓鱼极限 GP</source>
+        <target>Standalone Max-GP</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Plan.GatherCollectable" xml:space="preserve">
+        <source>收藏品/精选优先方案</source>
+        <target>Collectable / Aetherial Focus</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Plan.GatherFullBonus" xml:space="preserve">
+        <source>当期全特效覆盖方案</source>
+        <target>Full Node-Bonus Coverage</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Plan.GatherHighGp" xml:space="preserve">
+        <source>高 GP 循环方案</source>
+        <target>High-GP Rotation</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Plan.Imported" xml:space="preserve">
+        <source>导入配置</source>
+        <target>Imported Gearset</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Plan.NoOvermeld" xml:space="preserve">
+        <source>无禁断过渡方案</source>
+        <target>No-Overmeld Baseline</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Plan.ToolsSafe" xml:space="preserve">
+        <source>主副手不禁断省钱方案</source>
+        <target>Safe-Tools Budget</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Preset.AllCrafters" xml:space="preserve">
+        <source>全生产共享</source>
+        <target>All Crafters (Shared)</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Preset.AllGatherers" xml:space="preserve">
+        <source>双采共享 (采矿/园艺)</source>
+        <target>MIN / BTN (Shared)</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.ShareGathererGear" xml:space="preserve">
+        <source>复用双采共享左边</source>
+        <target>Reuse MIN/BTN Armor</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.ShareGathererGearHelp" xml:space="preserve">
+        <source>开启后锁定采矿/园艺的共享防具与饰品，仅优化钓竿、渔叉与食物；关闭则独立计算纯钓鱼极限 GP 配装。</source>
+        <target>Locks the shared MIN/BTN armor and accessories, optimizing only rod, gig, and food. Disable for a standalone max-GP fisher set.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Slot.Medicine" xml:space="preserve">
+        <source>药水</source>
+        <target>Draught</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Slot.Specialist" xml:space="preserve">
+        <source>专家之证</source>
+        <target>Soul Crystal</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Tab.Evaluation" xml:space="preserve">
+        <source>覆盖率与能力评估</source>
+        <target>Coverage &amp; Evaluation</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Tab.Gear" xml:space="preserve">
+        <source>装备与穿戴对比</source>
+        <target>Gear Comparison</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.TargetUnmetNotice" xml:space="preserve">
+        <source>提示：当前禁断分级或装等上限下无法完全达到目标三围，已返回缺口最小的降级方案。</source>
+        <target>Notice: Target stats cannot be fully met under the current budget tier or item level cap; showing the closest feasible build.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.Template" xml:space="preserve">
+        <source>属性线模板</source>
+        <target>Template</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.TemplateName" xml:space="preserve">
+        <source>模板名称</source>
+        <target>Template Name</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.TemplateNote" xml:space="preserve">
+        <source>备注</source>
+        <target>Note</target>
+      </trans-unit>
+      <trans-unit id="Feature.BestInSlotGear.NonCombat.TemplateSelect" xml:space="preserve">
+        <source>选择属性线模板...</source>
+        <target>Select template...</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NotApplicable" xml:space="preserve">
         <source>—</source>
@@ -15625,17 +15925,21 @@ Right-click to pin or unpin the tooltip.</target>
         <source> 正在加载市场信息..</source>
         <target> Loading market information...</target>
       </trans-unit>
-      <trans-unit id="ItemTooltip.MateriaTotal.Current" xml:space="preserve">
-        <source>当前 </source>
-        <target>Current </target>
-      </trans-unit>
       <trans-unit id="ItemTooltip.MateriaTotal.Granted" xml:space="preserve">
-        <source>赋予 </source>
-        <target>Grants </target>
+        <source>魔晶石 </source>
+        <target>Materia </target>
       </trans-unit>
       <trans-unit id="ItemTooltip.MateriaTotal.Maximum" xml:space="preserve">
         <source>上限 </source>
         <target>Cap </target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.TaskUsage.More" xml:space="preserve">
+        <source>另有 {0} 个任务用途</source>
+        <target>{0} more task uses</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.TaskUsage.Prefix" xml:space="preserve">
+        <source>任务用途:</source>
+        <target>Task Uses:</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.MoreLocations" xml:space="preserve">
         <source>另有 {0} 个位置</source>
@@ -17708,6 +18012,14 @@ Quantities include stored and placed items. "-" means not read.</target>
       <trans-unit id="Settings.Tooltip.ShowItemSets" xml:space="preserve">
         <source>套装</source>
         <target>Outfits</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowTaskUsages" xml:space="preserve">
+        <source>任务用途</source>
+        <target>Task Uses</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowTaskUsages.Help" xml:space="preserve">
+        <source>在物品悬浮提示中显示该物品是否为理符、军队筹备、职业/支线任务、老主顾、伊修加德重建、收藏品或部队合建所需的提交物品，默认自动折叠已完成的一次性任务。</source>
+        <target>Show in item tooltips whether the item is required for levequests, Grand Company supply missions, class/job or side quests, Custom Deliveries, Ishgardian Restoration, collectables, or company crafts. Completed one-time quests are hidden in tooltips by default.</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowMateriaTotal" xml:space="preserve">
         <source>魔晶石总属性</source>
@@ -22792,20 +23104,20 @@ Prefer self-repair: try self-repair first; if unavailable (e.g. insufficient dar
         <target>Equipped, Armoury Chest, and inventory</target>
       </trans-unit>
       <trans-unit id="AutoRecommendedGearTitle" xml:space="preserve">
-        <source>自动推荐换装</source>
-        <target>Automatically Equip Recommended Gear</target>
+        <source>最强装备增强</source>
+        <target>Recommended Gear Enhancement</target>
       </trans-unit>
       <trans-unit id="AutoRecommendedGearDescription" xml:space="preserve">
-        <source>为当前职业装备游戏推荐的装备，不修改已保存套装。</source>
-        <target>Equips the game's recommended gear for the current class without changing saved gearsets.</target>
+        <source>一键穿戴当前职业推荐装备，并可让最强装备同时筛选背包装备。</source>
+        <target>Equip recommended gear for your current class in one step and optionally include inventory gear in Recommended Gear.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRecommendedGear.EquipFromInventory" xml:space="preserve">
-        <source>自动穿戴背包装备</source>
-        <target>Auto-Equip Inventory Gear</target>
+        <source>包含背包装备</source>
+        <target>Include Inventory Gear</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRecommendedGear.EquipFromInventory.Help" xml:space="preserve">
-        <source>使用指令换装时，一键穿戴背包内最强的物品。</source>
-        <target>When using the equip command, also equip the strongest eligible gear from your inventory.</target>
+        <source>使用指令或游戏内最强装备时，也会筛选并穿戴背包内更强的装备。</source>
+        <target>Also evaluates and equips stronger eligible gear from your inventory when using the command or in-game Recommended Gear.</target>
       </trans-unit>
       <trans-unit id="Feature.Equipment.Start" xml:space="preserve">
         <source>执行一次</source>
@@ -23533,6 +23845,10 @@ otherwise casts automatically when buff remaining time drops below this threshol
         <source>作为材料可用于制作（{0}）</source>
         <target>Used in Recipes ({0})</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.Craft.Yield" xml:space="preserve">
+        <source>产出 ×{0}</source>
+        <target>Yield ×{0}</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.Header.AddMonitor" xml:space="preserve">
         <source>+ 监控</source>
         <target>+ Monitor</target>
@@ -23636,6 +23952,94 @@ otherwise casts automatically when buff remaining time drops below this threshol
       <trans-unit id="ItemInfo.Tab.Craft" xml:space="preserve">
         <source>制作</source>
         <target>Crafting</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Tab.TaskUsages" xml:space="preserve">
+        <source>任务用途</source>
+        <target>Task Uses</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Collectability" xml:space="preserve">
+        <source>收藏价值 ≥ {0}</source>
+        <target>Collectability ≥ {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Column.Kind" xml:space="preserve">
+        <source>用途分类</source>
+        <target>Category</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Column.Requirement" xml:space="preserve">
+        <source>提交要求</source>
+        <target>Requirement</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Column.Status" xml:space="preserve">
+        <source>状态</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Column.Target" xml:space="preserve">
+        <source>任务 / 交付项</source>
+        <target>Quest / Delivery</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.HideCompleted" xml:space="preserve">
+        <source>隐藏已完成（{0}）</source>
+        <target>Hide Completed ({0})</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Kind.ClassQuest" xml:space="preserve">
+        <source>职业任务</source>
+        <target>Class / Job Quest</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Kind.Collectable" xml:space="preserve">
+        <source>收藏品</source>
+        <target>Collectable</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Kind.CompanyCraft" xml:space="preserve">
+        <source>部队合建</source>
+        <target>Company Craft</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Kind.CustomDelivery" xml:space="preserve">
+        <source>老主顾</source>
+        <target>Custom Delivery</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Kind.GrandCompanySupply" xml:space="preserve">
+        <source>军队筹备</source>
+        <target>GC Supply</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Kind.IshgardRestoration" xml:space="preserve">
+        <source>伊修加德重建</source>
+        <target>Ishgardian Restoration</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Kind.Leve" xml:space="preserve">
+        <source>理符任务</source>
+        <target>Levequest</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Kind.OtherQuest" xml:space="preserve">
+        <source>其他任务</source>
+        <target>Other Quest</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Kind.TribalDelivery" xml:space="preserve">
+        <source>部族交付</source>
+        <target>Society Delivery</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Rounds" xml:space="preserve">
+        <source>{0}轮</source>
+        <target>{0} turns</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Status.Available" xml:space="preserve">
+        <source>未完成</source>
+        <target>Incomplete</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Status.Completed" xml:space="preserve">
+        <source>已完成</source>
+        <target>Completed</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Status.InProgress" xml:space="preserve">
+        <source>进行中</source>
+        <target>In Progress</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Status.Repeatable" xml:space="preserve">
+        <source>可重复</source>
+        <target>Repeatable</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Status.TodaySupply" xml:space="preserve">
+        <source>今日筹备</source>
+        <target>Today's Supply</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Tab.Multilingual" xml:space="preserve">
         <source>多语言</source>
@@ -24560,8 +24964,8 @@ Right-click: Open the Item Monitor tab.</target>
         <target>Background Power Saver</target>
       </trans-unit>
       <trans-unit id="BackgroundPowerSaverDescription" xml:space="preserve">
-        <source>游戏切到后台时自动限制帧率，并可选择关闭3D场景渲染以大幅降低显卡与处理器功耗。</source>
-        <target>Automatically limits frame rate in the background and optionally disables 3D world rendering to significantly reduce GPU and CPU power consumption.</target>
+        <source>游戏切到后台时自动限制帧率，并可选择关闭 3D 场景渲染，大幅降低后台显卡占用、功耗与风扇噪音。</source>
+        <target>Automatically limits frame rate in the background and optionally disables 3D world rendering to significantly reduce background GPU usage, power draw, and fan noise.</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ModeSection" xml:space="preserve">
         <source>省电模式：</source>
@@ -24626,6 +25030,108 @@ Recommended FPS by workload:
       <trans-unit id="Feature.BackgroundPowerSaver.BannerText" xml:space="preserve">
         <source>后台省电中：已关闭 3D 渲染（目标 {0} FPS），切回游戏窗口后自动恢复</source>
         <target>Background Power Saver active: 3D rendering paused ({0} FPS cap) — focus the game window to restore</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.NvidiaPreferMaxWarning" xml:space="preserve">
+        <source>检测到 NVIDIA 电源管理模式为「最高性能优先」，切后台时显卡可能无法降频。请前往 NVIDIA 控制面板改为「正常」并重启游戏，以发挥完整省电效果。</source>
+        <target>NVIDIA Power management mode is set to 'Prefer maximum performance', which can keep GPU clocks locked in the background. Change it to 'Normal' in NVIDIA Control Panel and restart the game for full power savings.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.NvidiaPowerRestartNotice" xml:space="preserve">
+        <source>已检测到 NVIDIA 电源管理模式改为「正常」，请重启游戏使显卡后台降频生效。</source>
+        <target>NVIDIA Power management mode is now set to 'Normal'. Restart the game for background GPU downclocking to take effect.</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.BlindBoxTitle" xml:space="preserve">
+        <source>[收录情况]</source>
+        <target>[Collection Progress]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.BlindBox.MoreFooter" xml:space="preserve">
+        <source>另有 {0} 个可收录物品</source>
+        <target>{0} more collectible items</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.CraftableCollectibleTitle" xml:space="preserve">
+        <source>[可制作收藏]</source>
+        <target>[Craftable Collectibles]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Collectible.MoreFooter" xml:space="preserve">
+        <source>另有 {0} 个可收录收藏</source>
+        <target>{0} more collectibles</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.ExchangeCollectibleTitle" xml:space="preserve">
+        <source>[可兑换收藏]</source>
+        <target>[Exchangeable Collectibles]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.ExchangeCollectible.MoreFooter" xml:space="preserve">
+        <source>另有 {0} 个可兑换收藏</source>
+        <target>{0} more exchangeable collectibles</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.ItemSet.Status.InOutfit" xml:space="preserve">
+        <source>（套装幻影）</source>
+        <target> (Outfit Glamour)</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.Supplement.Title" xml:space="preserve">
+        <source>悬浮窗补充：</source>
+        <target>Tooltip Details:</target>
+      </trans-unit>
+      <trans-unit id="Settings.CollectionTracking.Title" xml:space="preserve">
+        <source>收录追踪：</source>
+        <target>Collection Tracking:</target>
+      </trans-unit>
+      <trans-unit id="Settings.CollectionTracking.FadedRolls.Help" xml:space="preserve">
+        <source>在陈旧乐谱的悬浮窗显示可制作的乐谱清单；
+比如“陈旧的乐谱：末路尽头”，对应的乐谱全部收录后，悬浮窗图标也会标上收录角标。</source>
+        <target>Shows craftable orchestrion rolls in faded roll tooltips.
+Once all rolls crafted from a faded roll are collected, its tooltip icon also displays a collection badge.</target>
+      </trans-unit>
+      <trans-unit id="Settings.CollectionTracking.BlindBoxes.Help" xml:space="preserve">
+        <source>在幻卡包、鉴定宝藏、带锁宝箱等盲盒的悬浮窗显示收录进度；
+比如“九宫幻卡金包”，池内可收录物品全部集齐后，悬浮窗图标也会标上收录角标。</source>
+        <target>Shows collection progress in tooltips for card packs, accursed hoards, lockboxes, and other blind boxes.
+Once every collectible in a container's pool is collected, its tooltip icon also displays a collection badge.</target>
+      </trans-unit>
+      <trans-unit id="Settings.CollectionTracking.ExchangeCollectibles" xml:space="preserve">
+        <source>可兑换收藏代币</source>
+        <target>Collectible Exchange Tokens</target>
+      </trans-unit>
+      <trans-unit id="Settings.CollectionTracking.ExchangeCollectibles.Help" xml:space="preserve">
+        <source>在可兑换坐骑、宠物、乐谱等收藏品的代币悬浮窗显示收录进度；
+比如“稀少神典石”会列出未收录的兑换项；仅用于兑换收藏品的代币全部收录后，悬浮窗图标也会标上收录角标。</source>
+        <target>Shows unlock progress in tooltips for tokens exchanged for mounts, minions, orchestrion rolls, and other collectibles.
+Mixed tokens list uncollected rewards; tokens that only exchange for collectibles also display a collection badge on their tooltip icon once complete.</target>
+      </trans-unit>
+      <trans-unit id="Settings.CollectionTracking.CraftableCollectibles" xml:space="preserve">
+        <source>专属收藏制作素材</source>
+        <target>Exclusive Collectible Materials</target>
+      </trans-unit>
+      <trans-unit id="Settings.CollectionTracking.CraftableCollectibles.Help" xml:space="preserve">
+        <source>在鸟甲、宠物等收藏品专属素材的悬浮窗显示收录进度；
+比如“金属发条”仅用于制作宠物“发条推车”，收录该宠物后悬浮窗图标也会标上收录角标；“艳翼蛇鸟的尾羽”等兼做家具的素材则仅显示收录进度。</source>
+        <target>Shows collection progress in tooltips for specialized materials used to craft bardings, minions, and other collectibles.
+Once all collectibles crafted from a collectible-only material are collected, its tooltip icon also displays a collection badge; materials also used for furnishings only show progress.</target>
+      </trans-unit>
+      <trans-unit id="Settings.CollectionBadges.Title" xml:space="preserve">
+        <source>收录角标：</source>
+        <target>Collection Badges:</target>
+      </trans-unit>
+      <trans-unit id="Settings.CollectionBadges.Inventory" xml:space="preserve">
+        <source>背包</source>
+        <target>Inventory</target>
+      </trans-unit>
+      <trans-unit id="Settings.CollectionBadges.Saddlebag" xml:space="preserve">
+        <source>陆行鸟鞍囊</source>
+        <target>Chocobo Saddlebag</target>
+      </trans-unit>
+      <trans-unit id="Settings.CollectionBadges.Retainer" xml:space="preserve">
+        <source>雇员仓库</source>
+        <target>Retainer Inventory</target>
+      </trans-unit>
+      <trans-unit id="Settings.CollectionBadges.RecipeProductList" xml:space="preserve">
+        <source>材料配方列表</source>
+        <target>Recipes Using Material</target>
+      </trans-unit>
+      <trans-unit id="Settings.CollectionBadges.RecipeProductList.Help" xml:space="preserve">
+        <source>在“会用到所选材料的配方”窗口中，为已制作过的常规配方标上完成角标；
+比如在制作笔记里做过“大圣水”，查看材料的配方列表时也会同步显示制作笔记同款完成角标。</source>
+        <target>Displays the Crafting Log completion checkmark on completed standard recipes in "Recipes Using This Material".
+Standard recipes you have already crafted will show the same completion badge in the material's recipe list.</target>
       </trans-unit>
     </body>
   </file>
