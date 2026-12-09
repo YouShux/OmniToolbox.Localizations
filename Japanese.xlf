@@ -19119,16 +19119,8 @@ NPC ショップの遠隔操作：経路案内と NPC ショップでの購入�
         <source>已启动模块数 / 已加载模块总数。</source>
         <target>起動中のモジュール数／読み込み済みの総数。</target>
       </trans-unit>
-      <trans-unit id="TreeHouse.Card.CommandCount" xml:space="preserve">
-        <source>{0} 条命令</source>
-        <target>コマンド {0}</target>
-      </trans-unit>
-      <trans-unit id="TreeHouse.Card.HasSettings" xml:space="preserve">
-        <source>含配置项</source>
-        <target>設定あり</target>
-      </trans-unit>
       <trans-unit id="TreeHouse.Recommend" xml:space="preserve">
-        <source>搭配推荐</source>
+        <source>推荐搭配</source>
         <target>連携推奨</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Recommend.Collapse" xml:space="preserve">
