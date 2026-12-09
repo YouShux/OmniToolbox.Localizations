@@ -15973,10 +15973,6 @@ Universalis のデータを使用するため、プレイヤーのアップロ�
         <source>获取途径:</source>
         <target>入手方法:</target>
       </trans-unit>
-      <trans-unit id="ItemTooltip.Source.More" xml:space="preserve">
-        <source>{0} 等 {1} 个途径</source>
-        <target>{0} ほか {1} 件</target>
-      </trans-unit>
       <trans-unit id="ItemTooltip.Source.MoreFooter" xml:space="preserve">
         <source>另有 {0} 个获取途径</source>
         <target>ほか入手方法 {0} 件</target>

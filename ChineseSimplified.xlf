@@ -11899,9 +11899,6 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       <trans-unit id="ItemTooltip.Source.Header" xml:space="preserve">
         <source>获取途径:</source>
       </trans-unit>
-      <trans-unit id="ItemTooltip.Source.More" xml:space="preserve">
-        <source>{0} 等 {1} 个途径</source>
-      </trans-unit>
       <trans-unit id="ItemTooltip.Source.MoreFooter" xml:space="preserve">
         <source>另有 {0} 个获取途径</source>
       </trans-unit>
