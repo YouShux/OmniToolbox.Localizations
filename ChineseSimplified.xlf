@@ -13993,8 +13993,20 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       <trans-unit id="TreeHouse.ModuleCount.Help" xml:space="preserve">
         <source>已启动模块数 / 已加载模块总数。</source>
       </trans-unit>
+      <trans-unit id="TreeHouse.Card.CommandCount" xml:space="preserve">
+        <source>{0} 条命令</source>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Card.HasSettings" xml:space="preserve">
+        <source>含配置项</source>
+      </trans-unit>
       <trans-unit id="TreeHouse.Recommend" xml:space="preserve">
-        <source>推荐功能</source>
+        <source>搭配推荐</source>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Recommend.Collapse" xml:space="preserve">
+        <source>收起</source>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Recommend.More" xml:space="preserve">
+        <source>+{0} 全部</source>
       </trans-unit>
       <trans-unit id="TreeHouse.Search" xml:space="preserve">
         <source>搜索功能名或注释...</source>
