@@ -24530,6 +24530,14 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>作者：{0}</source>
         <target>作者：{0}</target>
       </trans-unit>
+      <trans-unit id="TreeHouse.Card.CommandCount" xml:space="preserve">
+        <source>{0} 条命令</source>
+        <target>{0} 條命令</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Card.HasSettings" xml:space="preserve">
+        <source>含配置项</source>
+        <target>含配置項</target>
+      </trans-unit>
       <trans-unit id="TreeHouse.Category.All" xml:space="preserve">
         <source>全部</source>
         <target>全部</target>
@@ -24663,8 +24671,16 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>已啟動模塊數 / 已加載模塊總數。</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Recommend" xml:space="preserve">
-        <source>推荐功能</source>
-        <target>推薦功能</target>
+        <source>搭配推荐</source>
+        <target>搭配推薦</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Recommend.Collapse" xml:space="preserve">
+        <source>收起</source>
+        <target>收起</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Recommend.More" xml:space="preserve">
+        <source>+{0} 全部</source>
+        <target>+{0} 全部</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Search" xml:space="preserve">
         <source>搜索功能名或注释...</source>

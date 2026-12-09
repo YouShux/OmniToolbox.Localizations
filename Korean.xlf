@@ -19119,9 +19119,25 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
         <source>已启动模块数 / 已加载模块总数。</source>
         <target>실행 중인 모듈 수 / 불러온 전체 모듈 수.</target>
       </trans-unit>
+      <trans-unit id="TreeHouse.Card.CommandCount" xml:space="preserve">
+        <source>{0} 条命令</source>
+        <target>명령어 {0}</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Card.HasSettings" xml:space="preserve">
+        <source>含配置项</source>
+        <target>설정 있음</target>
+      </trans-unit>
       <trans-unit id="TreeHouse.Recommend" xml:space="preserve">
-        <source>推荐功能</source>
-        <target>추천 기능</target>
+        <source>搭配推荐</source>
+        <target>추천 연계</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Recommend.Collapse" xml:space="preserve">
+        <source>收起</source>
+        <target>접기</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Recommend.More" xml:space="preserve">
+        <source>+{0} 全部</source>
+        <target>+{0} 전체</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Search" xml:space="preserve">
         <source>搜索功能名或注释...</source>

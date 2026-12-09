@@ -19119,9 +19119,25 @@ Hold right-click to drag the icon</target>
         <source>已启动模块数 / 已加载模块总数。</source>
         <target>Running modules / total loaded modules.</target>
       </trans-unit>
+      <trans-unit id="TreeHouse.Card.CommandCount" xml:space="preserve">
+        <source>{0} 条命令</source>
+        <target>{0} cmd</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Card.HasSettings" xml:space="preserve">
+        <source>含配置项</source>
+        <target>Settings</target>
+      </trans-unit>
       <trans-unit id="TreeHouse.Recommend" xml:space="preserve">
-        <source>推荐功能</source>
-        <target>Recommended Features</target>
+        <source>搭配推荐</source>
+        <target>Pairs</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Recommend.Collapse" xml:space="preserve">
+        <source>收起</source>
+        <target>Collapse</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Recommend.More" xml:space="preserve">
+        <source>+{0} 全部</source>
+        <target>+{0} All</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Search" xml:space="preserve">
         <source>搜索功能名或注释...</source>
