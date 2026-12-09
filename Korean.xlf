@@ -15973,10 +15973,6 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <source>获取途径:</source>
         <target>획득 경로:</target>
       </trans-unit>
-      <trans-unit id="ItemTooltip.Source.More" xml:space="preserve">
-        <source>{0} 等 {1} 个途径</source>
-        <target>{0} 외 {1}개 경로</target>
-      </trans-unit>
       <trans-unit id="ItemTooltip.Source.MoreFooter" xml:space="preserve">
         <source>另有 {0} 个获取途径</source>
         <target>그 외 획득 경로 {0}개</target>

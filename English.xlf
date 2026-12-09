@@ -15973,10 +15973,6 @@ Right-click to pin or unpin the tooltip.</target>
         <source>获取途径:</source>
         <target>Sources:</target>
       </trans-unit>
-      <trans-unit id="ItemTooltip.Source.More" xml:space="preserve">
-        <source>{0} 等 {1} 个途径</source>
-        <target>{0} (+{1} more)</target>
-      </trans-unit>
       <trans-unit id="ItemTooltip.Source.MoreFooter" xml:space="preserve">
         <source>另有 {0} 个获取途径</source>
         <target>{0} more sources</target>
