@@ -15039,6 +15039,286 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <source>同步显示装备幻化名</source>
         <target>투영 장비 이름 함께 표시</target>
       </trans-unit>
+      <trans-unit id="Guide.Action.CompleteTasksHint" xml:space="preserve">
+        <source>请先完成当前步骤的引导操作</source>
+        <target>먼저 현재 단계의 안내 작업을 완료하세요</target>
+      </trans-unit>
+      <trans-unit id="Guide.Action.Finish" xml:space="preserve">
+        <source>完成引导</source>
+        <target>가이드 완료</target>
+      </trans-unit>
+      <trans-unit id="Guide.Action.Next" xml:space="preserve">
+        <source>下一步</source>
+        <target>다음</target>
+      </trans-unit>
+      <trans-unit id="Guide.Action.Previous" xml:space="preserve">
+        <source>上一步</source>
+        <target>이전</target>
+      </trans-unit>
+      <trans-unit id="Guide.Finish.AuthActive" xml:space="preserve">
+        <source>当前账号已处于授权可用状态。点击“完成引导”后即可直接进入“树树妙妙屋”启用所需功能。</source>
+        <target>현재 계정은 인증된 상태입니다. '가이드 완료'를 누르면 바로 '트리하우스'로 이동해 원하는 기능을 켤 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Finish.AuthInactive" xml:space="preserve">
+        <source>当前账号尚未激活验证：基础与公开功能可立即使用，受限模块需先在左侧高亮的“验证管理”页面完成激活。</source>
+        <target>현재 계정은 아직 인증되지 않았습니다. 기본 및 공개 기능은 바로 사용할 수 있으며, 제한 모듈은 강조 표시된 '인증 관리'에서 활성화하세요.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Finish.ChangelogAndReplay" xml:space="preserve">
+        <source>更新日志入口：点击主窗口侧边栏的版本号（含 NEW! 提示）随时打开；想重看本引导，可在“插件设置”底部点击“新手引导”。</source>
+        <target>업데이트 내역은 왼쪽 사이드바의 버전 번호(NEW! 배지 포함)를 눌러 언제든 열 수 있습니다. 가이드를 다시 보려면 '플러그인 설정' 하단의 '초보자 가이드'를 누르세요.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.BlockHint" xml:space="preserve">
+        <source>新手引导进行中：请先关闭主窗口，或再次左键悬浮图标以继续。</source>
+        <target>가이드 진행 중: 계속하려면 메인 창을 닫거나 플로팅 아이콘을 다시 왼쪽 클릭하세요.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.CalloutClose" xml:space="preserve">
+        <source>点击此处关闭主窗口</source>
+        <target>여기를 눌러 창 닫기</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.CalloutIcon" xml:space="preserve">
+        <source>左键开关 · 右键拖动</source>
+        <target>좌클릭 열기/닫기 · 우클릭 드래그</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.Done" xml:space="preserve">
+        <source>悬浮图标操作已完成，点击“下一步”继续。</source>
+        <target>플로팅 아이콘 실습을 완료했습니다. '다음'을 눌러 계속하세요.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.Intro" xml:space="preserve">
+        <source>屏幕上的 Omni 悬浮图标是快捷入口：左键打开或关闭主窗口，右键按住可自由拖动位置，也可随时在聊天栏输入 /omni 开关主窗口。</source>
+        <target>화면의 Omni 플로팅 아이콘은 빠른 실행 버튼입니다. 좌클릭으로 메인 창을 열고 닫으며, 우클릭 드래그로 위치를 옮길 수 있습니다. 채팅창에 /omni 를 입력해도 열고 닫을 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.PreviewNote" xml:space="preserve">
+        <source>当前已临时显示悬浮图标用于演示；之后可在“插件设置”中随时开启或关闭“图标UI”。</source>
+        <target>안내를 위해 플로팅 아이콘을 임시로 표시했습니다. 나중에 '플러그인 설정'의 '아이콘 UI'에서 언제든 켜고 끌 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.TaskDrag" xml:space="preserve">
+        <source>右键按住悬浮图标并拖动到顺手的位置</source>
+        <target>플로팅 아이콘을 우클릭한 채 편한 위치로 드래그하기</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.TaskToggle" xml:space="preserve">
+        <source>左键点击悬浮图标打开主窗口，然后再将其关闭</source>
+        <target>플로팅 아이콘을 좌클릭해 메인 창을 열었다가 다시 닫기</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.TaskToggleOpened" xml:space="preserve">
+        <source>（已打开，请关闭主窗口）</source>
+        <target>(열림 — 메인 창을 닫아주세요)</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.CalloutChangelog" xml:space="preserve">
+        <source>点版本号进入更新日志</source>
+        <target>버전을 눌러 업데이트 내역 열기</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.ChangelogTip" xml:space="preserve">
+        <source>侧边栏入口：点击左上方版本号（含 NEW! 提示）可随时进入“更新日志”界面；点击 Logo 访问 Discord，点击标题打开 GitHub。</source>
+        <target>사이드바 빠른 이동: 왼쪽 위 버전 번호(NEW! 포함)를 눌러 언제든 '업데이트 내역'을 열 수 있으며, 로고는 Discord, 제목은 GitHub로 이동합니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.Collection.Desc" xml:space="preserve">
+        <source>自动同步角色已解锁的坐骑、宠物、乐谱、时尚配饰与古武进度，支持按版本与未获取筛选，并可在查看来源后联动传送模块就近前往。</source>
+        <target>탈것, 꼬마 친구, 오케스트리온 악보, 패션 소품과 고대 무기 진행도를 자동 동기화하여 패치 및 미보유 기준으로 필터링하고 획득처에서 텔레포트 모듈로 바로 이동합니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.ItemSearch.Desc" xml:space="preserve">
+        <source>模糊查询物品，悬停可快速预览属性与持有量，点击打开完整详情窗查看来源、制作树、兑换关系与市场参考价；右键支持试穿、复制名称或一键加入监控。</source>
+        <target>아이템을 빠르게 검색하고 마우스를 올려 보유 수량과 정보를 미리 봅니다. 클릭해 획득처·제작 트리·교환·장터 시세를 보고 우클릭으로 입어보기, 이름 복사, 감시 추가를 할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.LiveIntro" xml:space="preserve">
+        <source>主窗口已展开，点击下方标签可在真实主界面上实时切换并查看对应页面功能：</source>
+        <target>메인 창이 열렸습니다. 아래 탭을 눌러 실제 화면을 전환하며 각 페이지 기능을 확인해 보세요.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.Monitor.Desc" xml:space="preserve">
+        <source>将常用爆发药、食物或制作材料加入监控清单，统一查看多角色余量、低库存提醒并触发补货；内置货币账本可追踪金币与各类代币收支。</source>
+        <target>탕약, 음식, 제작 재료를 감시 목록에 등록해 다중 캐릭터 재고와 부족 알림을 확인하고 보충할 수 있으며 화폐 장부로 길과 화폐 입출을 추적합니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.Settings.Desc" xml:space="preserve">
+        <source>集中管理语言、主题、字体、悬浮图标、全局打断热键、默认推荐功能开关、插件依赖检查以及在线/本地模块。</source>
+        <target>언어, 테마, 글꼴, 아이콘 UI, 전역 중단 키, 기본 추천 기능 토글, 플러그인 의존성 확인 및 온라인/로컬 모듈을 관리합니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.TreeHouse.Desc" xml:space="preserve">
+        <source>插件核心功能中心，集中开关、配置、搜索和收藏所有内置、在线与本地模块；下一步将在 1:1 沙盒中亲手体验。</source>
+        <target>내장, 온라인, 로컬 모듈을 한곳에서 켜고 설정·검색·즐겨찾기하는 핵심 탭입니다. 다음 단계에서 실제와 동일한 카드 구성으로 실습합니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.Verify.Desc" xml:space="preserve">
+        <source>查看当前账号授权状态、到期时间，并按步骤复制凭证完成验证激活。</source>
+        <target>현재 계정 인증 상태와 만료 시간을 확인하고 안내에 따라 인증 코드를 복사해 활성화합니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Settings.SafetyTip" xml:space="preserve">
+        <source>安全中断：自动化功能运行期间，随时按住上方高亮的“交互按键（键鼠）”或对应手柄按键，即可立刻中断当前自动寻路与操作。</source>
+        <target>안전 중단: 자동화 실행 중 위에 강조된 '상호작용 키(키보드/마우스)' 또는 게임패드 중단 버튼을 길게 누르면 자동 이동과 동작을 즉시 중단합니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsDep.CalloutRequirements" xml:space="preserve">
+        <source>查看必需插件与冲突插件</source>
+        <target>필수 및 충돌 플러그인 확인</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsDep.Conflicts" xml:space="preserve">
+        <source>冲突插件：下方同时列出与 Omni 存在悬浮提示或功能重叠的插件（如 Price Insight、Item Vendor Location、Simple Tweaks 相关项），建议避免重复开启。</source>
+        <target>충돌 플러그인: Omni와 툴팁 또는 기능이 겹치는 플러그인(Price Insight, Item Vendor Location, Simple Tweaks 일부 항목 등)도 함께 표시되어 중복 활성화를 방지할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsDep.Intro" xml:space="preserve">
+        <source>主界面已自动展开“插件设置”中的“插件依赖”区域，用于集中核对 Omni 所需的第三方前置插件与冲突项：</source>
+        <target>'플러그인 설정'의 '플러그인 의존성' 영역을 자동으로 펼쳤습니다. Omni에 필요한 선행 플러그인과 충돌 항목을 여기서 확인할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsDep.Required" xml:space="preserve">
+        <source>必需与前置依赖：自动寻路、刷本、战斗循环等模块依赖对应第三方插件（如 vnavmesh CN、AutoDuty CN、BossMod Reborn 等）；此处会实时显示安装与启用状态，可直接跳转获取。</source>
+        <target>필수 및 선행 의존성: 자동 길찾기, 임무 자동화, 전투 보조 모듈은 vnavmesh CN, AutoDuty CN, BossMod Reborn 등 서드파티 플러그인이 필요합니다. 설치·활성화 상태 확인과 페이지 이동을 바로 할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsRec.CalloutAbortKey" xml:space="preserve">
+        <source>自动化全局中断按键</source>
+        <target>자동화 전역 중단 키</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsRec.CalloutRecommended" xml:space="preserve">
+        <source>默认开启，请勿随意关闭</source>
+        <target>기본 활성화 — 임의로 끄지 마세요</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsRec.Intro" xml:space="preserve">
+        <source>主界面已切换到“插件设置”的“交互与功能”卡片，请重点留意高亮标注的“推荐功能”开关：</source>
+        <target>'플러그인 설정'의 상호작용 및 기능 카드를 표시했습니다. 강조 표시된 '추천 기능' 스위치를 꼭 확인하세요.</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsRec.Warning" xml:space="preserve">
+        <source>重要提示：“推荐功能”默认处于开启状态，其中每个默认开启的功能都是 Omni 正常运行期间依赖的基础组件（悬停右侧 i 图标可查看清单）。关闭后可能导致其他功能异常或无法使用，不了解具体作用时请勿关闭。</source>
+        <target>중요 안내: '추천 기능'은 기본으로 켜져 있으며, 포함된 각 기능은 Omni가 정상 작동하는 데 필요한 핵심 기반 구성 요소입니다(오른쪽 i 아이콘에서 목록 확인 가능). 끄면 다른 기능이 오작동할 수 있으므로 내용을 정확히 알지 못할 경우 끄지 마세요.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Step.Launcher.Title" xml:space="preserve">
+        <source>悬浮图标与基础外观</source>
+        <target>플로팅 아이콘 및 기본 외형</target>
+      </trans-unit>
+      <trans-unit id="Guide.Step.Navigation.Title" xml:space="preserve">
+        <source>主界面导航与更新日志</source>
+        <target>메인 화면 및 업데이트 내역</target>
+      </trans-unit>
+      <trans-unit id="Guide.Step.SettingsDep.Title" xml:space="preserve">
+        <source>插件依赖与冲突检查</source>
+        <target>의존성 및 충돌 확인</target>
+      </trans-unit>
+      <trans-unit id="Guide.Step.SettingsRec.Title" xml:space="preserve">
+        <source>推荐功能与安全中断</source>
+        <target>추천 기능 및 안전 중단</target>
+      </trans-unit>
+      <trans-unit id="Guide.Step.TreeHouse.Title" xml:space="preserve">
+        <source>树树妙妙屋卡片演练</source>
+        <target>트리하우스 카드 실습</target>
+      </trans-unit>
+      <trans-unit id="Guide.Step.Verify.Title" xml:space="preserve">
+        <source>验证管理与完成引导</source>
+        <target>인증 관리 및 완료</target>
+      </trans-unit>
+      <trans-unit id="Guide.StepCounter" xml:space="preserve">
+        <source>步骤 {0} / {1}</source>
+        <target>단계 {0} / {1}</target>
+      </trans-unit>
+      <trans-unit id="Guide.Title" xml:space="preserve">
+        <source>新手引导</source>
+        <target>초보자 가이드</target>
+      </trans-unit>
+      <trans-unit id="Guide.Tools.CommandTip" xml:space="preserve">
+        <source>常用命令：/omni 开关主窗口，/omni 搜索 &lt;模块名称&gt; 快速定位功能，/omni 帮助 查看全部命令。</source>
+        <target>자주 쓰는 명령어: /omni 메인 창 열기/닫기, /omni search &lt;모듈명&gt; 모듈 검색, /omni help 전체 명령어 보기.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.BarsTooltip" xml:space="preserve">
+        <source>悬停展开快捷菜单（重置设置、复制模块名、反馈等）</source>
+        <target>마우스를 올리면 빠른 메뉴(설정 초기화, 모듈 이름 복사, 피드백 등)가 펼쳐집니다</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.CalloutEnable" xml:space="preserve">
+        <source>勾选启用模块</source>
+        <target>체크하여 활성화</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.CalloutExpand" xml:space="preserve">
+        <source>点击标题或卡片展开设置</source>
+        <target>카드를 눌러 설정 펼치기</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.CalloutFavorite" xml:space="preserve">
+        <source>点击收藏胶囊</source>
+        <target>즐겨찾기 버튼 클릭</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.CalloutPrereq" xml:space="preserve">
+        <source>开启前置推荐功能</source>
+        <target>선행 추천 기능 활성화</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Done" xml:space="preserve">
+        <source>树树妙妙屋卡片操作已全部完成，点击“下一步”继续。</source>
+        <target>트리하우스 카드 실습을 모두 마쳤습니다. '다음'을 눌러 계속하세요.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Empty" xml:space="preserve">
+        <source>当前筛选条件下没有匹配的示例模块。</source>
+        <target>현재 필터 조건과 일치하는 예시 모듈이 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Fake1.Desc" xml:space="preserve">
+        <source>装备耐久低于阈值时自动执行修理，可展开下方配置调整阈值，配合底部前置推荐功能一起使用。</source>
+        <target>장비 내구도가 기준치 이하로 내려가면 자동으로 수리합니다. 설정을 펼쳐 조정하고 하단 선행 추천 기능과 함께 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Fake1.Title" xml:space="preserve">
+        <source>自动修理（示例）</source>
+        <target>자동 수리(예시)</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Fake2.Desc" xml:space="preserve">
+        <source>在小地图上补充显示采集点、传送点等实用标记。</source>
+        <target>미니맵에 채집 지점과 에테라이트 등 유용한 표시를 추가로 나타냅니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Fake2.Title" xml:space="preserve">
+        <source>小地图扩展信息（示例）</source>
+        <target>미니맵 확장 정보(예시)</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Fake3.Desc" xml:space="preserve">
+        <source>消耗品或食物数量不足时在界面弹出提醒。</source>
+        <target>소모품이나 음식 수량이 부족할 때 화면에 알림을 표시합니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Fake3.Title" xml:space="preserve">
+        <source>低库存提醒（示例）</source>
+        <target>재고 부족 알림(예시)</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.FakePrereq.Desc" xml:space="preserve">
+        <source>示例前置推荐功能：实际使用中，卡片底部“推荐”栏显示的前置模块开启后，主功能才能发挥完整效果。</source>
+        <target>예시 선행 추천 기능: 실제 사용 시 카드 하단 '추천' 영역의 선행 모듈을 활성화해야 주 기능이 온전히 작동합니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.FakePrereq.Title" xml:space="preserve">
+        <source>前置自动寻路（示例）</source>
+        <target>선행 자동 이동(예시)</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.FakeSetting.AutoTrigger" xml:space="preserve">
+        <source>进入副本前自动检查</source>
+        <target>임무 입장 전 자동 확인</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.FakeSetting.ShowBadge" xml:space="preserve">
+        <source>显示扩展标签</source>
+        <target>확장 배지 표시</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.FakeSetting.Threshold" xml:space="preserve">
+        <source>触发耐久阈值</source>
+        <target>수리 실행 내구도 기준</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Intro" xml:space="preserve">
+        <source>演练沙盒，不影响真实配置，请按提示依次完成4项操作：</source>
+        <target>연습 샌드박스(실제 설정에 영향 없음). 안내에 따라 4가지 조작을 순서대로 완료하세요.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.PrereqNote" xml:space="preserve">
+        <source>提示：部分功能需要开启卡片底部“推荐”栏里的前置推荐功能才能正常生效，点击芯片左侧小勾即可直接启用。</source>
+        <target>안내: 일부 기능은 카드 하단 '추천' 영역의 선행 추천 기능을 켜야 정상 작동합니다. 칩 왼쪽 체크박스를 눌러 바로 활성화할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.TaskEnable" xml:space="preserve">
+        <source>1. 启用模块</source>
+        <target>1. 모듈 켜기</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.TaskExpand" xml:space="preserve">
+        <source>3. 点击卡片展开配置</source>
+        <target>3. 카드 펼치기</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.TaskFavorite" xml:space="preserve">
+        <source>4. 收藏模块</source>
+        <target>4. 즐겨찾기</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.TaskPrereq" xml:space="preserve">
+        <source>2. 开启底部前置推荐</source>
+        <target>2. 선행 기능 켜기</target>
+      </trans-unit>
+      <trans-unit id="Guide.Verify.CalloutSteps" xml:space="preserve">
+        <source>按此 4 步完成账号验证</source>
+        <target>이 4단계로 계정 인증 완료</target>
+      </trans-unit>
+      <trans-unit id="Guide.Verify.CalloutToolbar" xml:space="preserve">
+        <source>加入 Discord 与刷新验证状态</source>
+        <target>Discord 참여 및 인증 상태 새로고침</target>
+      </trans-unit>
+      <trans-unit id="Guide.Verify.HowTo" xml:space="preserve">
+        <source>验证方法：1. 点击主界面顶部“Discord”按钮加入社区；2. 在下方复制机器码或账号凭证；3. 前往 Discord 验证频道提交；4. 返回点击顶部右侧的刷新图标即可生效。</source>
+        <target>인증 방법: 1. 상단 Discord 버튼을 눌러 커뮤니티에 참여하세요. 2. 아래에서 기기 또는 계정 인증 코드를 복사하세요. 3. Discord 인증 채널에 제출하세요. 4. 오른쪽 위 새로고침 아이콘을 누르면 적용됩니다.</target>
+      </trans-unit>
       <trans-unit id="HideMinimapIconsDescription" xml:space="preserve">
         <source>隐藏或缩放小地图和展开地图的图标，支持以太水晶图标置顶。</source>
         <target>미니맵과 지도의 아이콘을 숨기거나 크기를 조정하며 에테라이트 아이콘을 맨 위에 표시할 수 있습니다.</target>
@@ -18241,6 +18521,10 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
         <source>标准模式</source>
         <target>표준 모드</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.OpenGuideButton" xml:space="preserve">
+        <source>新手引导</source>
+        <target>초보자 가이드</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.PluginConfig" xml:space="preserve">
         <source>插件配置</source>
         <target>플러그인 설정</target>
@@ -18248,6 +18532,14 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
       <trans-unit id="Settings.Ui.PluginConfig.Open" xml:space="preserve">
         <source>配置文件夹</source>
         <target>설정 폴더</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.PreventAFK" xml:space="preserve">
+        <source>防止暂离状态</source>
+        <target>자리 비움 방지</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.PreventAFK.Help" xml:space="preserve">
+        <source>禁用暂离状态计时器，避免在线状态被自动切换、因长时间无操作被移出副本或在标题界面自动播放版本动画；移动时自动取消暂离状态。</source>
+        <target>자리 비움 타이머를 비활성화하여 온라인 상태 자동 전환, 미조작으로 인한 임무 퇴장, 타이틀 화면 데모 자동 재생을 방지합니다. 이동 시 자리 비움 상태를 자동으로 해제합니다.</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.RecommendedFeatures" xml:space="preserve">
         <source>推荐功能</source>
@@ -24991,6 +25283,22 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>切到后台后保留 3D 游戏画面，仅通过休眠锁定后台帧率；适合副屏观察画面，省电幅度弱于极速省电。</source>
         <target>3D 화면을 유지한 채 백그라운드 프레임률만 제한합니다. 보조 모니터로 화면을 확인할 때 적합하며, 절전 효과는 3D 렌더링 끄기보다 적습니다.</target>
       </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS" xml:space="preserve">
+        <source>前台帧率限制</source>
+        <target>포그라운드 FPS 제한</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS.Help" xml:space="preserve">
+        <source>限制游戏处于前台时的最高帧率（0 到当前显示器刷新率 {0} Hz）。设为 0（不限制）或拉至最右（无限制）时不限制前台帧率。</source>
+        <target>게임이 포그라운드에 있을 때의 최대 프레임률을 제한합니다(0부터 현재 모니터 주사율 {0} Hz까지). 0(제한 없음) 또는 맨 오른쪽(무제한)으로 두면 제한하지 않습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS.UnlimitedLeft" xml:space="preserve">
+        <source>不限制</source>
+        <target>제한 없음</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS.UnlimitedRight" xml:space="preserve">
+        <source>无限制</source>
+        <target>무제한</target>
+      </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.TargetFPS" xml:space="preserve">
         <source>后台帧率限制</source>
         <target>백그라운드 FPS 제한</target>
@@ -25030,6 +25338,20 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.BackgroundPowerSaver.ShowBlackScreenNotice.Help" xml:space="preserve">
         <source>关闭 3D 渲染期间，在游戏画面顶部显示一条不拦截操作的提示条，避免副屏看到纯黑画面误以为游戏卡死。</source>
         <target>3D 렌더링이 꺼진 동안 입력을 가로채지 않는 안내 배너를 상단에 표시해 검은 화면을 프리징으로 오해하지 않도록 합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ShowDtrBar" xml:space="preserve">
+        <source>显示 DTR 信息栏</source>
+        <target>DTR 정보바 표시</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ShowDtrBar.Help" xml:space="preserve">
+        <source>在服务器信息栏显示当前实时帧率，左键点击可弹出快捷面板切换省电模式并调整后台帧率限制。</source>
+        <target>서버 정보바에 현재 실시간 FPS를 표시합니다. 좌클릭으로 빠른 제어 패널을 열어 절전 모드를 전환하고 백그라운드 FPS 제한을 조절할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.DtrTooltip" xml:space="preserve">
+        <source>后台省电：{0}（目标 {1} FPS）
+左键：打开快捷控制面板</source>
+        <target>백그라운드 절전: {0} (목표 {1} FPS)
+좌클릭: 빠른 제어 패널 열기</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.BannerText" xml:space="preserve">
         <source>后台省电中：已关闭 3D 渲染（目标 {0} FPS），切回游戏窗口后自动恢复</source>
@@ -25097,9 +25419,9 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Settings.CollectionTracking.ExchangeCollectibles.Help" xml:space="preserve">
         <source>在可兑换坐骑、宠物、乐谱等收藏品的代币悬浮窗显示收录进度；
-比如“稀少神典石”会列出未收录的兑换项；仅用于兑换收藏品的代币全部收录后，悬浮窗图标也会标上收录角标。</source>
+比如“稀少神典石”会列出未收录的兑换项；可兑换收藏品全部收录后，悬浮窗图标也会标上收录角标。</source>
         <target>탈것, 꼬마 친구, 악보 등 수집품으로 교환할 수 있는 토큰 툴팁에 수집 현황을 표시합니다.
-미수집 교환 품목을 안내하며, 수집품만 교환할 수 있는 토큰은 모두 모으면 툴팁 아이콘에도 수집 배지가 표시됩니다.</target>
+미수집 교환 품목을 안내하며, 교환 가능한 수집품을 모두 모으면 툴팁 아이콘에도 수집 배지가 표시됩니다.</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionTracking.CraftableCollectibles" xml:space="preserve">
         <source>专属收藏制作素材</source>

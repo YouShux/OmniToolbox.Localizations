@@ -15039,6 +15039,286 @@ and add a text hint.</target>
         <source>同步显示装备幻化名</source>
         <target>Show Equipment Glamour Names</target>
       </trans-unit>
+      <trans-unit id="Guide.Action.CompleteTasksHint" xml:space="preserve">
+        <source>请先完成当前步骤的引导操作</source>
+        <target>Complete the current guided actions first</target>
+      </trans-unit>
+      <trans-unit id="Guide.Action.Finish" xml:space="preserve">
+        <source>完成引导</source>
+        <target>Finish Guide</target>
+      </trans-unit>
+      <trans-unit id="Guide.Action.Next" xml:space="preserve">
+        <source>下一步</source>
+        <target>Next</target>
+      </trans-unit>
+      <trans-unit id="Guide.Action.Previous" xml:space="preserve">
+        <source>上一步</source>
+        <target>Previous</target>
+      </trans-unit>
+      <trans-unit id="Guide.Finish.AuthActive" xml:space="preserve">
+        <source>当前账号已处于授权可用状态。点击“完成引导”后即可直接进入“树树妙妙屋”启用所需功能。</source>
+        <target>Your account is authorized. Click Finish Guide to head straight to Tree House and enable modules.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Finish.AuthInactive" xml:space="preserve">
+        <source>当前账号尚未激活验证：基础与公开功能可立即使用，受限模块需先在左侧高亮的“验证管理”页面完成激活。</source>
+        <target>Your account is not yet verified. Basic and public features are ready now; restricted modules require activation on the highlighted Verification page.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Finish.ChangelogAndReplay" xml:space="preserve">
+        <source>更新日志入口：点击主窗口侧边栏的版本号（含 NEW! 提示）随时打开；想重看本引导，可在“插件设置”底部点击“新手引导”。</source>
+        <target>Changelog: click the version number (with NEW! badge) in the sidebar anytime. To replay this guide later, click Getting Started at the bottom of Plugin Settings.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.BlockHint" xml:space="preserve">
+        <source>新手引导进行中：请先关闭主窗口，或再次左键悬浮图标以继续。</source>
+        <target>Guide active: close the main window or left-click the floating icon again to continue.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.CalloutClose" xml:space="preserve">
+        <source>点击此处关闭主窗口</source>
+        <target>Click here to close</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.CalloutIcon" xml:space="preserve">
+        <source>左键开关 · 右键拖动</source>
+        <target>Left-click toggle · Right-drag move</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.Done" xml:space="preserve">
+        <source>悬浮图标操作已完成，点击“下一步”继续。</source>
+        <target>Floating icon practice complete. Click Next to continue.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.Intro" xml:space="preserve">
+        <source>屏幕上的 Omni 悬浮图标是快捷入口：左键打开或关闭主窗口，右键按住可自由拖动位置，也可随时在聊天栏输入 /omni 开关主窗口。</source>
+        <target>The floating Omni icon on screen is your quick entry point: left-click to toggle the main window, right-click and drag to reposition it, or type /omni in chat anytime.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.PreviewNote" xml:space="preserve">
+        <source>当前已临时显示悬浮图标用于演示；之后可在“插件设置”中随时开启或关闭“图标UI”。</source>
+        <target>The floating icon is temporarily shown for this step. You can toggle Plugin Icon UI anytime in Plugin Settings.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.TaskDrag" xml:space="preserve">
+        <source>右键按住悬浮图标并拖动到顺手的位置</source>
+        <target>Right-click and drag the floating icon to a convenient spot</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.TaskToggle" xml:space="preserve">
+        <source>左键点击悬浮图标打开主窗口，然后再将其关闭</source>
+        <target>Left-click the floating icon to open the main window, then close it</target>
+      </trans-unit>
+      <trans-unit id="Guide.Launcher.TaskToggleOpened" xml:space="preserve">
+        <source>（已打开，请关闭主窗口）</source>
+        <target>(Opened — now close the main window)</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.CalloutChangelog" xml:space="preserve">
+        <source>点版本号进入更新日志</source>
+        <target>Click version for Changelog</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.ChangelogTip" xml:space="preserve">
+        <source>侧边栏入口：点击左上方版本号（含 NEW! 提示）可随时进入“更新日志”界面；点击 Logo 访问 Discord，点击标题打开 GitHub。</source>
+        <target>Sidebar shortcuts: click the version number (with NEW! badge) to open the Changelog anytime; click the logo for Discord or the title for GitHub.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.Collection.Desc" xml:space="preserve">
+        <source>自动同步角色已解锁的坐骑、宠物、乐谱、时尚配饰与古武进度，支持按版本与未获取筛选，并可在查看来源后联动传送模块就近前往。</source>
+        <target>Automatically syncs unlocked mounts, minions, orchestrion rolls, fashion accessories, and relic progress with patch/missing filters and direct teleport integration.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.ItemSearch.Desc" xml:space="preserve">
+        <source>模糊查询物品，悬停可快速预览属性与持有量，点击打开完整详情窗查看来源、制作树、兑换关系与市场参考价；右键支持试穿、复制名称或一键加入监控。</source>
+        <target>Fuzzy-search items, hover for quick stats and owned counts, click for full sources, crafting trees, exchanges, and market prices, or right-click to try on, copy name, or add to Monitor.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.LiveIntro" xml:space="preserve">
+        <source>主窗口已展开，点击下方标签可在真实主界面上实时切换并查看对应页面功能：</source>
+        <target>The main window is now open. Click any tab below to preview it live on the real interface:</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.Monitor.Desc" xml:space="preserve">
+        <source>将常用爆发药、食物或制作材料加入监控清单，统一查看多角色余量、低库存提醒并触发补货；内置货币账本可追踪金币与各类代币收支。</source>
+        <target>Track potions, food, or crafting materials across characters with low-stock alerts and quick restocking, alongside a currency ledger for gil and tomestones.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.Settings.Desc" xml:space="preserve">
+        <source>集中管理语言、主题、字体、悬浮图标、全局打断热键、默认推荐功能开关、插件依赖检查以及在线/本地模块。</source>
+        <target>Configure language, theme, font, floating icon, global abort keys, Recommended Features toggle, plugin dependency checks, and online/local modules.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.TreeHouse.Desc" xml:space="preserve">
+        <source>插件核心功能中心，集中开关、配置、搜索和收藏所有内置、在线与本地模块；下一步将在 1:1 沙盒中亲手体验。</source>
+        <target>The core module hub to toggle, configure, search, and favorite built-in, online, and local modules. You will practice with its 1:1 card layout in the next step.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.Verify.Desc" xml:space="preserve">
+        <source>查看当前账号授权状态、到期时间，并按步骤复制凭证完成验证激活。</source>
+        <target>Check your authorization status and expiration time, and copy credentials to activate your account.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Settings.SafetyTip" xml:space="preserve">
+        <source>安全中断：自动化功能运行期间，随时按住上方高亮的“交互按键（键鼠）”或对应手柄按键，即可立刻中断当前自动寻路与操作。</source>
+        <target>Safety abort: while any automation is running, hold the highlighted Interaction Key (Keyboard/Mouse) or your gamepad abort buttons to stop pathing and actions immediately.</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsDep.CalloutRequirements" xml:space="preserve">
+        <source>查看必需插件与冲突插件</source>
+        <target>Required &amp; conflicting plugins</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsDep.Conflicts" xml:space="preserve">
+        <source>冲突插件：下方同时列出与 Omni 存在悬浮提示或功能重叠的插件（如 Price Insight、Item Vendor Location、Simple Tweaks 相关项），建议避免重复开启。</source>
+        <target>Conflicting plugins: plugins with overlapping tooltips or features (such as Price Insight, Item Vendor Location, and specific Simple Tweaks options) are also listed here to prevent duplication.</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsDep.Intro" xml:space="preserve">
+        <source>主界面已自动展开“插件设置”中的“插件依赖”区域，用于集中核对 Omni 所需的第三方前置插件与冲突项：</source>
+        <target>The Plugin Requirements section in Plugin Settings is now expanded on screen to check third-party dependencies and conflicts:</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsDep.Required" xml:space="preserve">
+        <source>必需与前置依赖：自动寻路、刷本、战斗循环等模块依赖对应第三方插件（如 vnavmesh CN、AutoDuty CN、BossMod Reborn 等）；此处会实时显示安装与启用状态，可直接跳转获取。</source>
+        <target>Required dependencies: pathing, duty automation, and combat modules rely on companion plugins (such as vnavmesh CN, AutoDuty CN, and BossMod Reborn). Their live install/enabled status and repository links are shown here.</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsRec.CalloutAbortKey" xml:space="preserve">
+        <source>自动化全局中断按键</source>
+        <target>Global automation abort key</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsRec.CalloutRecommended" xml:space="preserve">
+        <source>默认开启，请勿随意关闭</source>
+        <target>Enabled by default — keep on</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsRec.Intro" xml:space="preserve">
+        <source>主界面已切换到“插件设置”的“交互与功能”卡片，请重点留意高亮标注的“推荐功能”开关：</source>
+        <target>The main window is now showing the Interaction &amp; Features card in Plugin Settings. Pay special attention to the highlighted Recommended Features toggle:</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsRec.Warning" xml:space="preserve">
+        <source>重要提示：“推荐功能”默认处于开启状态，其中每个默认开启的功能都是 Omni 正常运行期间依赖的基础组件（悬停右侧 i 图标可查看清单）。关闭后可能导致其他功能异常或无法使用，不了解具体作用时请勿关闭。</source>
+        <target>Important: Recommended Features is enabled by default. Every module enabled under it provides core capabilities Omni relies on during normal operation (hover the info icon for the full list). Disabling it may break other features—do not turn it off unless you know the impact.</target>
+      </trans-unit>
+      <trans-unit id="Guide.Step.Launcher.Title" xml:space="preserve">
+        <source>悬浮图标与基础外观</source>
+        <target>Floating Icon &amp; Appearance</target>
+      </trans-unit>
+      <trans-unit id="Guide.Step.Navigation.Title" xml:space="preserve">
+        <source>主界面导航与更新日志</source>
+        <target>Main Interface &amp; Changelog</target>
+      </trans-unit>
+      <trans-unit id="Guide.Step.SettingsDep.Title" xml:space="preserve">
+        <source>插件依赖与冲突检查</source>
+        <target>Dependencies &amp; Conflicts</target>
+      </trans-unit>
+      <trans-unit id="Guide.Step.SettingsRec.Title" xml:space="preserve">
+        <source>推荐功能与安全中断</source>
+        <target>Recommended Features &amp; Abort</target>
+      </trans-unit>
+      <trans-unit id="Guide.Step.TreeHouse.Title" xml:space="preserve">
+        <source>树树妙妙屋卡片演练</source>
+        <target>Tree House Card Sandbox</target>
+      </trans-unit>
+      <trans-unit id="Guide.Step.Verify.Title" xml:space="preserve">
+        <source>验证管理与完成引导</source>
+        <target>Verification &amp; Finish</target>
+      </trans-unit>
+      <trans-unit id="Guide.StepCounter" xml:space="preserve">
+        <source>步骤 {0} / {1}</source>
+        <target>Step {0} / {1}</target>
+      </trans-unit>
+      <trans-unit id="Guide.Title" xml:space="preserve">
+        <source>新手引导</source>
+        <target>Getting Started</target>
+      </trans-unit>
+      <trans-unit id="Guide.Tools.CommandTip" xml:space="preserve">
+        <source>常用命令：/omni 开关主窗口，/omni 搜索 &lt;模块名称&gt; 快速定位功能，/omni 帮助 查看全部命令。</source>
+        <target>Useful commands: /omni toggles the main window, /omni search &lt;module name&gt; locates a module, and /omni help lists all commands.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.BarsTooltip" xml:space="preserve">
+        <source>悬停展开快捷菜单（重置设置、复制模块名、反馈等）</source>
+        <target>Hover to expand quick actions (reset settings, copy module name, feedback)</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.CalloutEnable" xml:space="preserve">
+        <source>勾选启用模块</source>
+        <target>Check to enable</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.CalloutExpand" xml:space="preserve">
+        <source>点击标题或卡片展开设置</source>
+        <target>Click card to expand settings</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.CalloutFavorite" xml:space="preserve">
+        <source>点击收藏胶囊</source>
+        <target>Click favorite pill</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.CalloutPrereq" xml:space="preserve">
+        <source>开启前置推荐功能</source>
+        <target>Enable prerequisite module</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Done" xml:space="preserve">
+        <source>树树妙妙屋卡片操作已全部完成，点击“下一步”继续。</source>
+        <target>All Tree House card actions complete. Click Next to continue.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Empty" xml:space="preserve">
+        <source>当前筛选条件下没有匹配的示例模块。</source>
+        <target>No sample modules match the current filter.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Fake1.Desc" xml:space="preserve">
+        <source>装备耐久低于阈值时自动执行修理，可展开下方配置调整阈值，配合底部前置推荐功能一起使用。</source>
+        <target>Automatically repairs gear below the durability threshold. Expand to configure and pair with the prerequisite module below.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Fake1.Title" xml:space="preserve">
+        <source>自动修理（示例）</source>
+        <target>Auto Repair (Sample)</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Fake2.Desc" xml:space="preserve">
+        <source>在小地图上补充显示采集点、传送点等实用标记。</source>
+        <target>Displays additional gathering nodes and aetheryte markers on the minimap.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Fake2.Title" xml:space="preserve">
+        <source>小地图扩展信息（示例）</source>
+        <target>Extra Minimap Info (Sample)</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Fake3.Desc" xml:space="preserve">
+        <source>消耗品或食物数量不足时在界面弹出提醒。</source>
+        <target>Shows a reminder when consumables or food run low.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Fake3.Title" xml:space="preserve">
+        <source>低库存提醒（示例）</source>
+        <target>Low Stock Reminder (Sample)</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.FakePrereq.Desc" xml:space="preserve">
+        <source>示例前置推荐功能：实际使用中，卡片底部“推荐”栏显示的前置模块开启后，主功能才能发挥完整效果。</source>
+        <target>Sample prerequisite module: in real usage, enabling prerequisite modules listed in the card's bottom Recommended strip unlocks the main module's full behavior.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.FakePrereq.Title" xml:space="preserve">
+        <source>前置自动寻路（示例）</source>
+        <target>Prerequisite Auto-Path (Sample)</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.FakeSetting.AutoTrigger" xml:space="preserve">
+        <source>进入副本前自动检查</source>
+        <target>Check automatically before entering duties</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.FakeSetting.ShowBadge" xml:space="preserve">
+        <source>显示扩展标签</source>
+        <target>Show extended badges</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.FakeSetting.Threshold" xml:space="preserve">
+        <source>触发耐久阈值</source>
+        <target>Durability threshold</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.Intro" xml:space="preserve">
+        <source>演练沙盒，不影响真实配置，请按提示依次完成4项操作：</source>
+        <target>Practice sandbox (does not affect real settings). Follow the prompts to complete these 4 actions:</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.PrereqNote" xml:space="preserve">
+        <source>提示：部分功能需要开启卡片底部“推荐”栏里的前置推荐功能才能正常生效，点击芯片左侧小勾即可直接启用。</source>
+        <target>Note: some modules require prerequisite recommended modules shown in the card's bottom strip to work properly. Click the chip checkbox to enable them directly.</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.TaskEnable" xml:space="preserve">
+        <source>1. 启用模块</source>
+        <target>1. Enable module</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.TaskExpand" xml:space="preserve">
+        <source>3. 点击卡片展开配置</source>
+        <target>3. Click card to expand</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.TaskFavorite" xml:space="preserve">
+        <source>4. 收藏模块</source>
+        <target>4. Favorite module</target>
+      </trans-unit>
+      <trans-unit id="Guide.TreeHouse.TaskPrereq" xml:space="preserve">
+        <source>2. 开启底部前置推荐</source>
+        <target>2. Enable prerequisite</target>
+      </trans-unit>
+      <trans-unit id="Guide.Verify.CalloutSteps" xml:space="preserve">
+        <source>按此 4 步完成账号验证</source>
+        <target>Follow these 4 steps to verify</target>
+      </trans-unit>
+      <trans-unit id="Guide.Verify.CalloutToolbar" xml:space="preserve">
+        <source>加入 Discord 与刷新验证状态</source>
+        <target>Join Discord &amp; refresh status</target>
+      </trans-unit>
+      <trans-unit id="Guide.Verify.HowTo" xml:space="preserve">
+        <source>验证方法：1. 点击主界面顶部“Discord”按钮加入社区；2. 在下方复制机器码或账号凭证；3. 前往 Discord 验证频道提交；4. 返回点击顶部右侧的刷新图标即可生效。</source>
+        <target>How to verify: 1. Click the Discord button at the top to join; 2. Copy your machine or account credential below; 3. Submit it in the Discord verification channel; 4. Click the top-right Refresh button to activate.</target>
+      </trans-unit>
       <trans-unit id="HideMinimapIconsDescription" xml:space="preserve">
         <source>隐藏或缩放小地图和展开地图的图标，支持以太水晶图标置顶。</source>
         <target>Hide or resize minimap and full-map icons, and keep aetheryte icons on top.</target>
@@ -18241,6 +18521,10 @@ Quantities include stored and placed items. "-" means not read.</target>
         <source>标准模式</source>
         <target>Standard Mode</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.OpenGuideButton" xml:space="preserve">
+        <source>新手引导</source>
+        <target>Getting Started</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.PluginConfig" xml:space="preserve">
         <source>插件配置</source>
         <target>Plugin Configuration</target>
@@ -18248,6 +18532,14 @@ Quantities include stored and placed items. "-" means not read.</target>
       <trans-unit id="Settings.Ui.PluginConfig.Open" xml:space="preserve">
         <source>配置文件夹</source>
         <target>Config Folder</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.PreventAFK" xml:space="preserve">
+        <source>防止暂离状态</source>
+        <target>Prevent AFK</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.PreventAFK.Help" xml:space="preserve">
+        <source>禁用暂离状态计时器，避免在线状态被自动切换、因长时间无操作被移出副本或在标题界面自动播放版本动画；移动时自动取消暂离状态。</source>
+        <target>Disables AFK timers to prevent automatic Away status changes, inactivity kicks from duties, and title-screen demo playback. Automatically clears Away status when you move.</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.RecommendedFeatures" xml:space="preserve">
         <source>推荐功能</source>
@@ -24991,6 +25283,22 @@ Right-click: Open the Item Monitor tab.</target>
         <source>切到后台后保留 3D 游戏画面，仅通过休眠锁定后台帧率；适合副屏观察画面，省电幅度弱于极速省电。</source>
         <target>Keeps 3D rendering visible and only caps background frame rate. Useful for watching the game on a second monitor, with less power reduction than disabling 3D rendering.</target>
       </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS" xml:space="preserve">
+        <source>前台帧率限制</source>
+        <target>Foreground FPS Limit</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS.Help" xml:space="preserve">
+        <source>限制游戏处于前台时的最高帧率（0 到当前显示器刷新率 {0} Hz）。设为 0（不限制）或拉至最右（无限制）时不限制前台帧率。</source>
+        <target>Caps the maximum frame rate while the game is in the foreground (0 to current monitor refresh rate {0} Hz). Set to 0 (Unlimited) or drag to the right end (Uncapped) to disable foreground capping.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS.UnlimitedLeft" xml:space="preserve">
+        <source>不限制</source>
+        <target>Unlimited</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS.UnlimitedRight" xml:space="preserve">
+        <source>无限制</source>
+        <target>Uncapped</target>
+      </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.TargetFPS" xml:space="preserve">
         <source>后台帧率限制</source>
         <target>Background FPS Limit</target>
@@ -25030,6 +25338,20 @@ Recommended FPS by workload:
       <trans-unit id="Feature.BackgroundPowerSaver.ShowBlackScreenNotice.Help" xml:space="preserve">
         <source>关闭 3D 渲染期间，在游戏画面顶部显示一条不拦截操作的提示条，避免副屏看到纯黑画面误以为游戏卡死。</source>
         <target>Displays a click-through status banner at the top of the game viewport while 3D rendering is paused so a black window is not mistaken for a freeze.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ShowDtrBar" xml:space="preserve">
+        <source>显示 DTR 信息栏</source>
+        <target>Show DTR Bar Entry</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ShowDtrBar.Help" xml:space="preserve">
+        <source>在服务器信息栏显示当前实时帧率，左键点击可弹出快捷面板切换省电模式并调整后台帧率限制。</source>
+        <target>Displays current live FPS on the server info bar. Left-click to open a quick panel to switch power mode and adjust the background FPS limit.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.DtrTooltip" xml:space="preserve">
+        <source>后台省电：{0}（目标 {1} FPS）
+左键：打开快捷控制面板</source>
+        <target>Background Power Saver: {0} ({1} FPS cap)
+Left-click: Open quick control panel</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.BannerText" xml:space="preserve">
         <source>后台省电中：已关闭 3D 渲染（目标 {0} FPS），切回游戏窗口后自动恢复</source>
@@ -25097,9 +25419,9 @@ Once every collectible in a container's pool is collected, its tooltip icon also
       </trans-unit>
       <trans-unit id="Settings.CollectionTracking.ExchangeCollectibles.Help" xml:space="preserve">
         <source>在可兑换坐骑、宠物、乐谱等收藏品的代币悬浮窗显示收录进度；
-比如“稀少神典石”会列出未收录的兑换项；仅用于兑换收藏品的代币全部收录后，悬浮窗图标也会标上收录角标。</source>
+比如“稀少神典石”会列出未收录的兑换项；可兑换收藏品全部收录后，悬浮窗图标也会标上收录角标。</source>
         <target>Shows unlock progress in tooltips for tokens exchanged for mounts, minions, orchestrion rolls, and other collectibles.
-Mixed tokens list uncollected rewards; tokens that only exchange for collectibles also display a collection badge on their tooltip icon once complete.</target>
+Lists uncollected rewards and displays a collection badge on the tooltip icon once all exchangeable collectibles are obtained.</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionTracking.CraftableCollectibles" xml:space="preserve">
         <source>专属收藏制作素材</source>
