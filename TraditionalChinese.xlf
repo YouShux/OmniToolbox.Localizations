@@ -5780,9 +5780,17 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>探索操作未完成。</source>
         <target>探索操作未完成。</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.Granary.InsufficientCowries" xml:space="preserve">
+        <source>谢尔达莱青船币不足。</source>
+        <target>謝爾達萊青船幣不足。</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Granary.Interrupted" xml:space="preserve">
         <source>探索操作已停止。</source>
         <target>探索操作已停止。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.Granary.InventoryFull" xml:space="preserve">
+        <source>无人岛库存空间不足。</source>
+        <target>無人島庫存空間不足。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Granary.Locked" xml:space="preserve">
         <source>尚未解锁探索。</source>
@@ -5904,6 +5912,14 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>需备齐材料；应用后会替换未开始的生产日排班。</source>
         <target>需備齊材料；應用后會替換未開始的生產日排班。</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.MissingMaterialItem" xml:space="preserve">
+        <source>{0} ×{1:N0}</source>
+        <target>{0} ×{1:N0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.MissingMaterials" xml:space="preserve">
+        <source>缺少材料：{0}</source>
+        <target>缺少材料：{0}</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.NextWeek" xml:space="preserve">
         <source>下周</source>
         <target>下周</target>
@@ -5947,6 +5963,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoIslandSanctuary.PlanReady" xml:space="preserve">
         <source>计算完成，可应用。</source>
         <target>計算完成，可應用。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.PlanReadyMissingMaterials" xml:space="preserve">
+        <source>计算完成，缺少 {0:N0} 种材料（悬停查看）。</source>
+        <target>計算完成，缺少 {0:N0} 種材料（懸停查看）。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Prediction" xml:space="preserve">
         <source>收益为预测值，未扣材料成本。</source>
@@ -15446,6 +15466,14 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>添加小工具</source>
         <target>添加小工具</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.AdjustPosition" xml:space="preserve">
+        <source>调整位置</source>
+        <target>調整位置</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.AdjustPosition.Help" xml:space="preserve">
+        <source>进入可视化编辑模式，直接拖动各工具栏调整摆放位置，支持自动对齐与方向键微调。</source>
+        <target>進入可視化編輯模式，直接拖動各工具欄調整擺放位置，支持自動對齊與方向鍵微調。</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.Alignment" xml:space="preserve">
         <source>位置</source>
         <target>位置</target>
@@ -16120,6 +16148,34 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>隐藏原生信息栏</source>
         <target>隱藏原生信息欄</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditCenterH" xml:space="preserve">
+        <source>水平居中</source>
+        <target>水平居中</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditCenterV" xml:space="preserve">
+        <source>垂直居中</source>
+        <target>垂直居中</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditDone" xml:space="preserve">
+        <source>完成</source>
+        <target>完成</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditHint" xml:space="preserve">
+        <source>拖动工具栏移动位置 · 方向键 1px / Shift 10px 微调 · ESC 完成</source>
+        <target>拖動工具欄移動位置 · 方向鍵 1px / Shift 10px 微調 · ESC 完成</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditOrientation" xml:space="preserve">
+        <source>横 / 纵</source>
+        <target>橫 / 縱</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditReset" xml:space="preserve">
+        <source>重置位置</source>
+        <target>重置位置</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditTitle" xml:space="preserve">
+        <source>工具栏位置编辑</source>
+        <target>工具欄位置編輯</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.IconBrowser" xml:space="preserve">
         <source>选择图标</source>
         <target>選擇圖標</target>
@@ -16661,16 +16717,16 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>窗口</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TabAppearance" xml:space="preserve">
-        <source>外观与全局配色</source>
-        <target>外觀與全局配色</target>
+        <source>外观配色</source>
+        <target>外觀配色</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TabLayout" xml:space="preserve">
-        <source>位置与长度</source>
-        <target>位置與長度</target>
+        <source>位置布局</source>
+        <target>位置布局</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TabWidgets" xml:space="preserve">
-        <source>组件与配色</source>
-        <target>組件與配色</target>
+        <source>组件配色</source>
+        <target>組件配色</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TeleportPanel.AddFavorite" xml:space="preserve">
         <source>加入传送收藏夹</source>
@@ -23787,8 +23843,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>招募房屋傳送</target>
       </trans-unit>
       <trans-unit id="PerformanceOptimizationDescription" xml:space="preserve">
-        <source>针对游戏工作线程池、渲染对象遍历与中文字体查找进行无损画质 CPU 优化。</source>
-        <target>針對游戲工作線程池、渲染對象遍歷與中文字體查找進行無損畫質 CPU 優化。</target>
+        <source>针对游戏工作线程池、渲染对象遍历、字体排版与界面窗口检索进行无损画质 CPU 优化。</source>
+        <target>針對游戲工作線程池、渲染對象遍歷、字體排版與界面窗口檢索進行無損畫質 CPU 優化。</target>
       </trans-unit>
       <trans-unit id="PerformanceOptimizationTitle" xml:space="preserve">
         <source>性能优化</source>

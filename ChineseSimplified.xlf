@@ -3131,8 +3131,14 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
       <trans-unit id="Feature.AutoIslandSanctuary.Granary.Failed" xml:space="preserve">
         <source>探索操作未完成。</source>
       </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.Granary.InsufficientCowries" xml:space="preserve">
+        <source>谢尔达莱青船币不足。</source>
+      </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Granary.Interrupted" xml:space="preserve">
         <source>探索操作已停止。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.Granary.InventoryFull" xml:space="preserve">
+        <source>无人岛库存空间不足。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Granary.Locked" xml:space="preserve">
         <source>尚未解锁探索。</source>
@@ -3224,6 +3230,12 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
       <trans-unit id="Feature.AutoIslandSanctuary.Materials" xml:space="preserve">
         <source>需备齐材料；应用后会替换未开始的生产日排班。</source>
       </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.MissingMaterialItem" xml:space="preserve">
+        <source>{0} ×{1:N0}</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.MissingMaterials" xml:space="preserve">
+        <source>缺少材料：{0}</source>
+      </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.NextWeek" xml:space="preserve">
         <source>下周</source>
       </trans-unit>
@@ -3256,6 +3268,9 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.PlanReady" xml:space="preserve">
         <source>计算完成，可应用。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.PlanReadyMissingMaterials" xml:space="preserve">
+        <source>计算完成，缺少 {0:N0} 种材料（悬停查看）。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Prediction" xml:space="preserve">
         <source>收益为预测值，未扣材料成本。</source>
@@ -7982,6 +7997,12 @@ Mount（坐骑）、Retainer（雇员）等。</source>
       <trans-unit id="Feature.MultiToolbar.AddWidget" xml:space="preserve">
         <source>添加小工具</source>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.AdjustPosition" xml:space="preserve">
+        <source>调整位置</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.AdjustPosition.Help" xml:space="preserve">
+        <source>进入可视化编辑模式，直接拖动各工具栏调整摆放位置，支持自动对齐与方向键微调。</source>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.Alignment" xml:space="preserve">
         <source>位置</source>
       </trans-unit>
@@ -8482,6 +8503,27 @@ Mount（坐骑）、Retainer（雇员）等。</source>
       <trans-unit id="Feature.MultiToolbar.HideNativeInfoBar" xml:space="preserve">
         <source>隐藏原生信息栏</source>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditCenterH" xml:space="preserve">
+        <source>水平居中</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditCenterV" xml:space="preserve">
+        <source>垂直居中</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditDone" xml:space="preserve">
+        <source>完成</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditHint" xml:space="preserve">
+        <source>拖动工具栏移动位置 · 方向键 1px / Shift 10px 微调 · ESC 完成</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditOrientation" xml:space="preserve">
+        <source>横 / 纵</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditReset" xml:space="preserve">
+        <source>重置位置</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditTitle" xml:space="preserve">
+        <source>工具栏位置编辑</source>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.IconBrowser" xml:space="preserve">
         <source>选择图标</source>
       </trans-unit>
@@ -8883,13 +8925,13 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>窗口</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TabAppearance" xml:space="preserve">
-        <source>外观与全局配色</source>
+        <source>外观配色</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TabLayout" xml:space="preserve">
-        <source>位置与长度</source>
+        <source>位置布局</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TabWidgets" xml:space="preserve">
-        <source>组件与配色</source>
+        <source>组件配色</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TeleportPanel.AddFavorite" xml:space="preserve">
         <source>加入传送收藏夹</source>
@@ -18722,7 +18764,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>性能优化</source>
       </trans-unit>
       <trans-unit id="PerformanceOptimizationDescription" xml:space="preserve">
-        <source>针对游戏工作线程池、渲染对象遍历与中文字体查找进行无损画质 CPU 优化。</source>
+        <source>针对游戏工作线程池、渲染对象遍历、字体排版与界面窗口检索进行无损画质 CPU 优化。</source>
       </trans-unit>
       <trans-unit id="Feature.PerformanceOptimization.StatusPerformance" xml:space="preserve">
         <source>当前帧率：{0} FPS（P50 {1} · 1% Low {2} FPS）</source>

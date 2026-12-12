@@ -4182,9 +4182,17 @@ Mutually exclusive with Auto Purchase.</target>
         <source>探索操作未完成。</source>
         <target>Exploration operation incomplete.</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.Granary.InsufficientCowries" xml:space="preserve">
+        <source>谢尔达莱青船币不足。</source>
+        <target>Insufficient seafarer's cowries.</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Granary.Interrupted" xml:space="preserve">
         <source>探索操作已停止。</source>
         <target>Exploration operation stopped.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.Granary.InventoryFull" xml:space="preserve">
+        <source>无人岛库存空间不足。</source>
+        <target>Insufficient island inventory space.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Granary.Locked" xml:space="preserve">
         <source>尚未解锁探索。</source>
@@ -4306,6 +4314,14 @@ Mutually exclusive with Auto Purchase.</target>
         <source>需备齐材料；应用后会替换未开始的生产日排班。</source>
         <target>Prepare all materials. Applying the plan replaces schedules for production days that have not started.</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.MissingMaterialItem" xml:space="preserve">
+        <source>{0} ×{1:N0}</source>
+        <target>{0} ×{1:N0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.MissingMaterials" xml:space="preserve">
+        <source>缺少材料：{0}</source>
+        <target>Missing materials: {0}</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.NextWeek" xml:space="preserve">
         <source>下周</source>
         <target>Next Week</target>
@@ -4349,6 +4365,10 @@ Mutually exclusive with Auto Purchase.</target>
       <trans-unit id="Feature.AutoIslandSanctuary.PlanReady" xml:space="preserve">
         <source>计算完成，可应用。</source>
         <target>Calculation complete. Ready to apply.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIslandSanctuary.PlanReadyMissingMaterials" xml:space="preserve">
+        <source>计算完成，缺少 {0:N0} 种材料（悬停查看）。</source>
+        <target>Calculation complete. Missing {0:N0} materials (hover for details).</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Prediction" xml:space="preserve">
         <source>收益为预测值，未扣材料成本。</source>
@@ -10709,6 +10729,14 @@ Right-drag to move it</target>
         <source>添加小工具</source>
         <target>Add Widget</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.AdjustPosition" xml:space="preserve">
+        <source>调整位置</source>
+        <target>Adjust Position</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.AdjustPosition.Help" xml:space="preserve">
+        <source>进入可视化编辑模式，直接拖动各工具栏调整摆放位置，支持自动对齐与方向键微调。</source>
+        <target>Enter visual edit mode to drag toolbars directly into place with automatic alignment and arrow-key nudging.</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.Alignment" xml:space="preserve">
         <source>位置</source>
         <target>Location</target>
@@ -11379,6 +11407,34 @@ Right-click: clear the flag.</target>
         <source>隐藏原生信息栏</source>
         <target>Hide the Default Server Info Bar</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditCenterH" xml:space="preserve">
+        <source>水平居中</source>
+        <target>Center H</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditCenterV" xml:space="preserve">
+        <source>垂直居中</source>
+        <target>Center V</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditDone" xml:space="preserve">
+        <source>完成</source>
+        <target>Done</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditHint" xml:space="preserve">
+        <source>拖动工具栏移动位置 · 方向键 1px / Shift 10px 微调 · ESC 完成</source>
+        <target>Drag bars to move · Arrow keys 1px / Shift 10px · ESC to finish</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditOrientation" xml:space="preserve">
+        <source>横 / 纵</source>
+        <target>H / V</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditReset" xml:space="preserve">
+        <source>重置位置</source>
+        <target>Reset Position</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditTitle" xml:space="preserve">
+        <source>工具栏位置编辑</source>
+        <target>Toolbar Layout Edit</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.IconBrowser" xml:space="preserve">
         <source>选择图标</source>
         <target>Select Icon</target>
@@ -11920,16 +11976,16 @@ Right-click: interact with a summoning bell immediately. Disabled when other pla
         <target>Window</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TabAppearance" xml:space="preserve">
-        <source>外观与全局配色</source>
-        <target>Appearance &amp; Colors</target>
+        <source>外观配色</source>
+        <target>Appearance</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TabLayout" xml:space="preserve">
-        <source>位置与长度</source>
-        <target>Position &amp; Size</target>
+        <source>位置布局</source>
+        <target>Layout</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TabWidgets" xml:space="preserve">
-        <source>组件与配色</source>
-        <target>Widgets &amp; Colors</target>
+        <source>组件配色</source>
+        <target>Widgets</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TeleportPanel.AddFavorite" xml:space="preserve">
         <source>加入传送收藏夹</source>
@@ -25652,8 +25708,8 @@ Standard recipes you have already crafted will show the same completion badge in
         <target>Performance Optimization</target>
       </trans-unit>
       <trans-unit id="PerformanceOptimizationDescription" xml:space="preserve">
-        <source>针对游戏工作线程池、渲染对象遍历与中文字体查找进行无损画质 CPU 优化。</source>
-        <target>Lossless CPU optimizations for the game's worker thread pool, render-object sync lists, and CJK font lookups.</target>
+        <source>针对游戏工作线程池、渲染对象遍历、字体排版与界面窗口检索进行无损画质 CPU 优化。</source>
+        <target>Lossless CPU optimizations for the game's worker thread pool, render-object sync lists, font shaping, and UI addon lookups.</target>
       </trans-unit>
       <trans-unit id="Feature.PerformanceOptimization.StatusPerformance" xml:space="preserve">
         <source>当前帧率：{0} FPS（P50 {1} · 1% Low {2} FPS）</source>
