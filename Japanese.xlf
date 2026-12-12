@@ -7190,6 +7190,74 @@ DOT/HOT の効果は平均 {0:F1} ポイントごとに 0.1% 上昇します。<
         <source>咏唱显示具体目的地</source>
         <target>詠唱中に具体的な目的地を表示</target>
       </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Anemos" xml:space="preserve">
+        <source>一键前往优雷卡常风之地</source>
+        <target>禁断の地 エウレカ：アネモス編へ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Auxesia" xml:space="preserve">
+        <source>一键前往奥克塞西亚行星</source>
+        <target>惑星アウクセシアへ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Bozja" xml:space="preserve">
+        <source>一键前往南方博兹雅战线</source>
+        <target>南方ボズヤ戦線へ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Diadem" xml:space="preserve">
+        <source>一键前往天上福地云冠群岛</source>
+        <target>ディアデム諸島へ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Firmament" xml:space="preserve">
+        <source>一键前往天穹街</source>
+        <target>蒼天街へ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Gangos" xml:space="preserve">
+        <source>一键前往甘戈斯</source>
+        <target>ガンゴッシュへ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Hydatos" xml:space="preserve">
+        <source>一键前往优雷卡丰水之地</source>
+        <target>禁断の地 エウレカ：ヒュダトス編へ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Island" xml:space="preserve">
+        <source>一键前往无名岛</source>
+        <target>名もなき島へ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.NorthHorn" xml:space="preserve">
+        <source>一键前往新月岛北部</source>
+        <target>蜃気楼の島 クレセントアイル：北征編へ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Oizys" xml:space="preserve">
+        <source>一键前往俄匊斯行星</source>
+        <target>惑星オイジュスへ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Pagos" xml:space="preserve">
+        <source>一键前往优雷卡恒冰之地</source>
+        <target>禁断の地 エウレカ：パゴス編へ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Phaenna" xml:space="preserve">
+        <source>一键前往法恩娜行星</source>
+        <target>惑星パエンナへ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.PhantomVillage" xml:space="preserve">
+        <source>一键前往幻境村</source>
+        <target>蜃気楼の町へ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Pyros" xml:space="preserve">
+        <source>一键前往优雷卡涌火之地</source>
+        <target>禁断の地 エウレカ：ピューロス編へ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Sinus" xml:space="preserve">
+        <source>一键前往憧憬湾</source>
+        <target>焦がれの入江へ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.SouthHorn" xml:space="preserve">
+        <source>一键前往新月岛南部</source>
+        <target>蜃気楼の島 クレセントアイル：南征編へ移動</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Zadnor" xml:space="preserve">
+        <source>一键前往扎杜诺尔高原</source>
+        <target>ザトゥノル高原へ移動</target>
+      </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.CustomIcons" xml:space="preserve">
         <source>自定义宏图标</source>
         <target>カスタムマクロアイコン</target>
@@ -10661,6 +10729,22 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
         <source>顶部</source>
         <target>上</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.AnchorCenter" xml:space="preserve">
+        <source>居中</source>
+        <target>中央</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.AnchorEnd" xml:space="preserve">
+        <source>末尾</source>
+        <target>終端</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.AnchorStart" xml:space="preserve">
+        <source>起始</source>
+        <target>始端</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.ApplyColorsToOthers" xml:space="preserve">
+        <source>覆盖其余组件</source>
+        <target>他のウィジェットに適用</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AudioAMB" xml:space="preserve">
         <source>环境音</source>
         <target>環境音</target>
@@ -10721,6 +10805,14 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
         <source>背景颜色</source>
         <target>背景色</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.BarAnchor" xml:space="preserve">
+        <source>停靠锚点</source>
+        <target>基準位置</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.BarAnchor.Help" xml:space="preserve">
+        <source>仅在按组件自适应模式下生效，决定工具栏沿停靠边的起始、居中或末尾位置。</source>
+        <target>「内容に合わせる」モードで有効です。ツールバーを配置辺の始端・中央・終端のどこに寄せるか決めます。</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarHorizontalOffset" xml:space="preserve">
         <source>水平偏移</source>
         <target>横方向オフセット</target>
@@ -10740,6 +10832,22 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
       <trans-unit id="Feature.MultiToolbar.BarRightMargin" xml:space="preserve">
         <source>右边距</source>
         <target>右余白</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.BarSizeFitContent" xml:space="preserve">
+        <source>按组件自适应</source>
+        <target>内容に合わせる</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.BarSizeFullEdge" xml:space="preserve">
+        <source>撑满整边</source>
+        <target>端まで広げる</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.BarSizeMode" xml:space="preserve">
+        <source>长度模式</source>
+        <target>長さモード</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.BarSizeMode.Help" xml:space="preserve">
+        <source>撑满整边会占满屏幕一侧；按组件自适应仅按当前组件数量和内容自动收缩，便于多条辅助栏错开摆放。</source>
+        <target>端まで広げると画面の端全体を占有します。内容に合わせると配置中のウィジェット分だけに収まり、複数の補助バーを重ならず配置できます。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BeastSize" xml:space="preserve">
         <source>魔兽</source>
@@ -10874,6 +10982,10 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
       <trans-unit id="Feature.MultiToolbar.CopyCollection" xml:space="preserve">
         <source>复制</source>
         <target>コピー</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.CopyColors" xml:space="preserve">
+        <source>复制配色</source>
+        <target>配色をコピー</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CtrlLeftCommand" xml:space="preserve">
         <source>Ctrl + 左键指令</source>
@@ -11505,6 +11617,10 @@ Ctrl+右クリック：お気に入りを再生。</target>
         <target>左クリック：オンラインステータスを開く。
 右クリック：プロフィールを開く。</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.PasteColors" xml:space="preserve">
+        <source>粘贴配色</source>
+        <target>配色を貼り付け</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PatchSummary.Empty" xml:space="preserve">
         <source>当前暂无版本摘要。</source>
         <target>現在表示できるパッチ概要はありません。</target>
@@ -11601,9 +11717,17 @@ Ctrl+左クリック：一度起動・停止。Ctrl+右クリック：有効・�
         <source>编辑配置名称</source>
         <target>設定名を編集</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.ResetAllWidgetColors" xml:space="preserve">
+        <source>全部恢复全局</source>
+        <target>すべて全体に戻す</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.ResetColors" xml:space="preserve">
         <source>重置</source>
         <target>リセット</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.ResetWidgetColors" xml:space="preserve">
+        <source>恢复全局</source>
+        <target>全体に戻す</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.RetainerCompleted" xml:space="preserve">
         <source>已完成</source>
@@ -11755,6 +11879,10 @@ Ctrl+左クリック：一度起動・停止。Ctrl+右クリック：有効・�
         <source>选择要加入的合集</source>
         <target>追加先のコレクションを選択</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.SelectWidgetHint" xml:space="preserve">
+        <source>点击上方任意组件以编辑名称、图标或单独配色。</source>
+        <target>上のウィジェットを選択すると、名前・アイコン・個別配色を編集できます。</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.ServerInfoBar" xml:space="preserve">
         <source>服务器信息栏</source>
         <target>サーバー情報バー</target>
@@ -11790,6 +11918,18 @@ Ctrl+左クリック：一度起動・停止。Ctrl+右クリック：有効・�
       <trans-unit id="Feature.MultiToolbar.StorageSettings.Window" xml:space="preserve">
         <source>窗口</source>
         <target>ウィンドウ</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TabAppearance" xml:space="preserve">
+        <source>外观与全局配色</source>
+        <target>外観と全体配色</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TabLayout" xml:space="preserve">
+        <source>位置与长度</source>
+        <target>配置と長さ</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TabWidgets" xml:space="preserve">
+        <source>组件与配色</source>
+        <target>ウィジェットと配色</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TeleportPanel.AddFavorite" xml:space="preserve">
         <source>加入传送收藏夹</source>
@@ -11882,6 +12022,30 @@ Ctrl+左クリック：一度起動・停止。Ctrl+右クリック：有効・�
       <trans-unit id="Feature.MultiToolbar.TeleportPanel.Settings" xml:space="preserve">
         <source>传送面板设置</source>
         <target>テレポパネルの設定</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TeleportPanel.Special" xml:space="preserve">
+        <source>特殊场景</source>
+        <target>特殊エリア</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TeleportPanel.SpecialCommandHint" xml:space="preserve">
+        <source>命令：{0}</source>
+        <target>コマンド：{0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TeleportPanel.SpecialFieldOperations" xml:space="preserve">
+        <source>特殊探索</source>
+        <target>特殊フィールド探索</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TeleportPanel.SpecialHomeWorldOnly" xml:space="preserve">
+        <source>需返回原始服务器后才能前往。</source>
+        <target>ホームワールドに戻ってから移動してください。</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TeleportPanel.SpecialLifestyle" xml:space="preserve">
+        <source>生活与探索</source>
+        <target>生活・開拓</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TeleportPanel.SpecialLocked" xml:space="preserve">
+        <source>尚未完成前置解锁条件。</source>
+        <target>前提クエストをまだ完了していません。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TeleportPanel.TeleportHelp" xml:space="preserve">
         <source>左键：点击传送到对应以太之光；</source>
@@ -11985,6 +12149,14 @@ Ctrl+左クリック：一度起動・停止。Ctrl+右クリック：有効・�
         <source>时钟</source>
         <target>時計</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.WidgetColorCustom" xml:space="preserve">
+        <source>独立配色</source>
+        <target>個別設定</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.WidgetColorGlobal" xml:space="preserve">
+        <source>跟随全局</source>
+        <target>全体に従う</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.WidgetCommandList" xml:space="preserve">
         <source>指令收纳</source>
         <target>コマンド収納</target>
@@ -12006,6 +12178,14 @@ Ctrl+左クリック：一度起動・停止。Ctrl+右クリック：有効・�
       <trans-unit id="Feature.MultiToolbar.WidgetCustomButton" xml:space="preserve">
         <source>自定义按钮</source>
         <target>カスタムボタン</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.WidgetCustomColors" xml:space="preserve">
+        <source>单独配色</source>
+        <target>個別配色</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.WidgetCustomColors.Help" xml:space="preserve">
+        <source>默认跟随全局配色；修改任意颜色后仅对当前组件生效，可复制并覆盖到本栏其余组件。</source>
+        <target>既定では全体配色に従います。色を変更するとこのウィジェットのみ上書きされ、コピーして同じバーの他ウィジェットへ適用できます。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.WidgetCustomDeliveries" xml:space="preserve">
         <source>老主顾</source>
@@ -12106,6 +12286,10 @@ Ctrl+左クリック：一度起動・停止。Ctrl+右クリック：有効・�
       <trans-unit id="Feature.MultiToolbar.WidgetSeparator" xml:space="preserve">
         <source>分隔符</source>
         <target>区切り文字</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.WidgetSide" xml:space="preserve">
+        <source>所在分区</source>
+        <target>配置エリア</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.WidgetSideCenter" xml:space="preserve">
         <source>中间</source>
@@ -15054,6 +15238,10 @@ Universalis のデータを使用するため、プレイヤーのアップロ�
       <trans-unit id="Guide.Action.Previous" xml:space="preserve">
         <source>上一步</source>
         <target>戻る</target>
+      </trans-unit>
+      <trans-unit id="Guide.Action.Skip" xml:space="preserve">
+        <source>跳过引导</source>
+        <target>ガイドをスキップ</target>
       </trans-unit>
       <trans-unit id="Guide.Finish.AuthActive" xml:space="preserve">
         <source>当前账号已处于授权可用状态。点击“完成引导”后即可直接进入“树树妙妙屋”启用所需功能。</source>
@@ -25458,6 +25646,30 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
 比如在制作笔记里做过“大圣水”，查看材料的配方列表时也会同步显示制作笔记同款完成角标。</source>
         <target>「この素材を使うレシピ」ウィンドウで、製作済みの通常レシピに完了チェックマークを表示します。
 製作手帳で一度製作した通常レシピには、素材のレシピ一覧でも同じ完了バッジが付きます。</target>
+      </trans-unit>
+      <trans-unit id="PerformanceOptimizationTitle" xml:space="preserve">
+        <source>性能优化</source>
+        <target>パフォーマンス最適化</target>
+      </trans-unit>
+      <trans-unit id="PerformanceOptimizationDescription" xml:space="preserve">
+        <source>针对游戏工作线程池、渲染对象遍历与中文字体查找进行无损画质 CPU 优化。</source>
+        <target>画質を変えずにゲームのスレッドプール・描画同期リスト・マルチバイト文字検索のCPU負荷を削減します。</target>
+      </trans-unit>
+      <trans-unit id="Feature.PerformanceOptimization.StatusPerformance" xml:space="preserve">
+        <source>当前帧率：{0} FPS（P50 {1} · 1% Low {2} FPS）</source>
+        <target>フレームレート：{0} FPS（P50 {1} · 1% Low {2} FPS）</target>
+      </trans-unit>
+      <trans-unit id="Feature.PerformanceOptimization.StatusPerformanceWaiting" xml:space="preserve">
+        <source>当前帧率：采样中…</source>
+        <target>フレームレート：計測中…</target>
+      </trans-unit>
+      <trans-unit id="Feature.PerformanceOptimization.StatusInactive" xml:space="preserve">
+        <source>功能未启用：启用后将自动生效，不影响画质与游戏图像设置。</source>
+        <target>無効中：有効にすると自動で適用されます。画質やグラフィック設定は変更されません。</target>
+      </trans-unit>
+      <trans-unit id="Feature.PerformanceOptimization.StatusNativeConflict" xml:space="preserve">
+        <source>检测到同类原生优化插件 {0} 正在运行：已自动暂停原生引擎优化以避免钩子冲突。</source>
+        <target>同種のネイティブ最適化プラグイン {0} を検出したため、フック競合回避のためネイティブ最適化を自動停止しました。</target>
       </trans-unit>
     </body>
   </file>

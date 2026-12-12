@@ -5370,6 +5370,57 @@ DOT/HOT 效果平均每 {0:F1} 点提高 0.1%。</source>
       <trans-unit id="Feature.BetterTeleportManagement.ShowCastDestination" xml:space="preserve">
         <source>咏唱显示具体目的地</source>
       </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Anemos" xml:space="preserve">
+        <source>一键前往优雷卡常风之地</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Auxesia" xml:space="preserve">
+        <source>一键前往奥克塞西亚行星</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Bozja" xml:space="preserve">
+        <source>一键前往南方博兹雅战线</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Diadem" xml:space="preserve">
+        <source>一键前往天上福地云冠群岛</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Firmament" xml:space="preserve">
+        <source>一键前往天穹街</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Gangos" xml:space="preserve">
+        <source>一键前往甘戈斯</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Hydatos" xml:space="preserve">
+        <source>一键前往优雷卡丰水之地</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Island" xml:space="preserve">
+        <source>一键前往无名岛</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.NorthHorn" xml:space="preserve">
+        <source>一键前往新月岛北部</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Oizys" xml:space="preserve">
+        <source>一键前往俄匊斯行星</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Pagos" xml:space="preserve">
+        <source>一键前往优雷卡恒冰之地</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Phaenna" xml:space="preserve">
+        <source>一键前往法恩娜行星</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.PhantomVillage" xml:space="preserve">
+        <source>一键前往幻境村</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Pyros" xml:space="preserve">
+        <source>一键前往优雷卡涌火之地</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Sinus" xml:space="preserve">
+        <source>一键前往憧憬湾</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.SouthHorn" xml:space="preserve">
+        <source>一键前往新月岛南部</source>
+      </trans-unit>
+      <trans-unit id="Feature.BetterTeleportManagement.SpecialCommand.Zadnor" xml:space="preserve">
+        <source>一键前往扎杜诺尔高原</source>
+      </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.CustomIcons" xml:space="preserve">
         <source>自定义宏图标</source>
       </trans-unit>
@@ -7946,6 +7997,18 @@ Mount（坐骑）、Retainer（雇员）等。</source>
       <trans-unit id="Feature.MultiToolbar.AlignmentTop" xml:space="preserve">
         <source>顶部</source>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.AnchorCenter" xml:space="preserve">
+        <source>居中</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.AnchorEnd" xml:space="preserve">
+        <source>末尾</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.AnchorStart" xml:space="preserve">
+        <source>起始</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.ApplyColorsToOthers" xml:space="preserve">
+        <source>覆盖其余组件</source>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AudioAMB" xml:space="preserve">
         <source>环境音</source>
       </trans-unit>
@@ -7991,6 +8054,12 @@ Mount（坐骑）、Retainer（雇员）等。</source>
       <trans-unit id="Feature.MultiToolbar.BackgroundColor" xml:space="preserve">
         <source>背景颜色</source>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.BarAnchor" xml:space="preserve">
+        <source>停靠锚点</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.BarAnchor.Help" xml:space="preserve">
+        <source>仅在按组件自适应模式下生效，决定工具栏沿停靠边的起始、居中或末尾位置。</source>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarHorizontalOffset" xml:space="preserve">
         <source>水平偏移</source>
       </trans-unit>
@@ -8005,6 +8074,18 @@ Mount（坐骑）、Retainer（雇员）等。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarRightMargin" xml:space="preserve">
         <source>右边距</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.BarSizeFitContent" xml:space="preserve">
+        <source>按组件自适应</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.BarSizeFullEdge" xml:space="preserve">
+        <source>撑满整边</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.BarSizeMode" xml:space="preserve">
+        <source>长度模式</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.BarSizeMode.Help" xml:space="preserve">
+        <source>撑满整边会占满屏幕一侧；按组件自适应仅按当前组件数量和内容自动收缩，便于多条辅助栏错开摆放。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BeastSize" xml:space="preserve">
         <source>魔兽</source>
@@ -8105,6 +8186,9 @@ Mount（坐骑）、Retainer（雇员）等。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CopyCollection" xml:space="preserve">
         <source>复制</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.CopyColors" xml:space="preserve">
+        <source>复制配色</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CtrlLeftCommand" xml:space="preserve">
         <source>Ctrl + 左键指令</source>
@@ -8574,6 +8658,9 @@ Ctrl+右键：播放收藏的音乐。</source>
         <source>左键：打开在线状态窗口；
 右键：打开个人信息窗口。</source>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.PasteColors" xml:space="preserve">
+        <source>粘贴配色</source>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PatchSummary.Empty" xml:space="preserve">
         <source>当前暂无版本摘要。</source>
       </trans-unit>
@@ -8644,8 +8731,14 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       <trans-unit id="Feature.MultiToolbar.RenameConfiguration" xml:space="preserve">
         <source>编辑配置名称</source>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.ResetAllWidgetColors" xml:space="preserve">
+        <source>全部恢复全局</source>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.ResetColors" xml:space="preserve">
         <source>重置</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.ResetWidgetColors" xml:space="preserve">
+        <source>恢复全局</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.RetainerCompleted" xml:space="preserve">
         <source>已完成</source>
@@ -8759,6 +8852,9 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       <trans-unit id="Feature.MultiToolbar.SelectCollections" xml:space="preserve">
         <source>选择要加入的合集</source>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.SelectWidgetHint" xml:space="preserve">
+        <source>点击上方任意组件以编辑名称、图标或单独配色。</source>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.ServerInfoBar" xml:space="preserve">
         <source>服务器信息栏</source>
       </trans-unit>
@@ -8785,6 +8881,15 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.StorageSettings.Window" xml:space="preserve">
         <source>窗口</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TabAppearance" xml:space="preserve">
+        <source>外观与全局配色</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TabLayout" xml:space="preserve">
+        <source>位置与长度</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TabWidgets" xml:space="preserve">
+        <source>组件与配色</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TeleportPanel.AddFavorite" xml:space="preserve">
         <source>加入传送收藏夹</source>
@@ -8853,6 +8958,24 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TeleportPanel.Settings" xml:space="preserve">
         <source>传送面板设置</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TeleportPanel.Special" xml:space="preserve">
+        <source>特殊场景</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TeleportPanel.SpecialCommandHint" xml:space="preserve">
+        <source>命令：{0}</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TeleportPanel.SpecialFieldOperations" xml:space="preserve">
+        <source>特殊探索</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TeleportPanel.SpecialHomeWorldOnly" xml:space="preserve">
+        <source>需返回原始服务器后才能前往。</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TeleportPanel.SpecialLifestyle" xml:space="preserve">
+        <source>生活与探索</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.TeleportPanel.SpecialLocked" xml:space="preserve">
+        <source>尚未完成前置解锁条件。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TeleportPanel.TeleportHelp" xml:space="preserve">
         <source>左键：点击传送到对应以太之光；</source>
@@ -8930,6 +9053,12 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       <trans-unit id="Feature.MultiToolbar.WidgetClock" xml:space="preserve">
         <source>时钟</source>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.WidgetColorCustom" xml:space="preserve">
+        <source>独立配色</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.WidgetColorGlobal" xml:space="preserve">
+        <source>跟随全局</source>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.WidgetCommandList" xml:space="preserve">
         <source>指令收纳</source>
       </trans-unit>
@@ -8945,6 +9074,12 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.WidgetCustomButton" xml:space="preserve">
         <source>自定义按钮</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.WidgetCustomColors" xml:space="preserve">
+        <source>单独配色</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.WidgetCustomColors.Help" xml:space="preserve">
+        <source>默认跟随全局配色；修改任意颜色后仅对当前组件生效，可复制并覆盖到本栏其余组件。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.WidgetCustomDeliveries" xml:space="preserve">
         <source>老主顾</source>
@@ -9019,6 +9154,9 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.WidgetSeparator" xml:space="preserve">
         <source>分隔符</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.WidgetSide" xml:space="preserve">
+        <source>所在分区</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.WidgetSideCenter" xml:space="preserve">
         <source>中间</source>
@@ -11211,6 +11349,9 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       </trans-unit>
       <trans-unit id="Guide.Action.Previous" xml:space="preserve">
         <source>上一步</source>
+      </trans-unit>
+      <trans-unit id="Guide.Action.Skip" xml:space="preserve">
+        <source>跳过引导</source>
       </trans-unit>
       <trans-unit id="Guide.Finish.AuthActive" xml:space="preserve">
         <source>当前账号已处于授权可用状态。点击“完成引导”后即可直接进入“树树妙妙屋”启用所需功能。</source>
@@ -18576,6 +18717,24 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       <trans-unit id="Settings.CollectionBadges.RecipeProductList.Help" xml:space="preserve">
         <source>在“会用到所选材料的配方”窗口中，为已制作过的常规配方标上完成角标；
 比如在制作笔记里做过“大圣水”，查看材料的配方列表时也会同步显示制作笔记同款完成角标。</source>
+      </trans-unit>
+      <trans-unit id="PerformanceOptimizationTitle" xml:space="preserve">
+        <source>性能优化</source>
+      </trans-unit>
+      <trans-unit id="PerformanceOptimizationDescription" xml:space="preserve">
+        <source>针对游戏工作线程池、渲染对象遍历与中文字体查找进行无损画质 CPU 优化。</source>
+      </trans-unit>
+      <trans-unit id="Feature.PerformanceOptimization.StatusPerformance" xml:space="preserve">
+        <source>当前帧率：{0} FPS（P50 {1} · 1% Low {2} FPS）</source>
+      </trans-unit>
+      <trans-unit id="Feature.PerformanceOptimization.StatusPerformanceWaiting" xml:space="preserve">
+        <source>当前帧率：采样中…</source>
+      </trans-unit>
+      <trans-unit id="Feature.PerformanceOptimization.StatusInactive" xml:space="preserve">
+        <source>功能未启用：启用后将自动生效，不影响画质与游戏图像设置。</source>
+      </trans-unit>
+      <trans-unit id="Feature.PerformanceOptimization.StatusNativeConflict" xml:space="preserve">
+        <source>检测到同类原生优化插件 {0} 正在运行：已自动暂停原生引擎优化以避免钩子冲突。</source>
       </trans-unit>
     </body>
   </file>
