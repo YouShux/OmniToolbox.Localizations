@@ -9078,6 +9078,14 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <source>未确认抵达传送目的地。</source>
         <target>未確認抵達傳送目的地。</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.tournament_inactive" xml:space="preserve">
+        <source>当前处于九宫幻卡大赛休赛周（双周轮换），如有上届未领奖励已自动领取。</source>
+        <target>當前處于九宮幻卡大賽休賽周（雙周輪換），如有上屆未領獎勵已自動領取。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.tournament_register_timeout" xml:space="preserve">
+        <source>九宫幻卡大赛登记超时，请检查大赛接待员对话状态后继续。</source>
+        <target>九宮幻卡大賽登記超時，請檢查大賽接待員對話狀態后繼續。</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.triad_invalid_draft_pool" xml:space="preserve">
         <source>选拔候选幻卡数据无效。</source>
         <target>選拔候選幻卡數據無效。</target>
@@ -9138,6 +9146,10 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <source>等待传送到达确认</source>
         <target>等待傳送到達確認</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_tournament_register" xml:space="preserve">
+        <source>正在与大赛接待员确认参赛资格与奖励</source>
+        <target>正在與大賽接待員確認參賽資格與獎勵</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.EstimateComputing" xml:space="preserve">
         <source>正在计算</source>
         <target>正在計算</target>
@@ -9189,6 +9201,10 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
       <trans-unit id="Feature.AutoTripleTriadCollection.Mode.StreetDuelist" xml:space="preserve">
         <source>街头决斗者</source>
         <target>街頭決斗者</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Mode.Tournament" xml:space="preserve">
+        <source>九宫幻卡大赛</source>
+        <target>九宮幻卡大賽</target>
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.NPCCards" xml:space="preserve">
         <source>NPC 幻卡</source>
@@ -9418,6 +9434,10 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <source>正在报名官方锦标赛</source>
         <target>正在報名官方錦標賽</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.RegisteringTournament" xml:space="preserve">
+        <source>正在登记九宫幻卡大赛</source>
+        <target>正在登記九宮幻卡大賽</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Stage.Settlement" xml:space="preserve">
         <source>等待结算</source>
         <target>等待結算</target>
@@ -9465,6 +9485,30 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
       <trans-unit id="Feature.AutoTripleTriadCollection.Title" xml:space="preserve">
         <source>自动幻卡收集</source>
         <target>自動幻卡收集</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentHelp" xml:space="preserve">
+        <source>自动前往金碟游乐场大赛接待员处领取上届奖励并登记参加本届九宫幻卡大赛，随后进入九宫幻卡对局室完成本届最多 20 场大赛对局（累计胜场可推进“神机妙算”与“算无遗策”成就）。</source>
+        <target>自動前往金碟游樂場大賽接待員處領取上屆獎勵并登記參加本屆九宮幻卡大賽，隨后進入九宮幻卡對局室完成本屆最多 20 場大賽對局（累計勝場可推進“神機妙算”與“算無遺策”成就）。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentOpponent" xml:space="preserve">
+        <source>大赛对手</source>
+        <target>大賽對手</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentOpponentAuto" xml:space="preserve">
+        <source>自动优选（胜率优先）</source>
+        <target>自動優選（勝率優先）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentPoints" xml:space="preserve">
+        <source>当前积分</source>
+        <target>當前積分</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentQuota" xml:space="preserve">
+        <source>本届局数</source>
+        <target>本屆局數</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentWinProgress" xml:space="preserve">
+        <source>大赛累计胜场</source>
+        <target>大賽累計勝場</target>
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.UncollectedOnly" xml:space="preserve">
         <source>仅看未收录</source>

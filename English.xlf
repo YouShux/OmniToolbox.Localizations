@@ -23811,6 +23811,50 @@ The game does not track first wins for Lewena or the 8 tournament opponents, so 
         <source>选拔候选幻卡数据无效。</source>
         <target>Draft candidate card data is invalid.</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Mode.Tournament" xml:space="preserve">
+        <source>九宫幻卡大赛</source>
+        <target>Tournament</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentHelp" xml:space="preserve">
+        <source>自动前往金碟游乐场大赛接待员处领取上届奖励并登记参加本届九宫幻卡大赛，随后进入九宫幻卡对局室完成本届最多 20 场大赛对局（累计胜场可推进“神机妙算”与“算无遗策”成就）。</source>
+        <target>Automatically visit the Tournament Recordkeeper in the Gold Saucer to claim previous rewards and register for the current biweekly tournament, then enter the Battlehall to complete up to 20 tournament matches (progressing the "Kumite" and "Bracket Breaker" achievements).</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentOpponent" xml:space="preserve">
+        <source>大赛对手</source>
+        <target>Tournament Opponent</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentOpponentAuto" xml:space="preserve">
+        <source>自动优选（胜率优先）</source>
+        <target>Auto (Prioritize Win Rate)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentWinProgress" xml:space="preserve">
+        <source>大赛累计胜场</source>
+        <target>Tournament Wins</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentQuota" xml:space="preserve">
+        <source>本届局数</source>
+        <target>Matches Played</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentPoints" xml:space="preserve">
+        <source>当前积分</source>
+        <target>Tournament Points</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.RegisteringTournament" xml:space="preserve">
+        <source>正在登记九宫幻卡大赛</source>
+        <target>Registering for Tournament</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_tournament_register" xml:space="preserve">
+        <source>正在与大赛接待员确认参赛资格与奖励</source>
+        <target>Checking tournament registration and rewards with the recordkeeper</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.tournament_inactive" xml:space="preserve">
+        <source>当前处于九宫幻卡大赛休赛周（双周轮换），如有上届未领奖励已自动领取。</source>
+        <target>No Triple Triad tournament is currently active (biweekly off-week). Any unclaimed rewards from the previous tournament have been collected.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.tournament_register_timeout" xml:space="preserve">
+        <source>九宫幻卡大赛登记超时，请检查大赛接待员对话状态后继续。</source>
+        <target>Tournament registration timed out. Check the recordkeeper's dialogue state and resume.</target>
+      </trans-unit>
       <trans-unit id="PluginUpdate.Check" xml:space="preserve">
         <source>检查插件更新</source>
         <target>Check for plugin updates</target>

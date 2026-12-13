@@ -23811,6 +23811,50 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <source>选拔候选幻卡数据无效。</source>
         <target>ドラフト候補カードのデータが無効です。</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Mode.Tournament" xml:space="preserve">
+        <source>九宫幻卡大赛</source>
+        <target>大会</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentHelp" xml:space="preserve">
+        <source>自动前往金碟游乐场大赛接待员处领取上届奖励并登记参加本届九宫幻卡大赛，随后进入九宫幻卡对局室完成本届最多 20 场大赛对局（累计胜场可推进“神机妙算”与“算无遗策”成就）。</source>
+        <target>ゴールドソーサーの大会受付窓口へ自動で移動して前回大会の報酬受け取りと今大会への参加登録を行い、カードバトルルームへ突入して最大20戦の大会対戦を自動で消化します（「大会の勝者」「大会の実力者」アチーブメント対象）。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentOpponent" xml:space="preserve">
+        <source>大赛对手</source>
+        <target>大会の対戦相手</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentOpponentAuto" xml:space="preserve">
+        <source>自动优选（胜率优先）</source>
+        <target>自動選択（勝率優先）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentWinProgress" xml:space="preserve">
+        <source>大赛累计胜场</source>
+        <target>大会累計勝利数</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentQuota" xml:space="preserve">
+        <source>本届局数</source>
+        <target>今大会の対戦数</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentPoints" xml:space="preserve">
+        <source>当前积分</source>
+        <target>現在の勝ち点</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.RegisteringTournament" xml:space="preserve">
+        <source>正在登记九宫幻卡大赛</source>
+        <target>大会の参加登録中</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_tournament_register" xml:space="preserve">
+        <source>正在与大赛接待员确认参赛资格与奖励</source>
+        <target>大会受付窓口で参加登録と報酬を確認しています</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.tournament_inactive" xml:space="preserve">
+        <source>当前处于九宫幻卡大赛休赛周（双周轮换），如有上届未领奖励已自动领取。</source>
+        <target>現在はトリプルトライアド大会の休止期間（隔週開催）です。未受け取りの前回報酬がある場合は自動で受け取りました。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.tournament_register_timeout" xml:space="preserve">
+        <source>九宫幻卡大赛登记超时，请检查大赛接待员对话状态后继续。</source>
+        <target>大会の参加登録がタイムアウトしました。大会受付窓口の会話状態を確認して再開してください。</target>
+      </trans-unit>
       <trans-unit id="PluginUpdate.Check" xml:space="preserve">
         <source>检查插件更新</source>
         <target>プラグインの更新を確認</target>

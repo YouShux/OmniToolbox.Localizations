@@ -15808,6 +15808,39 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.triad_invalid_draft_pool" xml:space="preserve">
         <source>选拔候选幻卡数据无效。</source>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Mode.Tournament" xml:space="preserve">
+        <source>九宫幻卡大赛</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentHelp" xml:space="preserve">
+        <source>自动前往金碟游乐场大赛接待员处领取上届奖励并登记参加本届九宫幻卡大赛，随后进入九宫幻卡对局室完成本届最多 20 场大赛对局（累计胜场可推进“神机妙算”与“算无遗策”成就）。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentOpponent" xml:space="preserve">
+        <source>大赛对手</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentOpponentAuto" xml:space="preserve">
+        <source>自动优选（胜率优先）</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentWinProgress" xml:space="preserve">
+        <source>大赛累计胜场</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentQuota" xml:space="preserve">
+        <source>本届局数</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.TournamentPoints" xml:space="preserve">
+        <source>当前积分</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.RegisteringTournament" xml:space="preserve">
+        <source>正在登记九宫幻卡大赛</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_tournament_register" xml:space="preserve">
+        <source>正在与大赛接待员确认参赛资格与奖励</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.tournament_inactive" xml:space="preserve">
+        <source>当前处于九宫幻卡大赛休赛周（双周轮换），如有上届未领奖励已自动领取。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.tournament_register_timeout" xml:space="preserve">
+        <source>九宫幻卡大赛登记超时，请检查大赛接待员对话状态后继续。</source>
+      </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.RouletteProgress" xml:space="preserve">
         <source>天选胜场</source>
       </trans-unit>
