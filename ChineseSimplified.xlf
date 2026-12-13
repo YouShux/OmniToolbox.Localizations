@@ -19070,7 +19070,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>性能优化</source>
       </trans-unit>
       <trans-unit id="PerformanceOptimizationDescription" xml:space="preserve">
-        <source>针对游戏工作线程池、渲染对象遍历、字体排版与界面窗口检索进行无损画质 CPU 优化。</source>
+        <source>针对游戏工作线程池、场景剔除、骨架动画、渲染命令与对象遍历、图形内存分配、字体排版及界面检索进行无损画质 CPU 优化。</source>
       </trans-unit>
       <trans-unit id="Feature.PerformanceOptimization.StatusPerformance" xml:space="preserve">
         <source>当前帧率：{0} FPS（P50 {1} · 1% Low {2} FPS）</source>

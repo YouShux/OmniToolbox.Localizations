@@ -26116,8 +26116,8 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <target>パフォーマンス最適化</target>
       </trans-unit>
       <trans-unit id="PerformanceOptimizationDescription" xml:space="preserve">
-        <source>针对游戏工作线程池、渲染对象遍历、字体排版与界面窗口检索进行无损画质 CPU 优化。</source>
-        <target>画質を変えずにゲームのスレッドプール・描画同期リスト・フォント組版・UIウィンドウ検索のCPU負荷を削減します。</target>
+        <source>针对游戏工作线程池、场景剔除、骨架动画、渲染命令与对象遍历、图形内存分配、字体排版及界面检索进行无损画质 CPU 优化。</source>
+        <target>画質を変えずにゲームのスレッドプール・カリング・スケルトンアニメーション・描画コマンドと同期リスト・グラフィックメモリ確保・フォント組版・UI検索のCPU負荷を削減します。</target>
       </trans-unit>
       <trans-unit id="Feature.PerformanceOptimization.StatusPerformance" xml:space="preserve">
         <source>当前帧率：{0} FPS（P50 {1} · 1% Low {2} FPS）</source>

@@ -24497,8 +24497,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>招募房屋傳送</target>
       </trans-unit>
       <trans-unit id="PerformanceOptimizationDescription" xml:space="preserve">
-        <source>针对游戏工作线程池、渲染对象遍历、字体排版与界面窗口检索进行无损画质 CPU 优化。</source>
-        <target>針對游戲工作線程池、渲染對象遍歷、字體排版與界面窗口檢索進行無損畫質 CPU 優化。</target>
+        <source>针对游戏工作线程池、场景剔除、骨架动画、渲染命令与对象遍历、图形内存分配、字体排版及界面检索进行无损画质 CPU 优化。</source>
+        <target>針對游戲工作線程池、場景剔除、骨架動畫、渲染命令與對象遍歷、圖形內存分配、字體排版及界面檢索進行無損畫質 CPU 優化。</target>
       </trans-unit>
       <trans-unit id="PerformanceOptimizationTitle" xml:space="preserve">
         <source>性能优化</source>

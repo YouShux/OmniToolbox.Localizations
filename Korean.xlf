@@ -26116,8 +26116,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>성능 최적화</target>
       </trans-unit>
       <trans-unit id="PerformanceOptimizationDescription" xml:space="preserve">
-        <source>针对游戏工作线程池、渲染对象遍历、字体排版与界面窗口检索进行无损画质 CPU 优化。</source>
-        <target>화질 손실 없이 게임 워커 스레드 풀, 렌더 동기화 순회, 글꼴 조판 및 UI 창 조회의 CPU 부하를 줄입니다.</target>
+        <source>针对游戏工作线程池、场景剔除、骨架动画、渲染命令与对象遍历、图形内存分配、字体排版及界面检索进行无损画质 CPU 优化。</source>
+        <target>화질 손실 없이 게임 워커 스레드 풀, 씬 컬링, 스켈레톤 애니메이션, 렌더 명령 및 동기화 순회, 그래픽 메모리 할당, 글꼴 조판, UI 조회의 CPU 부하를 줄입니다.</target>
       </trans-unit>
       <trans-unit id="Feature.PerformanceOptimization.StatusPerformance" xml:space="preserve">
         <source>当前帧率：{0} FPS（P50 {1} · 1% Low {2} FPS）</source>
