@@ -232,7 +232,7 @@
       </trans-unit>
       <trans-unit id="BetterBattlehornSettingsDescription" xml:space="preserve">
         <source>保存并快速切换兽笛设置方案，一键调整魔兽等级与变种外观。</source>
-        <target>마수 호루라기 설정을 저장하고 빠르게 전환하며, 사역마수의 레벨과 변종 외형을 한 번에 조정합니다.</target>
+        <target>마수 호루라기 설정을 저장하고 빠르게 전환하며, 마수 랭크와 외형 변경을 한 번에 조정합니다.</target>
       </trans-unit>
       <trans-unit id="BetterBattlehornSettingsTitle" xml:space="preserve">
         <source>兽笛设置</source>
@@ -2664,11 +2664,11 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
       </trans-unit>
       <trans-unit id="CrossWorldPartySwitchDescription" xml:space="preserve">
         <source>在小队队员窗口增加“变跨服组队”按钮，将2~7人服务器内小队转换为跨服小队。</source>
-        <target>파티원 창에 "크로스월드" 버튼을 추가하여 2~7명의 월드 내 파티를 크로스월드 파티로 전환합니다.</target>
+        <target>파티원 창에 '서버 초월' 버튼을 추가하여 2~7명의 같은 서버 파티를 서버 초월 파티로 전환합니다.</target>
       </trans-unit>
       <trans-unit id="CrossWorldPartySwitchTitle" xml:space="preserve">
         <source>快捷变跨服组队</source>
-        <target>크로스월드 파티 전환</target>
+        <target>서버 초월 파티 빠른 전환</target>
       </trans-unit>
       <trans-unit id="DalamudDirectoryCleanupDescription" xml:space="preserve">
         <source>清理卫月目录中的过期日志、历史备份及已卸载插件的配置。</source>
@@ -4596,7 +4596,7 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
       </trans-unit>
       <trans-unit id="Feature.AutoPartyInvite.Channel.CrossParty" xml:space="preserve">
         <source>跨服小队</source>
-        <target>다른 서버 파티</target>
+        <target>서버 초월 파티</target>
       </trans-unit>
       <trans-unit id="Feature.AutoPartyInvite.Channel.FreeCompany" xml:space="preserve">
         <source>部队</source>
@@ -5598,11 +5598,11 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.Level" xml:space="preserve">
         <source>兽级</source>
-        <target>사역마수 레벨</target>
+        <target>마수 랭크</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.MirageAlternativeResult" xml:space="preserve">
         <source>已全部切换变种外观</source>
-        <target>모두 변종 외형으로 변경했습니다.</target>
+        <target>모두 외형 변경을 적용했습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.MirageFailed" xml:space="preserve">
         <source>有 {0} 只魔兽未能切换外观，请重试。</source>
@@ -5610,7 +5610,7 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.MirageNormalResult" xml:space="preserve">
         <source>已全部切换原种外观</source>
-        <target>모두 원종 외형으로 변경했습니다.</target>
+        <target>모두 외형 변경을 취소했습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.Name" xml:space="preserve">
         <source>方案名称</source>
@@ -5626,7 +5626,7 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.RandomMirage" xml:space="preserve">
         <source>随机变种</source>
-        <target>무작위 변종</target>
+        <target>무작위 외형 변경</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.Rejected" xml:space="preserve">
         <source>游戏未接受此魔笛方案，请检查当前状态。</source>
@@ -5654,7 +5654,7 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.ToggleMirage" xml:space="preserve">
         <source>一键变种</source>
-        <target>한 번에 변종으로 변경</target>
+        <target>모두 외형 변경</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.Unavailable" xml:space="preserve">
         <source>请以驯兽师打开图鉴，等待捕获数据加载，并在脱离战斗和施法后操作。</source>
@@ -5966,7 +5966,7 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Eval.GatherHardGate" xml:space="preserve">
         <source>鉴别硬门槛</source>
-        <target>감별 요구치</target>
+        <target>기술력 요구치</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Eval.GatherRisingBonus" xml:space="preserve">
         <source>上升型高阶特效</source>
@@ -5978,7 +5978,7 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingExdDisclaimer" xml:space="preserve">
         <source>说明：客户端 EXD 数据表不包含鱼王或普通鱼的获得力/鉴别力硬门槛，钓鱼配装以 GP 优先为主要目标；下方提供 GP 循环档位与可编辑社区参考线。</source>
-        <target>안내: 클라이언트 EXD에는 터주/일반 어종의 획득력·감별력 필수 기준치가 없습니다. 어부는 GP 우선으로 최적화하며 아래에 GP 구간과 편집 가능한 참고 라인을 표시합니다.</target>
+        <target>안내: 클라이언트 EXD에는 터주/일반 어종의 획득력·기술력 필수 기준치가 없습니다. 어부는 GP 우선으로 최적화하며 아래에 GP 구간과 편집 가능한 참고 라인을 표시합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingMilestone.Basic" xml:space="preserve">
         <source>基础提钩循环</source>
@@ -5986,7 +5986,7 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingMilestone.Endgame" xml:space="preserve">
         <source>终局耐心/专一窗口</source>
-        <target>엔드 인내/동일어종</target>
+        <target>엔드 인내/한결같은 챔질</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingMilestone.HighGp" xml:space="preserve">
         <source>高 GP 爆发窗口</source>
@@ -5998,7 +5998,7 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingMilestone.Rotation" xml:space="preserve">
         <source>常规拍水 + 专一循环</source>
-        <target>수면치기+동일어종</target>
+        <target>교환 방생 + 한결같은 챔질</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.IncludeRelic" xml:space="preserve">
         <source>包含肝武主手</source>
@@ -6126,7 +6126,7 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Slot.Specialist" xml:space="preserve">
         <source>专家之证</source>
-        <target>전문 증표</target>
+        <target>전문 장인의 증표</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Tab.Evaluation" xml:space="preserve">
         <source>覆盖率与能力评估</source>
@@ -7500,7 +7500,7 @@ DOT/HOT 효과가 평균 {0:F1}마다 0.1% 증가합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.ChatFrameOptimization.NativeRecruitment.InParty" xml:space="preserve">
         <source>仍在小队或跨服小队中，请先退出当前小队，再点击加入。</source>
-        <target>파티 또는 다른 서버 파티에 참가 중입니다. 현재 파티를 떠난 뒤 참가를 누르세요.</target>
+        <target>파티 또는 서버 초월 파티에 참가 중입니다. 현재 파티를 떠난 뒤 참가를 누르세요.</target>
       </trans-unit>
       <trans-unit id="Feature.ChatFrameOptimization.NativeRecruitment.Timeout" xml:space="preserve">
         <source>获取招募详情或等待加入确认超时，请重试。</source>
@@ -7520,7 +7520,7 @@ DOT/HOT 효과가 평균 {0:F1}마다 0.1% 증가합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.ChatFrameOptimization.RecruitmentBoard.Help" xml:space="preserve">
         <source>红玩招募频道</source>
-        <target>Hongwan 모집 채널</target>
+        <target>플러그인 이용자 모집 채널</target>
       </trans-unit>
       <trans-unit id="Feature.ChatFrameOptimization.SmartAutoScroll" xml:space="preserve">
         <source>智能聊天信息滚动</source>
@@ -7616,7 +7616,7 @@ DOT/HOT 효과가 평균 {0:F1}마다 0.1% 증가합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.ChatLogReplay.Channel.Echo" xml:space="preserve">
         <source>默语</source>
-        <target>나만 보기</target>
+        <target>혼잣말</target>
       </trans-unit>
       <trans-unit id="Feature.ChatLogReplay.Channel.ErrorMessage" xml:space="preserve">
         <source>错误消息</source>
@@ -7720,7 +7720,7 @@ DOT/HOT 효과가 평균 {0:F1}마다 0.1% 증가합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.ChatLogReplay.Channel.ServerEcho" xml:space="preserve">
         <source>服务器默语</source>
-        <target>서버 나만 보기</target>
+        <target>서버 혼잣말</target>
       </trans-unit>
       <trans-unit id="Feature.ChatLogReplay.Channel.Shout" xml:space="preserve">
         <source>喊话</source>
@@ -7954,19 +7954,19 @@ DOT/HOT 효과가 평균 {0:F1}마다 0.1% 증가합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.CrossWorldPartySwitch.Button" xml:space="preserve">
         <source>变跨服组队</source>
-        <target>크로스월드</target>
+        <target>서버 초월</target>
       </trans-unit>
       <trans-unit id="Feature.CrossWorldPartySwitch.ButtonTooltip" xml:space="preserve">
         <source>当前2~7人服务器内小队转换为跨服小队。</source>
-        <target>현재 2~7명의 월드 내 파티를 크로스월드 파티로 전환합니다.</target>
+        <target>현재 2~7명의 같은 서버 파티를 서버 초월 파티로 전환합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.CrossWorldPartySwitch.Error.Timeout" xml:space="preserve">
         <source>转换跨服小队超时，请检查当前队员招募状态。</source>
-        <target>크로스월드 파티 전환 시간이 초과되었습니다. 현재 파티 모집 상태를 확인해 주세요.</target>
+        <target>서버 초월 파티 전환 시간이 초과되었습니다. 현재 파티원 모집 상태를 확인해 주세요.</target>
       </trans-unit>
       <trans-unit id="Feature.CrossWorldPartySwitch.Error.Unavailable" xml:space="preserve">
         <source>当前无法转换为跨服小队，请稍后再试。</source>
-        <target>지금은 크로스월드 파티로 전환할 수 없습니다. 잠시 후 다시 시도해 주세요.</target>
+        <target>지금은 서버 초월 파티로 전환할 수 없습니다. 잠시 후 다시 시도해 주세요.</target>
       </trans-unit>
       <trans-unit id="Feature.DalamudDirectoryCleanup.Backups" xml:space="preserve">
         <source>过期备份</source>
@@ -8868,23 +8868,23 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
 青魔法师 → 青魔
 绘灵法师 → 画家</source>
         <target>중국 클라이언트의 직업 이름 및 약칭:
-나이트
-전사
+나이트 → 骑士
+전사 → 战士
 암흑기사 → 黑骑
 건브레이커 → 绝枪
 백마도사 → 白魔
-학자
+학자 → 学者
 점성술사 → 占星
-현자
-몽크
+현자 → 贤者
+몽크 → 武僧
 용기사 → 龙骑
-닌자
+닌자 → 忍者
 사무라이 → 盘子
 리퍼 → 镰刀
 바이퍼 → 蝰蛇
 음유시인 → 诗人
 기공사 → 机工
-무도가
+무도가 → 舞者
 흑마도사 → 黑魔
 소환사 → 召唤
 적마도사 → 赤魔
@@ -9363,7 +9363,7 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.InfiniteReturn.DisableInPVP" xml:space="preserve">
         <source>在 PVP 区域内禁用</source>
-        <target>PVP 지역에서 비활성화</target>
+        <target>PvP 지역에서 비활성화</target>
       </trans-unit>
       <trans-unit id="Feature.InfiniteReturn.DisableWhenPlayersAround" xml:space="preserve">
         <source>周围有玩家时禁用</source>
@@ -9627,7 +9627,7 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.LootRollHistory.Greed" xml:space="preserve">
         <source>贪婪</source>
-        <target>후입찰</target>
+        <target>입찰</target>
       </trans-unit>
       <trans-unit id="Feature.LootRollHistory.HideKey" xml:space="preserve">
         <source>隐藏按键</source>
@@ -11045,7 +11045,7 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CurrencyBadges" xml:space="preserve">
         <source>徽章及战利品</source>
-        <target>증표 및 전리품</target>
+        <target>휘장 및 전리품</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CurrencyCombat" xml:space="preserve">
         <source>战斗</source>
@@ -11113,11 +11113,11 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CustomDeliveries.Progress" xml:space="preserve">
         <source>信赖度：{0}/{1}</source>
-        <target>만족도: {0}/{1}</target>
+        <target>신뢰도: {0}/{1}</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CustomDeliveries.Rank" xml:space="preserve">
         <source>信赖等级：{0}/{1}</source>
-        <target>만족도 단계: {0}/{1}</target>
+        <target>신뢰 단계: {0}/{1}</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CustomDeliveries.Unavailable" xml:space="preserve">
         <source>当前角色的老主顾数据不可用。</source>
@@ -11575,11 +11575,11 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.MarkerOccultCarrot" xml:space="preserve">
         <source>诡月胡萝卜标记</source>
-        <target>초승달 섬 당근 표시</target>
+        <target>재물당근 표시</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.OccultCarrotName" xml:space="preserve">
         <source>诡月胡萝卜</source>
-        <target>초승달 섬 당근</target>
+        <target>재물당근</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.MarkerParty" xml:space="preserve">
         <source>队员标记</source>
@@ -18041,7 +18041,7 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
       </trans-unit>
       <trans-unit id="Requirements.Acknowledgements.FishCake" xml:space="preserve">
         <source>鱼糕</source>
-        <target>鱼糕</target>
+        <target>FishCake</target>
       </trans-unit>
       <trans-unit id="Requirements.Acknowledgements.HuijiWiki" xml:space="preserve">
         <source>灰机Wiki</source>
@@ -18973,7 +18973,7 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
       </trans-unit>
       <trans-unit id="Feature.AutoSpeedMultiplier.DisableInPVP" xml:space="preserve">
         <source>在 PVP 区域内禁用</source>
-        <target>PVP 지역에서 비활성화</target>
+        <target>PvP 지역에서 비활성화</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSpeedMultiplier.DeepDungeonSpeed" xml:space="preserve">
         <source>深宫专用移速</source>
@@ -23743,6 +23743,74 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>仍有 NPC 未获首胜，当前无可挑战的对手。</source>
         <target>아직 첫 승리를 거두지 못한 NPC가 있지만, 지금 도전할 수 있는 상대가 없습니다.</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Mode.OpenTournament" xml:space="preserve">
+        <source>官方锦标赛</source>
+        <target>공식 토너먼트</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentHelp" xml:space="preserve">
+        <source>自动前往金碟游乐场官方锦标赛接待员处报名参赛，自动完成三轮选拔组牌、三场对局与结算领奖。未在开放时段内时会在接待员旁自动等待下一场开放。</source>
+        <target>골드 소서의 공식 토너먼트 접수원에게 자동으로 이동해 참가 신청을 하고, 카드 선발 덱 구성과 3라운드 대결 및 보상 수령까지 자동으로 진행합니다. 신청 시간이 아닐 때는 접수원 옆에서 다음 개최 시간까지 대기합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWindowOpen" xml:space="preserve">
+        <source>报名开放中（剩余 {0}）</source>
+        <target>참가 신청 가능 (남은 시간 {0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWindowClosed" xml:space="preserve">
+        <source>等待下次报名开放（倒计时 {0}）</source>
+        <target>다음 참가 신청 시작까지 {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentCompleted" xml:space="preserve">
+        <source>完成场次</source>
+        <target>완료한 토너먼트</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentRules" xml:space="preserve">
+        <source>本场规则</source>
+        <target>토너먼트 규칙</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentDeck" xml:space="preserve">
+        <source>选拔卡组</source>
+        <target>카드 선발 덱</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.WaitingOpenTournamentWindow" xml:space="preserve">
+        <source>等待官方锦标赛开放</source>
+        <target>공식 토너먼트 개최 대기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.RegisteringOpenTournament" xml:space="preserve">
+        <source>正在报名官方锦标赛</source>
+        <target>공식 토너먼트 참가 신청 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.QueuingOpenTournament" xml:space="preserve">
+        <source>等待官方锦标赛匹配入场</source>
+        <target>공식 토너먼트 매칭 대기 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.OpenTournamentInstance" xml:space="preserve">
+        <source>正在进行官方锦标赛</source>
+        <target>공식 토너먼트 진행 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_window" xml:space="preserve">
+        <source>等待下一场官方锦标赛报名开放</source>
+        <target>다음 공식 토너먼트 참가 신청 시작을 기다리는 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_queue" xml:space="preserve">
+        <source>等待官方锦标赛匹配确认</source>
+        <target>공식 토너먼트 매칭 완료를 기다리는 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_party" xml:space="preserve">
+        <source>组队状态下无法报名官方锦标赛，请先解散或退队。</source>
+        <target>파티 상태에서는 공식 토너먼트에 참가 신청할 수 없습니다. 먼저 파티를 해체하거나 탈퇴하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_register_timeout" xml:space="preserve">
+        <source>官方锦标赛报名超时，请检查接待员对话状态后继续。</source>
+        <target>공식 토너먼트 참가 신청 시간이 초과되었습니다. 접수원 대화 상태를 확인한 뒤 다시 진행하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_queue_timeout" xml:space="preserve">
+        <source>官方锦标赛匹配等待超时。</source>
+        <target>공식 토너먼트 매칭 대기 시간이 초과되었습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.triad_invalid_draft_pool" xml:space="preserve">
+        <source>选拔候选幻卡数据无效。</source>
+        <target>카드 선발 후보 데이터가 올바르지 않습니다.</target>
+      </trans-unit>
       <trans-unit id="PluginUpdate.Check" xml:space="preserve">
         <source>检查插件更新</source>
         <target>플러그인 업데이트 확인</target>
@@ -23869,7 +23937,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Feature.ActionCastRecastReduction.DisableInPVP" xml:space="preserve">
         <source>在 PVP 区域内禁用</source>
-        <target>PVP 지역에서 비활성화</target>
+        <target>PvP 지역에서 비활성화</target>
       </trans-unit>
       <trans-unit id="Feature.ActionCastRecastReduction.Row.Profile" xml:space="preserve">
         <source>缩减配置：</source>
@@ -23901,11 +23969,11 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Title" xml:space="preserve">
         <source>自动深读商客奇谭</source>
-        <target>상급 상인의 이야기 자동 공략</target>
+        <target>상급 변형 던전: 상인 이야기 자동 공략</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Description" xml:space="preserve">
         <source>自动完成深读商客奇谭的排本、战斗、开箱与退本，并按设定轮数循环，支持 2~4 人小队。</source>
-        <target>상객 기담(이문) 신청, 전투, 보물상자 개봉 및 퇴장을 설정한 횟수만큼 자동으로 반복합니다. 2~4인 파티를 지원합니다.</target>
+        <target>'상급 변형 던전: 상인 이야기' 신청, 전투, 보물상자 열기 및 퇴장을 설정한 횟수만큼 자동으로 반복합니다. 2~4인 파티를 지원합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Runs" xml:space="preserve">
         <source>目标轮数</source>
@@ -23925,7 +23993,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Pause" xml:space="preserve">
         <source>暂停</source>
-        <target>일시 정지</target>
+        <target>일시정지</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Stop" xml:space="preserve">
         <source>停止</source>
@@ -23938,7 +24006,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
 特别说明：为什么强制要求开启Omni的“自动调整移速”，首先是部分机制移动需要时间，其次就是人鱼这个BOSS的强制移动机制，原本只需要移动18m的距离，开启移速后会根据移速的倍率移动出超出安全计算的距离，比如30多米的情况都可能，直接就走出电网外了，所以这个机制触发时会强制移速为1x。</source>
         <target>이 기능은 '보물상자 자동 열기', '자동 수리' 등 추천 기능을 함께 활성화해야 합니다. 수리는 직접 수리 또는 파티원에게 수리 의뢰를 권장합니다. 인스턴스 퇴장 후 NPC 수리를 위해 1분의 대기 시간이 확보되므로 수리공 NPC 근처에 머무르는 것을 권장합니다. 자동 실행 중에는 '제자리 부활'과 '자동 넉백 방지' 로직을 수행하기 위해 주변 플레이어 감지를 임시로 비활성화합니다.
 또한 힐러를 사용할 경우 AEAssist 또는 PromeRotation ACR 사용을 권장합니다. 체감상 RSR은 힐 로직이 아쉽고 경감기를 잘 쓰지 않지만, RSR 사용 경험이 적어 설정 문제일 수도 있습니다.
-파티 구성: 4인 파티는 1탱 1힐 2딜 구성을 권장하며, 파티원 중 1명이 변형 부활과 변형 치료를 장착하면 나머지 스킬은 자유롭게 선택해도 됩니다.
+파티 구성: 4인 파티는 1탱 1힐 2딜 구성을 권장하며, 파티원 중 1명이 변형 레이즈와 변형 케알을 장착하면 나머지 기술은 자유롭게 선택해도 됩니다.
 참고: Omni의 '이동 속도 자동 조정'을 필수로 요구하는 이유는 일부 기믹의 이동 여유 확보와 더불어, 인어 보스의 강제 이동 기믹이 원래 18m만 이동해야 하는데 배속이 적용되면 30m 이상 이동해 장외로 벗어나기 때문에 해당 기믹 발동 시 강제로 이동 속도를 1x로 제한하기 위함입니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.RequiredModules" xml:space="preserve">
@@ -23981,11 +24049,11 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.AutoConfirm" xml:space="preserve">
         <source>队员请先启用自动确认参加任务。</source>
-        <target>파티원은 먼저 임무 자동 수락을 활성화하세요.</target>
+        <target>파티원은 먼저 '임무 참가 자동 확인'을 활성화하세요.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.StartOutside" xml:space="preserve">
         <source>请在副本外或深读商客奇谭内开始。</source>
-        <target>임무 밖이나 상객기담(심화) 내부에서 시작해 주세요.</target>
+        <target>임무 밖이나 '상급 변형 던전: 상인 이야기' 내부에서 시작해 주세요.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.EarlyExit" xml:space="preserve">
         <source>已提前离本，本轮未计入。</source>
@@ -24001,7 +24069,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.BossModMissingModule" xml:space="preserve">
         <source>当前 BossMod Reborn 缺少深读商客奇谭首领模块，请更新插件。</source>
-        <target>BossMod Reborn에 상급 상인의 이야기 모듈이 없습니다. 플러그인을 업데이트하세요.</target>
+        <target>BossMod Reborn에 '상급 변형 던전: 상인 이야기' 모듈이 없습니다. 플러그인을 업데이트하세요.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.NavigationFailed" xml:space="preserve">
         <source>副本内自动寻路失败，请检查 vnavmesh / vnavmesh CN 状态后继续。</source>
@@ -24013,11 +24081,11 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.TreasureModuleRequired" xml:space="preserve">
         <source>请先启用自动开启宝箱。</source>
-        <target>먼저 보물상자 자동 열기를 활성화하세요.</target>
+        <target>먼저 '보물상자 자동 열기'를 활성화하세요.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.VariantActionModuleRequired" xml:space="preserve">
         <source>请先启用自动使用多变技能。</source>
-        <target>먼저 변형 액션 자동 사용을 활성화하세요.</target>
+        <target>먼저 '변형 기술 자동 사용'을 활성화하세요.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoAntiKnockback.Title" xml:space="preserve">
         <source>自动防击退</source>
@@ -24105,7 +24173,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Requirements.Reason.LazyLoot" xml:space="preserve">
         <source>提供战利品自动投掷，需要获取战利品的角色开启需求，其余人选择贪婪或者放弃。</source>
-        <target>전리품 자동 입찰을 제공합니다. 전리품을 획득할 캐릭터는 입찰(Need)을 켜고, 다른 파티원은 선입찰(Greed) 또는 포기로 설정하세요.</target>
+        <target>전리품 자동 입찰을 제공합니다. 전리품을 획득할 캐릭터는 선입찰(Need)을 켜고, 다른 파티원은 입찰(Greed) 또는 포기(Pass)로 설정하세요.</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.lazyloot_unavailable" xml:space="preserve">
         <source>请先启用 LazyLoot。</source>
@@ -24113,11 +24181,11 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Feature.AutoUseVariantAction.Title" xml:space="preserve">
         <source>自动使用多变技能</source>
-        <target>변형 액션 자동 사용</target>
+        <target>변형 기술 자동 사용</target>
       </trans-unit>
       <trans-unit id="Feature.AutoUseVariantAction.Description" xml:space="preserve">
         <source>在多变迷宫中按设定的血量、状态剩余时间及死刑/AOE条件自动释放已装备的多变技能。</source>
-        <target>변형 던전에서 설정한 HP 기준, 버프 남은 시간, 탱크 버스터/광역 공격 조건에 따라 장착된 변형 액션을 자동으로 사용합니다.</target>
+        <target>변형 던전에서 설정한 HP 기준, 버프 남은 시간, 탱크 버스터/광역 공격 조건에 따라 장착된 변형 기술을 자동으로 사용합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoUseVariantAction.Cure.Help" xml:space="preserve">
         <source>治疗阈值：目标血量低于此阈值时指定触发。</source>
@@ -24143,7 +24211,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Feature.AutoUseVariantAction.Raise.Help" xml:space="preserve">
         <source>复活延迟：队友倒地后的复活延迟，兼容复活II。</source>
-        <target>부활 지연: 파티원 전투 불능 후 부활 지연 시간(레이즈 II 지원).</target>
+        <target>부활 지연: 파티원 전투 불능 후 부활 지연 시간(변형 레이즈 2 지원).</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Attr.AutoAttack" xml:space="preserve">
         <source>物理自动攻击</source>
@@ -24155,7 +24223,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="ItemInfo.Attr.CanConvertMateria" xml:space="preserve">
         <source>精制魔晶石</source>
-        <target>마테리아화</target>
+        <target>마테리아 정제</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Attr.CannotSell" xml:space="preserve">
         <source>不可出售</source>
@@ -24303,11 +24371,11 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="ItemInfo.Badge.GlamourDresser" xml:space="preserve">
         <source>可存投影台</source>
-        <target>환상 옷장</target>
+        <target>환상의 옷장</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Badge.ItemLevel" xml:space="preserve">
         <source>品级 {0}</source>
-        <target>품레벨 {0}</target>
+        <target>아이템 레벨 {0}</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Badge.MarketMin" xml:space="preserve">
         <source>板子最低 {0}</source>
@@ -24487,7 +24555,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="ItemInfo.SameModel.Level" xml:space="preserve">
         <source>品级</source>
-        <target>품레벨</target>
+        <target>아이템 레벨</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Tab.Attributes" xml:space="preserve">
         <source>属性</source>
@@ -24679,7 +24747,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="ItemInfo.Header.ItemMonitor" xml:space="preserve">
         <source>物品监控</source>
-        <target>아이템 모니터링</target>
+        <target>아이템 감시</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Header.ItemMonitor.Help" xml:space="preserve">
         <source>左键：添加到物品监控中进行补货；
@@ -25267,7 +25335,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.ChatNotify" xml:space="preserve">
         <source>聊天框提醒</source>
-        <target>채팅창 알림</target>
+        <target>채팅 알림</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.ToggleNow" xml:space="preserve">
         <source>一键切换</source>
@@ -25635,7 +25703,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="ItemTooltip.ItemSet.Status.InOutfit" xml:space="preserve">
         <source>（套装幻影）</source>
-        <target> (세트 환영)</target>
+        <target> (세트 환영화)</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.Supplement.Title" xml:space="preserve">
         <source>悬浮窗补充：</source>
@@ -25649,13 +25717,13 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>在陈旧乐谱的悬浮窗显示可制作的乐谱清单；
 比如“陈旧的乐谱：末路尽头”，对应的乐谱全部收录后，悬浮窗图标也会标上收录角标。</source>
         <target>낡은 악보 툴팁에 제작할 수 있는 오케스트리온 악보 목록을 표시합니다.
-해당 낡은 악보로 만드는 악보를 모두 수집하면 툴팁 아이콘에도 수집 배지가 표시됩니다.</target>
+예를 들어 '낡은 악보: To the Edge'로 만드는 악보를 모두 수집하면, 툴팁 아이콘에도 수집 배지가 표시됩니다.</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionTracking.BlindBoxes.Help" xml:space="preserve">
         <source>在幻卡包、鉴定宝藏、带锁宝箱等盲盒的悬浮窗显示收录进度；
 比如“九宫幻卡金包”，池内可收录物品全部集齐后，悬浮窗图标也会标上收录角标。</source>
         <target>카드 팩, 파묻힌 보물, 잠긴 상자 등 랜덤 상자 툴팁에 수집 현황을 표시합니다.
-상자에서 얻을 수 있는 수집품을 모두 모으면 툴팁 아이콘에도 수집 배지가 표시됩니다.</target>
+예를 들어 '골드 트라이어드 팩'에서 얻을 수 있는 수집품을 모두 모으면, 툴팁 아이콘에도 수집 배지가 표시됩니다.</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionTracking.ExchangeCollectibles" xml:space="preserve">
         <source>可兑换收藏代币</source>
@@ -25664,8 +25732,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Settings.CollectionTracking.ExchangeCollectibles.Help" xml:space="preserve">
         <source>在可兑换坐骑、宠物、乐谱等收藏品的代币悬浮窗显示收录进度；
 比如“稀少神典石”会列出未收录的兑换项；可兑换收藏品全部收录后，悬浮窗图标也会标上收录角标。</source>
-        <target>탈것, 꼬마 친구, 악보 등 수집품으로 교환할 수 있는 토큰 툴팁에 수집 현황을 표시합니다.
-미수집 교환 품목을 안내하며, 교환 가능한 수집품을 모두 모으면 툴팁 아이콘에도 수집 배지가 표시됩니다.</target>
+        <target>탈것, 꼬마 친구, 오케스트리온 악보 등 수집품으로 교환할 수 있는 토큰 툴팁에 수집 현황을 표시합니다.
+예를 들어 '희소 석판'은 미수집 교환 품목을 나열하며, 교환 가능한 수집품을 모두 모으면 툴팁 아이콘에도 수집 배지가 표시됩니다.</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionTracking.CraftableCollectibles" xml:space="preserve">
         <source>专属收藏制作素材</source>
@@ -25675,7 +25743,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>在鸟甲、宠物等收藏品专属素材的悬浮窗显示收录进度；
 比如“金属发条”仅用于制作宠物“发条推车”，收录该宠物后悬浮窗图标也会标上收录角标；“艳翼蛇鸟的尾羽”等兼做家具的素材则仅显示收录进度。</source>
         <target>초코보 갑주, 꼬마 친구 등 수집품 전용 제작 재료 툴팁에 수집 현황을 표시합니다.
-수집품만 제작할 수 있는 재료는 해당 수집품을 모두 모으면 툴팁 아이콘에도 수집 배지가 표시되며, 가구 등도 함께 제작하는 재료는 수집 현황만 표시합니다.</target>
+예를 들어 '동력용 용수철'은 꼬마 친구 '태엽 손수레' 제작에만 쓰이므로 수집 후 툴팁 아이콘에도 수집 배지가 표시되며, '발리가르만다의 꽁지깃'처럼 가구 제작에도 쓰이는 재료는 수집 현황만 표시합니다.</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionBadges.Title" xml:space="preserve">
         <source>收录角标：</source>
@@ -25695,13 +25763,13 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Settings.CollectionBadges.RecipeProductList" xml:space="preserve">
         <source>材料配方列表</source>
-        <target>재료 사용 제작법</target>
+        <target>사용되는 제작법 목록</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionBadges.RecipeProductList.Help" xml:space="preserve">
         <source>在“会用到所选材料的配方”窗口中，为已制作过的常规配方标上完成角标；
 比如在制作笔记里做过“大圣水”，查看材料的配方列表时也会同步显示制作笔记同款完成角标。</source>
-        <target>'선택한 재료를 사용하는 제작법' 창에서 제작 완료한 일반 레시피에 완료 배지를 표시합니다.
-제작 수첩에서 이미 제작한 일반 레시피는 재료의 제작법 목록에서도 같은 완료 배지가 표시됩니다.</target>
+        <target>'사용되는 제작법 목록' 창에서 제작 완료한 일반 제작법에 완료 표시를 나타냅니다.
+예를 들어 제작수첩에서 '대성수'를 제작한 적이 있다면, 재료의 제작법 목록을 확인할 때도 제작수첩과 동일한 완료 표시가 함께 나타납니다.</target>
       </trans-unit>
       <trans-unit id="PerformanceOptimizationTitle" xml:space="preserve">
         <source>性能优化</source>

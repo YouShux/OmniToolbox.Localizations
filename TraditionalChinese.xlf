@@ -8990,6 +8990,18 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <source>尚未确认 NPC 首胜记录，请稍后继续。</source>
         <target>尚未確認 NPC 首勝記錄，請稍后繼續。</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_party" xml:space="preserve">
+        <source>组队状态下无法报名官方锦标赛，请先解散或退队。</source>
+        <target>組隊狀態下無法報名官方錦標賽，請先解散或退隊。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_queue_timeout" xml:space="preserve">
+        <source>官方锦标赛匹配等待超时。</source>
+        <target>官方錦標賽匹配等待超時。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_register_timeout" xml:space="preserve">
+        <source>官方锦标赛报名超时，请检查接待员对话状态后继续。</source>
+        <target>官方錦標賽報名超時，請檢查接待員對話狀態后繼續。</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.protocol_checking" xml:space="preserve">
         <source>正在离线核对协议</source>
         <target>正在離線核對協議</target>
@@ -9066,6 +9078,10 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <source>未确认抵达传送目的地。</source>
         <target>未確認抵達傳送目的地。</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.triad_invalid_draft_pool" xml:space="preserve">
+        <source>选拔候选幻卡数据无效。</source>
+        <target>選拔候選幻卡數據無效。</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.triad_unresolved_roulette" xml:space="preserve">
         <source>尚未解析天选抽出的全部规则，请检查调试日志</source>
         <target>尚未解析天選抽出的全部規則，請檢查調試日志</target>
@@ -9093,6 +9109,14 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_npc_object" xml:space="preserve">
         <source>等待目标 NPC 出现</source>
         <target>等待目標 NPC 出現</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_queue" xml:space="preserve">
+        <source>等待官方锦标赛匹配确认</source>
+        <target>等待官方錦標賽匹配確認</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_window" xml:space="preserve">
+        <source>等待下一场官方锦标赛报名开放</source>
+        <target>等待下一場官方錦標賽報名開放</target>
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_quest" xml:space="preserve">
         <source>等待自动任务完成指定目标</source>
@@ -9154,6 +9178,10 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <source>模式</source>
         <target>模式</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Mode.OpenTournament" xml:space="preserve">
+        <source>官方锦标赛</source>
+        <target>官方錦標賽</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Mode.RouletteAchievement" xml:space="preserve">
         <source>天选</source>
         <target>天選</target>
@@ -9189,6 +9217,30 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
       <trans-unit id="Feature.AutoTripleTriadCollection.Npc" xml:space="preserve">
         <source>当前 NPC</source>
         <target>當前 NPC</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentCompleted" xml:space="preserve">
+        <source>完成场次</source>
+        <target>完成場次</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentDeck" xml:space="preserve">
+        <source>选拔卡组</source>
+        <target>選拔卡組</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentHelp" xml:space="preserve">
+        <source>自动前往金碟游乐场官方锦标赛接待员处报名参赛，自动完成三轮选拔组牌、三场对局与结算领奖。未在开放时段内时会在接待员旁自动等待下一场开放。</source>
+        <target>自動前往金碟游樂場官方錦標賽接待員處報名參賽，自動完成三輪選拔組牌、三場對局與結算領獎。未在開放時段內時會在接待員旁自動等待下一場開放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentRules" xml:space="preserve">
+        <source>本场规则</source>
+        <target>本場規則</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWindowClosed" xml:space="preserve">
+        <source>等待下次报名开放（倒计时 {0}）</source>
+        <target>等待下次報名開放（倒計時 {0}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWindowOpen" xml:space="preserve">
+        <source>报名开放中（剩余 {0}）</source>
+        <target>報名開放中（剩余 {0}）</target>
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.OperationBlocked" xml:space="preserve">
         <source>当前操作无法继续</source>
@@ -9334,6 +9386,10 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <source>前往 NPC</source>
         <target>前往 NPC</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.OpenTournamentInstance" xml:space="preserve">
+        <source>正在进行官方锦标赛</source>
+        <target>正在進行官方錦標賽</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Stage.Paused" xml:space="preserve">
         <source>已暂停</source>
         <target>已暫停</target>
@@ -9350,9 +9406,17 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <source>等待任务结束并恢复控制</source>
         <target>等待任務結束并恢復控制</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.QueuingOpenTournament" xml:space="preserve">
+        <source>等待官方锦标赛匹配入场</source>
+        <target>等待官方錦標賽匹配入場</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Stage.Registering" xml:space="preserve">
         <source>登记目标卡片</source>
         <target>登記目標卡片</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.RegisteringOpenTournament" xml:space="preserve">
+        <source>正在报名官方锦标赛</source>
+        <target>正在報名官方錦標賽</target>
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Stage.Settlement" xml:space="preserve">
         <source>等待结算</source>
@@ -9365,6 +9429,10 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
       <trans-unit id="Feature.AutoTripleTriadCollection.Stage.Travelling" xml:space="preserve">
         <source>传送中</source>
         <target>傳送中</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.WaitingOpenTournamentWindow" xml:space="preserve">
+        <source>等待官方锦标赛开放</source>
+        <target>等待官方錦標賽開放</target>
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Start" xml:space="preserve">
         <source>启动</source>

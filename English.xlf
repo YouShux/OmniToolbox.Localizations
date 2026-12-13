@@ -232,7 +232,7 @@
       </trans-unit>
       <trans-unit id="BetterBattlehornSettingsDescription" xml:space="preserve">
         <source>保存并快速切换兽笛设置方案，一键调整魔兽等级与变种外观。</source>
-        <target>Save and quickly switch battlehorn presets, adjusting familiar levels and variant appearances with one click.</target>
+        <target>Save and quickly switch battlehorn presets, adjusting beast ranks and glamour appearances with one click.</target>
       </trans-unit>
       <trans-unit id="BetterBattlehornSettingsTitle" xml:space="preserve">
         <source>兽笛设置</source>
@@ -2664,7 +2664,7 @@ Stages marked "(One-time)": the quantity required once for the entire series, ra
       </trans-unit>
       <trans-unit id="CrossWorldPartySwitchDescription" xml:space="preserve">
         <source>在小队队员窗口增加“变跨服组队”按钮，将2~7人服务器内小队转换为跨服小队。</source>
-        <target>Adds a "Cross-World" button to the Party Members window to convert a 2-7 player world party into a cross-world party.</target>
+        <target>Adds a "Cross-World" button to the Party Members window to convert a 2-7 player in-world party into a cross-world party.</target>
       </trans-unit>
       <trans-unit id="CrossWorldPartySwitchTitle" xml:space="preserve">
         <source>快捷变跨服组队</source>
@@ -5164,7 +5164,7 @@ When automatic crystal listing is disabled, crystals on the market board partici
       </trans-unit>
       <trans-unit id="Feature.AutoStore.List.ItemLevel" xml:space="preserve">
         <source>物品品级：{0}</source>
-        <target>Item quality: {0}</target>
+        <target>Item level: {0}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoStore.List.NoSelection" xml:space="preserve">
         <source>未选择物品</source>
@@ -5598,11 +5598,11 @@ Allowlist: show battle dialogue only on selected maps and hide it elsewhere.</ta
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.Level" xml:space="preserve">
         <source>兽级</source>
-        <target>Familiar Level</target>
+        <target>Beast Rank</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.MirageAlternativeResult" xml:space="preserve">
         <source>已全部切换变种外观</source>
-        <target>All variant appearances applied</target>
+        <target>All beast glamours applied</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.MirageFailed" xml:space="preserve">
         <source>有 {0} 只魔兽未能切换外观，请重试。</source>
@@ -5610,7 +5610,7 @@ Allowlist: show battle dialogue only on selected maps and hide it elsewhere.</ta
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.MirageNormalResult" xml:space="preserve">
         <source>已全部切换原种外观</source>
-        <target>All original appearances restored</target>
+        <target>All beast glamours dispelled</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.Name" xml:space="preserve">
         <source>方案名称</source>
@@ -5626,7 +5626,7 @@ Allowlist: show battle dialogue only on selected maps and hide it elsewhere.</ta
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.RandomMirage" xml:space="preserve">
         <source>随机变种</source>
-        <target>Random Variants</target>
+        <target>Randomize Beast Glamours</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.Rejected" xml:space="preserve">
         <source>游戏未接受此魔笛方案，请检查当前状态。</source>
@@ -5654,7 +5654,7 @@ Allowlist: show battle dialogue only on selected maps and hide it elsewhere.</ta
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.ToggleMirage" xml:space="preserve">
         <source>一键变种</source>
-        <target>Apply All Variants</target>
+        <target>Glamour All Beasts</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.Unavailable" xml:space="preserve">
         <source>请以驯兽师打开图鉴，等待捕获数据加载，并在脱离战斗和施法后操作。</source>
@@ -5942,7 +5942,7 @@ Alternative sets help when the optimal equipment is difficult to obtain, but may
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Consumables.FoodAndMedicine" xml:space="preserve">
         <source>食物 + 药水</source>
-        <target>Food + Draught</target>
+        <target>Food + Medicine</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Consumables.FoodOnly" xml:space="preserve">
         <source>仅食物</source>
@@ -5998,7 +5998,7 @@ Alternative sets help when the optimal equipment is difficult to obtain, but may
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingMilestone.Rotation" xml:space="preserve">
         <source>常规拍水 + 专一循环</source>
-        <target>Slap + Identical Rotation</target>
+        <target>Surface Slap + Identical Cast</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.IncludeRelic" xml:space="preserve">
         <source>包含肝武主手</source>
@@ -6038,7 +6038,7 @@ Alternative sets help when the optimal equipment is difficult to obtain, but may
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.NoMedicine" xml:space="preserve">
         <source>无药水</source>
-        <target>No Draught</target>
+        <target>No Medicine</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Objective.CustomTargets" xml:space="preserve">
         <source>目标属性反推</source>
@@ -6122,11 +6122,11 @@ Alternative sets help when the optimal equipment is difficult to obtain, but may
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Slot.Medicine" xml:space="preserve">
         <source>药水</source>
-        <target>Draught</target>
+        <target>Medicine</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Slot.Specialist" xml:space="preserve">
         <source>专家之证</source>
-        <target>Soul Crystal</target>
+        <target>Soul of the Crafter</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Tab.Evaluation" xml:space="preserve">
         <source>覆盖率与能力评估</source>
@@ -7520,7 +7520,7 @@ Enable this feature if you encounter this issue; it automatically corrects the i
       </trans-unit>
       <trans-unit id="Feature.ChatFrameOptimization.RecruitmentBoard.Help" xml:space="preserve">
         <source>红玩招募频道</source>
-        <target>Hongwan Recruitment Channel</target>
+        <target>Recruitment Channel for Plugin Users</target>
       </trans-unit>
       <trans-unit id="Feature.ChatFrameOptimization.SmartAutoScroll" xml:space="preserve">
         <source>智能聊天信息滚动</source>
@@ -7958,7 +7958,7 @@ This may cause warnings on logs, and some rotation automation may behave differe
       </trans-unit>
       <trans-unit id="Feature.CrossWorldPartySwitch.ButtonTooltip" xml:space="preserve">
         <source>当前2~7人服务器内小队转换为跨服小队。</source>
-        <target>Converts the current 2-7 player world party into a cross-world party.</target>
+        <target>Converts the current 2-7 player in-world party into a cross-world party.</target>
       </trans-unit>
       <trans-unit id="Feature.CrossWorldPartySwitch.Error.Timeout" xml:space="preserve">
         <source>转换跨服小队超时，请检查当前队员招募状态。</source>
@@ -11045,7 +11045,7 @@ Right-click: edit command container settings.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CurrencyBadges" xml:space="preserve">
         <source>徽章及战利品</source>
-        <target>Seals and Tokens</target>
+        <target>The Hunt</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CurrencyCombat" xml:space="preserve">
         <source>战斗</source>
@@ -11575,11 +11575,11 @@ Right-click: toggle Display IDs.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.MarkerOccultCarrot" xml:space="preserve">
         <source>诡月胡萝卜标记</source>
-        <target>Occult Crescent Carrot Markers</target>
+        <target>Fortune Carrot Markers</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.OccultCarrotName" xml:space="preserve">
         <source>诡月胡萝卜</source>
-        <target>Occult Crescent Carrot</target>
+        <target>Fortune Carrot</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.MarkerParty" xml:space="preserve">
         <source>队员标记</source>
@@ -18213,7 +18213,7 @@ The token is saved in Windows Credential Manager, not plugin configuration. If s
       </trans-unit>
       <trans-unit id="Requirements.Reason.SimpleTweaks.Details" xml:space="preserve">
         <source>Tooltip 分类中的 Extra Information for Tooltips、Item Hotkeys、Materia Stats、Precise Durability、Precise Spiritbond、Preview Unlockable Items、Show Collectable Rewards、Show Glamour in Item Name、Show ID、Show Painting Preview、Track Outfits 等功能会产生重复内容。</source>
-        <target>The Tooltip category features Extra Information for Tooltips, Item Hotkeys, Materia Stats, Precise Durability, Precise Spiritbond, Preview Unlockable Items, Show Collectable Rewards, Show Glamour in Item Name, Show ID, Show Painting Preview, and Track Outfits produce duplicate content.</target>
+        <target>In the Tooltip category, Extra Information for Tooltips, Item Hotkeys, Materia Stats, Precise Durability, Precise Spiritbond, Preview Unlockable Items, Show Collectable Rewards, Show Glamour in Item Name, Show ID, Show Painting Preview, and Track Outfits produce duplicate content.</target>
       </trans-unit>
       <trans-unit id="Requirements.Reason.Vnavmesh" xml:space="preserve">
         <source>提供自动寻路和移动。原版 vnavmesh 与 vnavmesh CN 均可正常使用（推荐使用 CN 版），需等待当前地图的导航网格加载完成。</source>
@@ -19255,7 +19255,7 @@ use the configured movement speed on floor 200 of the Palace of the Dead.</targe
       </trans-unit>
       <trans-unit id="Feature.AutoDuty.DutyTypeCrucible" xml:space="preserve">
         <source>Crucible</source>
-        <target>Crucible</target>
+        <target>Crucible of the Unbroken</target>
       </trans-unit>
       <trans-unit id="Feature.AutoDuty.UnknownDutyType" xml:space="preserve">
         <source>未知类型（{0}）</source>
@@ -23743,6 +23743,74 @@ The game does not track first wins for Lewena or the 8 tournament opponents, so 
         <source>仍有 NPC 未获首胜，当前无可挑战的对手。</source>
         <target>There are NPCs you have yet to defeat, but none are currently available to challenge.</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Mode.OpenTournament" xml:space="preserve">
+        <source>官方锦标赛</source>
+        <target>Open Tournament</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentHelp" xml:space="preserve">
+        <source>自动前往金碟游乐场官方锦标赛接待员处报名参赛，自动完成三轮选拔组牌、三场对局与结算领奖。未在开放时段内时会在接待员旁自动等待下一场开放。</source>
+        <target>Automatically travel to the Open Tournament official in the Gold Saucer to register, draft your 5-card deck, play all three rounds, and claim rewards. Outside registration hours, waits by the official for the next open window.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWindowOpen" xml:space="preserve">
+        <source>报名开放中（剩余 {0}）</source>
+        <target>Registration Open ({0} remaining)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWindowClosed" xml:space="preserve">
+        <source>等待下次报名开放（倒计时 {0}）</source>
+        <target>Next Registration Window in {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentCompleted" xml:space="preserve">
+        <source>完成场次</source>
+        <target>Tournaments Completed</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentRules" xml:space="preserve">
+        <source>本场规则</source>
+        <target>Tournament Rules</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentDeck" xml:space="preserve">
+        <source>选拔卡组</source>
+        <target>Drafted Deck</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.WaitingOpenTournamentWindow" xml:space="preserve">
+        <source>等待官方锦标赛开放</source>
+        <target>Waiting for Open Tournament Window</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.RegisteringOpenTournament" xml:space="preserve">
+        <source>正在报名官方锦标赛</source>
+        <target>Registering for Open Tournament</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.QueuingOpenTournament" xml:space="preserve">
+        <source>等待官方锦标赛匹配入场</source>
+        <target>Queued for Open Tournament</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.OpenTournamentInstance" xml:space="preserve">
+        <source>正在进行官方锦标赛</source>
+        <target>Playing Open Tournament</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_window" xml:space="preserve">
+        <source>等待下一场官方锦标赛报名开放</source>
+        <target>Waiting for the next Open Tournament registration window</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_queue" xml:space="preserve">
+        <source>等待官方锦标赛匹配确认</source>
+        <target>Waiting for Open Tournament duty pop</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_party" xml:space="preserve">
+        <source>组队状态下无法报名官方锦标赛，请先解散或退队。</source>
+        <target>Cannot register for the Open Tournament while in a party. Leave your party first.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_register_timeout" xml:space="preserve">
+        <source>官方锦标赛报名超时，请检查接待员对话状态后继续。</source>
+        <target>Open Tournament registration timed out. Check the official's dialogue state and resume.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_queue_timeout" xml:space="preserve">
+        <source>官方锦标赛匹配等待超时。</source>
+        <target>Open Tournament matchmaking timed out.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.triad_invalid_draft_pool" xml:space="preserve">
+        <source>选拔候选幻卡数据无效。</source>
+        <target>Draft candidate card data is invalid.</target>
+      </trans-unit>
       <trans-unit id="PluginUpdate.Check" xml:space="preserve">
         <source>检查插件更新</source>
         <target>Check for plugin updates</target>
@@ -23901,11 +23969,11 @@ The game does not track first wins for Lewena or the 8 tournament opponents, so 
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Title" xml:space="preserve">
         <source>自动深读商客奇谭</source>
-        <target>Advanced Merchant’s Tale Automation</target>
+        <target>The Merchant's Tale (Advanced) Automation</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Description" xml:space="preserve">
         <source>自动完成深读商客奇谭的排本、战斗、开箱与退本，并按设定轮数循环，支持 2~4 人小队。</source>
-        <target>Automatically queues, fights, opens chests and leaves Advanced Merchant&apos;s Tale, repeating for the set number of runs. Supports 2-4 players.</target>
+        <target>Automatically queues, fights, opens chests, and leaves The Merchant's Tale (Advanced), repeating for the set number of runs. Supports 2-4 players.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Runs" xml:space="preserve">
         <source>目标轮数</source>
@@ -23936,10 +24004,10 @@ The game does not track first wins for Lewena or the 8 tournament opponents, so 
 另外，如果使用奶妈请使用AE或PR版本的ACR，RSR我的体感是奶人逻辑很差，而且不会释放减伤，因为本人RSR用的比较少，所以也可能是设置不对。
 队伍组成部分：四人小队最好是 1T 1N 2D，队内一个人带多变复活与多变治疗，其余技能随意。
 特别说明：为什么强制要求开启Omni的“自动调整移速”，首先是部分机制移动需要时间，其次就是人鱼这个BOSS的强制移动机制，原本只需要移动18m的距离，开启移速后会根据移速的倍率移动出超出安全计算的距离，比如30多米的情况都可能，直接就走出电网外了，所以这个机制触发时会强制移速为1x。</source>
-        <target>Requires recommended modules such as Auto Open Treasures and Auto Repair. For repairs, self-repair or delegating repair to a party member is recommended. After leaving the duty, a 1-minute window is reserved for NPC repair, so staying near a repair NPC is recommended. Nearby-player detection is temporarily suppressed while running to execute Instant Revive and Auto Anti-Knockback.
+        <target>Requires recommended modules such as Auto Open Treasure Coffers and Auto Repair. For repairs, self-repair or delegating repair to a party member is recommended. After leaving the duty, a 1-minute window is reserved for NPC repair, so staying near a repair NPC is recommended. Nearby-player detection is temporarily suppressed while running to execute Revive in Place and Auto Anti-Knockback.
 Additionally, for healers please use AEAssist or PromeRotation ACRs; in my experience RSR has weak healing logic and skips mitigation (though I rarely use RSR so it could also be a configuration issue).
 Recommended party composition: 1 Tank, 1 Healer, 2 DPS for a 4-player party, with one member equipping Variant Raise and Variant Cure (other variant actions are flexible).
-Note: Omni's Auto Speed Multiplier is required both because certain mechanics need tighter movement timing, and because Darya's Forced March normally travels 18m—with external or unchecked speed multipliers it can travel 30m+ straight out of the safe arena into the edge hazard, so Omni temporarily clamps movement speed to 1x during Forced March.</target>
+Note: Omni's Automatically Adjust Movement Speed is required both because certain mechanics need tighter movement timing, and because Darya's Forced March normally travels 18m—with external or unchecked speed multipliers it can travel 30m+ straight out of the safe arena into the edge hazard, so Omni temporarily clamps movement speed to 1x during Forced March.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.RequiredModules" xml:space="preserve">
         <source>请先启用推荐功能：{0}。</source>
@@ -23956,8 +24024,8 @@ Note: Omni's Auto Speed Multiplier is required both because certain mechanics ne
       <trans-unit id="Feature.AutoMerchantsTale.ReturnDelayHelp" xml:space="preserve">
         <source>开启“原地复活”时，角色死亡立即触发原地复活，不考虑延迟；
 没有“原地复活”权限时，所有角色死亡自动返回重新开始。</source>
-        <target>When Instant Revive is enabled, death immediately triggers an in-place revive without delay.
-Without Instant Revive permission, all members automatically return to restart when everyone dies.</target>
+        <target>When Revive in Place is enabled, death immediately triggers an in-place revive without delay.
+Without Revive in Place permission, all members automatically return to restart when everyone dies.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.LeaderStatus" xml:space="preserve">
         <source>当前为 队长模式，负责排本与重复进本。</source>
@@ -23981,7 +24049,7 @@ Without Instant Revive permission, all members automatically return to restart w
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.AutoConfirm" xml:space="preserve">
         <source>队员请先启用自动确认参加任务。</source>
-        <target>The party member must enable Auto Commence Duty first.</target>
+        <target>Party members must enable Auto Confirm Duty Entry first.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.StartOutside" xml:space="preserve">
         <source>请在副本外或深读商客奇谭内开始。</source>
@@ -24001,7 +24069,7 @@ Without Instant Revive permission, all members automatically return to restart w
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.BossModMissingModule" xml:space="preserve">
         <source>当前 BossMod Reborn 缺少深读商客奇谭首领模块，请更新插件。</source>
-        <target>BossMod Reborn is missing the Advanced Merchant’s Tale modules. Update the plugin.</target>
+        <target>BossMod Reborn is missing The Merchant's Tale (Advanced) modules. Update the plugin.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.NavigationFailed" xml:space="preserve">
         <source>副本内自动寻路失败，请检查 vnavmesh / vnavmesh CN 状态后继续。</source>
@@ -24013,7 +24081,7 @@ Without Instant Revive permission, all members automatically return to restart w
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.TreasureModuleRequired" xml:space="preserve">
         <source>请先启用自动开启宝箱。</source>
-        <target>Enable Auto Open Treasures first.</target>
+        <target>Enable Auto Open Treasure Coffers first.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.VariantActionModuleRequired" xml:space="preserve">
         <source>请先启用自动使用多变技能。</source>
@@ -24033,7 +24101,7 @@ Without Instant Revive permission, all members automatically return to restart w
       </trans-unit>
       <trans-unit id="Feature.AutoAntiKnockback.DisableInPVP" xml:space="preserve">
         <source>在 PVP 区域内禁用</source>
-        <target>Disable in PvP areas</target>
+        <target>Disable in PvP Areas</target>
       </trans-unit>
       <trans-unit id="Feature.AutoAntiKnockback.DisableWhenPlayersAround" xml:space="preserve">
         <source>周围有玩家时禁用</source>
@@ -24073,7 +24141,7 @@ Without Instant Revive permission, all members automatically return to restart w
       </trans-unit>
       <trans-unit id="Feature.AutoAntiForceMove.DisableInPVP" xml:space="preserve">
         <source>在 PVP 区域内禁用</source>
-        <target>Disable in PvP areas</target>
+        <target>Disable in PvP Areas</target>
       </trans-unit>
       <trans-unit id="Feature.AutoAntiForceMove.DisableWhenPlayersAround" xml:space="preserve">
         <source>周围有玩家时禁用</source>
@@ -24105,7 +24173,7 @@ Without Instant Revive permission, all members automatically return to restart w
       </trans-unit>
       <trans-unit id="Requirements.Reason.LazyLoot" xml:space="preserve">
         <source>提供战利品自动投掷，需要获取战利品的角色开启需求，其余人选择贪婪或者放弃。</source>
-        <target>Automates loot rolling. Enable Need on the character collecting loot, and set the other player to Greed or Pass.</target>
+        <target>Automates loot rolling. Enable Need on the character collecting loot, and set other party members to Greed or Pass.</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.lazyloot_unavailable" xml:space="preserve">
         <source>请先启用 LazyLoot。</source>
@@ -24155,7 +24223,7 @@ otherwise casts automatically when buff remaining time drops below this threshol
       </trans-unit>
       <trans-unit id="ItemInfo.Attr.CanConvertMateria" xml:space="preserve">
         <source>精制魔晶石</source>
-        <target>Convertible</target>
+        <target>Extractable</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Attr.CannotSell" xml:space="preserve">
         <source>不可出售</source>
@@ -24163,7 +24231,7 @@ otherwise casts automatically when buff remaining time drops below this threshol
       </trans-unit>
       <trans-unit id="ItemInfo.Attr.CanProject" xml:space="preserve">
         <source>武具投影</source>
-        <target>Projectable</target>
+        <target>Cast Glamour</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Attr.Cap" xml:space="preserve">
         <source>镶嵌上限</source>
@@ -25263,11 +25331,11 @@ Right-click: Open the Item Monitor tab.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.PopupNotify" xml:space="preserve">
         <source>弹窗提醒</source>
-        <target>Popup Notification</target>
+        <target>Popup Alert</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.ChatNotify" xml:space="preserve">
         <source>聊天框提醒</source>
-        <target>Chat Notification</target>
+        <target>Chat Alert</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.ToggleNow" xml:space="preserve">
         <source>一键切换</source>
@@ -25648,14 +25716,14 @@ Left-click: Open quick control panel</target>
       <trans-unit id="Settings.CollectionTracking.FadedRolls.Help" xml:space="preserve">
         <source>在陈旧乐谱的悬浮窗显示可制作的乐谱清单；
 比如“陈旧的乐谱：末路尽头”，对应的乐谱全部收录后，悬浮窗图标也会标上收录角标。</source>
-        <target>Shows craftable orchestrion rolls in faded roll tooltips.
-Once all rolls crafted from a faded roll are collected, its tooltip icon also displays a collection badge.</target>
+        <target>Shows craftable orchestrion rolls in faded copy tooltips.
+For example, once all rolls crafted from "Faded Copy of To the Edge" are collected, its tooltip icon also displays a collection badge.</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionTracking.BlindBoxes.Help" xml:space="preserve">
         <source>在幻卡包、鉴定宝藏、带锁宝箱等盲盒的悬浮窗显示收录进度；
 比如“九宫幻卡金包”，池内可收录物品全部集齐后，悬浮窗图标也会标上收录角标。</source>
         <target>Shows collection progress in tooltips for card packs, accursed hoards, lockboxes, and other blind boxes.
-Once every collectible in a container's pool is collected, its tooltip icon also displays a collection badge.</target>
+For example, once every collectible in a "Gold Triad Card" pool is collected, its tooltip icon also displays a collection badge.</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionTracking.ExchangeCollectibles" xml:space="preserve">
         <source>可兑换收藏代币</source>
@@ -25664,8 +25732,8 @@ Once every collectible in a container's pool is collected, its tooltip icon also
       <trans-unit id="Settings.CollectionTracking.ExchangeCollectibles.Help" xml:space="preserve">
         <source>在可兑换坐骑、宠物、乐谱等收藏品的代币悬浮窗显示收录进度；
 比如“稀少神典石”会列出未收录的兑换项；可兑换收藏品全部收录后，悬浮窗图标也会标上收录角标。</source>
-        <target>Shows unlock progress in tooltips for tokens exchanged for mounts, minions, orchestrion rolls, and other collectibles.
-Lists uncollected rewards and displays a collection badge on the tooltip icon once all exchangeable collectibles are obtained.</target>
+        <target>Shows collection progress in tooltips for tokens exchanged for mounts, minions, orchestrion rolls, and other collectibles.
+For example, "Irregular Tomestones" list uncollected rewards, and once all exchangeable collectibles are obtained, the tooltip icon also displays a collection badge.</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionTracking.CraftableCollectibles" xml:space="preserve">
         <source>专属收藏制作素材</source>
@@ -25675,7 +25743,7 @@ Lists uncollected rewards and displays a collection badge on the tooltip icon on
         <source>在鸟甲、宠物等收藏品专属素材的悬浮窗显示收录进度；
 比如“金属发条”仅用于制作宠物“发条推车”，收录该宠物后悬浮窗图标也会标上收录角标；“艳翼蛇鸟的尾羽”等兼做家具的素材则仅显示收录进度。</source>
         <target>Shows collection progress in tooltips for specialized materials used to craft bardings, minions, and other collectibles.
-Once all collectibles crafted from a collectible-only material are collected, its tooltip icon also displays a collection badge; materials also used for furnishings only show progress.</target>
+For example, "Steel Mainspring" is used solely to craft the "Clockwork Barrow" minion, so its tooltip icon also displays a collection badge once collected; materials also used for furnishings, such as "Ruinous Plume", only show collection progress.</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionBadges.Title" xml:space="preserve">
         <source>收录角标：</source>
@@ -25695,13 +25763,13 @@ Once all collectibles crafted from a collectible-only material are collected, it
       </trans-unit>
       <trans-unit id="Settings.CollectionBadges.RecipeProductList" xml:space="preserve">
         <source>材料配方列表</source>
-        <target>Recipes Using Material</target>
+        <target>Recipes List</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionBadges.RecipeProductList.Help" xml:space="preserve">
         <source>在“会用到所选材料的配方”窗口中，为已制作过的常规配方标上完成角标；
 比如在制作笔记里做过“大圣水”，查看材料的配方列表时也会同步显示制作笔记同款完成角标。</source>
-        <target>Displays the Crafting Log completion checkmark on completed standard recipes in "Recipes Using This Material".
-Standard recipes you have already crafted will show the same completion badge in the material's recipe list.</target>
+        <target>Displays the Crafting Log completion checkmark on completed standard recipes in the "Recipes List" window.
+For example, if you have already crafted "Sanctified Water" in the Crafting Log, viewing a material's recipe list will also display the same completion checkmark.</target>
       </trans-unit>
       <trans-unit id="PerformanceOptimizationTitle" xml:space="preserve">
         <source>性能优化</source>

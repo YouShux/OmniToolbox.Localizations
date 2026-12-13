@@ -232,7 +232,7 @@
       </trans-unit>
       <trans-unit id="BetterBattlehornSettingsDescription" xml:space="preserve">
         <source>保存并快速切换兽笛设置方案，一键调整魔兽等级与变种外观。</source>
-        <target>呼び笛の設定を保存して素早く切り替え、魔獣のレベルや変異の外観を一括で変更します。</target>
+        <target>呼び笛の設定を保存して素早く切り替え、ビーストランクや見た目の変更を一括で調整します。</target>
       </trans-unit>
       <trans-unit id="BetterBattlehornSettingsTitle" xml:space="preserve">
         <source>兽笛设置</source>
@@ -240,7 +240,7 @@
       </trans-unit>
       <trans-unit id="BetterCharacterPanelDescription" xml:space="preserve">
         <source>优化角色面板，移除原生的状态参数，显示更实用的属性，同时优化各类 UI！</source>
-        <target>キャラクターウィンドウの標準パラメータを使いやすい属性表示に置き換え、各種 UI を改善します。</target>
+        <target>キャラクターウィンドウの標準パラメータを使いやすいステータス表示に置き換え、各種 UI を改善します。</target>
       </trans-unit>
       <trans-unit id="BetterCharacterPanelTitle" xml:space="preserve">
         <source>更好的角色面板</source>
@@ -820,7 +820,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Collection.Relic.Material.Text.BattleMemory" xml:space="preserve">
         <source>完成战斗的记忆</source>
-        <target>MARTIAL MEMORIES を完了</target>
+        <target>戦闘の記憶を完了</target>
       </trans-unit>
       <trans-unit id="Collection.Relic.Material.Text.Books" xml:space="preserve">
         <source>九本黄道文书</source>
@@ -2308,11 +2308,11 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Command.retainerbell.Description" xml:space="preserve">
         <source>交互雇员铃</source>
-        <target>リテイナーベルを操作</target>
+        <target>呼び鈴を操作</target>
       </trans-unit>
       <trans-unit id="Command.retainerbell.Name" xml:space="preserve">
         <source>一键交互雇员铃</source>
-        <target>リテイナーベルをワンクリックで操作</target>
+        <target>呼び鈴をワンクリックで操作</target>
       </trans-unit>
       <trans-unit id="Command.retainerbell.Usage" xml:space="preserve">
         <source>/omni retainerbell</source>
@@ -3120,7 +3120,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
         <source>排除物品收录包含的所有特殊武器，
 包括但不限于绝本、优雅、新月岛及自定义物品</source>
         <target>アイテムコレクションに含まれる特殊武器をすべて除外します。
-絶武器、RE+ 武器、三日月島の武器、指定アイテムなどを含みます。</target>
+絶武器、RE+ 武器、クレセントアイルの武器、指定アイテムなどを含みます。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoGCSeal.ExcludedItems" xml:space="preserve">
         <source>排除的物品：</source>
@@ -3808,7 +3808,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.PurchaseUnavailable" xml:space="preserve">
         <source>无法购买所选物品：触发票数或余额不足、背包已满或已持有唯一物品。</source>
-        <target>選択したアイテムを購入できません。必要な券・残高が足りない、所持品が満杯、または UNIQUE アイテムを所持している可能性があります。</target>
+        <target>選択したアイテムを購入できません。必要な券・残高が足りない、所持品が満杯、または RARE属性アイテムを所持している可能性があります。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.Purchased" xml:space="preserve">
         <source>已购买：{0} × {1}</source>
@@ -4710,7 +4710,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.AutoCollectRetainerHelp" xml:space="preserve">
         <source>玩家持续静止 10 秒后，自动交互附近 20 米内的雇员铃。</source>
-        <target>10 秒間動かずにいると、20 メートル以内のリテイナーベルを自動で操作します。</target>
+        <target>10 秒間動かずにいると、20 メートル以内の呼び鈴を自動で操作します。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.AutoListCrystals" xml:space="preserve">
         <source>自动上架水晶</source>
@@ -5020,7 +5020,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.AutoSortItems.Condition.Perception" xml:space="preserve">
         <source>鉴别力</source>
-        <target>識質力</target>
+        <target>技術力</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSortItems.Condition.PhysicalDamage" xml:space="preserve">
         <source>物理伤害</source>
@@ -5598,11 +5598,11 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.Level" xml:space="preserve">
         <source>兽级</source>
-        <target>魔獣レベル</target>
+        <target>ビーストランク</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.MirageAlternativeResult" xml:space="preserve">
         <source>已全部切换变种外观</source>
-        <target>すべて変異の外観に切り替えました</target>
+        <target>すべて見た目の変更を適用しました</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.MirageFailed" xml:space="preserve">
         <source>有 {0} 只魔兽未能切换外观，请重试。</source>
@@ -5610,7 +5610,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.MirageNormalResult" xml:space="preserve">
         <source>已全部切换原种外观</source>
-        <target>すべて原種の外観に戻しました</target>
+        <target>すべて見た目の変更を戻しました</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.Name" xml:space="preserve">
         <source>方案名称</source>
@@ -5626,7 +5626,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.RandomMirage" xml:space="preserve">
         <source>随机变种</source>
-        <target>変異をランダムに選択</target>
+        <target>ランダムに見た目を変更</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.Rejected" xml:space="preserve">
         <source>游戏未接受此魔笛方案，请检查当前状态。</source>
@@ -5654,7 +5654,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.ToggleMirage" xml:space="preserve">
         <source>一键变种</source>
-        <target>すべて変異に変更</target>
+        <target>すべて見た目を変更</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.Unavailable" xml:space="preserve">
         <source>请以驯兽师打开图鉴，等待捕获数据加载，并在脱离战斗和施法后操作。</source>
@@ -5718,7 +5718,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.Column.Stats" xml:space="preserve">
         <source>有效属性（含魔晶石）</source>
-        <target>有効な属性値（マテリア込み）</target>
+        <target>有効なステータス（マテリア込み）</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.CommandDescription" xml:space="preserve">
         <source>打开全职业BIS配装窗口</source>
@@ -5778,7 +5778,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.HideUsefulStats" xml:space="preserve">
         <source>隐藏实用属性</source>
-        <target>実用的な属性を非表示</target>
+        <target>実用ステータスを非表示</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.Import" xml:space="preserve">
         <source>导入配置</source>
@@ -5942,7 +5942,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Consumables.FoodAndMedicine" xml:space="preserve">
         <source>食物 + 药水</source>
-        <target>食事＋薬酒</target>
+        <target>食事＋薬品</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Consumables.FoodOnly" xml:space="preserve">
         <source>仅食物</source>
@@ -5966,7 +5966,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Eval.GatherHardGate" xml:space="preserve">
         <source>鉴别硬门槛</source>
-        <target>識質必要値</target>
+        <target>技術力必要値</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Eval.GatherRisingBonus" xml:space="preserve">
         <source>上升型高阶特效</source>
@@ -5978,7 +5978,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingExdDisclaimer" xml:space="preserve">
         <source>说明：客户端 EXD 数据表不包含鱼王或普通鱼的获得力/鉴别力硬门槛，钓鱼配装以 GP 优先为主要目标；下方提供 GP 循环档位与可编辑社区参考线。</source>
-        <target>注記：クライアントの EXD にはヌシや一般魚の獲得・識質の必須閾値が存在しません。漁師は GP 重視で最適化し、下に GP ラインと編集可能な参考値を表示します。</target>
+        <target>注記：クライアントの EXD にはヌシや一般魚の獲得力・技術力の必須閾値が存在しません。漁師は GP 重視で最適化し、下に GP ラインと編集可能な参考値を表示します。</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingMilestone.Basic" xml:space="preserve">
         <source>基础提钩循环</source>
@@ -5998,7 +5998,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.FishingMilestone.Rotation" xml:space="preserve">
         <source>常规拍水 + 专一循环</source>
-        <target>トレード＋セイム</target>
+        <target>トレードリリース＋セイムキャスト</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.IncludeRelic" xml:space="preserve">
         <source>包含肝武主手</source>
@@ -6014,7 +6014,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.IncludeSpecialistHelp" xml:space="preserve">
         <source>计入专家之证属性（作业+20、加工+20、CP+15）。注意全生产职业最多同时持有 3 个专家之证。</source>
-        <target>マイスタークリスタル（作業+20 / 加工+20 / CP+15）を加算します。同時に3クラスまで設定可能です。</target>
+        <target>マイスターの証（作業+20 / 加工+20 / CP+15）を加算します。同時に3クラスまで設定可能です。</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Input.Budget" xml:space="preserve">
         <source>禁断分级</source>
@@ -6038,7 +6038,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.NoMedicine" xml:space="preserve">
         <source>无药水</source>
-        <target>薬酒なし</target>
+        <target>薬品なし</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Objective.CustomTargets" xml:space="preserve">
         <source>目标属性反推</source>
@@ -6122,11 +6122,11 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Slot.Medicine" xml:space="preserve">
         <source>药水</source>
-        <target>薬酒</target>
+        <target>薬品</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Slot.Specialist" xml:space="preserve">
         <source>专家之证</source>
-        <target>マイスター</target>
+        <target>マイスターの証</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.NonCombat.Tab.Evaluation" xml:space="preserve">
         <source>覆盖率与能力评估</source>
@@ -6236,15 +6236,15 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
 副本预设始终使用副本等级；自定义装等默认按当前最高支持等级计算，启用“等级同步”后按同步装等所属等级档计算。目前仅支持 50、60、70、80、90、100级属性公式。
 
 计算结果将自动缓存；游戏数据或计算规则更新后，旧缓存将在下次计算时自动更新；计算过程大概 {0}~{1}，耗时：坦克>输出>治疗</source>
-        <target>シンク IL を超える装備は属性上限値を使用し、マテリアは無効になります。それ以外の装備は元の属性とマテリアを保持します。食事はシンクの影響を受けません。
+        <target>シンク IL を超える装備はステータス上限値を使用し、マテリアは無効になります。それ以外の装備は元のステータスとマテリアを保持します。食事はシンクの影響を受けません。
 
 攻略用：現在の装備更新期の零式ドロップ・交換・専用強化装備と、それ以降のパッチの装備を除外します。他の実装済み装備は入手可能として扱い、週制限は計算しません。
 最終装備：現在のクライアント内で条件を満たすすべての装備を使用します。入手に必要な週数や交換素材数は計算しません。
 
-エリア専用装備や属性を変更できる装備も計算対象です。
+エリア専用装備やステータスを変更できる装備も計算対象です。
 期待ダメージには通常のフルパーティによるメインステータス 5% 上昇を含みます。ジョブのスキル回し、GCD 短縮による回しの利益、他のバフは計算しません。
 
-コンテンツのプリセットでは常にコンテンツのレベルを使います。カスタム IL は標準で対応する最高レベルを使い、「レベルシンク」を有効にするとシンク IL に対応したレベル帯で計算します。現在はレベル 50、60、70、80、90、100 の属性計算式のみ対応しています。
+コンテンツのプリセットでは常にコンテンツのレベルを使います。カスタム IL は標準で対応する最高レベルを使い、「レベルシンク」を有効にするとシンク IL に対応したレベル帯で計算します。現在はレベル 50、60、70、80、90、100 のステータス計算式のみ対応しています。
 
 結果は自動でキャッシュされます。ゲームデータや計算ルールの更新後は、次の計算時に古いキャッシュを更新します。計算時間は約 {0}~{1} です。所要時間：タンク＞DPS＞ヒーラー</target>
       </trans-unit>
@@ -6298,7 +6298,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.Share.UnsupportedCustomStats" xml:space="preserve">
         <source>分享配置包含不符合武器规则的自定义属性。</source>
-        <target>共有設定に、武器のルールに合わないカスタム属性があります。</target>
+        <target>共有設定に、武器のルールに合わないカスタムステータスがあります。</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.Share.UnsupportedItem" xml:space="preserve">
         <source>分享配置包含不存在、无法穿戴或不受支持的装备。</source>
@@ -6322,7 +6322,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.ShowUsefulStats" xml:space="preserve">
         <source>显示实用属性</source>
-        <target>実用的な属性を表示</target>
+        <target>実用ステータスを表示</target>
       </trans-unit>
       <trans-unit id="Feature.BestInSlotGear.Slot.Body" xml:space="preserve">
         <source>身体</source>
@@ -6438,7 +6438,7 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
       </trans-unit>
       <trans-unit id="Feature.BetterCharacterPanel.GcdModifier.AstralPrism" xml:space="preserve">
         <source>绘画装置</source>
-        <target>インスタレーション［被］</target>
+        <target>インスタレーション</target>
       </trans-unit>
       <trans-unit id="Feature.BetterCharacterPanel.GcdModifier.GreasedLightning" xml:space="preserve">
         <source>迅雷</source>
@@ -7520,7 +7520,7 @@ DOT/HOT の効果は平均 {0:F1} ポイントごとに 0.1% 上昇します。<
       </trans-unit>
       <trans-unit id="Feature.ChatFrameOptimization.RecruitmentBoard.Help" xml:space="preserve">
         <source>红玩招募频道</source>
-        <target>红玩募集チャンネル</target>
+        <target>ツール利用者向け募集チャンネル</target>
       </trans-unit>
       <trans-unit id="Feature.ChatFrameOptimization.SmartAutoScroll" xml:space="preserve">
         <source>智能聊天信息滚动</source>
@@ -7616,7 +7616,7 @@ DOT/HOT の効果は平均 {0:F1} ポイントごとに 0.1% 上昇します。<
       </trans-unit>
       <trans-unit id="Feature.ChatLogReplay.Channel.Echo" xml:space="preserve">
         <source>默语</source>
-        <target>Echo</target>
+        <target>エコー</target>
       </trans-unit>
       <trans-unit id="Feature.ChatLogReplay.Channel.ErrorMessage" xml:space="preserve">
         <source>错误消息</source>
@@ -7720,7 +7720,7 @@ DOT/HOT の効果は平均 {0:F1} ポイントごとに 0.1% 上昇します。<
       </trans-unit>
       <trans-unit id="Feature.ChatLogReplay.Channel.ServerEcho" xml:space="preserve">
         <source>服务器默语</source>
-        <target>サーバー Echo</target>
+        <target>サーバーエコー</target>
       </trans-unit>
       <trans-unit id="Feature.ChatLogReplay.Channel.Shout" xml:space="preserve">
         <source>喊话</source>
@@ -11045,7 +11045,7 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CurrencyBadges" xml:space="preserve">
         <source>徽章及战利品</source>
-        <target>Marks &amp; Prizes</target>
+        <target>記章・戦利品</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CurrencyCombat" xml:space="preserve">
         <source>战斗</source>
@@ -11179,7 +11179,7 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.DynamicMenu.GeneralAction" xml:space="preserve">
         <source>选择通用动作</source>
-        <target>GENERAL を選択</target>
+        <target>ジェネラルアクションを選択</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.DynamicMenu.Icon" xml:space="preserve">
         <source>图标 ID</source>
@@ -11575,11 +11575,11 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.MarkerOccultCarrot" xml:space="preserve">
         <source>诡月胡萝卜标记</source>
-        <target>三日月島のニンジンのマーカー</target>
+        <target>フォーチュンカロットのマーカー</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.OccultCarrotName" xml:space="preserve">
         <source>诡月胡萝卜</source>
-        <target>三日月島のニンジン</target>
+        <target>フォーチュンカロット</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.MarkerParty" xml:space="preserve">
         <source>队员标记</source>
@@ -11801,7 +11801,7 @@ Ctrl+左クリック：一度起動・停止。Ctrl+右クリック：有効・�
         <source>左键：打开雇员窗口；
 右键：一键交互雇员铃（本功能周围有玩家时失效，本质属于瞬间TP完成操作）。</source>
         <target>左クリック：リテイナーウィンドウを開く。
-右クリック：リテイナーベルを操作（周囲にプレイヤーがいる場合は無効。瞬間移動を使って操作します）。</target>
+右クリック：呼び鈴を操作（周囲にプレイヤーがいる場合は無効。瞬間移動を使って操作します）。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.RetainerInventory" xml:space="preserve">
         <source>库存</source>
@@ -13293,7 +13293,7 @@ FF14 のツール利用者同士で、パーティ募集、雑談、コンテン
       </trans-unit>
       <trans-unit id="Feature.OneClickRetainerBell.CommandDescription" xml:space="preserve">
         <source>一键交互雇员铃</source>
-        <target>リテイナーベルをワンクリックで操作</target>
+        <target>呼び鈴をワンクリックで操作</target>
       </trans-unit>
       <trans-unit id="Feature.OneClickRetainerBell.DisableWhenPlayersAround" xml:space="preserve">
         <source>周围有玩家时禁用</source>
@@ -17597,11 +17597,11 @@ NPC ショップのみ：NPC ショップからのみ補充します。
       </trans-unit>
       <trans-unit id="OneClickRetainerBellDescription" xml:space="preserve">
         <source>在100米范围内一键交互雇员铃。</source>
-        <target>100 メートル以内のリテイナーベルをワンクリックで操作します。</target>
+        <target>100 メートル以内の呼び鈴をワンクリックで操作します。</target>
       </trans-unit>
       <trans-unit id="OneClickRetainerBellTitle" xml:space="preserve">
         <source>一键交互雇员铃</source>
-        <target>リテイナーベルをワンクリックで操作</target>
+        <target>呼び鈴をワンクリックで操作</target>
       </trans-unit>
       <trans-unit id="OnlineModules.Add" xml:space="preserve">
         <source>添加仓库</source>
@@ -18041,7 +18041,7 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       </trans-unit>
       <trans-unit id="Requirements.Acknowledgements.FishCake" xml:space="preserve">
         <source>鱼糕</source>
-        <target>鱼糕</target>
+        <target>FishCake</target>
       </trans-unit>
       <trans-unit id="Requirements.Acknowledgements.HuijiWiki" xml:space="preserve">
         <source>灰机Wiki</source>
@@ -18276,7 +18276,7 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
 传唤铃会在 100 米范围内使用一键打开雇员铃，超出范围时尝试进入旅馆。部队箱打开后直接请求各页，无需逐页切换；自动前往部队箱需要 vnavmesh（推荐使用 CN 版）。
 每次获取仅记录当前登录角色；角色统计范围会影响物品悬浮窗和物品查询中显示的个人物品来源。</source>
         <target>チョコボかばんはログイン後に自動取得します。愛蔵品キャビネットは画面を開かず、現在のマップでデータを要求します。ドレッサーは標準画面から取得し、利用できない場合は宿屋への入室を試みます。画面を開いて約 10 秒たっても取得できなければ終了し、元のキャッシュを保持します。
-リテイナーベルは 100 メートル以内ならワンクリック操作を使用し、範囲外なら宿屋への入室を試みます。カンパニーチェストは開いた後に全ページを直接要求するため、ページ切り替えは不要です。自動移動には vnavmesh（中国版推奨）が必要です。
+呼び鈴は 100 メートル以内ならワンクリック操作を使用し、範囲外なら宿屋への入室を試みます。カンパニーチェストは開いた後に全ページを直接要求するため、ページ切り替えは不要です。自動移動には vnavmesh（中国版推奨）が必要です。
 毎回、現在ログイン中のキャラクターのみ記録します。キャラクターの集計範囲はツールチップとアイテム検索に表示する保管先に影響します。</target>
       </trans-unit>
       <trans-unit id="Settings.CharacterCache.Captured" xml:space="preserve">
@@ -18309,7 +18309,7 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       </trans-unit>
       <trans-unit id="Settings.CharacterCache.CollectRetainer" xml:space="preserve">
         <source>获取传唤铃数据</source>
-        <target>リテイナーベルのデータを取得</target>
+        <target>呼び鈴のデータを取得</target>
       </trans-unit>
       <trans-unit id="Settings.CharacterCache.Description" xml:space="preserve">
         <source>清理已保存的角色物品缓存，包括陆行鸟鞍囊、雇员仓库/上架、投影台、收藏柜、部队箱及住房家具，不会影响各类开关、树树妙妙屋、物品监控等配置。
@@ -18547,7 +18547,7 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowMateriaTotal" xml:space="preserve">
         <source>魔晶石总属性</source>
-        <target>マテリアの合計属性</target>
+        <target>マテリアの合計ステータス</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowOwnedCount" xml:space="preserve">
         <source>持有数量</source>
@@ -18822,7 +18822,7 @@ NPC ショップの遠隔操作：経路案内と NPC ショップでの購入�
 カンパニーチェストの遠隔操作：同じマップ内のチェストへ移動して操作。
 ワールド間テレポ：移動先の選択とワールド間移動。
 テレポ管理の改善：エーテライト操作、マップからのテレポなど。
-マウントの自動乗降：自動召喚・飛行、アクション使用時の降車。
+マウントの自動乗降：自動召喚・飛行、アクション使用時の騎乗解除。
 会話の自動送り：通常の会話ウィンドウを自動クリック。
 カットシーンの自動スキップ：動画を自動スキップ。
 エリア移動の自動承諾：認識済みの無料移動を自動承諾。
@@ -20763,7 +20763,7 @@ NPC ショップの遠隔操作：経路案内と NPC ショップでの購入�
       </trans-unit>
       <trans-unit id="AutoMountDescription" xml:space="preserve">
         <source>在指定时机自动召唤坐骑，支持自动起飞及使用技能时下坐骑。</source>
-        <target>指定したタイミングでマウントを召喚し、自動飛行やアクション使用時の降車に対応します。</target>
+        <target>指定したタイミングでマウントを召喚し、自動飛行やアクション使用時の騎乗解除に対応します。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMount.Triggers" xml:space="preserve">
         <source>自动召唤：</source>
@@ -22391,7 +22391,7 @@ NPC ショップの遠隔操作：経路案内と NPC ショップでの購入�
       </trans-unit>
       <trans-unit id="Feature.AutoQuest.Error.quest_reward_unique_owned" xml:space="preserve">
         <source>本次奖励含已持有的独特物品。</source>
-        <target>今回の報酬に所持済みの UNIQUE アイテムが含まれています。</target>
+        <target>今回の報酬に所持済みの RARE属性アイテムが含まれています。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoQuest.Error.quest_reward_capacity_unresolved" xml:space="preserve">
         <source>尚未确认本次奖励所需容量。</source>
@@ -23017,7 +23017,7 @@ NPC ショップの遠隔操作：経路案内と NPC ショップでの購入�
       </trans-unit>
       <trans-unit id="Feature.HuntBroadcast.ChannelEcho" xml:space="preserve">
         <source>默语</source>
-        <target>Echo</target>
+        <target>エコー</target>
       </trans-unit>
       <trans-unit id="Feature.HuntBroadcast.ChannelSystem" xml:space="preserve">
         <source>系统消息</source>
@@ -23743,6 +23743,74 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <source>仍有 NPC 未获首胜，当前无可挑战的对手。</source>
         <target>未勝利の NPC が残っていますが、現在対戦できる相手がいません。</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Mode.OpenTournament" xml:space="preserve">
+        <source>官方锦标赛</source>
+        <target>オフィシャルトーナメント</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentHelp" xml:space="preserve">
+        <source>自动前往金碟游乐场官方锦标赛接待员处报名参赛，自动完成三轮选拔组牌、三场对局与结算领奖。未在开放时段内时会在接待员旁自动等待下一场开放。</source>
+        <target>ゴールドソーサーのオフィシャルトーナメント受付へ自動で移動して参加申請を行い、ドラフト編成・全3回戦の対戦・報酬受け取りまで自動で行います。受付時間外は受付のそばで次回の開始まで待機します。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWindowOpen" xml:space="preserve">
+        <source>报名开放中（剩余 {0}）</source>
+        <target>参加受付中（残り {0}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWindowClosed" xml:space="preserve">
+        <source>等待下次报名开放（倒计时 {0}）</source>
+        <target>次回の参加受付まで {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentCompleted" xml:space="preserve">
+        <source>完成场次</source>
+        <target>完了大会数</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentRules" xml:space="preserve">
+        <source>本场规则</source>
+        <target>大会ルール</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentDeck" xml:space="preserve">
+        <source>选拔卡组</source>
+        <target>ドラフトデッキ</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.WaitingOpenTournamentWindow" xml:space="preserve">
+        <source>等待官方锦标赛开放</source>
+        <target>オフィシャルトーナメント受付開始待機</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.RegisteringOpenTournament" xml:space="preserve">
+        <source>正在报名官方锦标赛</source>
+        <target>オフィシャルトーナメント参加申請中</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.QueuingOpenTournament" xml:space="preserve">
+        <source>等待官方锦标赛匹配入场</source>
+        <target>オフィシャルトーナメント突入待機中</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.OpenTournamentInstance" xml:space="preserve">
+        <source>正在进行官方锦标赛</source>
+        <target>オフィシャルトーナメント対戦中</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_window" xml:space="preserve">
+        <source>等待下一场官方锦标赛报名开放</source>
+        <target>次回のオフィシャルトーナメント参加受付を待っています</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_queue" xml:space="preserve">
+        <source>等待官方锦标赛匹配确认</source>
+        <target>オフィシャルトーナメントのマッチング成立を待っています</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_party" xml:space="preserve">
+        <source>组队状态下无法报名官方锦标赛，请先解散或退队。</source>
+        <target>パーティ編成中はオフィシャルトーナメントに参加申請できません。パーティを解散または離脱してください。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_register_timeout" xml:space="preserve">
+        <source>官方锦标赛报名超时，请检查接待员对话状态后继续。</source>
+        <target>オフィシャルトーナメントの参加申請がタイムアウトしました。オフィシャルトーナメント受付の会話状態を確認して再開してください。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_queue_timeout" xml:space="preserve">
+        <source>官方锦标赛匹配等待超时。</source>
+        <target>オフィシャルトーナメントのマッチング待機がタイムアウトしました。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.triad_invalid_draft_pool" xml:space="preserve">
+        <source>选拔候选幻卡数据无效。</source>
+        <target>ドラフト候補カードのデータが無効です。</target>
+      </trans-unit>
       <trans-unit id="PluginUpdate.Check" xml:space="preserve">
         <source>检查插件更新</source>
         <target>プラグインの更新を確認</target>
@@ -23901,11 +23969,11 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Title" xml:space="preserve">
         <source>自动深读商客奇谭</source>
-        <target>深層商客奇譚の自動攻略</target>
+        <target>「アドバンスド・ヴァリアントダンジョン 商客物語」の自動攻略</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Description" xml:space="preserve">
         <source>自动完成深读商客奇谭的排本、战斗、开箱与退本，并按设定轮数循环，支持 2~4 人小队。</source>
-        <target>商客物語（異聞）の申請・戦闘・宝箱回収・退出を設定周回数まで自動で繰り返します。2～4人に対応。</target>
+        <target>「アドバンスド・ヴァリアントダンジョン 商客物語」の申請・戦闘・宝箱回収・退出を設定周回数まで自動で繰り返します。2～4人に対応。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.Runs" xml:space="preserve">
         <source>目标轮数</source>
@@ -23936,10 +24004,10 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
 另外，如果使用奶妈请使用AE或PR版本的ACR，RSR我的体感是奶人逻辑很差，而且不会释放减伤，因为本人RSR用的比较少，所以也可能是设置不对。
 队伍组成部分：四人小队最好是 1T 1N 2D，队内一个人带多变复活与多变治疗，其余技能随意。
 特别说明：为什么强制要求开启Omni的“自动调整移速”，首先是部分机制移动需要时间，其次就是人鱼这个BOSS的强制移动机制，原本只需要移动18m的距离，开启移速后会根据移速的倍率移动出超出安全计算的距离，比如30多米的情况都可能，直接就走出电网外了，所以这个机制触发时会强制移速为1x。</source>
-        <target>本機能は「自動宝箱オープン」「自動修理」などの推奨機能を同時に有効にする必要があります。修理は自己修理またはパーティメンバーへの修理依頼を推奨します。退出後はNPC修理用に1分間の待機時間を確保するため、修理NPC付近での待機を推奨します。自動実行中は「その場蘇生」と「自動ノックバック無効」を実行するため、周囲プレイヤー検出を一時的に無効化します。
+        <target>本機能は「宝箱を自動で開く」「自動修理」などの推奨機能を同時に有効にする必要があります。修理は自己修理またはパーティメンバーへの修理依頼を推奨します。退出後はNPC修理用に1分間の待機時間を確保するため、修理NPC付近での待機を推奨します。自動実行中は「その場で蘇生」と「自動ノックバック防止」を実行するため、周囲プレイヤー検出を一時的に無効化します。
 また、ヒーラーを使用する場合は AEAssist または PromeRotation の ACR を推奨します。体感として RSR は回復ロジックが弱く軽減も使わない傾向があります（RSR の使用頻度が低いため設定の問題かもしれません）。
-パーティ構成：4人パーティは 1T 1H 2D を推奨し、1人がヴァリアントレイズとヴァリアントケアルを装備すれば他のスキルは自由です。
-補足：Omniの「移動速度自動調整」を必須にしている理由は、一部ギミックの移動猶予確保に加え、人魚ボスの強制移動は通常18mのところ倍速状態だと30m以上進んで場外へ飛び出してしまうため、このギミック発動中のみ強制的に1xへ戻す制御を行う必要があるためです。</target>
+パーティ構成：4人パーティは 1T 1H 2D を推奨し、1人がヴァリアント・レイズとヴァリアント・ケアルを装備すれば他のスキルは自由です。
+補足：Omniの「移動速度の自動調整」を必須にしている理由は、一部ギミックの移動猶予確保に加え、人魚ボスの強制移動は通常18mのところ倍速状態だと30m以上進んで場外へ飛び出してしまうため、このギミック発動中のみ強制的に1xへ戻す制御を行う必要があるためです。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.RequiredModules" xml:space="preserve">
         <source>请先启用推荐功能：{0}。</source>
@@ -23956,8 +24024,8 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       <trans-unit id="Feature.AutoMerchantsTale.ReturnDelayHelp" xml:space="preserve">
         <source>开启“原地复活”时，角色死亡立即触发原地复活，不考虑延迟；
 没有“原地复活”权限时，所有角色死亡自动返回重新开始。</source>
-        <target>「その場蘇生」を有効にしている場合、戦闘不能時に遅延なく即座にその場蘇生します。
-「その場蘇生」権限がない場合、全員戦闘不能で自動的に開始地点へ戻って再挑戦します。</target>
+        <target>「その場で蘇生」を有効にしている場合、戦闘不能時に遅延なく即座にその場で蘇生します。
+「その場で蘇生」権限がない場合、全員戦闘不能で自動的に開始地点へ戻って再挑戦します。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.LeaderStatus" xml:space="preserve">
         <source>当前为 队长模式，负责排本与重复进本。</source>
@@ -23981,11 +24049,11 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.AutoConfirm" xml:space="preserve">
         <source>队员请先启用自动确认参加任务。</source>
-        <target>メンバーは先に「コンテンツ自動突入確認」を有効にしてください。</target>
+        <target>メンバーは先に「コンテンツ突入の自動承諾」を有効にしてください。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.StartOutside" xml:space="preserve">
         <source>请在副本外或深读商客奇谭内开始。</source>
-        <target>コンテンツ外、またはアナザーダンジョン 商客奇譚内で開始してください。</target>
+        <target>コンテンツ外、または「アドバンスド・ヴァリアントダンジョン 商客物語」内で開始してください。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.EarlyExit" xml:space="preserve">
         <source>已提前离本，本轮未计入。</source>
@@ -24001,7 +24069,7 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.BossModMissingModule" xml:space="preserve">
         <source>当前 BossMod Reborn 缺少深读商客奇谭首领模块，请更新插件。</source>
-        <target>BossMod Reborn に深層商客奇譚のモジュールがありません。プラグインを更新してください。</target>
+        <target>BossMod Reborn に「アドバンスド・ヴァリアントダンジョン 商客物語」のモジュールがありません。プラグインを更新してください。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.NavigationFailed" xml:space="preserve">
         <source>副本内自动寻路失败，请检查 vnavmesh / vnavmesh CN 状态后继续。</source>
@@ -24013,7 +24081,7 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.TreasureModuleRequired" xml:space="preserve">
         <source>请先启用自动开启宝箱。</source>
-        <target>先に「宝箱の自動開封」を有効にしてください。</target>
+        <target>先に「宝箱を自動で開く」を有効にしてください。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.VariantActionModuleRequired" xml:space="preserve">
         <source>请先启用自动使用多变技能。</source>
@@ -24033,7 +24101,7 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       </trans-unit>
       <trans-unit id="Feature.AutoAntiKnockback.DisableInPVP" xml:space="preserve">
         <source>在 PVP 区域内禁用</source>
-        <target>PvPエリアでは無効化</target>
+        <target>PvP エリアでは無効</target>
       </trans-unit>
       <trans-unit id="Feature.AutoAntiKnockback.DisableWhenPlayersAround" xml:space="preserve">
         <source>周围有玩家时禁用</source>
@@ -24073,7 +24141,7 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       </trans-unit>
       <trans-unit id="Feature.AutoAntiForceMove.DisableInPVP" xml:space="preserve">
         <source>在 PVP 区域内禁用</source>
-        <target>PvPエリアでは無効化</target>
+        <target>PvP エリアでは無効</target>
       </trans-unit>
       <trans-unit id="Feature.AutoAntiForceMove.DisableWhenPlayersAround" xml:space="preserve">
         <source>周围有玩家时禁用</source>
@@ -24105,7 +24173,7 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       </trans-unit>
       <trans-unit id="Requirements.Reason.LazyLoot" xml:space="preserve">
         <source>提供战利品自动投掷，需要获取战利品的角色开启需求，其余人选择贪婪或者放弃。</source>
-        <target>戦利品の自動ロットを行います。戦利品を取得するキャラクターは NEED を有効にし、もう一方は GREED または PASS に設定してください。</target>
+        <target>戦利品の自動ロットを行います。戦利品を取得するキャラクターは NEED を有効にし、他のメンバーは GREED または PASS に設定してください。</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.lazyloot_unavailable" xml:space="preserve">
         <source>请先启用 LazyLoot。</source>
@@ -24143,7 +24211,7 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       </trans-unit>
       <trans-unit id="Feature.AutoUseVariantAction.Raise.Help" xml:space="preserve">
         <source>复活延迟：队友倒地后的复活延迟，兼容复活II。</source>
-        <target>蘇生遅延：味方が戦闘不能になってからの蘇生遅延（レイズII対応）。</target>
+        <target>蘇生遅延：味方が戦闘不能になってからの蘇生遅延（ヴァリアント・レイズII対応）。</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Attr.AutoAttack" xml:space="preserve">
         <source>物理自动攻击</source>
@@ -24219,7 +24287,7 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       </trans-unit>
       <trans-unit id="ItemInfo.Attr.GCSeals" xml:space="preserve">
         <source>稀有品筹备</source>
-        <target>希少品調達</target>
+        <target>稀少品調達</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Attr.MateriaFixed" xml:space="preserve">
         <source>魔晶石孔：{0}（不可禁断）</source>
@@ -24491,7 +24559,7 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       </trans-unit>
       <trans-unit id="ItemInfo.Tab.Attributes" xml:space="preserve">
         <source>属性</source>
-        <target>属性</target>
+        <target>ステータス</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Tab.Craft" xml:space="preserve">
         <source>制作</source>
@@ -25291,7 +25359,7 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.VariantNone" xml:space="preserve">
         <source>未启用</source>
-        <target>未有効</target>
+        <target>無効</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.SwitchedTo" xml:space="preserve">
         <source>已切换为 {0}。</source>
@@ -25635,7 +25703,7 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       </trans-unit>
       <trans-unit id="ItemTooltip.ItemSet.Status.InOutfit" xml:space="preserve">
         <source>（套装幻影）</source>
-        <target>（セット幻影）</target>
+        <target>（まとめて幻影化）</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.Supplement.Title" xml:space="preserve">
         <source>悬浮窗补充：</source>
@@ -25649,13 +25717,13 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <source>在陈旧乐谱的悬浮窗显示可制作的乐谱清单；
 比如“陈旧的乐谱：末路尽头”，对应的乐谱全部收录后，悬浮窗图标也会标上收录角标。</source>
         <target>古びた譜面のツールチップに製作可能なオーケストリオン譜の一覧を表示します。
-対応する譜面をすべて修得すると、ツールチップのアイコンにも収集バッジが付きます。</target>
+たとえば「古びた譜面:To the Edge」に対応する譜面をすべて修得すると、ツールチップのアイコンにも収集バッジが付きます。</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionTracking.BlindBoxes.Help" xml:space="preserve">
         <source>在幻卡包、鉴定宝藏、带锁宝箱等盲盒的悬浮窗显示收录进度；
 比如“九宫幻卡金包”，池内可收录物品全部集齐后，悬浮窗图标也会标上收录角标。</source>
         <target>カードパックや埋もれた財宝、ロックボックスなどのツールチップに収集状況を表示します。
-中身のコレクション品をすべて集めると、ツールチップのアイコンにも収集バッジが付きます。</target>
+たとえば「トライアドパック・ゴールド」で、対象コレクション品をすべて集めるとツールチップのアイコンにも収集バッジが付きます。</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionTracking.ExchangeCollectibles" xml:space="preserve">
         <source>可兑换收藏代币</source>
@@ -25664,8 +25732,8 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       <trans-unit id="Settings.CollectionTracking.ExchangeCollectibles.Help" xml:space="preserve">
         <source>在可兑换坐骑、宠物、乐谱等收藏品的代币悬浮窗显示收录进度；
 比如“稀少神典石”会列出未收录的兑换项；可兑换收藏品全部收录后，悬浮窗图标也会标上收录角标。</source>
-        <target>マウント・ミニオン・譜面などのコレクション品と交換できるトークンのツールチップに収集状況を表示します。
-未収集の交換品がある場合は一覧を表示し、交換対象のコレクション品をすべて収集するとツールチップのアイコンにも収集バッジが付きます。</target>
+        <target>マウント・ミニオン・オーケストリオン譜などのコレクション品と交換できるトークンのツールチップに収集状況を表示します。
+たとえば「希少トームストーン」では未収集の交換品が一覧表示され、交換対象のコレクション品をすべて集めるとツールチップのアイコンにも収集バッジが付きます。</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionTracking.CraftableCollectibles" xml:space="preserve">
         <source>专属收藏制作素材</source>
@@ -25675,7 +25743,7 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <source>在鸟甲、宠物等收藏品专属素材的悬浮窗显示收录进度；
 比如“金属发条”仅用于制作宠物“发条推车”，收录该宠物后悬浮窗图标也会标上收录角标；“艳翼蛇鸟的尾羽”等兼做家具的素材则仅显示收录进度。</source>
         <target>チョコボ装甲やミニオンなどのコレクション専用製作素材のツールチップに収集状況を表示します。
-コレクション品のみを製作できる素材は全収集でツールチップのアイコンにも収集バッジが付き、調度品なども作れる素材は収集状況のみ表示します。</target>
+たとえば「ゼンマイバネ」はミニオン「クロックワークカート」の製作専用であるため修得済みの場合はアイコンにも収集バッジが付き、「ヴァリガルマンダの尾羽根」など調度品にも使う素材は収集状況のみ表示します。</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionBadges.Title" xml:space="preserve">
         <source>收录角标：</source>
@@ -25691,17 +25759,17 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       </trans-unit>
       <trans-unit id="Settings.CollectionBadges.Retainer" xml:space="preserve">
         <source>雇员仓库</source>
-        <target>リテイナー所持品</target>
+        <target>リテイナーの所持品</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionBadges.RecipeProductList" xml:space="preserve">
         <source>材料配方列表</source>
-        <target>この素材を使うレシピ</target>
+        <target>選択した素材を使用する製作レシピ一覧</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionBadges.RecipeProductList.Help" xml:space="preserve">
         <source>在“会用到所选材料的配方”窗口中，为已制作过的常规配方标上完成角标；
 比如在制作笔记里做过“大圣水”，查看材料的配方列表时也会同步显示制作笔记同款完成角标。</source>
-        <target>「この素材を使うレシピ」ウィンドウで、製作済みの通常レシピに完了チェックマークを表示します。
-製作手帳で一度製作した通常レシピには、素材のレシピ一覧でも同じ完了バッジが付きます。</target>
+        <target>「選択した素材を使用する製作レシピ一覧」ウィンドウで、製作済みの通常レシピに完了チェックマークを表示します。
+たとえば製作手帳で「大聖水」を製作済みの場合、素材のレシピ一覧でも製作手帳と同じ完了チェックマークが表示されます。</target>
       </trans-unit>
       <trans-unit id="PerformanceOptimizationTitle" xml:space="preserve">
         <source>性能优化</source>

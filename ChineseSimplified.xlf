@@ -15757,6 +15757,57 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
 完成“街头决斗者9”成就需击败其中 123 位不同 NPC。
 莱维娜及 8 位赛事对手无原生首胜记录，不纳入本模式。</source>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Mode.OpenTournament" xml:space="preserve">
+        <source>官方锦标赛</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentHelp" xml:space="preserve">
+        <source>自动前往金碟游乐场官方锦标赛接待员处报名参赛，自动完成三轮选拔组牌、三场对局与结算领奖。未在开放时段内时会在接待员旁自动等待下一场开放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWindowOpen" xml:space="preserve">
+        <source>报名开放中（剩余 {0}）</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWindowClosed" xml:space="preserve">
+        <source>等待下次报名开放（倒计时 {0}）</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentCompleted" xml:space="preserve">
+        <source>完成场次</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentRules" xml:space="preserve">
+        <source>本场规则</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentDeck" xml:space="preserve">
+        <source>选拔卡组</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.WaitingOpenTournamentWindow" xml:space="preserve">
+        <source>等待官方锦标赛开放</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.RegisteringOpenTournament" xml:space="preserve">
+        <source>正在报名官方锦标赛</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.QueuingOpenTournament" xml:space="preserve">
+        <source>等待官方锦标赛匹配入场</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Stage.OpenTournamentInstance" xml:space="preserve">
+        <source>正在进行官方锦标赛</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_window" xml:space="preserve">
+        <source>等待下一场官方锦标赛报名开放</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_queue" xml:space="preserve">
+        <source>等待官方锦标赛匹配确认</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_party" xml:space="preserve">
+        <source>组队状态下无法报名官方锦标赛，请先解散或退队。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_register_timeout" xml:space="preserve">
+        <source>官方锦标赛报名超时，请检查接待员对话状态后继续。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.open_tournament_queue_timeout" xml:space="preserve">
+        <source>官方锦标赛匹配等待超时。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.triad_invalid_draft_pool" xml:space="preserve">
+        <source>选拔候选幻卡数据无效。</source>
+      </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.RouletteProgress" xml:space="preserve">
         <source>天选胜场</source>
       </trans-unit>
