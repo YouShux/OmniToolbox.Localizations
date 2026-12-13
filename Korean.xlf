@@ -2622,6 +2622,14 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <source>自定义颜色</source>
         <target>사용자 지정 색상</target>
       </trans-unit>
+      <trans-unit id="ContentsFinderQuickSettingsDescription" xml:space="preserve">
+        <source>在任务搜索器上方显示一排快捷按钮，可直接点击切换各项副本条件设置。</source>
+        <target>임무 찾기 상단에 빠른 전환 버튼 줄을 표시하여 각종 임무 조건을 바로 변경할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="ContentsFinderQuickSettingsTitle" xml:space="preserve">
+        <source>任务搜索器快捷栏</source>
+        <target>임무 찾기 빠른 설정 바</target>
+      </trans-unit>
       <trans-unit id="CoordinateNearestAetheryteDescription" xml:space="preserve">
         <source>聊天框发送坐标位置时，自动附加最近的水晶传送点，点击执行传送！</source>
         <target>채팅으로 위치 좌표를 보낼 때 가장 가까운 에테라이트를 자동으로 덧붙입니다. 클릭하면 텔레포합니다.</target>
@@ -10734,12 +10742,8 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <target>위치 조정</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AdjustPosition.Help" xml:space="preserve">
-        <source>进入可视化编辑模式，直接拖动各工具栏调整摆放位置，支持自动对齐与方向键微调。</source>
-        <target>시각 편집 모드로 전환해 도구 모음을 직접 드래그해 배치할 수 있습니다(자동 정렬 및 방향키 미세 조정 지원).</target>
-      </trans-unit>
-      <trans-unit id="Feature.MultiToolbar.Alignment" xml:space="preserve">
-        <source>位置</source>
-        <target>위치</target>
+        <source>进入可视化编辑模式，自由拖动各工具栏位置与两端长度，支持切换横纵与方向键微调。</source>
+        <target>시각 편집 모드에서 도구 모음의 위치와 양끝 길이를 자유롭게 드래그하고 가로/세로 전환 및 방향키 미세 조정을 할 수 있습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AlignmentBottom" xml:space="preserve">
         <source>底部</source>
@@ -10870,8 +10874,8 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <target>화면 끝 채우기</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarSizeMode" xml:space="preserve">
-        <source>长度模式</source>
-        <target>길이 모드</target>
+        <source>组件布局</source>
+        <target>위젯 레이아웃</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarSizeMode.Help" xml:space="preserve">
         <source>撑满整边会占满屏幕一侧；按组件自适应仅按当前组件数量和内容自动收缩，便于多条辅助栏错开摆放。</source>
@@ -11420,8 +11424,8 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <target>완료</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditHint" xml:space="preserve">
-        <source>拖动工具栏移动位置 · 方向键 1px / Shift 10px 微调 · ESC 完成</source>
-        <target>드래그로 이동 · 방향키 1px / Shift 10px 미세 조정 · ESC로 완료</target>
+        <source>拖动工具栏移动 · 拖动两端调长度 · 方向键 1px / Shift 10px 微调 · ESC 完成</source>
+        <target>드래그로 이동 · 양끝 드래그로 길이 조절 · 방향키 1px / Shift 10px · ESC 완료</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditOrientation" xml:space="preserve">
         <source>横 / 纵</source>
@@ -11984,8 +11988,8 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>배치</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TabWidgets" xml:space="preserve">
-        <source>组件配色</source>
-        <target>위젯 설정</target>
+        <source>组件编辑</source>
+        <target>위젯 편집</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TeleportPanel.AddFavorite" xml:space="preserve">
         <source>加入传送收藏夹</source>
@@ -25718,6 +25722,30 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.PerformanceOptimization.StatusInactive" xml:space="preserve">
         <source>功能未启用：启用后将自动生效，不影响画质与游戏图像设置。</source>
         <target>비활성화됨: 활성화하면 자동으로 적용되며 화질이나 그래픽 설정은 변경되지 않습니다.</target>
+      </trans-unit>
+      <trans-unit id="MateriaMeldingNoAnimationTitle" xml:space="preserve">
+        <source>魔晶石镶嵌无后摇</source>
+        <target>마테리아 장착 후딜레이 제거</target>
+      </trans-unit>
+      <trans-unit id="MateriaMeldingNoAnimationDescription" xml:space="preserve">
+        <source>跳过镶嵌魔晶石时的动作与结算动画，周围有玩家时可自动停用。</source>
+        <target>마테리아 장착 시의 동작과 결과 애니메이션을 생략합니다. 주변에 다른 플레이어가 있으면 자동으로 일시정지할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MateriaMeldingNoAnimation.DisableWhenPlayersAround" xml:space="preserve">
+        <source>周围有玩家时禁用</source>
+        <target>주변에 플레이어가 있으면 비활성화</target>
+      </trans-unit>
+      <trans-unit id="EquipmentRepairNoAnimationTitle" xml:space="preserve">
+        <source>装备修理无后摇</source>
+        <target>장비 수리 후딜레이 제거</target>
+      </trans-unit>
+      <trans-unit id="EquipmentRepairNoAnimationDescription" xml:space="preserve">
+        <source>移除自行修理与修理委托时的动画锁及修理动画，周围有玩家时可自动停用。</source>
+        <target>자가 수리 및 수리 의뢰 시의 동작 잠금과 수리 애니메이션을 제거합니다. 주변에 다른 플레이어가 있으면 자동으로 일시정지할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.EquipmentRepairNoAnimation.DisableWhenPlayersAround" xml:space="preserve">
+        <source>周围有玩家时禁用</source>
+        <target>주변에 플레이어가 있으면 비활성화</target>
       </trans-unit>
     </body>
   </file>

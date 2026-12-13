@@ -1964,6 +1964,12 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
       <trans-unit id="Common.UiColorCustom" xml:space="preserve">
         <source>自定义颜色</source>
       </trans-unit>
+      <trans-unit id="ContentsFinderQuickSettingsDescription" xml:space="preserve">
+        <source>在任务搜索器上方显示一排快捷按钮，可直接点击切换各项副本条件设置。</source>
+      </trans-unit>
+      <trans-unit id="ContentsFinderQuickSettingsTitle" xml:space="preserve">
+        <source>任务搜索器快捷栏</source>
+      </trans-unit>
       <trans-unit id="CoordinateNearestAetheryteDescription" xml:space="preserve">
         <source>聊天框发送坐标位置时，自动附加最近的水晶传送点，点击执行传送！</source>
       </trans-unit>
@@ -8001,10 +8007,7 @@ Mount（坐骑）、Retainer（雇员）等。</source>
         <source>调整位置</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AdjustPosition.Help" xml:space="preserve">
-        <source>进入可视化编辑模式，直接拖动各工具栏调整摆放位置，支持自动对齐与方向键微调。</source>
-      </trans-unit>
-      <trans-unit id="Feature.MultiToolbar.Alignment" xml:space="preserve">
-        <source>位置</source>
+        <source>进入可视化编辑模式，自由拖动各工具栏位置与两端长度，支持切换横纵与方向键微调。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AlignmentBottom" xml:space="preserve">
         <source>底部</source>
@@ -8103,7 +8106,7 @@ Mount（坐骑）、Retainer（雇员）等。</source>
         <source>撑满整边</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarSizeMode" xml:space="preserve">
-        <source>长度模式</source>
+        <source>组件布局</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarSizeMode.Help" xml:space="preserve">
         <source>撑满整边会占满屏幕一侧；按组件自适应仅按当前组件数量和内容自动收缩，便于多条辅助栏错开摆放。</source>
@@ -8513,7 +8516,7 @@ Mount（坐骑）、Retainer（雇员）等。</source>
         <source>完成</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditHint" xml:space="preserve">
-        <source>拖动工具栏移动位置 · 方向键 1px / Shift 10px 微调 · ESC 完成</source>
+        <source>拖动工具栏移动 · 拖动两端调长度 · 方向键 1px / Shift 10px 微调 · ESC 完成</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditOrientation" xml:space="preserve">
         <source>横 / 纵</source>
@@ -8931,7 +8934,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>位置布局</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TabWidgets" xml:space="preserve">
-        <source>组件配色</source>
+        <source>组件编辑</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TeleportPanel.AddFavorite" xml:space="preserve">
         <source>加入传送收藏夹</source>
@@ -18771,6 +18774,24 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       </trans-unit>
       <trans-unit id="Feature.PerformanceOptimization.StatusInactive" xml:space="preserve">
         <source>功能未启用：启用后将自动生效，不影响画质与游戏图像设置。</source>
+      </trans-unit>
+      <trans-unit id="MateriaMeldingNoAnimationTitle" xml:space="preserve">
+        <source>魔晶石镶嵌无后摇</source>
+      </trans-unit>
+      <trans-unit id="MateriaMeldingNoAnimationDescription" xml:space="preserve">
+        <source>跳过镶嵌魔晶石时的动作与结算动画，周围有玩家时可自动停用。</source>
+      </trans-unit>
+      <trans-unit id="Feature.MateriaMeldingNoAnimation.DisableWhenPlayersAround" xml:space="preserve">
+        <source>周围有玩家时禁用</source>
+      </trans-unit>
+      <trans-unit id="EquipmentRepairNoAnimationTitle" xml:space="preserve">
+        <source>装备修理无后摇</source>
+      </trans-unit>
+      <trans-unit id="EquipmentRepairNoAnimationDescription" xml:space="preserve">
+        <source>移除自行修理与修理委托时的动画锁及修理动画，周围有玩家时可自动停用。</source>
+      </trans-unit>
+      <trans-unit id="Feature.EquipmentRepairNoAnimation.DisableWhenPlayersAround" xml:space="preserve">
+        <source>周围有玩家时禁用</source>
       </trans-unit>
     </body>
   </file>

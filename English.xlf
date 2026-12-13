@@ -2622,6 +2622,14 @@ Stages marked "(One-time)": the quantity required once for the entire series, ra
         <source>自定义颜色</source>
         <target>Custom Color</target>
       </trans-unit>
+      <trans-unit id="ContentsFinderQuickSettingsDescription" xml:space="preserve">
+        <source>在任务搜索器上方显示一排快捷按钮，可直接点击切换各项副本条件设置。</source>
+        <target>Displays a row of quick-toggle buttons at the top of the Duty Finder for switching duty settings directly.</target>
+      </trans-unit>
+      <trans-unit id="ContentsFinderQuickSettingsTitle" xml:space="preserve">
+        <source>任务搜索器快捷栏</source>
+        <target>Duty Finder Quick Bar</target>
+      </trans-unit>
       <trans-unit id="CoordinateNearestAetheryteDescription" xml:space="preserve">
         <source>聊天框发送坐标位置时，自动附加最近的水晶传送点，点击执行传送！</source>
         <target>Automatically attach the nearest aetheryte to map coordinates sent in chat. Click it to teleport.</target>
@@ -10734,12 +10742,8 @@ Right-drag to move it</target>
         <target>Adjust Position</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AdjustPosition.Help" xml:space="preserve">
-        <source>进入可视化编辑模式，直接拖动各工具栏调整摆放位置，支持自动对齐与方向键微调。</source>
-        <target>Enter visual edit mode to drag toolbars directly into place with automatic alignment and arrow-key nudging.</target>
-      </trans-unit>
-      <trans-unit id="Feature.MultiToolbar.Alignment" xml:space="preserve">
-        <source>位置</source>
-        <target>Location</target>
+        <source>进入可视化编辑模式，自由拖动各工具栏位置与两端长度，支持切换横纵与方向键微调。</source>
+        <target>Enter visual edit mode to freely drag toolbar positions and resize ends, switch orientation, and nudge with arrow keys.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AlignmentBottom" xml:space="preserve">
         <source>底部</source>
@@ -10870,8 +10874,8 @@ Right-drag to move it</target>
         <target>Full Edge</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarSizeMode" xml:space="preserve">
-        <source>长度模式</source>
-        <target>Length Mode</target>
+        <source>组件布局</source>
+        <target>Widget Layout</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarSizeMode.Help" xml:space="preserve">
         <source>撑满整边会占满屏幕一侧；按组件自适应仅按当前组件数量和内容自动收缩，便于多条辅助栏错开摆放。</source>
@@ -11420,8 +11424,8 @@ Right-click: clear the flag.</target>
         <target>Done</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditHint" xml:space="preserve">
-        <source>拖动工具栏移动位置 · 方向键 1px / Shift 10px 微调 · ESC 完成</source>
-        <target>Drag bars to move · Arrow keys 1px / Shift 10px · ESC to finish</target>
+        <source>拖动工具栏移动 · 拖动两端调长度 · 方向键 1px / Shift 10px 微调 · ESC 完成</source>
+        <target>Drag bar to move · Drag ends to resize · Arrows 1px / Shift 10px · ESC Done</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditOrientation" xml:space="preserve">
         <source>横 / 纵</source>
@@ -11984,8 +11988,8 @@ Right-click: interact with a summoning bell immediately. Disabled when other pla
         <target>Layout</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TabWidgets" xml:space="preserve">
-        <source>组件配色</source>
-        <target>Widgets</target>
+        <source>组件编辑</source>
+        <target>Edit Widgets</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TeleportPanel.AddFavorite" xml:space="preserve">
         <source>加入传送收藏夹</source>
@@ -25718,6 +25722,30 @@ Standard recipes you have already crafted will show the same completion badge in
       <trans-unit id="Feature.PerformanceOptimization.StatusInactive" xml:space="preserve">
         <source>功能未启用：启用后将自动生效，不影响画质与游戏图像设置。</source>
         <target>Module disabled: takes effect automatically once enabled without changing image quality or graphics settings.</target>
+      </trans-unit>
+      <trans-unit id="MateriaMeldingNoAnimationTitle" xml:space="preserve">
+        <source>魔晶石镶嵌无后摇</source>
+        <target>No Materia Melding Recovery</target>
+      </trans-unit>
+      <trans-unit id="MateriaMeldingNoAnimationDescription" xml:space="preserve">
+        <source>跳过镶嵌魔晶石时的动作与结算动画，周围有玩家时可自动停用。</source>
+        <target>Skip materia melding action and result animations. Can automatically pause when other players are nearby.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MateriaMeldingNoAnimation.DisableWhenPlayersAround" xml:space="preserve">
+        <source>周围有玩家时禁用</source>
+        <target>Disable When Players Are Nearby</target>
+      </trans-unit>
+      <trans-unit id="EquipmentRepairNoAnimationTitle" xml:space="preserve">
+        <source>装备修理无后摇</source>
+        <target>No Equipment Repair Recovery</target>
+      </trans-unit>
+      <trans-unit id="EquipmentRepairNoAnimationDescription" xml:space="preserve">
+        <source>移除自行修理与修理委托时的动画锁及修理动画，周围有玩家时可自动停用。</source>
+        <target>Remove the animation lock and repair animation for self-repair and repair requests. Can automatically pause when other players are nearby.</target>
+      </trans-unit>
+      <trans-unit id="Feature.EquipmentRepairNoAnimation.DisableWhenPlayersAround" xml:space="preserve">
+        <source>周围有玩家时禁用</source>
+        <target>Disable When Players Are Nearby</target>
       </trans-unit>
     </body>
   </file>

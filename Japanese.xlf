@@ -2622,6 +2622,14 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
         <source>自定义颜色</source>
         <target>カスタムカラー</target>
       </trans-unit>
+      <trans-unit id="ContentsFinderQuickSettingsDescription" xml:space="preserve">
+        <source>在任务搜索器上方显示一排快捷按钮，可直接点击切换各项副本条件设置。</source>
+        <target>コンテンツファインダー上部にクイックボタンを表示し、各種設定を直接切り替えられます。</target>
+      </trans-unit>
+      <trans-unit id="ContentsFinderQuickSettingsTitle" xml:space="preserve">
+        <source>任务搜索器快捷栏</source>
+        <target>コンテンツファインダー設定バー</target>
+      </trans-unit>
       <trans-unit id="CoordinateNearestAetheryteDescription" xml:space="preserve">
         <source>聊天框发送坐标位置时，自动附加最近的水晶传送点，点击执行传送！</source>
         <target>チャットに座標を送る際に最寄りのエーテライトを自動で添え、クリックするとテレポします。</target>
@@ -10734,12 +10742,8 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
         <target>位置を調整</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AdjustPosition.Help" xml:space="preserve">
-        <source>进入可视化编辑模式，直接拖动各工具栏调整摆放位置，支持自动对齐与方向键微调。</source>
-        <target>ビジュアル編集モードに入り、ツールバーを直接ドラッグして配置できます（自動整列・矢印キー微調整対応）。</target>
-      </trans-unit>
-      <trans-unit id="Feature.MultiToolbar.Alignment" xml:space="preserve">
-        <source>位置</source>
-        <target>位置</target>
+        <source>进入可视化编辑模式，自由拖动各工具栏位置与两端长度，支持切换横纵与方向键微调。</source>
+        <target>ビジュアル編集モードでツールバーの位置や両端の長さを自由に調整でき、縦横切替と矢印キー微調整にも対応します。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AlignmentBottom" xml:space="preserve">
         <source>底部</source>
@@ -10870,8 +10874,8 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
         <target>端まで広げる</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarSizeMode" xml:space="preserve">
-        <source>长度模式</source>
-        <target>長さモード</target>
+        <source>组件布局</source>
+        <target>ウィジェット配置</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarSizeMode.Help" xml:space="preserve">
         <source>撑满整边会占满屏幕一侧；按组件自适应仅按当前组件数量和内容自动收缩，便于多条辅助栏错开摆放。</source>
@@ -11420,8 +11424,8 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
         <target>完了</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditHint" xml:space="preserve">
-        <source>拖动工具栏移动位置 · 方向键 1px / Shift 10px 微调 · ESC 完成</source>
-        <target>ドラッグで移動 · 矢印キー 1px / Shift 10px 微調整 · ESC で完了</target>
+        <source>拖动工具栏移动 · 拖动两端调长度 · 方向键 1px / Shift 10px 微调 · ESC 完成</source>
+        <target>ドラッグで移動 · 両端ドラッグで長さ調整 · 矢印 1px / Shift 10px · ESC で完了</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditOrientation" xml:space="preserve">
         <source>横 / 纵</source>
@@ -11984,8 +11988,8 @@ Ctrl+左クリック：一度起動・停止。Ctrl+右クリック：有効・�
         <target>配置</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TabWidgets" xml:space="preserve">
-        <source>组件配色</source>
-        <target>ウィジェット</target>
+        <source>组件编辑</source>
+        <target>ウィジェット編集</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TeleportPanel.AddFavorite" xml:space="preserve">
         <source>加入传送收藏夹</source>
@@ -25718,6 +25722,30 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       <trans-unit id="Feature.PerformanceOptimization.StatusInactive" xml:space="preserve">
         <source>功能未启用：启用后将自动生效，不影响画质与游戏图像设置。</source>
         <target>無効中：有効にすると自動で適用されます。画質やグラフィック設定は変更されません。</target>
+      </trans-unit>
+      <trans-unit id="MateriaMeldingNoAnimationTitle" xml:space="preserve">
+        <source>魔晶石镶嵌无后摇</source>
+        <target>マテリア装着の硬直を省略</target>
+      </trans-unit>
+      <trans-unit id="MateriaMeldingNoAnimationDescription" xml:space="preserve">
+        <source>跳过镶嵌魔晶石时的动作与结算动画，周围有玩家时可自动停用。</source>
+        <target>マテリア装着時の動作と結果アニメーションを省略します。周囲にプレイヤーがいる間は自動停止できます。</target>
+      </trans-unit>
+      <trans-unit id="Feature.MateriaMeldingNoAnimation.DisableWhenPlayersAround" xml:space="preserve">
+        <source>周围有玩家时禁用</source>
+        <target>周囲にプレイヤーがいるときは無効</target>
+      </trans-unit>
+      <trans-unit id="EquipmentRepairNoAnimationTitle" xml:space="preserve">
+        <source>装备修理无后摇</source>
+        <target>装備修理の硬直を省略</target>
+      </trans-unit>
+      <trans-unit id="EquipmentRepairNoAnimationDescription" xml:space="preserve">
+        <source>移除自行修理与修理委托时的动画锁及修理动画，周围有玩家时可自动停用。</source>
+        <target>自己修理および修理依頼時のアニメーションロックと修理アニメーションを省略します。周囲にプレイヤーがいる間は自動停止できます。</target>
+      </trans-unit>
+      <trans-unit id="Feature.EquipmentRepairNoAnimation.DisableWhenPlayersAround" xml:space="preserve">
+        <source>周围有玩家时禁用</source>
+        <target>周囲にプレイヤーがいるときは無効</target>
       </trans-unit>
     </body>
   </file>

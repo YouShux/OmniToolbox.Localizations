@@ -2902,6 +2902,14 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>自定义颜色</source>
         <target>自定義顏色</target>
       </trans-unit>
+      <trans-unit id="ContentsFinderQuickSettingsDescription" xml:space="preserve">
+        <source>在任务搜索器上方显示一排快捷按钮，可直接点击切换各项副本条件设置。</source>
+        <target>在任務搜索器上方顯示一排快捷按鈕，可直接點擊切換各項副本條件設置。</target>
+      </trans-unit>
+      <trans-unit id="ContentsFinderQuickSettingsTitle" xml:space="preserve">
+        <source>任务搜索器快捷栏</source>
+        <target>任務搜索器快捷欄</target>
+      </trans-unit>
       <trans-unit id="CoordinateNearestAetheryteDescription" xml:space="preserve">
         <source>聊天框发送坐标位置时，自动附加最近的水晶传送点，点击执行传送！</source>
         <target>聊天框發送坐標位置時，自動附加最近的水晶傳送點，點擊執行傳送！</target>
@@ -3013,6 +3021,14 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="DynamicBattleEffectsTitle" xml:space="preserve">
         <source>动态战斗特效</source>
         <target>動態戰斗特效</target>
+      </trans-unit>
+      <trans-unit id="EquipmentRepairNoAnimationDescription" xml:space="preserve">
+        <source>移除自行修理与修理委托时的动画锁及修理动画，周围有玩家时可自动停用。</source>
+        <target>移除自行修理與修理委托時的動畫鎖及修理動畫，周圍有玩家時可自動停用。</target>
+      </trans-unit>
+      <trans-unit id="EquipmentRepairNoAnimationTitle" xml:space="preserve">
+        <source>装备修理无后摇</source>
+        <target>裝備修理無后搖</target>
       </trans-unit>
       <trans-unit id="FastSearchResultsDescription" xml:space="preserve">
         <source>加速市场板、制作笔记和部队箱的搜索结果！</source>
@@ -12574,6 +12590,10 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>当前无法执行，请检查角色状态及模块可用性。</source>
         <target>當前無法執行，請檢查角色狀態及模塊可用性。</target>
       </trans-unit>
+      <trans-unit id="Feature.EquipmentRepairNoAnimation.DisableWhenPlayersAround" xml:space="preserve">
+        <source>周围有玩家时禁用</source>
+        <target>周圍有玩家時禁用</target>
+      </trans-unit>
       <trans-unit id="Feature.FastSearchResults.DefaultPage" xml:space="preserve">
         <source>默认界面</source>
         <target>默認界面</target>
@@ -14884,6 +14904,10 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>左鍵：查看 {0} 報價；
 右鍵：前往 {0}。</target>
       </trans-unit>
+      <trans-unit id="Feature.MateriaMeldingNoAnimation.DisableWhenPlayersAround" xml:space="preserve">
+        <source>周围有玩家时禁用</source>
+        <target>周圍有玩家時禁用</target>
+      </trans-unit>
       <trans-unit id="Feature.MaxGrandCompanyRank.RankUnavailable" xml:space="preserve">
         <source>当前客户端数据中不存在 17 级军衔。</source>
         <target>當前客戶端數據中不存在 17 級軍銜。</target>
@@ -15467,12 +15491,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>調整位置</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AdjustPosition.Help" xml:space="preserve">
-        <source>进入可视化编辑模式，直接拖动各工具栏调整摆放位置，支持自动对齐与方向键微调。</source>
-        <target>進入可視化編輯模式，直接拖動各工具欄調整擺放位置，支持自動對齊與方向鍵微調。</target>
-      </trans-unit>
-      <trans-unit id="Feature.MultiToolbar.Alignment" xml:space="preserve">
-        <source>位置</source>
-        <target>位置</target>
+        <source>进入可视化编辑模式，自由拖动各工具栏位置与两端长度，支持切换横纵与方向键微调。</source>
+        <target>進入可視化編輯模式，自由拖動各工具欄位置與兩端長度，支持切換橫縱與方向鍵微調。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AlignmentBottom" xml:space="preserve">
         <source>底部</source>
@@ -15603,8 +15623,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>撐滿整邊</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarSizeMode" xml:space="preserve">
-        <source>长度模式</source>
-        <target>長度模式</target>
+        <source>组件布局</source>
+        <target>組件布局</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarSizeMode.Help" xml:space="preserve">
         <source>撑满整边会占满屏幕一侧；按组件自适应仅按当前组件数量和内容自动收缩，便于多条辅助栏错开摆放。</source>
@@ -16157,8 +16177,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>完成</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditHint" xml:space="preserve">
-        <source>拖动工具栏移动位置 · 方向键 1px / Shift 10px 微调 · ESC 完成</source>
-        <target>拖動工具欄移動位置 · 方向鍵 1px / Shift 10px 微調 · ESC 完成</target>
+        <source>拖动工具栏移动 · 拖动两端调长度 · 方向键 1px / Shift 10px 微调 · ESC 完成</source>
+        <target>拖動工具欄移動 · 拖動兩端調長度 · 方向鍵 1px / Shift 10px 微調 · ESC 完成</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditOrientation" xml:space="preserve">
         <source>横 / 纵</source>
@@ -16721,8 +16741,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>位置布局</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TabWidgets" xml:space="preserve">
-        <source>组件配色</source>
-        <target>組件配色</target>
+        <source>组件编辑</source>
+        <target>組件編輯</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.TeleportPanel.AddFavorite" xml:space="preserve">
         <source>加入传送收藏夹</source>
@@ -22143,6 +22163,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="LootRollHistoryTitle" xml:space="preserve">
         <source>战利品记录</source>
         <target>戰利品記錄</target>
+      </trans-unit>
+      <trans-unit id="MateriaMeldingNoAnimationDescription" xml:space="preserve">
+        <source>跳过镶嵌魔晶石时的动作与结算动画，周围有玩家时可自动停用。</source>
+        <target>跳過鑲嵌魔晶石時的動作與結算動畫，周圍有玩家時可自動停用。</target>
+      </trans-unit>
+      <trans-unit id="MateriaMeldingNoAnimationTitle" xml:space="preserve">
+        <source>魔晶石镶嵌无后摇</source>
+        <target>魔晶石鑲嵌無后搖</target>
       </trans-unit>
       <trans-unit id="MaxGrandCompanyRankDescription" xml:space="preserve">
         <source>将客户端军衔查询结果设为 17 级，仅影响本地显示与条件判断。</source>
