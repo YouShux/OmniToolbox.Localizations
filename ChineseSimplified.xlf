@@ -8004,10 +8004,10 @@ Mount（坐骑）、Retainer（雇员）等。</source>
         <source>添加小工具</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AdjustPosition" xml:space="preserve">
-        <source>调整位置</source>
+        <source>外观布局</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AdjustPosition.Help" xml:space="preserve">
-        <source>进入可视化编辑模式，自由拖动各工具栏位置与两端长度，支持切换横纵与方向键微调。</source>
+        <source>进入可视化编辑模式，实时拖动工具栏位置与两端长度，集中调整横纵、撑满/自适应、间距、主题、字体与配色，支持方向键微调与纯色背景预览。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AlignmentBottom" xml:space="preserve">
         <source>底部</source>
@@ -8104,9 +8104,6 @@ Mount（坐骑）、Retainer（雇员）等。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarSizeFullEdge" xml:space="preserve">
         <source>撑满整边</source>
-      </trans-unit>
-      <trans-unit id="Feature.MultiToolbar.BarSizeMode" xml:space="preserve">
-        <source>组件布局</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarSizeMode.Help" xml:space="preserve">
         <source>撑满整边会占满屏幕一侧；按组件自适应仅按当前组件数量和内容自动收缩，便于多条辅助栏错开摆放。</source>
@@ -8512,6 +8509,9 @@ Mount（坐骑）、Retainer（雇员）等。</source>
       <trans-unit id="Feature.MultiToolbar.HudEditCenterV" xml:space="preserve">
         <source>垂直居中</source>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditDetails" xml:space="preserve">
+        <source>参数与配色</source>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditDone" xml:space="preserve">
         <source>完成</source>
       </trans-unit>
@@ -8524,8 +8524,14 @@ Mount（坐骑）、Retainer（雇员）等。</source>
       <trans-unit id="Feature.MultiToolbar.HudEditReset" xml:space="preserve">
         <source>重置位置</source>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditSolidBackdrop" xml:space="preserve">
+        <source>纯色背景</source>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditSolidBackdrop.Help" xml:space="preserve">
+        <source>以纯色覆盖游戏画面并仅保留游戏界面（不含姓名板），便于对齐与调色；退出编辑时自动恢复。</source>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditTitle" xml:space="preserve">
-        <source>工具栏位置编辑</source>
+        <source>外观布局编辑</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.IconBrowser" xml:space="preserve">
         <source>选择图标</source>
@@ -11476,6 +11482,18 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       <trans-unit id="Guide.SettingsDep.Required" xml:space="preserve">
         <source>必需与前置依赖：自动寻路、刷本、战斗循环等模块依赖对应第三方插件（如 vnavmesh CN、AutoDuty CN、BossMod Reborn 等）；此处会实时显示安装与启用状态，可直接跳转获取。</source>
       </trans-unit>
+      <trans-unit id="Guide.SettingsGame.Apply" xml:space="preserve">
+        <source>一键配置与预览：若之后在游戏设置中关闭了上述选项导致悬浮窗异常，随时点击「一键配置」即可恢复；悬停左侧图片图标可预览对应的游戏设置界面。</source>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsGame.Auto" xml:space="preserve">
+        <source>启动自动配置（默认开启）：启动插件或登录角色时，会自动开启游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（键鼠与手柄同步生效），不会修改快捷键、跟踪方式或弹窗尺寸。</source>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsGame.Callout" xml:space="preserve">
+        <source>自动同步必要游戏设置，支持随时一键恢复</source>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsGame.Intro" xml:space="preserve">
+        <source>主界面已高亮“插件设置”中的“游戏设置”项，用于保证 Omni 扩展的道具与技能悬浮窗正常显示：</source>
+      </trans-unit>
       <trans-unit id="Guide.SettingsRec.CalloutAbortKey" xml:space="preserve">
         <source>自动化全局中断按键</source>
       </trans-unit>
@@ -11496,6 +11514,9 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       </trans-unit>
       <trans-unit id="Guide.Step.SettingsDep.Title" xml:space="preserve">
         <source>插件依赖与冲突检查</source>
+      </trans-unit>
+      <trans-unit id="Guide.Step.SettingsGame.Title" xml:space="preserve">
+        <source>游戏设置与一键配置</source>
       </trans-unit>
       <trans-unit id="Guide.Step.SettingsRec.Title" xml:space="preserve">
         <source>推荐功能与安全中断</source>
@@ -14056,6 +14077,30 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       </trans-unit>
       <trans-unit id="Settings.Ui.Theme.LiquidGlass" xml:space="preserve">
         <source>液态玻璃</source>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings" xml:space="preserve">
+        <source>游戏设置</source>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings.AlreadyConfigured" xml:space="preserve">
+        <source>必要的游戏设置已全部开启，无需修改。</source>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings.Applied" xml:space="preserve">
+        <source>已开启必要的游戏设置。</source>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings.Apply" xml:space="preserve">
+        <source>一键配置</source>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings.Auto" xml:space="preserve">
+        <source>启动自动配置</source>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings.Help" xml:space="preserve">
+        <source>开启后，启动插件或登录角色时自动启用游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（同时同步键鼠与手柄设置），避免原生悬浮窗被关闭；不改按键、显示位置与尺寸。随时可点击「一键配置」立即重新应用。</source>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings.NotLoggedIn" xml:space="preserve">
+        <source>请先登录角色后再应用游戏设置。</source>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings.Unavailable" xml:space="preserve">
+        <source>当前无法读取游戏设置，请稍后重试。</source>
       </trans-unit>
       <trans-unit id="Settings.Verification.BypassProxy" xml:space="preserve">
         <source>验证服务绕过系统代理</source>
@@ -18258,19 +18303,19 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>画面与帧率优化</source>
       </trans-unit>
       <trans-unit id="FrameOptimizationDescription" xml:space="preserve">
-        <source>针对 NVIDIA RTX 显卡锁定 DLSS 超分辨率比例与模型预设，并提供画面锐化、Reflex 低延迟与智能最高帧率控制。</source>
+        <source>根据当前显卡自动适配 NVIDIA DLSS、AMD FSR 3.1 或 Intel XeSS 超分辨率与原生抗锯齿，并提供画面锐化、低延迟优化与智能最高帧率控制。</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusHardware" xml:space="preserve">
         <source>当前显卡：{0} · {1}</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusHardwareDetecting" xml:space="preserve">
-        <source>正在检测显卡与 DLSS 环境…</source>
+        <source>正在检测显卡与超分辨率环境…</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusNoDLSSFile" xml:space="preserve">
         <source>未检测到游戏内置 DLSS 组件</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusNonRTX" xml:space="preserve">
-        <source>未检测到 NVIDIA RTX 显卡：DLSS 画质优化不会生效；非 NVIDIA 显卡时 Reflex 低延迟与自动帧率上限也将跳过。</source>
+        <source>未检测到 NVIDIA RTX 显卡：原生 NVIDIA DLSS 与 Reflex 不会生效，建议切换到当前显卡方案或 AMD FSR 3.1。</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusHooksFailed" xml:space="preserve">
         <source>当前游戏版本暂未完全适配，已自动切换为只读状态，不会改动任何画面设置。</source>
@@ -18488,6 +18533,183 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.ManageRadialBlur.Help" xml:space="preserve">
         <source>关闭快速转视角时的径向模糊效果，让 DLSS 锁定分辨率后的清晰画面更通透。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFSRBackend" xml:space="preserve">
+        <source>FSR 3.1</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFSRActive" xml:space="preserve">
+        <source>FSR 3.1：{0}x{1} → {2}x{3}（{4:0.0}% · {5}）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFSRWaiting" xml:space="preserve">
+        <source>等待 FSR 3.1 画面生效（请在游戏图像设置中开启 AMD FSR，或等待进入游戏画面）。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFSRGameDefault" xml:space="preserve">
+        <source>FSR：使用游戏默认设置</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFSRError" xml:space="preserve">
+        <source>FSR 3.1 未能启动（{0}），已回退游戏默认缩放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFreeSync" xml:space="preserve">
+        <source>{0:0.##} Hz（FreeSync）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.BackendSection" xml:space="preserve">
+        <source>显卡方案：</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Nvidia" xml:space="preserve">
+        <source>NVIDIA（DLSS · Reflex）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Nvidia.Current" xml:space="preserve">
+        <source>NVIDIA（DLSS · Reflex · 当前显卡）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Nvidia.Help" xml:space="preserve">
+        <source>使用游戏原生 NVIDIA DLSS 通道锁定超分辨率与模型预设，并搭配 Reflex 低延迟；仅 NVIDIA RTX 显卡支持硬件运行。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Amd" xml:space="preserve">
+        <source>AMD（FSR 3.1 · Anti-Lag 2）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Amd.Current" xml:space="preserve">
+        <source>AMD（FSR 3.1 · Anti-Lag 2 · 当前显卡）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Amd.Help" xml:space="preserve">
+        <source>通过游戏时域超分通道运行内置 AMD FSR 3.1 与 Native AA 抗锯齿，在 AMD 显卡上启用 Radeon Anti-Lag 2 低延迟，其他显卡自动采用通用低延迟限帧。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality.FSR" xml:space="preserve">
+        <source>极致画质（Native AA）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality.FSR.Help" xml:space="preserve">
+        <source>100% 原生分辨率 FSR 3.1 Native AA 时域抗锯齿并锁定清晰度，搭配 40% RCAS 锐化、特效防拖影、Anti-Lag 2 低延迟与自动最高帧率；适合性能充裕的显卡。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Quality.FSR.Help" xml:space="preserve">
+        <source>67% 渲染比例（FSR 3.1 质量模式）并锁定分辨率，搭配 40% RCAS 锐化、特效防拖影、Anti-Lag 2 低延迟与自动最高帧率；兼顾 2K/4K 清晰度与稳定帧率。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Balanced.FSR.Help" xml:space="preserve">
+        <source>58% 渲染比例（FSR 3.1 平衡模式）并锁定分辨率，搭配 40% RCAS 锐化、特效防拖影、Anti-Lag 2 低延迟与自动最高帧率；适合 4K 或高刷屏稳帧游玩。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Performance.FSR.Help" xml:space="preserve">
+        <source>50% 渲染比例（FSR 3.1 性能模式）并锁定分辨率，搭配 40% RCAS 锐化、特效防拖影、Anti-Lag 2 低延迟与自动最高帧率；适合高刷新率显示器或中端显卡。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.SectionFSR" xml:space="preserve">
+        <source>FSR 3.1 超分辨率与画质：</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FSRMode.Help" xml:space="preserve">
+        <source>选择内置 FSR 3.1 时域超分辨率的内部渲染比例：比例越高画面越清晰，比例越低帧率越高；支持原生抗锯齿、自定义比例或交给游戏默认。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Mode.NativeAA" xml:space="preserve">
+        <source>原生抗锯齿（100%）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.EffectResponsiveness" xml:space="preserve">
+        <source>特效防拖影</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.EffectResponsiveness.Help" xml:space="preserve">
+        <source>控制雨滴与技能半透明特效的反应遮罩强度，减轻快速移动时的时域拖影；建议 3.0–5.0，设为 0 可关闭。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.AntiLagMode" xml:space="preserve">
+        <source>低延迟模式（Anti-Lag 2）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.AntiLagMode.Help" xml:space="preserve">
+        <source>在支持的 AMD 显卡驱动上启用 Radeon Anti-Lag 2 降低输入与渲染排队延迟；非 AMD 或旧版驱动自动回退至通用低延迟限帧。窗口切到后台时自动让位。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.AntiLag.On" xml:space="preserve">
+        <source>Anti-Lag 2 开启</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.AntiLag.Generic" xml:space="preserve">
+        <source>通用低延迟限帧</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameCapAuto.FSR.Help" xml:space="preserve">
+        <source>根据当前显示器刷新率与 FreeSync / VRR 状态自动设定最佳帧率上限；启用 FreeSync 时自动预留防撕裂余量，无需手动换算。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ManageUpscaling.FSR" xml:space="preserve">
+        <source>自动设为 AMD FSR</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ManageUpscaling.FSR.Help" xml:space="preserve">
+        <source>自动将游戏图像设置中的画质缩放切换为 AMD FSR，使内置 FSR 3.1 时域超分辨率正常接管渲染管线。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusNonIntelArc" xml:space="preserve">
+        <source>未检测到 Intel 显卡：原生 D3D11 Intel XeSS 仅支持 Intel Arc 显卡，建议切换回当前显卡方案或 AMD FSR 3.1。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusIntelNonArc" xml:space="preserve">
+        <source>当前 Intel 核显可能不支持原生 D3D11 XeSS（官方要求 Intel Arc 显卡）；如无法启动，建议改用 AMD FSR 3.1。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSMissing" xml:space="preserve">
+        <source>未下载 XeSS 运行库</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSActive" xml:space="preserve">
+        <source>XeSS：{0}x{1} → {2}x{3}（{4:0.0}% · {5}）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSWaiting" xml:space="preserve">
+        <source>等待 Intel XeSS 画面生效（请在游戏图像设置中开启 AMD FSR 以由 XeSS 接管，或等待进入游戏画面）。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSDownloading" xml:space="preserve">
+        <source>正在下载 Intel XeSS D3D11 运行库（{0:0}%）…</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSNeedsRuntime" xml:space="preserve">
+        <source>尚未安装 libxess_dx11.dll：请点击下方下载或从本地导入后即可启用 Intel XeSS。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSGameDefault" xml:space="preserve">
+        <source>XeSS：使用游戏默认设置</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSError" xml:space="preserve">
+        <source>Intel XeSS 未能启动（{0}），已回退游戏默认缩放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSOldDriver" xml:space="preserve">
+        <source>提示：Intel 显卡驱动版本偏旧，建议更新至最新 Intel Arc 驱动以获得最佳 XeSS 表现。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusAdaptiveSync" xml:space="preserve">
+        <source>{0:0.##} Hz（Adaptive-Sync）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Intel" xml:space="preserve">
+        <source>Intel（XeSS）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Intel.Current" xml:space="preserve">
+        <source>Intel（XeSS · 当前显卡）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Intel.Help" xml:space="preserve">
+        <source>通过游戏时域超分通道运行原生 D3D11 Intel XeSS（需 Intel Arc 显卡与官方 libxess_dx11.dll），支持 Native AA、特效防拖影与画面锐化。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality.XeSS.Help" xml:space="preserve">
+        <source>100% 原生分辨率 Intel XeSS Native AA 抗锯齿并锁定清晰度，搭配特效防拖影与自动最高帧率，默认关闭额外锐化；适合性能充裕的 Intel Arc 显卡。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Quality.XeSS.Help" xml:space="preserve">
+        <source>67% 渲染比例（Intel XeSS 质量模式）并锁定分辨率，搭配特效防拖影与自动最高帧率，默认关闭额外锐化；兼顾 2K/4K 清晰度与稳定帧率。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Balanced.XeSS.Help" xml:space="preserve">
+        <source>58% 渲染比例（Intel XeSS 平衡模式）并锁定分辨率，搭配特效防拖影与自动最高帧率，默认关闭额外锐化；适合 4K 或高刷屏稳帧游玩。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Performance.XeSS.Help" xml:space="preserve">
+        <source>50% 渲染比例（Intel XeSS 性能模式）并锁定分辨率，搭配特效防拖影与自动最高帧率，默认关闭额外锐化；适合高刷新率显示器或中端 Intel Arc 显卡。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.SectionXeSS" xml:space="preserve">
+        <source>Intel XeSS 超分辨率与画质：</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSSMode.Help" xml:space="preserve">
+        <source>选择 Intel XeSS 时域超分辨率的内部渲染比例：比例越高画面越清晰，比例越低帧率越高；支持原生抗锯齿、自定义比例或交给游戏默认。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameCapAuto.XeSS.Help" xml:space="preserve">
+        <source>根据当前显示器刷新率与 Adaptive-Sync / VRR 状态自动设定最佳帧率上限；启用 VRR 时自动预留防撕裂余量，无需手动换算。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ManageUpscaling.XeSS" xml:space="preserve">
+        <source>自动设为 AMD FSR（供 XeSS 接管）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ManageUpscaling.XeSS.Help" xml:space="preserve">
+        <source>自动将游戏图像设置中的画质缩放切换为 AMD FSR，使 Intel XeSS 正常接管游戏时域超分通道。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSS.Download" xml:space="preserve">
+        <source>下载运行库</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSS.CancelDownload" xml:space="preserve">
+        <source>取消下载</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSS.ImportLocal" xml:space="preserve">
+        <source>本地导入…</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSS.ImportDialogTitle" xml:space="preserve">
+        <source>选择 Intel XeSS D3D11 运行库（libxess_dx11.dll）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSS.OpenRepo" xml:space="preserve">
+        <source>官方发布页</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSS.RuntimeError" xml:space="preserve">
+        <source>运行库处理失败：{0}</source>
       </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.RegionSystemSection" xml:space="preserve">
         <source>系统清理内容（需管理员权限）：</source>
@@ -18876,6 +19098,199 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       </trans-unit>
       <trans-unit id="Feature.EquipmentRepairNoAnimation.DisableWhenPlayersAround" xml:space="preserve">
         <source>周围有玩家时禁用</source>
+      </trans-unit>
+      <trans-unit id="HighResolutionUITitle" xml:space="preserve">
+        <source>界面高清化</source>
+      </trans-unit>
+      <trans-unit id="HighResolutionUIDescription" xml:space="preserve">
+        <source>提升游戏原生界面文本与图标清晰度，并支持按需下载与热切换游戏字体。</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusSummary" xml:space="preserve">
+        <source>文本高清：{0}  |  图标与采样：{1}  |  字体：{2}</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusOff" xml:space="preserve">
+        <source>已关闭</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusTextDetail" xml:space="preserve">
+        <source>已启用（已处理 {0} 个节点）</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusIconDetail" xml:space="preserve">
+        <source>2x 高清（当前 {0} 个高清图标，本次热升级 {1} 个，16x 各向异性）</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusFontDefault" xml:space="preserve">
+        <source>游戏默认字体</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusFontActive" xml:space="preserve">
+        <source>{0}（{1} 个文件）</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusFontReloading" xml:space="preserve">
+        <source>正在重载字体...</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusFontMissing" xml:space="preserve">
+        <source>所选字体包不存在，请重新下载或导入</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusPenumbraConflict" xml:space="preserve">
+        <source>检测到 Penumbra 已接管游戏字体路径，内置字体文件重定向已自动避让以避免字形图集混用。</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.ExcludeNamePlate" xml:space="preserve">
+        <source>跳过名牌文本</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.ExcludeNamePlate.Help" xml:space="preserve">
+        <source>保持头顶名牌原有的固定字号策略，避免拉远或拉近镜头时名牌文字因跨字号档位产生粗细跳变。</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.SectionFont" xml:space="preserve">
+        <source>字体切换</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.EnableCustomFont" xml:space="preserve">
+        <source>启用自定义游戏字体</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.EnableCustomFont.Help" xml:space="preserve">
+        <source>按需下载并启用 AtmoOmen/FFXIVFonts 字体模组或导入本地 .ttmp2 字体包，无需重启游戏即可热切换原生界面字体。插件本体不内置任何字体文件。</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.ImportLocalPack" xml:space="preserve">
+        <source>导入本地 .ttmp2</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.ImportLocalPack.Help" xml:space="preserve">
+        <source>从本地选择兼容当前客户端的 TexTools 字体模组包（.ttmp2），解压至插件配置目录后即可直接切换使用。</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.ImportDialogTitle" xml:space="preserve">
+        <source>选择字体模组包 (.ttmp2)</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.OpenFontRepo" xml:space="preserve">
+        <source>打开字体仓库</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.OpenFontRepo.Help" xml:space="preserve">
+        <source>在浏览器中打开 AtmoOmen/FFXIVFonts 仓库主页查看字体预览图与字重说明。</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.RestoreDefaultFont" xml:space="preserve">
+        <source>恢复默认字体</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.RestoreDefaultFont.Help" xml:space="preserve">
+        <source>立即停用自定义字体重定向并重载游戏原生字库。</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Column.Name" xml:space="preserve">
+        <source>字体名称</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Column.Source" xml:space="preserve">
+        <source>来源</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Column.Status" xml:space="preserve">
+        <source>状态</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Column.Actions" xml:space="preserve">
+        <source>操作</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Source.Preset" xml:space="preserve">
+        <source>FFXIVFonts 在线</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Source.Local" xml:space="preserve">
+        <source>本地导入</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.PackStatus.NotDownloaded" xml:space="preserve">
+        <source>未下载</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.PackStatus.Downloading" xml:space="preserve">
+        <source>下载中 {0:0}%</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.PackStatus.Extracting" xml:space="preserve">
+        <source>解压中...</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.PackStatus.Downloaded" xml:space="preserve">
+        <source>已下载</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.PackStatus.Selected" xml:space="preserve">
+        <source>已选定</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.PackStatus.Active" xml:space="preserve">
+        <source>当前生效</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Action.Download" xml:space="preserve">
+        <source>下载</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Action.Cancel" xml:space="preserve">
+        <source>取消</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Action.Apply" xml:space="preserve">
+        <source>应用</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Action.Delete" xml:space="preserve">
+        <source>删除</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Preset.HarmonyOSSansSC" xml:space="preserve">
+        <source>HarmonyOS Sans SC（鸿蒙黑体）</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Preset.SourceHanSansSCBold" xml:space="preserve">
+        <source>Source Han Sans SC Bold（思源黑体 Bold）</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Preset.SarasaMonoSCBold" xml:space="preserve">
+        <source>Sarasa Mono SC Bold（更纱黑体等宽 Bold）</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Preset.MapleMonoCN" xml:space="preserve">
+        <source>MapleMono CN（Maple 等宽黑体）</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Preset.FangZhengHeiTiBold" xml:space="preserve">
+        <source>FangZhengHeiTi Bold（方正黑体 Bold）</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Preset.SimHeiBold" xml:space="preserve">
+        <source>SimHei Bold（中易黑体 Bold）</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Error.DownloadFailed" xml:space="preserve">
+        <source>字体包下载失败：{0}</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Error.InvalidTtmp2" xml:space="preserve">
+        <source>字体包无效或缺少必要文件：{0}</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Error.IncompatibleArch" xml:space="preserve">
+        <source>该字体包不兼容当前客户端字库结构。</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Error.AtlasLimitExceeded" xml:space="preserve">
+        <source>字体包图集数量（{0}）超出客户端上限（{1}），已拒绝加载以防止崩溃。</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Error.PathTooLong" xml:space="preserve">
+        <source>字体解压路径长度超过游戏文件描述符 260 字符上限。</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Error.HookFailed" xml:space="preserve">
+        <source>底层资源重定向钩子初始化失败：{0}</source>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Error.FontLoadFailed" xml:space="preserve">
+        <source>字体包热加载失败，已自动回退为游戏默认字体。</source>
+      </trans-unit>
+      <trans-unit id="CustomMountRouletteTitle" xml:space="preserve">
+        <source>自定义随机坐骑</source>
+      </trans-unit>
+      <trans-unit id="CustomMountRouletteDescription" xml:space="preserve">
+        <source>使用游戏的随机坐骑时，按正常地图（PVE）与 PVP 地图分别从设定列表中随机召唤已拥有的坐骑。</source>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.Mode.PVE" xml:space="preserve">
+        <source>正常地图 (PVE) ({0})</source>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.Mode.PVP" xml:space="preserve">
+        <source>PVP 地图 ({0})</source>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.Help" xml:space="preserve">
+        <source>使用游戏的随机坐骑或随机飞行坐骑时，仅从当前地图类型对应的列表中召唤角色已拥有的坐骑，未拥有的坐骑会自动跳过。
+列表为空或当前角色未拥有列表中任何坐骑时，保持游戏原本的随机坐骑行为。</source>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.Summary" xml:space="preserve">
+        <source>已选 {0} 个（当前角色可用 {1} 个）</source>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.SummaryOffline" xml:space="preserve">
+        <source>已选 {0} 个</source>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.SearchHint" xml:space="preserve">
+        <source>搜索坐骑名称或 ID...</source>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.OwnedOnly" xml:space="preserve">
+        <source>仅显示已拥有</source>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.SelectedOnly" xml:space="preserve">
+        <source>仅显示已选</source>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.Clear" xml:space="preserve">
+        <source>清空列表</source>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.NoMatches" xml:space="preserve">
+        <source>没有符合条件的坐骑</source>
       </trans-unit>
     </body>
   </file>

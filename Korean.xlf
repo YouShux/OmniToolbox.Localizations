@@ -10738,12 +10738,12 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <target>도구 추가</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AdjustPosition" xml:space="preserve">
-        <source>调整位置</source>
-        <target>위치 조정</target>
+        <source>外观布局</source>
+        <target>배치 및 외형</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AdjustPosition.Help" xml:space="preserve">
-        <source>进入可视化编辑模式，自由拖动各工具栏位置与两端长度，支持切换横纵与方向键微调。</source>
-        <target>시각 편집 모드에서 도구 모음의 위치와 양끝 길이를 자유롭게 드래그하고 가로/세로 전환 및 방향키 미세 조정을 할 수 있습니다.</target>
+        <source>进入可视化编辑模式，实时拖动工具栏位置与两端长度，集中调整横纵、撑满/自适应、间距、主题、字体与配色，支持方向键微调与纯色背景预览。</source>
+        <target>시각 편집 모드에서 도구 모음 위치와 길이를 조절하고 가로/세로, 화면 끝 채우기/위젯에 맞추기, 간격, 테마, 글꼴, 색상, 방향키 미세 조정 및 단색 배경 미리보기를 한곳에서 설정합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AlignmentBottom" xml:space="preserve">
         <source>底部</source>
@@ -10872,10 +10872,6 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
       <trans-unit id="Feature.MultiToolbar.BarSizeFullEdge" xml:space="preserve">
         <source>撑满整边</source>
         <target>화면 끝 채우기</target>
-      </trans-unit>
-      <trans-unit id="Feature.MultiToolbar.BarSizeMode" xml:space="preserve">
-        <source>组件布局</source>
-        <target>위젯 레이아웃</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.BarSizeMode.Help" xml:space="preserve">
         <source>撑满整边会占满屏幕一侧；按组件自适应仅按当前组件数量和内容自动收缩，便于多条辅助栏错开摆放。</source>
@@ -11419,6 +11415,10 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <source>垂直居中</source>
         <target>세로 중앙</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditDetails" xml:space="preserve">
+        <source>参数与配色</source>
+        <target>세부 설정</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditDone" xml:space="preserve">
         <source>完成</source>
         <target>완료</target>
@@ -11435,9 +11435,17 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <source>重置位置</source>
         <target>위치 초기화</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditSolidBackdrop" xml:space="preserve">
+        <source>纯色背景</source>
+        <target>단색 배경</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.HudEditSolidBackdrop.Help" xml:space="preserve">
+        <source>以纯色覆盖游戏画面并仅保留游戏界面（不含姓名板），便于对齐与调色；退出编辑时自动恢复。</source>
+        <target>3D 화면을 단색으로 가리고 게임 UI만 남깁니다(이름표 제외). 배치와 색상 조정에 편리하며 편집 종료 시 자동으로 복원됩니다.</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditTitle" xml:space="preserve">
-        <source>工具栏位置编辑</source>
-        <target>도구 모음 배치 편집</target>
+        <source>外观布局编辑</source>
+        <target>배치 및 외형 편집</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.IconBrowser" xml:space="preserve">
         <source>选择图标</source>
@@ -15407,6 +15415,22 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <source>必需与前置依赖：自动寻路、刷本、战斗循环等模块依赖对应第三方插件（如 vnavmesh CN、AutoDuty CN、BossMod Reborn 等）；此处会实时显示安装与启用状态，可直接跳转获取。</source>
         <target>필수 및 선행 의존성: 자동 길찾기, 임무 자동화, 전투 보조 모듈은 vnavmesh CN, AutoDuty CN, BossMod Reborn 등 서드파티 플러그인이 필요합니다. 설치·활성화 상태 확인과 페이지 이동을 바로 할 수 있습니다.</target>
       </trans-unit>
+      <trans-unit id="Guide.SettingsGame.Apply" xml:space="preserve">
+        <source>一键配置与预览：若之后在游戏设置中关闭了上述选项导致悬浮窗异常，随时点击「一键配置」即可恢复；悬停左侧图片图标可预览对应的游戏设置界面。</source>
+        <target>일괄 설정 및 미리보기: 나중에 게임에서 해당 옵션을 꺼 툴팁 표시가 비정상적이 되어도 언제든 '일괄 설정'으로 복구할 수 있습니다. 왼쪽 이미지 아이콘에 마우스를 올리면 해당 게임 설정 화면 미리보기를 확인할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsGame.Auto" xml:space="preserve">
+        <source>启动自动配置（默认开启）：启动插件或登录角色时，会自动开启游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（键鼠与手柄同步生效），不会修改快捷键、跟踪方式或弹窗尺寸。</source>
+        <target>시작 시 자동 설정(기본 활성화): 플러그인 시작 또는 캐릭터 로그인 시 게임 도움말 정보의 '아이템 세부 정보 표시', '기술 세부 정보 표시', '팝업 도움말 표시'를 자동으로 켭니다(키보드/마우스 및 게임패드 설정 모두 반영). 키 설정, 표시 위치, 크기는 변경하지 않습니다.</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsGame.Callout" xml:space="preserve">
+        <source>自动同步必要游戏设置，支持随时一键恢复</source>
+        <target>필수 게임 설정 자동 적용 · 언제든 일괄 복구</target>
+      </trans-unit>
+      <trans-unit id="Guide.SettingsGame.Intro" xml:space="preserve">
+        <source>主界面已高亮“插件设置”中的“游戏设置”项，用于保证 Omni 扩展的道具与技能悬浮窗正常显示：</source>
+        <target>'플러그인 설정'의 '게임 설정' 항목을 강조 표시했습니다. Omni가 확장하는 아이템·기술 세부 정보를 정상 표시하기 위한 설정입니다:</target>
+      </trans-unit>
       <trans-unit id="Guide.SettingsRec.CalloutAbortKey" xml:space="preserve">
         <source>自动化全局中断按键</source>
         <target>자동화 전역 중단 키</target>
@@ -15434,6 +15458,10 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
       <trans-unit id="Guide.Step.SettingsDep.Title" xml:space="preserve">
         <source>插件依赖与冲突检查</source>
         <target>의존성 및 충돌 확인</target>
+      </trans-unit>
+      <trans-unit id="Guide.Step.SettingsGame.Title" xml:space="preserve">
+        <source>游戏设置与一键配置</source>
+        <target>게임 설정 및 일괄 설정</target>
       </trans-unit>
       <trans-unit id="Guide.Step.SettingsRec.Title" xml:space="preserve">
         <source>推荐功能与安全中断</source>
@@ -18868,6 +18896,38 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
       <trans-unit id="Settings.Ui.Theme.LiquidGlass" xml:space="preserve">
         <source>液态玻璃</source>
         <target>리퀴드 글라스</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings" xml:space="preserve">
+        <source>游戏设置</source>
+        <target>게임 설정</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings.AlreadyConfigured" xml:space="preserve">
+        <source>必要的游戏设置已全部开启，无需修改。</source>
+        <target>필수 게임 설정이 이미 모두 켜져 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings.Applied" xml:space="preserve">
+        <source>已开启必要的游戏设置。</source>
+        <target>필수 게임 설정을 켰습니다.</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings.Apply" xml:space="preserve">
+        <source>一键配置</source>
+        <target>일괄 설정</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings.Auto" xml:space="preserve">
+        <source>启动自动配置</source>
+        <target>시작 시 자동 설정</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings.Help" xml:space="preserve">
+        <source>开启后，启动插件或登录角色时自动启用游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（同时同步键鼠与手柄设置），避免原生悬浮窗被关闭；不改按键、显示位置与尺寸。随时可点击「一键配置」立即重新应用。</source>
+        <target>켜면 플러그인 시작 또는 캐릭터 로그인 시 게임 도움말 정보의 '아이템 세부 정보 표시', '기술 세부 정보 표시', '팝업 도움말 표시'를 자동으로 켭니다(키보드/마우스 및 게임패드 설정 모두 반영). 키 설정, 표시 위치, 크기는 변경하지 않으며 '일괄 설정'으로 언제든 다시 적용할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings.NotLoggedIn" xml:space="preserve">
+        <source>请先登录角色后再应用游戏设置。</source>
+        <target>캐릭터에 로그인한 뒤 적용해 주세요.</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.TooltipGameSettings.Unavailable" xml:space="preserve">
+        <source>当前无法读取游戏设置，请稍后重试。</source>
+        <target>현재 게임 설정을 읽을 수 없습니다. 잠시 후 다시 시도해 주세요.</target>
       </trans-unit>
       <trans-unit id="Settings.Verification.BypassProxy" xml:space="preserve">
         <source>验证服务绕过系统代理</source>
@@ -25030,24 +25090,24 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>화질 및 프레임 최적화</target>
       </trans-unit>
       <trans-unit id="FrameOptimizationDescription" xml:space="preserve">
-        <source>针对 NVIDIA RTX 显卡锁定 DLSS 超分辨率比例与模型预设，并提供画面锐化、Reflex 低延迟与智能最高帧率控制。</source>
-        <target>NVIDIA RTX 그래픽카드에서 DLSS 초해상도 비율과 모델 프리셋을 고정하고, 화면 선명화·Reflex 저지연·자동 최대 프레임 제한을 제공합니다.</target>
+        <source>根据当前显卡自动适配 NVIDIA DLSS、AMD FSR 3.1 或 Intel XeSS 超分辨率与原生抗锯齿，并提供画面锐化、低延迟优化与智能最高帧率控制。</source>
+        <target>현재 GPU에 맞춰 NVIDIA DLSS, AMD FSR 3.1 또는 Intel XeSS 초해상도와 네이티브 AA를 자동 적용하며, 화면 선명화·저지연 최적화·자동 최대 프레임 제한을 제공합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusHardware" xml:space="preserve">
         <source>当前显卡：{0} · {1}</source>
         <target>그래픽카드: {0} · {1}</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusHardwareDetecting" xml:space="preserve">
-        <source>正在检测显卡与 DLSS 环境…</source>
-        <target>GPU 및 DLSS 환경 확인 중...</target>
+        <source>正在检测显卡与超分辨率环境…</source>
+        <target>GPU 및 초해상도 환경 확인 중...</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusNoDLSSFile" xml:space="preserve">
         <source>未检测到游戏内置 DLSS 组件</source>
         <target>게임 내장 DLSS 구성 요소 없음</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusNonRTX" xml:space="preserve">
-        <source>未检测到 NVIDIA RTX 显卡：DLSS 画质优化不会生效；非 NVIDIA 显卡时 Reflex 低延迟与自动帧率上限也将跳过。</source>
-        <target>NVIDIA RTX GPU가 감지되지 않아 DLSS 최적화가 적용되지 않습니다. 비 NVIDIA GPU에서는 Reflex와 자동 프레임 제한도 건너뜁니다.</target>
+        <source>未检测到 NVIDIA RTX 显卡：原生 NVIDIA DLSS 与 Reflex 不会生效，建议切换到当前显卡方案或 AMD FSR 3.1。</source>
+        <target>NVIDIA RTX GPU가 감지되지 않아 기본 DLSS와 Reflex가 적용되지 않습니다. 현재 GPU 방식 또는 AMD FSR 3.1로 전환해 주세요.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusHooksFailed" xml:space="preserve">
         <source>当前游戏版本暂未完全适配，已自动切换为只读状态，不会改动任何画面设置。</source>
@@ -25340,6 +25400,242 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.FrameOptimization.ManageRadialBlur.Help" xml:space="preserve">
         <source>关闭快速转视角时的径向模糊效果，让 DLSS 锁定分辨率后的清晰画面更通透。</source>
         <target>시점 이동 시 방사형 흐림 효과를 꺼 고정 해상도 DLSS의 선명도를 유지합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFSRBackend" xml:space="preserve">
+        <source>FSR 3.1</source>
+        <target>FSR 3.1</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFSRActive" xml:space="preserve">
+        <source>FSR 3.1：{0}x{1} → {2}x{3}（{4:0.0}% · {5}）</source>
+        <target>FSR 3.1: {0}x{1} → {2}x{3} ({4:0.0}% · {5})</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFSRWaiting" xml:space="preserve">
+        <source>等待 FSR 3.1 画面生效（请在游戏图像设置中开启 AMD FSR，或等待进入游戏画面）。</source>
+        <target>FSR 3.1 화면 대기 중 (게임 그래픽 설정에서 AMD FSR을 켜거나 게임 화면에 진입하세요).</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFSRGameDefault" xml:space="preserve">
+        <source>FSR：使用游戏默认设置</source>
+        <target>FSR: 게임 기본 설정 사용</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFSRError" xml:space="preserve">
+        <source>FSR 3.1 未能启动（{0}），已回退游戏默认缩放。</source>
+        <target>FSR 3.1을 시작하지 못해({0}) 게임 기본 스케일링으로 복귀했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFreeSync" xml:space="preserve">
+        <source>{0:0.##} Hz（FreeSync）</source>
+        <target>{0:0.##} Hz (FreeSync)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.BackendSection" xml:space="preserve">
+        <source>显卡方案：</source>
+        <target>GPU 방식:</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Nvidia" xml:space="preserve">
+        <source>NVIDIA（DLSS · Reflex）</source>
+        <target>NVIDIA (DLSS · Reflex)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Nvidia.Current" xml:space="preserve">
+        <source>NVIDIA（DLSS · Reflex · 当前显卡）</source>
+        <target>NVIDIA (DLSS · Reflex · 현재 GPU)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Nvidia.Help" xml:space="preserve">
+        <source>使用游戏原生 NVIDIA DLSS 通道锁定超分辨率与模型预设，并搭配 Reflex 低延迟；仅 NVIDIA RTX 显卡支持硬件运行。</source>
+        <target>게임 기본 NVIDIA DLSS 경로로 초해상도와 모델 프리셋을 고정하고 Reflex 저지연을 적용합니다. NVIDIA RTX GPU가 필요합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Amd" xml:space="preserve">
+        <source>AMD（FSR 3.1 · Anti-Lag 2）</source>
+        <target>AMD (FSR 3.1 · Anti-Lag 2)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Amd.Current" xml:space="preserve">
+        <source>AMD（FSR 3.1 · Anti-Lag 2 · 当前显卡）</source>
+        <target>AMD (FSR 3.1 · Anti-Lag 2 · 현재 GPU)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Amd.Help" xml:space="preserve">
+        <source>通过游戏时域超分通道运行内置 AMD FSR 3.1 与 Native AA 抗锯齿，在 AMD 显卡上启用 Radeon Anti-Lag 2 低延迟，其他显卡自动采用通用低延迟限帧。</source>
+        <target>게임의 시간적 초해상도 경로로 내장 AMD FSR 3.1과 Native AA를 실행하며, 지원 AMD GPU에서는 Radeon Anti-Lag 2를 켜고 그 외 GPU에서는 범용 저지연 프레임 제한을 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality.FSR" xml:space="preserve">
+        <source>极致画质（Native AA）</source>
+        <target>최고 화질 (Native AA)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality.FSR.Help" xml:space="preserve">
+        <source>100% 原生分辨率 FSR 3.1 Native AA 时域抗锯齿并锁定清晰度，搭配 40% RCAS 锐化、特效防拖影、Anti-Lag 2 低延迟与自动最高帧率；适合性能充裕的显卡。</source>
+        <target>100% 네이티브 FSR 3.1 Native AA 안티앨리어싱을 고정하고 RCAS 40% 선명화, 이펙트 잔상 억제, Anti-Lag 2 저지연 및 자동 최대 프레임을 적용합니다. 성능 여유가 충분한 GPU 추천.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Quality.FSR.Help" xml:space="preserve">
+        <source>67% 渲染比例（FSR 3.1 质量模式）并锁定分辨率，搭配 40% RCAS 锐化、特效防拖影、Anti-Lag 2 低延迟与自动最高帧率；兼顾 2K/4K 清晰度与稳定帧率。</source>
+        <target>67% FSR 3.1 품질 비율을 고정하고 RCAS 40% 선명화, 이펙트 잔상 억제, Anti-Lag 2 저지연 및 자동 최대 프레임을 적용합니다. QHD/4K 선명도와 안정적인 프레임을 겸비합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Balanced.FSR.Help" xml:space="preserve">
+        <source>58% 渲染比例（FSR 3.1 平衡模式）并锁定分辨率，搭配 40% RCAS 锐化、特效防拖影、Anti-Lag 2 低延迟与自动最高帧率；适合 4K 或高刷屏稳帧游玩。</source>
+        <target>58% FSR 3.1 균형 비율을 고정하고 RCAS 40% 선명화, 이펙트 잔상 억제, Anti-Lag 2 저지연 및 자동 최대 프레임을 적용합니다. 4K 또는 고주사율 환경에 적합합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Performance.FSR.Help" xml:space="preserve">
+        <source>50% 渲染比例（FSR 3.1 性能模式）并锁定分辨率，搭配 40% RCAS 锐化、特效防拖影、Anti-Lag 2 低延迟与自动最高帧率；适合高刷新率显示器或中端显卡。</source>
+        <target>50% FSR 3.1 성능 비율을 고정하고 RCAS 40% 선명화, 이펙트 잔상 억제, Anti-Lag 2 저지연 및 자동 최대 프레임을 적용합니다. 고주사율 모니터나 중급형 GPU에 적합합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.SectionFSR" xml:space="preserve">
+        <source>FSR 3.1 超分辨率与画质：</source>
+        <target>FSR 3.1 초해상도 및 화질:</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FSRMode.Help" xml:space="preserve">
+        <source>选择内置 FSR 3.1 时域超分辨率的内部渲染比例：比例越高画面越清晰，比例越低帧率越高；支持原生抗锯齿、自定义比例或交给游戏默认。</source>
+        <target>내장 FSR 3.1 시간적 초해상도의 내부 렌더 비율을 선택합니다. 비율이 높을수록 선명하고 낮을수록 프레임이 높아집니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Mode.NativeAA" xml:space="preserve">
+        <source>原生抗锯齿（100%）</source>
+        <target>네이티브 AA (100%)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.EffectResponsiveness" xml:space="preserve">
+        <source>特效防拖影</source>
+        <target>이펙트 잔상 억제</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.EffectResponsiveness.Help" xml:space="preserve">
+        <source>控制雨滴与技能半透明特效的反应遮罩强度，减轻快速移动时的时域拖影；建议 3.0–5.0，设为 0 可关闭。</source>
+        <target>비와 반투명 스킬 이펙트의 반응 마스크 강도를 조절해 이동 시 잔상을 줄입니다. 3.0~5.0 권장(0은 끄기).</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.AntiLagMode" xml:space="preserve">
+        <source>低延迟模式（Anti-Lag 2）</source>
+        <target>저지연 모드 (Anti-Lag 2)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.AntiLagMode.Help" xml:space="preserve">
+        <source>在支持的 AMD 显卡驱动上启用 Radeon Anti-Lag 2 降低输入与渲染排队延迟；非 AMD 或旧版驱动自动回退至通用低延迟限帧。窗口切到后台时自动让位。</source>
+        <target>지원되는 AMD 드라이버에서 Radeon Anti-Lag 2를 켜 입력 및 프레임 대기 지연을 줄입니다. 비 AMD 환경에서는 범용 저지연 프레임 제한으로 자동 전환되며 백그라운드에서는 자동으로 양보합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.AntiLag.On" xml:space="preserve">
+        <source>Anti-Lag 2 开启</source>
+        <target>Anti-Lag 2 켜기</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.AntiLag.Generic" xml:space="preserve">
+        <source>通用低延迟限帧</source>
+        <target>저지연 프레임 제한</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameCapAuto.FSR.Help" xml:space="preserve">
+        <source>根据当前显示器刷新率与 FreeSync / VRR 状态自动设定最佳帧率上限；启用 FreeSync 时自动预留防撕裂余量，无需手动换算。</source>
+        <target>모니터 주사율과 FreeSync / VRR 상태에 맞춰 최적의 프레임 상한을 자동 설정하며, FreeSync 활성화 시 티어링 방지 여유를 확보합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ManageUpscaling.FSR" xml:space="preserve">
+        <source>自动设为 AMD FSR</source>
+        <target>AMD FSR로 자동 전환</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ManageUpscaling.FSR.Help" xml:space="preserve">
+        <source>自动将游戏图像设置中的画质缩放切换为 AMD FSR，使内置 FSR 3.1 时域超分辨率正常接管渲染管线。</source>
+        <target>게임 내 업스케일링을 자동으로 AMD FSR로 설정해 내장 FSR 3.1 시간적 초해상도가 정상 동작하도록 합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusNonIntelArc" xml:space="preserve">
+        <source>未检测到 Intel 显卡：原生 D3D11 Intel XeSS 仅支持 Intel Arc 显卡，建议切换回当前显卡方案或 AMD FSR 3.1。</source>
+        <target>Intel GPU가 감지되지 않았습니다. 네이티브 D3D11 Intel XeSS는 Intel Arc 그래픽 전용이므로 현재 GPU 방식 또는 AMD FSR 3.1로 전환해 주세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusIntelNonArc" xml:space="preserve">
+        <source>当前 Intel 核显可能不支持原生 D3D11 XeSS（官方要求 Intel Arc 显卡）；如无法启动，建议改用 AMD FSR 3.1。</source>
+        <target>현재 Intel 내장 그래픽은 네이티브 D3D11 XeSS를 지원하지 않을 수 있습니다(Intel Arc 필수). 시작되지 않으면 AMD FSR 3.1을 사용해 주세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSMissing" xml:space="preserve">
+        <source>未下载 XeSS 运行库</source>
+        <target>XeSS 런타임 미설치</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSActive" xml:space="preserve">
+        <source>XeSS：{0}x{1} → {2}x{3}（{4:0.0}% · {5}）</source>
+        <target>XeSS: {0}x{1} → {2}x{3} ({4:0.0}% · {5})</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSWaiting" xml:space="preserve">
+        <source>等待 Intel XeSS 画面生效（请在游戏图像设置中开启 AMD FSR 以由 XeSS 接管，或等待进入游戏画面）。</source>
+        <target>Intel XeSS 적용 대기 중 (게임 그래픽 설정에서 AMD FSR을 선택하거나 3D 화면 진입을 기다려 주세요).</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSDownloading" xml:space="preserve">
+        <source>正在下载 Intel XeSS D3D11 运行库（{0:0}%）…</source>
+        <target>Intel XeSS D3D11 런타임 다운로드 중 ({0:0}%)...</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSNeedsRuntime" xml:space="preserve">
+        <source>尚未安装 libxess_dx11.dll：请点击下方下载或从本地导入后即可启用 Intel XeSS。</source>
+        <target>libxess_dx11.dll이 아직 설치되지 않았습니다. 아래에서 다운로드하거나 로컬 파일을 가져와 Intel XeSS를 활성화하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSGameDefault" xml:space="preserve">
+        <source>XeSS：使用游戏默认设置</source>
+        <target>XeSS: 게임 기본 설정 사용</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSError" xml:space="preserve">
+        <source>Intel XeSS 未能启动（{0}），已回退游戏默认缩放。</source>
+        <target>Intel XeSS를 시작하지 못해({0}) 게임 기본 스케일링으로 복귀했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSOldDriver" xml:space="preserve">
+        <source>提示：Intel 显卡驱动版本偏旧，建议更新至最新 Intel Arc 驱动以获得最佳 XeSS 表现。</source>
+        <target>안내: Intel 그래픽 드라이버가 오래되었습니다. 최상의 XeSS 품질과 성능을 위해 최신 Intel Arc 드라이버로 업데이트하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusAdaptiveSync" xml:space="preserve">
+        <source>{0:0.##} Hz（Adaptive-Sync）</source>
+        <target>{0:0.##} Hz (Adaptive-Sync)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Intel" xml:space="preserve">
+        <source>Intel（XeSS）</source>
+        <target>Intel (XeSS)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Intel.Current" xml:space="preserve">
+        <source>Intel（XeSS · 当前显卡）</source>
+        <target>Intel (XeSS · 현재 GPU)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Backend.Intel.Help" xml:space="preserve">
+        <source>通过游戏时域超分通道运行原生 D3D11 Intel XeSS（需 Intel Arc 显卡与官方 libxess_dx11.dll），支持 Native AA、特效防拖影与画面锐化。</source>
+        <target>게임의 시간적 초해상도 경로를 통해 네이티브 D3D11 Intel XeSS(Intel Arc GPU 및 공식 libxess_dx11.dll 필요)를 실행하며, 네이티브 AA·이펙트 잔상 억제·화면 선명화를 지원합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality.XeSS.Help" xml:space="preserve">
+        <source>100% 原生分辨率 Intel XeSS Native AA 抗锯齿并锁定清晰度，搭配特效防拖影与自动最高帧率，默认关闭额外锐化；适合性能充裕的 Intel Arc 显卡。</source>
+        <target>100% 네이티브 해상도 Intel XeSS Native AA로 고정하며, 이펙트 잔상 억제와 자동 최대 프레임 제한을 적용합니다(기본 선명화 끔). 여유 성능이 충분한 Intel Arc GPU에 적합합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Quality.XeSS.Help" xml:space="preserve">
+        <source>67% 渲染比例（Intel XeSS 质量模式）并锁定分辨率，搭配特效防拖影与自动最高帧率，默认关闭额外锐化；兼顾 2K/4K 清晰度与稳定帧率。</source>
+        <target>67% 렌더링 비율(Intel XeSS 품질)로 고정하며, 이펙트 잔상 억제와 자동 최대 프레임 제한을 적용합니다(기본 선명화 끔). 2K/4K 선명도와 안정적인 프레임을 함께 확보합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Balanced.XeSS.Help" xml:space="preserve">
+        <source>58% 渲染比例（Intel XeSS 平衡模式）并锁定分辨率，搭配特效防拖影与自动最高帧率，默认关闭额外锐化；适合 4K 或高刷屏稳帧游玩。</source>
+        <target>58% 렌더링 비율(Intel XeSS 균형)로 고정하며, 이펙트 잔상 억제와 자동 최대 프레임 제한을 적용합니다(기본 선명화 끔). 4K 또는 고주사율 모니터에 적합합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Preset.Performance.XeSS.Help" xml:space="preserve">
+        <source>50% 渲染比例（Intel XeSS 性能模式）并锁定分辨率，搭配特效防拖影与自动最高帧率，默认关闭额外锐化；适合高刷新率显示器或中端 Intel Arc 显卡。</source>
+        <target>50% 렌더링 비율(Intel XeSS 성능)로 고정하며, 이펙트 잔상 억제와 자동 최대 프레임 제한을 적용합니다(기본 선명화 끔). 고주사율 모니터 또는 중급 Intel Arc GPU에 적합합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.SectionXeSS" xml:space="preserve">
+        <source>Intel XeSS 超分辨率与画质：</source>
+        <target>Intel XeSS 초해상도 및 화질:</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSSMode.Help" xml:space="preserve">
+        <source>选择 Intel XeSS 时域超分辨率的内部渲染比例：比例越高画面越清晰，比例越低帧率越高；支持原生抗锯齿、自定义比例或交给游戏默认。</source>
+        <target>Intel XeSS 시간적 초해상도의 내부 렌더링 비율을 선택합니다. 비율이 높을수록 선명하고 낮을수록 프레임이 높아지며, 네이티브 AA·사용자 지정 비율·게임 기본값을 지원합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameCapAuto.XeSS.Help" xml:space="preserve">
+        <source>根据当前显示器刷新率与 Adaptive-Sync / VRR 状态自动设定最佳帧率上限；启用 VRR 时自动预留防撕裂余量，无需手动换算。</source>
+        <target>현재 모니터 주사율과 Adaptive-Sync / VRR 상태에 따라 최적의 최대 프레임을 자동 설정하며, VRR 활성 시 티어링 방지 여유분을 자동 확보합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ManageUpscaling.XeSS" xml:space="preserve">
+        <source>自动设为 AMD FSR（供 XeSS 接管）</source>
+        <target>자동으로 AMD FSR 설정 (XeSS용)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.ManageUpscaling.XeSS.Help" xml:space="preserve">
+        <source>自动将游戏图像设置中的画质缩放切换为 AMD FSR，使 Intel XeSS 正常接管游戏时域超分通道。</source>
+        <target>게임 내 업스케일링을 자동으로 AMD FSR로 설정해 Intel XeSS가 게임의 시간적 초해상도 경로를 정상적으로 인계받도록 합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSS.Download" xml:space="preserve">
+        <source>下载运行库</source>
+        <target>런타임 다운로드</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSS.CancelDownload" xml:space="preserve">
+        <source>取消下载</source>
+        <target>다운로드 취소</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSS.ImportLocal" xml:space="preserve">
+        <source>本地导入…</source>
+        <target>로컬 가져오기...</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSS.ImportDialogTitle" xml:space="preserve">
+        <source>选择 Intel XeSS D3D11 运行库（libxess_dx11.dll）</source>
+        <target>Intel XeSS D3D11 런타임(libxess_dx11.dll) 선택</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSS.OpenRepo" xml:space="preserve">
+        <source>官方发布页</source>
+        <target>공식 릴리스</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSS.RuntimeError" xml:space="preserve">
+        <source>运行库处理失败：{0}</source>
+        <target>런타임 처리 실패: {0}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.RegionSystemSection" xml:space="preserve">
         <source>系统清理内容（需管理员权限）：</source>
@@ -25858,6 +26154,264 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.EquipmentRepairNoAnimation.DisableWhenPlayersAround" xml:space="preserve">
         <source>周围有玩家时禁用</source>
         <target>주변에 플레이어가 있으면 비활성화</target>
+      </trans-unit>
+      <trans-unit id="HighResolutionUITitle" xml:space="preserve">
+        <source>界面高清化</source>
+        <target>UI 고해상도화</target>
+      </trans-unit>
+      <trans-unit id="HighResolutionUIDescription" xml:space="preserve">
+        <source>提升游戏原生界面文本与图标清晰度，并支持按需下载与热切换游戏字体。</source>
+        <target>게임 기본 UI의 텍스트와 아이콘 선명도를 높이고, 필요 시 폰트 다운로드 및 실시간 전환을 지원합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusSummary" xml:space="preserve">
+        <source>文本高清：{0}  |  图标与采样：{1}  |  字体：{2}</source>
+        <target>텍스트 고해상도: {0}  |  아이콘 및 샘플링: {1}  |  폰트: {2}</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusOff" xml:space="preserve">
+        <source>已关闭</source>
+        <target>꺼짐</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusTextDetail" xml:space="preserve">
+        <source>已启用（已处理 {0} 个节点）</source>
+        <target>활성화됨 ({0}개 노드 처리됨)</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusIconDetail" xml:space="preserve">
+        <source>2x 高清（当前 {0} 个高清图标，本次热升级 {1} 个，16x 各向异性）</source>
+        <target>2x 고해상도 (현재 고해상도 아이콘 {0}개, 실시간 업그레이드 {1}개, 16x 이방성)</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusFontDefault" xml:space="preserve">
+        <source>游戏默认字体</source>
+        <target>게임 기본 폰트</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusFontActive" xml:space="preserve">
+        <source>{0}（{1} 个文件）</source>
+        <target>{0} ({1}개 파일)</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusFontReloading" xml:space="preserve">
+        <source>正在重载字体...</source>
+        <target>폰트 다시 불러오는 중...</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusFontMissing" xml:space="preserve">
+        <source>所选字体包不存在，请重新下载或导入</source>
+        <target>선택한 폰트 팩이 없습니다. 다시 다운로드하거나 가져오세요</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.StatusPenumbraConflict" xml:space="preserve">
+        <source>检测到 Penumbra 已接管游戏字体路径，内置字体文件重定向已自动避让以避免字形图集混用。</source>
+        <target>Penumbra가 이미 게임 폰트 경로를 대체하고 있어 글리프 아틀라스 충돌을 방지하기 위해 내장 폰트 리디렉션을 자동으로 중단했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.ExcludeNamePlate" xml:space="preserve">
+        <source>跳过名牌文本</source>
+        <target>이름표 텍스트 제외</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.ExcludeNamePlate.Help" xml:space="preserve">
+        <source>保持头顶名牌原有的固定字号策略，避免拉远或拉近镜头时名牌文字因跨字号档位产生粗细跳变。</source>
+        <target>머리 위 이름표의 고정 폰트 크기 정책을 유지하여 카메라 거리를 조절할 때 글자 굵기가 급격히 변하는 현상을 방지합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.SectionFont" xml:space="preserve">
+        <source>字体切换</source>
+        <target>폰트 전환</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.EnableCustomFont" xml:space="preserve">
+        <source>启用自定义游戏字体</source>
+        <target>사용자 지정 게임 폰트 사용</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.EnableCustomFont.Help" xml:space="preserve">
+        <source>按需下载并启用 AtmoOmen/FFXIVFonts 字体模组或导入本地 .ttmp2 字体包，无需重启游戏即可热切换原生界面字体。插件本体不内置任何字体文件。</source>
+        <target>AtmoOmen/FFXIVFonts 폰트 팩을 필요할 때 다운로드하거나 로컬 .ttmp2 폰트 팩을 가져와 재시작 없이 게임 UI 폰트를 즉시 전환합니다. 플러그인 본체에는 폰트 파일이 내장되어 있지 않습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.ImportLocalPack" xml:space="preserve">
+        <source>导入本地 .ttmp2</source>
+        <target>로컬 .ttmp2 가져오기</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.ImportLocalPack.Help" xml:space="preserve">
+        <source>从本地选择兼容当前客户端的 TexTools 字体模组包（.ttmp2），解压至插件配置目录后即可直接切换使用。</source>
+        <target>현재 클라이언트와 호환되는 로컬 TexTools 폰트 모드 팩(.ttmp2)을 선택하여 플러그인 설정 폴더에 압축 해제한 뒤 바로 전환하여 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.ImportDialogTitle" xml:space="preserve">
+        <source>选择字体模组包 (.ttmp2)</source>
+        <target>폰트 모드 팩 선택 (.ttmp2)</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.OpenFontRepo" xml:space="preserve">
+        <source>打开字体仓库</source>
+        <target>폰트 저장소 열기</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.OpenFontRepo.Help" xml:space="preserve">
+        <source>在浏览器中打开 AtmoOmen/FFXIVFonts 仓库主页查看字体预览图与字重说明。</source>
+        <target>브라우저에서 AtmoOmen/FFXIVFonts 저장소 홈페이지를 열어 폰트 미리보기와 굵기 설명을 확인합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.RestoreDefaultFont" xml:space="preserve">
+        <source>恢复默认字体</source>
+        <target>기본 폰트 복원</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.RestoreDefaultFont.Help" xml:space="preserve">
+        <source>立即停用自定义字体重定向并重载游戏原生字库。</source>
+        <target>사용자 지정 폰트 리디렉션을 즉시 중단하고 게임 기본 폰트를 다시 불러옵니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Column.Name" xml:space="preserve">
+        <source>字体名称</source>
+        <target>폰트 이름</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Column.Source" xml:space="preserve">
+        <source>来源</source>
+        <target>출처</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Column.Status" xml:space="preserve">
+        <source>状态</source>
+        <target>상태</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Column.Actions" xml:space="preserve">
+        <source>操作</source>
+        <target>작업</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Source.Preset" xml:space="preserve">
+        <source>FFXIVFonts 在线</source>
+        <target>FFXIVFonts 온라인</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Source.Local" xml:space="preserve">
+        <source>本地导入</source>
+        <target>로컬 가져오기</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.PackStatus.NotDownloaded" xml:space="preserve">
+        <source>未下载</source>
+        <target>미다운로드</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.PackStatus.Downloading" xml:space="preserve">
+        <source>下载中 {0:0}%</source>
+        <target>다운로드 중 {0:0}%</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.PackStatus.Extracting" xml:space="preserve">
+        <source>解压中...</source>
+        <target>압축 해제 중...</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.PackStatus.Downloaded" xml:space="preserve">
+        <source>已下载</source>
+        <target>다운로드됨</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.PackStatus.Selected" xml:space="preserve">
+        <source>已选定</source>
+        <target>선택됨</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.PackStatus.Active" xml:space="preserve">
+        <source>当前生效</source>
+        <target>적용 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Action.Download" xml:space="preserve">
+        <source>下载</source>
+        <target>다운로드</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Action.Cancel" xml:space="preserve">
+        <source>取消</source>
+        <target>취소</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Action.Apply" xml:space="preserve">
+        <source>应用</source>
+        <target>적용</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Action.Delete" xml:space="preserve">
+        <source>删除</source>
+        <target>삭제</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Preset.HarmonyOSSansSC" xml:space="preserve">
+        <source>HarmonyOS Sans SC（鸿蒙黑体）</source>
+        <target>HarmonyOS Sans SC</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Preset.SourceHanSansSCBold" xml:space="preserve">
+        <source>Source Han Sans SC Bold（思源黑体 Bold）</source>
+        <target>Source Han Sans SC Bold (본고딕 Bold)</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Preset.SarasaMonoSCBold" xml:space="preserve">
+        <source>Sarasa Mono SC Bold（更纱黑体等宽 Bold）</source>
+        <target>Sarasa Mono SC Bold</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Preset.MapleMonoCN" xml:space="preserve">
+        <source>MapleMono CN（Maple 等宽黑体）</source>
+        <target>MapleMono CN</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Preset.FangZhengHeiTiBold" xml:space="preserve">
+        <source>FangZhengHeiTi Bold（方正黑体 Bold）</source>
+        <target>FangZhengHeiTi Bold</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Preset.SimHeiBold" xml:space="preserve">
+        <source>SimHei Bold（中易黑体 Bold）</source>
+        <target>SimHei Bold</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Error.DownloadFailed" xml:space="preserve">
+        <source>字体包下载失败：{0}</source>
+        <target>폰트 팩 다운로드 실패: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Error.InvalidTtmp2" xml:space="preserve">
+        <source>字体包无效或缺少必要文件：{0}</source>
+        <target>폰트 팩이 유효하지 않거나 필수 파일이 누락되었습니다: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Error.IncompatibleArch" xml:space="preserve">
+        <source>该字体包不兼容当前客户端字库结构。</source>
+        <target>이 폰트 팩은 현재 클라이언트의 폰트 구조와 호환되지 않습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Error.AtlasLimitExceeded" xml:space="preserve">
+        <source>字体包图集数量（{0}）超出客户端上限（{1}），已拒绝加载以防止崩溃。</source>
+        <target>폰트 아틀라스 개수({0})가 클라이언트 한도({1})를 초과하여 충돌 방지를 위해 로드를 거부했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Error.PathTooLong" xml:space="preserve">
+        <source>字体解压路径长度超过游戏文件描述符 260 字符上限。</source>
+        <target>압축 해제된 폰트 경로 길이가 게임 파일 디스크립터의 260자 한도를 초과했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Error.HookFailed" xml:space="preserve">
+        <source>底层资源重定向钩子初始化失败：{0}</source>
+        <target>네이티브 리소스 리디렉션 후크 초기화 실패: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Error.FontLoadFailed" xml:space="preserve">
+        <source>字体包热加载失败，已自动回退为游戏默认字体。</source>
+        <target>폰트 팩 실시간 로드에 실패하여 게임 기본 폰트로 자동 복원했습니다.</target>
+      </trans-unit>
+      <trans-unit id="CustomMountRouletteTitle" xml:space="preserve">
+        <source>自定义随机坐骑</source>
+        <target>사용자 지정 무작위 탈것</target>
+      </trans-unit>
+      <trans-unit id="CustomMountRouletteDescription" xml:space="preserve">
+        <source>使用游戏的随机坐骑时，按正常地图（PVE）与 PVP 地图分别从设定列表中随机召唤已拥有的坐骑。</source>
+        <target>무작위 탈것 사용 시 일반 지역(PVE)과 PVP 지역별로 설정한 목록에서 보유 중인 탈것을 무작위로 소환합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.Mode.PVE" xml:space="preserve">
+        <source>正常地图 (PVE) ({0})</source>
+        <target>일반 (PVE) ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.Mode.PVP" xml:space="preserve">
+        <source>PVP 地图 ({0})</source>
+        <target>PVP ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.Help" xml:space="preserve">
+        <source>使用游戏的随机坐骑或随机飞行坐骑时，仅从当前地图类型对应的列表中召唤角色已拥有的坐骑，未拥有的坐骑会自动跳过。
+列表为空或当前角色未拥有列表中任何坐骑时，保持游戏原本的随机坐骑行为。</source>
+        <target>무작위 탈것 또는 무작위 나는 탈것 사용 시 현재 지역 유형에 해당하는 목록에서 보유 중인 탈것만 소환하며, 미보유 탈것은 자동으로 건너뜁니다.
+목록이 비어 있거나 현재 캐릭터가 목록의 탈것을 하나도 보유하지 않은 경우 게임의 기본 무작위 탈것이 실행됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.Summary" xml:space="preserve">
+        <source>已选 {0} 个（当前角色可用 {1} 个）</source>
+        <target>{0}개 선택됨 (현재 캐릭터 사용 가능 {1}개)</target>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.SummaryOffline" xml:space="preserve">
+        <source>已选 {0} 个</source>
+        <target>{0}개 선택됨</target>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.SearchHint" xml:space="preserve">
+        <source>搜索坐骑名称或 ID...</source>
+        <target>탈것 이름 또는 ID 검색...</target>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.OwnedOnly" xml:space="preserve">
+        <source>仅显示已拥有</source>
+        <target>보유 중만 표시</target>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.SelectedOnly" xml:space="preserve">
+        <source>仅显示已选</source>
+        <target>선택 항목만 표시</target>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.Clear" xml:space="preserve">
+        <source>清空列表</source>
+        <target>목록 비우기</target>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.NoMatches" xml:space="preserve">
+        <source>没有符合条件的坐骑</source>
+        <target>조건에 맞는 탈것이 없습니다</target>
       </trans-unit>
     </body>
   </file>
