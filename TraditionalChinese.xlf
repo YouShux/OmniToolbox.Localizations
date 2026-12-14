@@ -10570,9 +10570,11 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.DtrTooltip" xml:space="preserve">
         <source>后台省电：{0}（目标 {1} FPS）
-左键：打开快捷控制面板</source>
+左键：打开性能遥测与省电面板；
+右键：切换常驻性能悬浮条。</source>
         <target>后臺省電：{0}（目標 {1} FPS）
-左鍵：打開快捷控制面板</target>
+左鍵：打開性能遙測與省電面板；
+右鍵：切換常駐性能懸浮條。</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS" xml:space="preserve">
         <source>前台帧率限制</source>
@@ -10589,6 +10591,14 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
       <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS.UnlimitedRight" xml:space="preserve">
         <source>无限制</source>
         <target>無限制</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.LockMicroHud" xml:space="preserve">
+        <source>锁定位置并开启鼠标穿透</source>
+        <target>鎖定位置并開啟鼠標穿透</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.LockMicroHud.Help" xml:space="preserve">
+        <source>锁定常驻性能悬浮条位置并忽略鼠标点击，防止战斗或操作界面时误触拖拽。</source>
+        <target>鎖定常駐性能懸浮條位置并忽略鼠標點擊，防止戰斗或操作界面時誤觸拖拽。</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.Mode.Disable3DRender" xml:space="preserve">
         <source>极速省电（关闭 3D 渲染）</source>
@@ -10639,8 +10649,8 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>顯示 DTR 信息欄</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ShowDtrBar.Help" xml:space="preserve">
-        <source>在服务器信息栏显示实时帧率，左键点击可打开快捷控制面板。</source>
-        <target>在服務器信息欄顯示實時幀率，左鍵點擊可打開快捷控制面板。</target>
+        <source>在服务器信息栏显示实时帧率，左键打开性能遥测与省电面板，右键切换常驻性能悬浮条。</source>
+        <target>在服務器信息欄顯示實時幀率，左鍵打開性能遙測與省電面板，右鍵切換常駐性能懸浮條。</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.TargetFPS" xml:space="preserve">
         <source>后台帧率限制</source>
@@ -10653,6 +10663,106 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>限制后臺最高幀率，越低越省電。
 • 打本 / 戰斗 / 尋路：建議 25–30 FPS，過低易卡位或反應變慢。
 • 生產 / 采集 / 掛機：15–20 FPS 即可穩定運行。</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.CapFormat" xml:space="preserve">
+        <source>上限 {0:0}</source>
+        <target>上限 {0:0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.CapUnlimited" xml:space="preserve">
+        <source>无限制</source>
+        <target>無限制</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.CpuAndThread" xml:space="preserve">
+        <source>CPU / 最忙线程</source>
+        <target>CPU / 最忙線程</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.FrameGenTag" xml:space="preserve">
+        <source>补帧</source>
+        <target>補幀</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.FrameTime" xml:space="preserve">
+        <source>帧时间 P50 / P99</source>
+        <target>幀時間 P50 / P99</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.Gpu3D" xml:space="preserve">
+        <source>GPU 3D</source>
+        <target>GPU 3D</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.Gpu3DAndTemp" xml:space="preserve">
+        <source>GPU 3D / 温度</source>
+        <target>GPU 3D / 溫度</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LatencyAndSync" xml:space="preserve">
+        <source>延迟与同步</source>
+        <target>延遲與同步</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LatencyAntiLag" xml:space="preserve">
+        <source>Anti-Lag 2</source>
+        <target>Anti-Lag 2</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LatencyGeneric" xml:space="preserve">
+        <source>帧率限制</source>
+        <target>幀率限制</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LatencyOff" xml:space="preserve">
+        <source>低延迟关</source>
+        <target>低延遲關</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LongestFrame" xml:space="preserve">
+        <source>60秒 最长卡顿帧</source>
+        <target>60秒 最長卡頓幀</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.Lows" xml:space="preserve">
+        <source>1% / 0.1% Low</source>
+        <target>1% / 0.1% Low</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.NativeAndFrameGen" xml:space="preserve">
+        <source>原生 / 补帧</source>
+        <target>原生 / 補幀</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.NativeFPS" xml:space="preserve">
+        <source>原生帧率</source>
+        <target>原生幀率</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.NativeResolution" xml:space="preserve">
+        <source>渲染分辨率</source>
+        <target>渲染分辨率</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.NativeTag" xml:space="preserve">
+        <source>原生</source>
+        <target>原生</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.PcTotal" xml:space="preserve">
+        <source>整机</source>
+        <target>整機</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.PopupTitle" xml:space="preserve">
+        <source>性能遥测与后台省电</source>
+        <target>性能遙測與后臺省電</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.Ram" xml:space="preserve">
+        <source>RAM 进程 / 托管</source>
+        <target>RAM 進程 / 托管</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.SharedVram" xml:space="preserve">
+        <source>共享显存溢出</source>
+        <target>共享顯存溢出</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.SyncRefreshLock" xml:space="preserve">
+        <source>无边框同步</source>
+        <target>無邊框同步</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.ThreadTag" xml:space="preserve">
+        <source>线程</source>
+        <target>線程</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.UpscalerResolution" xml:space="preserve">
+        <source>超分分辨率</source>
+        <target>超分分辨率</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.VramBudget" xml:space="preserve">
+        <source>VRAM / DXGI 预算</source>
+        <target>VRAM / DXGI 預算</target>
       </trans-unit>
       <trans-unit id="Feature.BatchFriendRemoval.Cancel" xml:space="preserve">
         <source>取消</source>
@@ -14491,12 +14601,12 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>原生 DX11（推薦）</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.DLSSTransportSection" xml:space="preserve">
-        <source>DLSS 通道</source>
-        <target>DLSS 通道</target>
+        <source>DLSS 超分通道</source>
+        <target>DLSS 超分通道</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.DLSSTransportSection.Help" xml:space="preserve">
-        <source>原生 DX11（推荐）开销最低且支持超采样；DX12 桥接借旁路 DX12 运行，供开启 DLSS 5 神经渲染。</source>
-        <target>原生 DX11（推薦）開銷最低且支持超采樣；DX12 橋接借旁路 DX12 運行，供開啟 DLSS 5 神經渲染。</target>
+        <source>仅控制 DLSS 超分辨率：原生 DX11（推荐）开销最低且支持超采样；DX12 桥接供开启 DLSS 5 神经渲染。DLSS 帧生成始终走独立 DX12 桥接，无需切此项。</source>
+        <target>僅控制 DLSS 超分辨率：原生 DX11（推薦）開銷最低且支持超采樣；DX12 橋接供開啟 DLSS 5 神經渲染。DLSS 幀生成始終走獨立 DX12 橋接，無需切此項。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.EffectResponsiveness" xml:space="preserve">
         <source>特效防拖影</source>
@@ -14575,8 +14685,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>檢測到驅動級幀生成（NVIDIA Smooth Motion）已啟用，內置幀生成已自動暫停以免疊加沖突。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.Enable.Help" xml:space="preserve">
-        <source>利用运动矢量在两帧之间 AI 插帧提升流畅度（非真帧，不降输入延迟），自动分离 UI 防拖影。RTX 40/50 走驱动原生 DLSS 帧生成（最高 2×/6×），其余走 FSR 2×。</source>
-        <target>利用運動矢量在兩幀之間 AI 插幀提升流暢度（非真幀，不降輸入延遲），自動分離 UI 防拖影。RTX 40/50 走驅動原生 DLSS 幀生成（最高 2×/6×），其余走 FSR 2×。</target>
+        <source>自动通过独立旁路 DX12 桥接运行（无需将超分切至 DX12），在两帧之间插帧提升流畅度（非真帧，不降输入延迟）并分离 UI 防拖影；RTX 40/50 走原生 DLSS 帧生成（2×–6×），其余走 FSR 2×。</source>
+        <target>自動通過獨立旁路 DX12 橋接運行（無需將超分切至 DX12），在兩幀之間插幀提升流暢度（非真幀，不降輸入延遲）并分離 UI 防拖影；RTX 40/50 走原生 DLSS 幀生成（2×–6×），其余走 FSR 2×。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.HooksUnavailable" xml:space="preserve">
         <source>当前游戏版本界面分离挂钩未就绪，帧生成暂不可用。</source>
@@ -14627,8 +14737,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>正在初始化 DX12 幀生成上下文...</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.StatusActive" xml:space="preserve">
-        <source>帧生成运行中：{0}（{1}× · 界面分离）</source>
-        <target>幀生成運行中：{0}（{1}× · 界面分離）</target>
+        <source>帧生成运行中：{0}（{1}× · DX12 桥接 · 界面分离）</source>
+        <target>幀生成運行中：{0}（{1}× · DX12 橋接 · 界面分離）</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.StatusError" xml:space="preserve">
         <source>帧生成异常（关闭重开可重试）：{0}</source>
@@ -14639,8 +14749,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>幀生成運行庫已就緒（{0}），啟用本功能后生效。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.StatusSlow" xml:space="preserve">
-        <source>帧生成运行中（{0} · {1}×），当前场景渲染耗时偏高，建议调低最高帧率上限、帧生成倍率或画质档位。</source>
-        <target>幀生成運行中（{0} · {1}×），當前場景渲染耗時偏高，建議調低最高幀率上限、幀生成倍率或畫質檔位。</target>
+        <source>帧生成运行中（{0} · {1}× · DX12 桥接），当前场景渲染耗时偏高，建议调低最高帧率上限、帧生成倍率或画质档位。</source>
+        <target>幀生成運行中（{0} · {1}× · DX12 橋接），當前場景渲染耗時偏高，建議調低最高幀率上限、幀生成倍率或畫質檔位。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.WaitingUpscaler" xml:space="preserve">
         <source>帧生成等待超分辨率就绪（需开启 DLSS、FSR 或 XeSS）。</source>
@@ -14825,6 +14935,10 @@ Mount（坐騎）、Retainer（雇員）等。</target>
       <trans-unit id="Feature.FrameOptimization.StatusCapOff" xml:space="preserve">
         <source>不限制</source>
         <target>不限制</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusDLSS11Error" xml:space="preserve">
+        <source>原生 DX11 DLSS 超采样未能启动（{0}），已回退游戏默认缩放。</source>
+        <target>原生 DX11 DLSS 超采樣未能啟動（{0}），已回退游戲默認縮放。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusDLSS12Error" xml:space="preserve">
         <source>DX12 桥接 DLSS 未能启动（{0}），已回退游戏默认缩放。</source>
@@ -22099,8 +22213,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>食物提醒</target>
       </trans-unit>
       <trans-unit id="FrameOptimizationDescription" xml:space="preserve">
-        <source>根据当前显卡自动适配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 或全显卡 Intel XeSS 超分辨率与原生抗锯齿，支持旁路 DX12 桥接、可选 DLSS 5 神经渲染、画面锐化、低延迟优化与智能最高帧率控制。</source>
-        <target>根據當前顯卡自動適配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 或全顯卡 Intel XeSS 超分辨率與原生抗鋸齒，支持旁路 DX12 橋接、可選 DLSS 5 神經渲染、畫面銳化、低延遲優化與智能最高幀率控制。</target>
+        <source>根据显卡自动适配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 与 Intel XeSS 超分辨率、原生抗锯齿及超采样，支持 DLSS / FSR 帧生成、可选 DLSS 5 神经渲染、画面锐化、低延迟优化与智能帧率上限。</source>
+        <target>根據顯卡自動適配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 與 Intel XeSS 超分辨率、原生抗鋸齒及超采樣，支持 DLSS / FSR 幀生成、可選 DLSS 5 神經渲染、畫面銳化、低延遲優化與智能幀率上限。</target>
       </trans-unit>
       <trans-unit id="FrameOptimizationTitle" xml:space="preserve">
         <source>画面与帧率优化</source>

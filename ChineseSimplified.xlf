@@ -18348,7 +18348,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>画面与帧率优化</source>
       </trans-unit>
       <trans-unit id="FrameOptimizationDescription" xml:space="preserve">
-        <source>根据当前显卡自动适配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 或全显卡 Intel XeSS 超分辨率与原生抗锯齿，支持旁路 DX12 桥接、可选 DLSS 5 神经渲染、画面锐化、低延迟优化与智能最高帧率控制。</source>
+        <source>根据显卡自动适配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 与 Intel XeSS 超分辨率、原生抗锯齿及超采样，支持 DLSS / FSR 帧生成、可选 DLSS 5 神经渲染、画面锐化、低延迟优化与智能帧率上限。</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusHardware" xml:space="preserve">
         <source>当前显卡：{0} · {1}</source>
@@ -18681,10 +18681,10 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>FSR 4（DX12 桥接）</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.DLSSTransportSection" xml:space="preserve">
-        <source>DLSS 通道</source>
+        <source>DLSS 超分通道</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.DLSSTransportSection.Help" xml:space="preserve">
-        <source>原生 DX11（推荐）开销最低且支持超采样；DX12 桥接借旁路 DX12 运行，供开启 DLSS 5 神经渲染。</source>
+        <source>仅控制 DLSS 超分辨率：原生 DX11（推荐）开销最低且支持超采样；DX12 桥接供开启 DLSS 5 神经渲染。DLSS 帧生成始终走独立 DX12 桥接，无需切此项。</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.DLSSTransport.NativeDX11" xml:space="preserve">
         <source>原生 DX11（推荐）</source>
@@ -18736,6 +18736,9 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusDLSS12Waiting" xml:space="preserve">
         <source>等待 DX12 桥接 DLSS 画面生效（请在游戏图像设置中开启 AMD FSR 以由桥接管线接管，或等待进入游戏画面）。</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusDLSS11Error" xml:space="preserve">
+        <source>原生 DX11 DLSS 超采样未能启动（{0}），已回退游戏默认缩放。</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusDLSS12Error" xml:space="preserve">
         <source>DX12 桥接 DLSS 未能启动（{0}），已回退游戏默认缩放。</source>
@@ -18813,7 +18816,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>帧生成</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.Enable.Help" xml:space="preserve">
-        <source>利用运动矢量在两帧之间 AI 插帧提升流畅度（非真帧，不降输入延迟），自动分离 UI 防拖影。RTX 40/50 走驱动原生 DLSS 帧生成（最高 2×/6×），其余走 FSR 2×。</source>
+        <source>自动通过独立旁路 DX12 桥接运行（无需将超分切至 DX12），在两帧之间插帧提升流畅度（非真帧，不降输入延迟）并分离 UI 防拖影；RTX 40/50 走原生 DLSS 帧生成（2×–6×），其余走 FSR 2×。</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.Mode.Off" xml:space="preserve">
         <source>关闭</source>
@@ -18864,10 +18867,10 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>正在初始化 DX12 帧生成上下文...</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.StatusActive" xml:space="preserve">
-        <source>帧生成运行中：{0}（{1}× · 界面分离）</source>
+        <source>帧生成运行中：{0}（{1}× · DX12 桥接 · 界面分离）</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.StatusSlow" xml:space="preserve">
-        <source>帧生成运行中（{0} · {1}×），当前场景渲染耗时偏高，建议调低最高帧率上限、帧生成倍率或画质档位。</source>
+        <source>帧生成运行中（{0} · {1}× · DX12 桥接），当前场景渲染耗时偏高，建议调低最高帧率上限、帧生成倍率或画质档位。</source>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.StatusError" xml:space="preserve">
         <source>帧生成异常（关闭重开可重试）：{0}</source>
@@ -19150,11 +19153,12 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>显示 DTR 信息栏</source>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ShowDtrBar.Help" xml:space="preserve">
-        <source>在服务器信息栏显示实时帧率，左键点击可打开快捷控制面板。</source>
+        <source>在服务器信息栏显示实时帧率，左键打开性能遥测与省电面板，右键切换常驻性能悬浮条。</source>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.DtrTooltip" xml:space="preserve">
         <source>后台省电：{0}（目标 {1} FPS）
-左键：打开快捷控制面板</source>
+左键：打开性能遥测与省电面板；
+右键：切换常驻性能悬浮条。</source>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.BannerText" xml:space="preserve">
         <source>后台省电中：已关闭 3D 渲染（目标 {0} FPS），切回游戏窗口后自动恢复</source>
@@ -19164,6 +19168,87 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.NvidiaPowerRestartNotice" xml:space="preserve">
         <source>已检测到 NVIDIA 电源管理模式改为「正常」，请重启游戏使显卡后台降频生效。</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.LockMicroHud" xml:space="preserve">
+        <source>锁定位置并开启鼠标穿透</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.LockMicroHud.Help" xml:space="preserve">
+        <source>锁定常驻性能悬浮条位置并忽略鼠标点击，防止战斗或操作界面时误触拖拽。</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.PopupTitle" xml:space="preserve">
+        <source>性能遥测与后台省电</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.NativeAndFrameGen" xml:space="preserve">
+        <source>原生 / 补帧</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.NativeFPS" xml:space="preserve">
+        <source>原生帧率</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.FrameTime" xml:space="preserve">
+        <source>帧时间 P50 / P99</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.Lows" xml:space="preserve">
+        <source>1% / 0.1% Low</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LongestFrame" xml:space="preserve">
+        <source>60秒 最长卡顿帧</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.UpscalerResolution" xml:space="preserve">
+        <source>超分分辨率</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.NativeResolution" xml:space="preserve">
+        <source>渲染分辨率</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LatencyAndSync" xml:space="preserve">
+        <source>延迟与同步</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.Gpu3D" xml:space="preserve">
+        <source>GPU 3D</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.Gpu3DAndTemp" xml:space="preserve">
+        <source>GPU 3D / 温度</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.CpuAndThread" xml:space="preserve">
+        <source>CPU / 最忙线程</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.Ram" xml:space="preserve">
+        <source>RAM 进程 / 托管</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.VramBudget" xml:space="preserve">
+        <source>VRAM / DXGI 预算</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.SharedVram" xml:space="preserve">
+        <source>共享显存溢出</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.NativeTag" xml:space="preserve">
+        <source>原生</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.FrameGenTag" xml:space="preserve">
+        <source>补帧</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.ThreadTag" xml:space="preserve">
+        <source>线程</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.PcTotal" xml:space="preserve">
+        <source>整机</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.CapFormat" xml:space="preserve">
+        <source>上限 {0:0}</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.CapUnlimited" xml:space="preserve">
+        <source>无限制</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LatencyOff" xml:space="preserve">
+        <source>低延迟关</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LatencyAntiLag" xml:space="preserve">
+        <source>Anti-Lag 2</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LatencyGeneric" xml:space="preserve">
+        <source>帧率限制</source>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.SyncRefreshLock" xml:space="preserve">
+        <source>无边框同步</source>
       </trans-unit>
       <trans-unit id="ItemTooltip.BlindBoxTitle" xml:space="preserve">
         <source>[收录情况]</source>

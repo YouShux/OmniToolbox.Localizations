@@ -25150,8 +25150,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>화질 및 프레임 최적화</target>
       </trans-unit>
       <trans-unit id="FrameOptimizationDescription" xml:space="preserve">
-        <source>根据当前显卡自动适配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 或全显卡 Intel XeSS 超分辨率与原生抗锯齿，支持旁路 DX12 桥接、可选 DLSS 5 神经渲染、画面锐化、低延迟优化与智能最高帧率控制。</source>
-        <target>현재 GPU에 맞춰 NVIDIA DLSS, AMD FSR 3.1 / FSR 4 또는 모든 GPU용 Intel XeSS 초해상도 및 네이티브 안티앨리어싱을 자동 적용하며, 선택적 DX12 브리지, DLSS 5 뉴럴 렌더링, 선명화, 저지연 및 스마트 프레임 제한을 제공합니다.</target>
+        <source>根据显卡自动适配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 与 Intel XeSS 超分辨率、原生抗锯齿及超采样，支持 DLSS / FSR 帧生成、可选 DLSS 5 神经渲染、画面锐化、低延迟优化与智能帧率上限。</source>
+        <target>사용 중인 GPU에 맞춰 NVIDIA DLSS, AMD FSR 3.1 / FSR 4, Intel XeSS 초해상도·네이티브 안티앨리어싱·슈퍼샘플링을 자동 적용하며, DLSS / FSR 프레임 생성, 선택적 DLSS 5 뉴럴 렌더링, 선명화, 저지연, 스마트 프레임 제한을 제공합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusHardware" xml:space="preserve">
         <source>当前显卡：{0} · {1}</source>
@@ -25594,12 +25594,12 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>FSR 4 (DX12 브리지)</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.DLSSTransportSection" xml:space="preserve">
-        <source>DLSS 通道</source>
-        <target>DLSS 경로</target>
+        <source>DLSS 超分通道</source>
+        <target>DLSS 업스케일 경로</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.DLSSTransportSection.Help" xml:space="preserve">
-        <source>原生 DX11（推荐）开销最低且支持超采样；DX12 桥接借旁路 DX12 运行，供开启 DLSS 5 神经渲染。</source>
-        <target>네이티브 DX11(권장)은 오버헤드가 가장 낮고 슈퍼샘플링을 지원합니다. DX12 브리지는 실험적 DLSS 5 뉴럴 렌더링용입니다.</target>
+        <source>仅控制 DLSS 超分辨率：原生 DX11（推荐）开销最低且支持超采样；DX12 桥接供开启 DLSS 5 神经渲染。DLSS 帧生成始终走独立 DX12 桥接，无需切此项。</source>
+        <target>DLSS 업스케일만 제어합니다. 네이티브 DX11(권장)은 부하가 가장 낮고 슈퍼샘플링을 지원하며, DX12 브리지는 DLSS 5용입니다. DLSS 프레임 생성은 항상 독립 DX12 브리지로 동작하므로 바꿀 필요가 없습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.DLSSTransport.NativeDX11" xml:space="preserve">
         <source>原生 DX11（推荐）</source>
@@ -25668,6 +25668,10 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.FrameOptimization.StatusDLSS12Waiting" xml:space="preserve">
         <source>等待 DX12 桥接 DLSS 画面生效（请在游戏图像设置中开启 AMD FSR 以由桥接管线接管，或等待进入游戏画面）。</source>
         <target>DX12 브리지 DLSS 활성화 대기 중(게임 설정에서 AMD FSR을 켜거나 3D 화면 진입을 기다려 주세요).</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusDLSS11Error" xml:space="preserve">
+        <source>原生 DX11 DLSS 超采样未能启动（{0}），已回退游戏默认缩放。</source>
+        <target>네이티브 DX11 DLSS 슈퍼샘플링 시작 실패({0}). 게임 기본 스케일링으로 복귀했습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusDLSS12Error" xml:space="preserve">
         <source>DX12 桥接 DLSS 未能启动（{0}），已回退游戏默认缩放。</source>
@@ -25770,8 +25774,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>프레임 생성</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.Enable.Help" xml:space="preserve">
-        <source>利用运动矢量在两帧之间 AI 插帧提升流畅度（非真帧，不降输入延迟），自动分离 UI 防拖影。RTX 40/50 走驱动原生 DLSS 帧生成（最高 2×/6×），其余走 FSR 2×。</source>
-        <target>모션 벡터로 프레임 사이를 AI 보간해 화면을 부드럽게 합니다(입력 지연은 줄지 않음). UI를 분리 합성해 잔상을 막으며, RTX 40/50은 DLSS FG(최대 2×/6×), 그 외에는 FSR 2×를 사용합니다.</target>
+        <source>自动通过独立旁路 DX12 桥接运行（无需将超分切至 DX12），在两帧之间插帧提升流畅度（非真帧，不降输入延迟）并分离 UI 防拖影；RTX 40/50 走原生 DLSS 帧生成（2×–6×），其余走 FSR 2×。</source>
+        <target>독립 DX12 브리지로 자동 동작하며(업스케일을 DX12로 바꿀 필요 없음), 프레임 사이를 보간하고 UI를 분리 합성해 잔상을 막으며 부드럽게 표시합니다(입력 지연은 줄지 않음). RTX 40/50은 DLSS FG(2×–6×), 그 외에는 FSR 2×를 사용합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.Mode.Off" xml:space="preserve">
         <source>关闭</source>
@@ -25838,12 +25842,12 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>DX12 프레임 생성 컨텍스트 초기화 중...</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.StatusActive" xml:space="preserve">
-        <source>帧生成运行中：{0}（{1}× · 界面分离）</source>
-        <target>프레임 생성 작동 중: {0} ({1}× · UI 분리)</target>
+        <source>帧生成运行中：{0}（{1}× · DX12 桥接 · 界面分离）</source>
+        <target>프레임 생성 작동 중: {0} ({1}× · DX12 브리지 · UI 분리)</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.StatusSlow" xml:space="preserve">
-        <source>帧生成运行中（{0} · {1}×），当前场景渲染耗时偏高，建议调低最高帧率上限、帧生成倍率或画质档位。</source>
-        <target>프레임 생성 작동 중({0} · {1}×), 현재 장면 렌더링 부하가 높습니다. 최대 프레임 제한, 배율 또는 화질 프리셋을 낮춰 보세요.</target>
+        <source>帧生成运行中（{0} · {1}× · DX12 桥接），当前场景渲染耗时偏高，建议调低最高帧率上限、帧生成倍率或画质档位。</source>
+        <target>프레임 생성 작동 중({0} · {1}× · DX12 브리지), 현재 장면 렌더링 부하가 높습니다. 최대 프레임 제한, 배율 또는 화질 프리셋을 낮춰 보세요.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.StatusError" xml:space="preserve">
         <source>帧生成异常（关闭重开可重试）：{0}</source>
@@ -26212,14 +26216,16 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>DTR 정보바 표시</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ShowDtrBar.Help" xml:space="preserve">
-        <source>在服务器信息栏显示实时帧率，左键点击可打开快捷控制面板。</source>
-        <target>서버 정보바에 실시간 FPS를 표시합니다. 좌클릭으로 빠른 제어 패널을 엽니다.</target>
+        <source>在服务器信息栏显示实时帧率，左键打开性能遥测与省电面板，右键切换常驻性能悬浮条。</source>
+        <target>서버 정보바에 실시간 FPS를 표시합니다. 좌클릭으로 성능 계측 및 절전 패널을 열고, 우클릭으로 고정 성능 HUD를 전환합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.DtrTooltip" xml:space="preserve">
         <source>后台省电：{0}（目标 {1} FPS）
-左键：打开快捷控制面板</source>
+左键：打开性能遥测与省电面板；
+右键：切换常驻性能悬浮条。</source>
         <target>백그라운드 절전: {0} (목표 {1} FPS)
-좌클릭: 빠른 제어 패널 열기</target>
+좌클릭: 성능 계측 및 절전 패널 열기;
+우클릭: 고정 성능 HUD 전환.</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.BannerText" xml:space="preserve">
         <source>后台省电中：已关闭 3D 渲染（目标 {0} FPS），切回游戏窗口后自动恢复</source>
@@ -26232,6 +26238,114 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.BackgroundPowerSaver.NvidiaPowerRestartNotice" xml:space="preserve">
         <source>已检测到 NVIDIA 电源管理模式改为「正常」，请重启游戏使显卡后台降频生效。</source>
         <target>NVIDIA 전원 관리 모드가 '일반'으로 변경되었습니다. 백그라운드 GPU 클럭 저하를 적용하려면 게임을 재시작하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.LockMicroHud" xml:space="preserve">
+        <source>锁定位置并开启鼠标穿透</source>
+        <target>위치 고정 및 마우스 통과</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.LockMicroHud.Help" xml:space="preserve">
+        <source>锁定常驻性能悬浮条位置并忽略鼠标点击，防止战斗或操作界面时误触拖拽。</source>
+        <target>고정 성능 HUD 위치를 잠그고 마우스 클릭을 통과시켜 전투나 UI 조작 중 실수로 드래그되는 것을 방지합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.PopupTitle" xml:space="preserve">
+        <source>性能遥测与后台省电</source>
+        <target>성능 계측 및 백그라운드 절전</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.NativeAndFrameGen" xml:space="preserve">
+        <source>原生 / 补帧</source>
+        <target>네이티브 / 보간</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.NativeFPS" xml:space="preserve">
+        <source>原生帧率</source>
+        <target>네이티브 FPS</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.FrameTime" xml:space="preserve">
+        <source>帧时间 P50 / P99</source>
+        <target>프레임 시간 P50 / P99</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.Lows" xml:space="preserve">
+        <source>1% / 0.1% Low</source>
+        <target>1% / 0.1% Low</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LongestFrame" xml:space="preserve">
+        <source>60秒 最长卡顿帧</source>
+        <target>60초 최장 프레임</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.UpscalerResolution" xml:space="preserve">
+        <source>超分分辨率</source>
+        <target>업스케일 해상도</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.NativeResolution" xml:space="preserve">
+        <source>渲染分辨率</source>
+        <target>렌더 해상도</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LatencyAndSync" xml:space="preserve">
+        <source>延迟与同步</source>
+        <target>지연 및 제한</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.Gpu3D" xml:space="preserve">
+        <source>GPU 3D</source>
+        <target>GPU 3D</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.Gpu3DAndTemp" xml:space="preserve">
+        <source>GPU 3D / 温度</source>
+        <target>GPU 3D / 온도</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.CpuAndThread" xml:space="preserve">
+        <source>CPU / 最忙线程</source>
+        <target>CPU / 최다 부하 스레드</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.Ram" xml:space="preserve">
+        <source>RAM 进程 / 托管</source>
+        <target>RAM 프로세스 / 관리 힙</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.VramBudget" xml:space="preserve">
+        <source>VRAM / DXGI 预算</source>
+        <target>VRAM / DXGI 예산</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.SharedVram" xml:space="preserve">
+        <source>共享显存溢出</source>
+        <target>공유 GPU 메모리</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.NativeTag" xml:space="preserve">
+        <source>原生</source>
+        <target>네이티브</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.FrameGenTag" xml:space="preserve">
+        <source>补帧</source>
+        <target>보간</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.ThreadTag" xml:space="preserve">
+        <source>线程</source>
+        <target>스레드</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.PcTotal" xml:space="preserve">
+        <source>整机</source>
+        <target>전체</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.CapFormat" xml:space="preserve">
+        <source>上限 {0:0}</source>
+        <target>상한 {0:0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.CapUnlimited" xml:space="preserve">
+        <source>无限制</source>
+        <target>제한 없음</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LatencyOff" xml:space="preserve">
+        <source>低延迟关</source>
+        <target>저지연 끔</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LatencyAntiLag" xml:space="preserve">
+        <source>Anti-Lag 2</source>
+        <target>Anti-Lag 2</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.LatencyGeneric" xml:space="preserve">
+        <source>帧率限制</source>
+        <target>프레임 제한</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.Telemetry.SyncRefreshLock" xml:space="preserve">
+        <source>无边框同步</source>
+        <target>테두리 없는 동기화</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.BlindBoxTitle" xml:space="preserve">
         <source>[收录情况]</source>
