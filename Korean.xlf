@@ -1750,6 +1750,18 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <source>/omni armoirecheck</source>
         <target>/omni armoirecheck</target>
       </trans-unit>
+      <trans-unit id="Command.autobluemage.Description" xml:space="preserve">
+        <source>打开自动青魔法窗口</source>
+        <target>자동 청마법 창 열기</target>
+      </trans-unit>
+      <trans-unit id="Command.autobluemage.Name" xml:space="preserve">
+        <source>自动青魔法</source>
+        <target>자동 청마법</target>
+      </trans-unit>
+      <trans-unit id="Command.autobluemage.Usage" xml:space="preserve">
+        <source>/omni autobluemage</source>
+        <target>/omni autobluemage</target>
+      </trans-unit>
       <trans-unit id="Command.autoduty.Description" xml:space="preserve">
         <source>打开自动副本窗口</source>
         <target>자동 임무 창 열기</target>
@@ -4727,6 +4739,10 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
       <trans-unit id="Feature.AutoRetainer.AutoRetainerRepriceHelp" xml:space="preserve">
         <source>使用雇员改价功能时，哪些雇员参与市场板自动改价？</source>
         <target>집사 판매가 자동 조정을 사용할 집사를 선택합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.AutoRunItemManagementHelp" xml:space="preserve">
+        <source>自动收取雇员或手动点击“收取雇员”完成后，自动执行一次物品管理（需启用物品管理）。</source>
+        <target>집사 자동 회수 또는 수동 집사 회수가 완료된 뒤 아이템 관리를 1회 자동 실행합니다(아이템 관리 활성화 필요).</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.CollectSettingsHelp" xml:space="preserve">
         <source>仅显示当前账号已确认的自动登录角色，默认不参与切号收取；勾选后，使用收取雇员时才会切换到该角色。</source>
@@ -9851,6 +9867,22 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <source>获得者</source>
         <target>획득자</target>
       </trans-unit>
+      <trans-unit id="Feature.LowHPHighlight.CombatOnly" xml:space="preserve">
+        <source>仅战斗中生效</source>
+        <target>전투 중에만 적용</target>
+      </trans-unit>
+      <trans-unit id="Feature.LowHPHighlight.ShowPulseBorder" xml:space="preserve">
+        <source>醒目脉冲边框</source>
+        <target>펄스 강조 테두리</target>
+      </trans-unit>
+      <trans-unit id="Feature.LowHPHighlight.Threshold" xml:space="preserve">
+        <source>危险血量阈值</source>
+        <target>위험 HP 기준치</target>
+      </trans-unit>
+      <trans-unit id="Feature.LowHPHighlight.Threshold.Help" xml:space="preserve">
+        <source>队员当前生命值百分比小于或等于该值时触发血条高亮与脉冲边框，可自定义高亮颜色；设为 0% 时不进行血条高亮，仅对非满血存活队员显示脉冲边框；阵亡（0 HP）不触发。</source>
+        <target>현재 HP 비율이 이 값 이하인 파티원에게 지정한 색상으로 HP 바 강조와 펄스 테두리를 표시합니다. 0%로 설정하면 HP 바 강조 없이 피해 입은 생존 파티원에게 펄스 테두리만 표시합니다. 전투불능(0 HP)은 제외됩니다.</target>
+      </trans-unit>
       <trans-unit id="Feature.MarketPurchase.AutoConfirm" xml:space="preserve">
         <source>自动确认购买</source>
         <target>구매 자동 확인</target>
@@ -11415,17 +11447,13 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <source>垂直居中</source>
         <target>세로 중앙</target>
       </trans-unit>
-      <trans-unit id="Feature.MultiToolbar.HudEditDetails" xml:space="preserve">
-        <source>参数与配色</source>
-        <target>세부 설정</target>
-      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditDone" xml:space="preserve">
         <source>完成</source>
         <target>완료</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditHint" xml:space="preserve">
-        <source>拖动工具栏移动 · 拖动两端调长度 · 方向键 1px / Shift 10px 微调 · ESC 完成</source>
-        <target>드래그로 이동 · 양끝 드래그로 길이 조절 · 방향키 1px / Shift 10px · ESC 완료</target>
+        <source>拖动工具栏移动 · 拖动两端调长度 · 方向键 1px / Shift + 方向键 10px 微调 · ESC 完成</source>
+        <target>드래그로 이동 · 양끝 드래그로 길이 조절 · 방향키 1px / Shift + 방향키 10px · ESC 완료</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.HudEditOrientation" xml:space="preserve">
         <source>横 / 纵</source>
@@ -15922,8 +15950,8 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>업적 진행도를 아직 불러오지 않았습니다. 업적 창을 열면 갱신됩니다.</target>
       </trans-unit>
       <trans-unit id="ItemManagementDescription" xml:space="preserve">
-        <source>自动记忆丢弃的物品，再次手动丢弃时自动确认；批量处理时向附近金币商人出售可售卖物品，未能出售时保留，不可售卖物品则丢弃。</source>
-        <target>버린 아이템을 자동으로 기억하고 다음에 수동으로 버릴 때 자동 확인합니다. 일괄 처리에서는 판매 가능한 아이템을 근처 길 상인에게 판매하며, 판매하지 못하면 유지하고 판매 불가능한 아이템은 버립니다.</target>
+        <source>自动记忆丢弃的物品，再次手动丢弃时自动确认；批量处理时向附近金币商人出售可售卖物品，未能出售时保留，不可售卖物品则丢弃；也可在自动雇员中开启收取完成后自动执行。</source>
+        <target>버린 아이템을 자동으로 기억하고 다음에 수동으로 버릴 때 자동 확인합니다. 일괄 처리에서는 판매 가능한 아이템을 근처 길 상인에게 판매하며, 판매하지 못하면 유지하고 판매 불가능한 아이템은 버립니다. 집사 자동 관리에서 회수 완료 후 자동 실행을 켤 수도 있습니다.</target>
       </trans-unit>
       <trans-unit id="ItemManagementTitle" xml:space="preserve">
         <source>物品管理</source>
@@ -16553,6 +16581,14 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <source>土地抽选倒计时</source>
         <target>토지 추첨 초읽기</target>
       </trans-unit>
+      <trans-unit id="LeveCompletionMarkDescription" xml:space="preserve">
+        <source>在理符任务接取窗口左侧列表中为已完成的理符显示完成标记，方便快速筛选未完成的委托。</source>
+        <target>길드 의뢰 수주 창의 왼쪽 목록에서 완료한 의뢰에 완료 표시를 띄워 미완료 의뢰를 빠르게 구분합니다.</target>
+      </trans-unit>
+      <trans-unit id="LeveCompletionMarkTitle" xml:space="preserve">
+        <source>理符完成标记</source>
+        <target>길드 의뢰 완료 표시</target>
+      </trans-unit>
       <trans-unit id="LargeCooldownCounterDescription" xml:space="preserve">
         <source>放大并居中显示技能热键栏上的冷却时间数字。</source>
         <target>기술 단축바의 재사용 대기 시간 숫자를 확대하여 가운데 표시합니다.</target>
@@ -16608,6 +16644,14 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
       <trans-unit id="LootRollHistoryTitle" xml:space="preserve">
         <source>战利品记录</source>
         <target>전리품 기록</target>
+      </trans-unit>
+      <trans-unit id="LowHPHighlightDescription" xml:space="preserve">
+        <source>战斗中队员生命值低于设定阈值时，将小队列表血条高亮并叠加醒目脉冲边框。</source>
+        <target>전투 중 파티원의 HP가 설정한 기준치 이하로 내려가면 파티 목록의 HP 바를 강조 표시하고 눈에 띄는 펄스 테두리를 함께 표시합니다.</target>
+      </trans-unit>
+      <trans-unit id="LowHPHighlightTitle" xml:space="preserve">
+        <source>低血量队友高亮</source>
+        <target>저체력 파티원 강조</target>
       </trans-unit>
       <trans-unit id="MaxGrandCompanyRankDescription" xml:space="preserve">
         <source>将客户端军衔查询结果设为 17 级，仅影响本地显示与条件判断。</source>
@@ -24697,41 +24741,57 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>隐藏已完成（{0}）</source>
         <target>완료 숨기기 ({0})</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Kind.ChroniclesQuest" xml:space="preserve">
+        <source>编年史任务</source>
+        <target>연대기 퀘스트</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.TaskUsage.Kind.ClassQuest" xml:space="preserve">
         <source>职业任务</source>
-        <target>직업 퀘스트</target>
+        <target>클래스/잡 퀘스트</target>
       </trans-unit>
       <trans-unit id="ItemInfo.TaskUsage.Kind.Collectable" xml:space="preserve">
-        <source>收藏品</source>
-        <target>소장품</target>
+        <source>收藏品交易</source>
+        <target>소장품 거래</target>
       </trans-unit>
       <trans-unit id="ItemInfo.TaskUsage.Kind.CompanyCraft" xml:space="preserve">
         <source>部队合建</source>
         <target>부대 제작</target>
       </trans-unit>
       <trans-unit id="ItemInfo.TaskUsage.Kind.CustomDelivery" xml:space="preserve">
-        <source>老主顾</source>
+        <source>老主顾交易</source>
         <target>단골 거래</target>
       </trans-unit>
       <trans-unit id="ItemInfo.TaskUsage.Kind.GrandCompanySupply" xml:space="preserve">
-        <source>军队筹备</source>
-        <target>군수품 조달</target>
+        <source>筹备任务</source>
+        <target>조달 임무</target>
       </trans-unit>
       <trans-unit id="ItemInfo.TaskUsage.Kind.IshgardRestoration" xml:space="preserve">
-        <source>伊修加德重建</source>
+        <source>重建伊修加德</source>
         <target>이슈가르드 부흥</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Kind.LargeScaleLeve" xml:space="preserve">
+        <source>大规模理符</source>
+        <target>대규모 의뢰</target>
       </trans-unit>
       <trans-unit id="ItemInfo.TaskUsage.Kind.Leve" xml:space="preserve">
         <source>理符任务</source>
         <target>길드 의뢰</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Kind.MainScenarioQuest" xml:space="preserve">
+        <source>主线任务</source>
+        <target>주요 퀘스트</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.TaskUsage.Kind.OtherQuest" xml:space="preserve">
         <source>其他任务</source>
         <target>기타 퀘스트</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.TaskUsage.Kind.SideQuest" xml:space="preserve">
+        <source>支线任务</source>
+        <target>부가 퀘스트</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.TaskUsage.Kind.TribalDelivery" xml:space="preserve">
-        <source>部族交付</source>
-        <target>우호 부족</target>
+        <source>友好部族任务</source>
+        <target>우호 부족 퀘스트</target>
       </trans-unit>
       <trans-unit id="ItemInfo.TaskUsage.Rounds" xml:space="preserve">
         <source>{0}轮</source>
@@ -25090,8 +25150,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>화질 및 프레임 최적화</target>
       </trans-unit>
       <trans-unit id="FrameOptimizationDescription" xml:space="preserve">
-        <source>根据当前显卡自动适配 NVIDIA DLSS、AMD FSR 3.1 或 Intel XeSS 超分辨率与原生抗锯齿，并提供画面锐化、低延迟优化与智能最高帧率控制。</source>
-        <target>현재 GPU에 맞춰 NVIDIA DLSS, AMD FSR 3.1 또는 Intel XeSS 초해상도와 네이티브 AA를 자동 적용하며, 화면 선명화·저지연 최적화·자동 최대 프레임 제한을 제공합니다.</target>
+        <source>根据当前显卡自动适配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 或全显卡 Intel XeSS 超分辨率与原生抗锯齿，支持旁路 DX12 桥接、可选 DLSS 5 神经渲染、画面锐化、低延迟优化与智能最高帧率控制。</source>
+        <target>현재 GPU에 맞춰 NVIDIA DLSS, AMD FSR 3.1 / FSR 4 또는 모든 GPU용 Intel XeSS 초해상도 및 네이티브 안티앨리어싱을 자동 적용하며, 선택적 DX12 브리지, DLSS 5 뉴럴 렌더링, 선명화, 저지연 및 스마트 프레임 제한을 제공합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusHardware" xml:space="preserve">
         <source>当前显卡：{0} · {1}</source>
@@ -25162,56 +25222,32 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>{0:0.##} Hz (고정 주사율)</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.PresetSection" xml:space="preserve">
-        <source>优化方案：</source>
-        <target>최적화 프리셋:</target>
+        <source>优化方案</source>
+        <target>프리셋</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.PresetSection.Help" xml:space="preserve">
+        <source>一键平衡画质与帧率，选“自定义方案”可手动细调；启用时自动接管游戏内画质与限帧设置，关闭自动还原。</source>
+        <target>화질과 프레임 균형을 프리셋으로 선택하거나 사용자 지정으로 세부 조정합니다. 게임 내 업스케일·프레임 제한을 자동 관리하고 끄면 복원합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality" xml:space="preserve">
         <source>极致画质（DLAA）</source>
         <target>최고 화질 (DLAA)</target>
       </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality.Help" xml:space="preserve">
-        <source>100% 原生分辨率 DLAA 抗锯齿并锁定清晰度，模型预设采用“NVIDIA 推荐”（替换游戏旧版预设 C，自动匹配最优 Transformer 模型），搭配 Reflex 开启与自动最高帧率，默认关闭额外锐化；画面最清晰，适合性能充裕的 RTX 显卡。</source>
-        <target>100% 네이티브 DLAA 안티앨리어싱을 고정하고 모델 프리셋은 'NVIDIA 권장'(게임 기본 구형 프리셋 C를 대체해 최적의 Transformer 모델 자동 매칭), Reflex 켜기·자동 최대 프레임을 적용합니다(추가 선명화 기본 꺼짐). 고성능 RTX GPU 추천.</target>
-      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.Quality" xml:space="preserve">
         <source>画质优先（推荐）</source>
         <target>화질 우선 (권장)</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Preset.Quality.Help" xml:space="preserve">
-        <source>67% 渲染比例（DLSS 质量模式）并锁定不降分辨率，模型预设采用“NVIDIA 推荐”（自动匹配最优 Transformer 模型），搭配 Reflex 开启 + 增强与自动最高帧率，默认关闭额外锐化；兼顾 2K/4K 清晰度与稳定帧率。</source>
-        <target>67% DLSS 품질 비율을 고정하고 모델 프리셋은 'NVIDIA 권장'(최적의 Transformer 모델 자동 매칭), Reflex 켜기 + 부스트 및 자동 최대 프레임을 적용합니다(추가 선명화 기본 꺼짐). QHD/4K 선명도와 안정적인 프레임을 겸비합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.Balanced" xml:space="preserve">
         <source>均衡流畅</source>
         <target>균형 부드러움</target>
       </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Preset.Balanced.Help" xml:space="preserve">
-        <source>58% 渲染比例（DLSS 平衡模式）并锁定分辨率，模型预设采用“NVIDIA 推荐”（自动匹配最优 Transformer 模型），搭配 Reflex 开启 + 增强与自动最高帧率，默认关闭额外锐化；适合 4K 或高刷屏稳帧游玩。</source>
-        <target>58% DLSS 균형 비율을 고정하고 모델 프리셋은 'NVIDIA 권장'(최적의 Transformer 모델 자동 매칭), Reflex 켜기 + 부스트 및 자동 최대 프레임을 적용합니다(추가 선명화 기본 꺼짐). 4K 또는 고주사율 환경에 적합합니다.</target>
-      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.Performance" xml:space="preserve">
         <source>帧率优先</source>
         <target>프레임 우선</target>
       </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Preset.Performance.Help" xml:space="preserve">
-        <source>50% 渲染比例（DLSS 性能模式）并锁定分辨率，模型预设采用“NVIDIA 推荐”（自动匹配最优 Transformer 模型），搭配 Reflex 开启 + 增强与自动最高帧率，默认关闭额外锐化；适合高刷新率显示器或中端 RTX 显卡。</source>
-        <target>50% DLSS 성능 비율을 고정하고 모델 프리셋은 'NVIDIA 권장'(최적의 Transformer 모델 자동 매칭), Reflex 켜기 + 부스트와 자동 최대 프레임을 적용합니다(추가 선명화 기본 꺼짐). 고주사율 모니터나 중급형 RTX GPU에 적합합니다.</target>
-      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.Custom" xml:space="preserve">
         <source>自定义方案</source>
         <target>사용자 지정</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Preset.Custom.Help" xml:space="preserve">
-        <source>自由调整 DLSS 超分辨率模式、模型预设、画面锐化、低延迟模式、最高帧率与游戏设置托管。
-
-1. 想开原生 DLSS 帧生成？对不起，哪怕 7.0 画质升级了还是祖传 DX11，驱动面板直接三行冷冰冰的「不受支持的」；
-2. 退一步开老黄给 DX11 准备的驱动级 AI 插帧（Smooth Motion）？一进游戏跟卫月渲染线程打架，满屏幕插件窗口高频爆闪，不知道的还以为在海都蹦迪；
-3. 本来不服气想自己写插件接一套帧生成进去，扒完底层气笑了——得在进程里硬搭一套 DX11 转 DX12 桥接器、建隐藏窗口偷换交换链、再单独抠一层 UI 掩码防重影，五千行 C++ 起步。别人家游戏开插帧是点一下鼠标的事，在 FF14 开插帧堪比给引擎做心脏搭桥。</source>
-        <target>DLSS 초해상도 모드, 모델 프리셋, 선명화, 저지연, 최대 프레임, 게임 설정 관리를 세부 조정합니다.
-
-1. 네이티브 DLSS 프레임 생성을 켜고 싶으신가요? 아쉽게도 7.0 그래픽 업데이트 이후에도 여전히 전통의 DX11이라 드라이버 패널에는 차가운 '지원되지 않음' 세 줄만 반겨줍니다.
-2. 차선책으로 DX11용 드라이버 AI 프레임 보간(Smooth Motion)을 켜면? 시작하자마자 Dalamud 렌더링 스레드와 충돌해 플러그인 창 전체가 림사 로민사 클럽처럼 미친 듯이 깜빡입니다.
-3. 오기가 생겨 플러그인에서 직접 프레임 생성을 붙여보려다 구조를 뜯어보고 헛웃음이 나왔습니다—프로세스 안에 DX11↔DX12 브리지를 세우고, 숨김 창으로 스왑체인을 바꿔치기한 뒤, 잔상 방지용 UI 마스크까지 따로 따내야 해서 C++ 5,000줄부터 시작합니다. 다른 게임에선 클릭 한 번이면 끝날 프레임 생성이 FF14에선 엔진 심장 우회술 수준입니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.SectionDLSS" xml:space="preserve">
         <source>DLSS 超分辨率与画质：</source>
@@ -25222,8 +25258,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>초해상도 모드</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.DLSSMode.Help" xml:space="preserve">
-        <source>对应 NVIDIA App 的“DLSS 优设 - 超分辨率模式”。选择游戏内部渲染比例：比例越高越清晰，比例越低帧率越高；支持自由比例或交给游戏默认。</source>
-        <target>NVIDIA App의 'DLSS 재정의 - 초해상도 모드'에 해당합니다. 비율이 높을수록 선명하고 낮을수록 프레임이 높아집니다.</target>
+        <source>控制 3D 内部渲染比例：低于 100% 提帧、高于 100% 超采样提画质，100% 为 DLAA 原生抗锯齿。</source>
+        <target>3D 내부 렌더링 비율을 설정합니다. 100% 미만은 프레임 향상, 100% 초과는 슈퍼샘플링 화질 향상, 100%는 DLAA입니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Mode.DLAA" xml:space="preserve">
         <source>DLAA（100%）</source>
@@ -25245,6 +25281,22 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>超高性能（33%）</source>
         <target>울트라 성능 (33%)</target>
       </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Mode.Supersample125" xml:space="preserve">
+        <source>超采样 125%（实验性）</source>
+        <target>슈퍼샘플링 125% (실험적)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Mode.Supersample150" xml:space="preserve">
+        <source>超采样 150%（实验性）</source>
+        <target>슈퍼샘플링 150% (실험적)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Mode.Supersample175" xml:space="preserve">
+        <source>超采样 175%（实验性）</source>
+        <target>슈퍼샘플링 175% (실험적)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Mode.Supersample200" xml:space="preserve">
+        <source>超采样 200%（实验性）</source>
+        <target>슈퍼샘플링 200% (실험적)</target>
+      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Mode.Custom" xml:space="preserve">
         <source>自定义比例</source>
         <target>사용자 지정 비율</target>
@@ -25258,16 +25310,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>사용자 지정 렌더 비율</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.CustomScale.Help" xml:space="preserve">
-        <source>在 33% 至 100% 之间自由指定内部渲染比例，松开滑块后立即刷新画面生效。</source>
-        <target>33%~100% 사이에서 내부 렌더 비율을 지정합니다. 슬라이더에서 손을 떼면 즉시 반영됩니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.LockResolution" xml:space="preserve">
-        <source>锁定渲染分辨率</source>
-        <target>렌더 해상도 고정</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.LockResolution.Help" xml:space="preserve">
-        <source>防止转动视角或场景负载变化时，游戏自动压低分辨率导致画面突然发糊。</source>
-        <target>시점 회전이나 부하 변화 시 게임이 해상도를 낮춰 화면이 흐려지는 현상을 막습니다.</target>
+        <source>自由指定 33%–100% 内部渲染比例，松开滑块即时生效。</source>
+        <target>내부 렌더링 비율을 33%–100% 사이에서 자유롭게 설정합니다(놓으면 즉시 적용).</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Sharpness" xml:space="preserve">
         <source>画面锐化</source>
@@ -25278,16 +25322,16 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>끄기</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Sharpness.Help" xml:space="preserve">
-        <source>仅增强 3D 场景细节清晰度，不影响界面文字与图标观感；建议 25%–50%，过高容易出现噪点或白边。</source>
-        <target>UI가 그려지기 전 3D 장면만 선명하게 보정하여 글자와 아이콘을 해치지 않습니다. 25%~50% 권장.</target>
+        <source>仅锐化 3D 场景、不影响 UI 清晰度；建议 25%–50%，过高易起噪点。</source>
+        <target>UI에는 영향을 주지 않고 3D 화면만 선명하게 합니다. 25%–50% 권장(너무 높으면 노이즈 발생).</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.ModelPreset" xml:space="preserve">
         <source>模型预设</source>
         <target>모델 프리셋</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.ModelPreset.Help" xml:space="preserve">
-        <source>对应 NVIDIA App 的“DLSS 优设 - 模型预设”。推荐选择“NVIDIA 推荐”自动匹配驱动最优模型；预设 M/L 为新一代 Transformer（画质更稳），预设 K/J 为标准 Transformer，预设 F 为传统 CNN。</source>
-        <target>NVIDIA App의 'DLSS 재정의 - 모델 프리셋'에 해당합니다. 'NVIDIA 권장'은 드라이버 최적 모델을 자동 선택하며, M/L은 차세대 Transformer, K/J는 Transformer, F는 CNN입니다.</target>
+        <source>切换 DLSS AI 重建模型：默认“NVIDIA 推荐”自动选优；M/L/K/J 为 Transformer（更清晰），F 为传统 CNN。</source>
+        <target>DLSS AI 모델을 전환합니다. 기본값은 자동 최적화, M/L/K/J는 선명한 Transformer, F는 기존 CNN입니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Model.NvidiaDefault" xml:space="preserve">
         <source>NVIDIA 推荐</source>
@@ -25317,17 +25361,13 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>使用游戏默认设置</source>
         <target>게임 기본 설정 사용</target>
       </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.SectionPacing" xml:space="preserve">
-        <source>低延迟与帧率设置：</source>
-        <target>저지연 및 프레임 설정:</target>
-      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.ReflexMode" xml:space="preserve">
         <source>低延迟模式（Reflex）</source>
         <target>저지연 모드 (Reflex)</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.ReflexMode.Help" xml:space="preserve">
-        <source>开启 NVIDIA Reflex 以降低画面排队延迟，让按键与镜头响应更跟手；“开启 + 增强”会在负载偏低时保持较高显卡频率。窗口切到后台时会自动让位。</source>
-        <target>NVIDIA Reflex로 입력 지연과 프레임 대기열을 줄입니다. '켜기 + 부스트'는 낮은 부하에서도 GPU 클럭을 높게 유지합니다.</target>
+        <source>减少画面排队延迟，让操作与镜头更跟手；“增强”在低负载时维持高频，切后台自动让位。</source>
+        <target>렌더링 대기열 지연을 줄여 입력 반응을 높입니다. 부스트는 저부하 시 클럭을 유지하며 백그라운드에서는 자동 해제됩니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Reflex.Off" xml:space="preserve">
         <source>关闭</source>
@@ -25345,61 +25385,21 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>自动最高帧率</source>
         <target>자동 최대 프레임</target>
       </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameCapSection" xml:space="preserve">
+        <source>帧率上限</source>
+        <target>프레임 상한</target>
+      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameCapAuto.Help" xml:space="preserve">
-        <source>根据当前显示器刷新率、G-Sync 状态及 NVIDIA AI 插帧（Smooth Motion）自动设定最佳帧率上限；启用 G-Sync 时自动预留防撕裂余量，无需手动换算。</source>
-        <target>모니터 주사율, G-Sync 상태, NVIDIA Smooth Motion 배율에 맞춰 최적의 프레임 상한을 자동 설정합니다.</target>
+        <source>按显示器刷新率与 VRR/G-Sync 自动定上限，开启帧生成时自动按倍率折算。</source>
+        <target>모니터 주사율과 G-Sync/VRR에 맞춰 최대 프레임을 자동 설정하며 프레임 생성 배율도 자동 반영합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameCapManual" xml:space="preserve">
         <source>最高帧率（FPS）</source>
         <target>최대 프레임 속도 (FPS)</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameCapManual.Help" xml:space="preserve">
-        <source>对应 NVIDIA App 的“最高帧率设置”。输入 20–1000 之间的目标屏幕帧率，填 0 表示不限制；若已在 NVIDIA App 开启“AI 插帧”，游戏渲染帧率会自动按倍率匹配。</source>
-        <target>NVIDIA App의 '최대 프레임 속도'에 해당합니다. 20~1000 FPS 입력(0은 무제한). Smooth Motion 활성화 시 배율에 맞춰 자동 조정됩니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.RefreshLock" xml:space="preserve">
-        <source>无边框防微卡顿优化</source>
-        <target>테두리 없음 미세 끊김 완화</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.RefreshLock.Help" xml:space="preserve">
-        <source>在无边框窗口且未开启 G-Sync 时，自动对齐桌面刷新节奏以减少画面微卡顿；同时在多屏环境下自动校正游戏识别的显示器刷新率。</source>
-        <target>G-Sync가 꺼진 테두리 없음 창 모드에서 화면 출력 타이밍을 맞춰 미세 끊김을 줄이고, 멀티 모니터 주사율도 자동 보정합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.SectionGameSettings" xml:space="preserve">
-        <source>推荐游戏设置托管：</source>
-        <target>권장 게임 설정 관리:</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.AutoGameSettings" xml:space="preserve">
-        <source>自动应用推荐游戏设置</source>
-        <target>권장 게임 설정 자동 적용</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.AutoGameSettings.Help" xml:space="preserve">
-        <source>自动调整下方勾选的冲突画质项，并提前备份你的原设置；打开游戏“系统设置”窗口时自动暂停覆盖，取消勾选或关闭本功能时自动还原。</source>
-        <target>아래 체크된 항목을 자동 적용하고 원래 값을 백업합니다. 시스템 환경 설정 창을 열면 일시 중지되며 체크 해제 또는 기능 비활성화 시 자동으로 원상 복구됩니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.ManageUpscaling" xml:space="preserve">
-        <source>自动设为 NVIDIA DLSS</source>
-        <target>NVIDIA DLSS로 자동 전환</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.ManageUpscaling.Help" xml:space="preserve">
-        <source>检测到 RTX 显卡时自动将游戏图像设置中的画质缩放切换为 NVIDIA DLSS，确保超分辨率优化生效。</source>
-        <target>RTX GPU 감지 시 게임 내 업스케일링을 자동으로 NVIDIA DLSS로 설정해 초해상도 최적화가 동작하도록 합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.ManageFrameLimit" xml:space="preserve">
-        <source>关闭游戏自带帧率限制</source>
-        <target>게임 자체 프레임 제한 해제</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.ManageFrameLimit.Help" xml:space="preserve">
-        <source>当最高帧率控制生效时，自动将游戏内帧率限制设为“无”，避免双重限帧互相干扰导致卡顿。</source>
-        <target>최대 프레임 제어가 활성화된 동안 게임 내 프레임 제한을 '없음'으로 설정해 이중 제한 충돌을 방지합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.ManageRadialBlur" xml:space="preserve">
-        <source>关闭镜头径向模糊</source>
-        <target>카메라 방사형 흐림 끄기</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.ManageRadialBlur.Help" xml:space="preserve">
-        <source>关闭快速转视角时的径向模糊效果，让 DLSS 锁定分辨率后的清晰画面更通透。</source>
-        <target>시점 이동 시 방사형 흐림 효과를 꺼 고정 해상도 DLSS의 선명도를 유지합니다.</target>
+        <source>设定目标显示帧率（20–1000，0 为不限），开启帧生成时自动按倍率分配渲染上限。</source>
+        <target>목표 표시 FPS(20–1000, 0은 무제한)를 설정합니다. 프레임 생성 시 배율에 맞춰 렌더링 상한을 자동 분배합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusFSRBackend" xml:space="preserve">
         <source>FSR 3.1</source>
@@ -25426,60 +25426,40 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>{0:0.##} Hz (FreeSync)</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.BackendSection" xml:space="preserve">
-        <source>显卡方案：</source>
-        <target>GPU 방식:</target>
+        <source>显卡方案</source>
+        <target>GPU 방식</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.BackendSection.Help" xml:space="preserve">
+        <source>按显卡选择超分技术：N 卡 RTX 推荐 DLSS，A 卡与核显选 FSR，全显卡均可试用 XeSS。</source>
+        <target>GPU에 맞는 업스케일링 방식을 선택합니다. RTX는 DLSS, 모든 GPU에서 FSR과 XeSS를 사용할 수 있습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Backend.Nvidia" xml:space="preserve">
-        <source>NVIDIA（DLSS · Reflex）</source>
-        <target>NVIDIA (DLSS · Reflex)</target>
+        <source>NVIDIA DLSS</source>
+        <target>NVIDIA DLSS</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Backend.Nvidia.Current" xml:space="preserve">
-        <source>NVIDIA（DLSS · Reflex · 当前显卡）</source>
-        <target>NVIDIA (DLSS · Reflex · 현재 GPU)</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Backend.Nvidia.Help" xml:space="preserve">
-        <source>使用游戏原生 NVIDIA DLSS 通道锁定超分辨率与模型预设，并搭配 Reflex 低延迟；仅 NVIDIA RTX 显卡支持硬件运行。</source>
-        <target>게임 기본 NVIDIA DLSS 경로로 초해상도와 모델 프리셋을 고정하고 Reflex 저지연을 적용합니다. NVIDIA RTX GPU가 필요합니다.</target>
+        <source>NVIDIA DLSS（当前）</source>
+        <target>NVIDIA DLSS (현재)</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Backend.Amd" xml:space="preserve">
-        <source>AMD（FSR 3.1 · Anti-Lag 2）</source>
-        <target>AMD (FSR 3.1 · Anti-Lag 2)</target>
+        <source>AMD FSR</source>
+        <target>AMD FSR</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Backend.Amd.Current" xml:space="preserve">
-        <source>AMD（FSR 3.1 · Anti-Lag 2 · 当前显卡）</source>
-        <target>AMD (FSR 3.1 · Anti-Lag 2 · 현재 GPU)</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Backend.Amd.Help" xml:space="preserve">
-        <source>通过游戏时域超分通道运行内置 AMD FSR 3.1 与 Native AA 抗锯齿，在 AMD 显卡上启用 Radeon Anti-Lag 2 低延迟，其他显卡自动采用通用低延迟限帧。</source>
-        <target>게임의 시간적 초해상도 경로로 내장 AMD FSR 3.1과 Native AA를 실행하며, 지원 AMD GPU에서는 Radeon Anti-Lag 2를 켜고 그 외 GPU에서는 범용 저지연 프레임 제한을 사용합니다.</target>
+        <source>AMD FSR（当前）</source>
+        <target>AMD FSR (현재)</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality.FSR" xml:space="preserve">
         <source>极致画质（Native AA）</source>
         <target>최고 화질 (Native AA)</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality.FSR.Help" xml:space="preserve">
-        <source>100% 原生分辨率 FSR 3.1 Native AA 时域抗锯齿并锁定清晰度，搭配 40% RCAS 锐化、特效防拖影、Anti-Lag 2 低延迟与自动最高帧率；适合性能充裕的显卡。</source>
-        <target>100% 네이티브 FSR 3.1 Native AA 안티앨리어싱을 고정하고 RCAS 40% 선명화, 이펙트 잔상 억제, Anti-Lag 2 저지연 및 자동 최대 프레임을 적용합니다. 성능 여유가 충분한 GPU 추천.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Preset.Quality.FSR.Help" xml:space="preserve">
-        <source>67% 渲染比例（FSR 3.1 质量模式）并锁定分辨率，搭配 40% RCAS 锐化、特效防拖影、Anti-Lag 2 低延迟与自动最高帧率；兼顾 2K/4K 清晰度与稳定帧率。</source>
-        <target>67% FSR 3.1 품질 비율을 고정하고 RCAS 40% 선명화, 이펙트 잔상 억제, Anti-Lag 2 저지연 및 자동 최대 프레임을 적용합니다. QHD/4K 선명도와 안정적인 프레임을 겸비합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Preset.Balanced.FSR.Help" xml:space="preserve">
-        <source>58% 渲染比例（FSR 3.1 平衡模式）并锁定分辨率，搭配 40% RCAS 锐化、特效防拖影、Anti-Lag 2 低延迟与自动最高帧率；适合 4K 或高刷屏稳帧游玩。</source>
-        <target>58% FSR 3.1 균형 비율을 고정하고 RCAS 40% 선명화, 이펙트 잔상 억제, Anti-Lag 2 저지연 및 자동 최대 프레임을 적용합니다. 4K 또는 고주사율 환경에 적합합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Preset.Performance.FSR.Help" xml:space="preserve">
-        <source>50% 渲染比例（FSR 3.1 性能模式）并锁定分辨率，搭配 40% RCAS 锐化、特效防拖影、Anti-Lag 2 低延迟与自动最高帧率；适合高刷新率显示器或中端显卡。</source>
-        <target>50% FSR 3.1 성능 비율을 고정하고 RCAS 40% 선명화, 이펙트 잔상 억제, Anti-Lag 2 저지연 및 자동 최대 프레임을 적용합니다. 고주사율 모니터나 중급형 GPU에 적합합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.SectionFSR" xml:space="preserve">
         <source>FSR 3.1 超分辨率与画质：</source>
         <target>FSR 3.1 초해상도 및 화질:</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FSRMode.Help" xml:space="preserve">
-        <source>选择内置 FSR 3.1 时域超分辨率的内部渲染比例：比例越高画面越清晰，比例越低帧率越高；支持原生抗锯齿、自定义比例或交给游戏默认。</source>
-        <target>내장 FSR 3.1 시간적 초해상도의 내부 렌더 비율을 선택합니다. 비율이 높을수록 선명하고 낮을수록 프레임이 높아집니다.</target>
+        <source>控制 FSR 内部渲染比例：低于 100% 提帧、高于 100% 超采样提画质，100% 为原生抗锯齿。</source>
+        <target>FSR 내부 렌더링 비율을 설정합니다. 100% 미만은 프레임 향상, 100% 초과는 고화질, 100%는 네이티브 AA입니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Mode.NativeAA" xml:space="preserve">
         <source>原生抗锯齿（100%）</source>
@@ -25490,16 +25470,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>이펙트 잔상 억제</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.EffectResponsiveness.Help" xml:space="preserve">
-        <source>控制雨滴与技能半透明特效的反应遮罩强度，减轻快速移动时的时域拖影；建议 3.0–5.0，设为 0 可关闭。</source>
-        <target>비와 반투명 스킬 이펙트의 반응 마스크 강도를 조절해 이동 시 잔상을 줄입니다. 3.0~5.0 권장(0은 끄기).</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.AntiLagMode" xml:space="preserve">
-        <source>低延迟模式（Anti-Lag 2）</source>
-        <target>저지연 모드 (Anti-Lag 2)</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.AntiLagMode.Help" xml:space="preserve">
-        <source>在支持的 AMD 显卡驱动上启用 Radeon Anti-Lag 2 降低输入与渲染排队延迟；非 AMD 或旧版驱动自动回退至通用低延迟限帧。窗口切到后台时自动让位。</source>
-        <target>지원되는 AMD 드라이버에서 Radeon Anti-Lag 2를 켜 입력 및 프레임 대기 지연을 줄입니다. 비 AMD 환경에서는 범용 저지연 프레임 제한으로 자동 전환되며 백그라운드에서는 자동으로 양보합니다.</target>
+        <source>增强半透明技能与雨雪特效的防拖影权重，建议 3.0–5.0，设 0 关闭。</source>
+        <target>비와 반투명 스킬 이펙트의 잔상을 줄입니다. 3.0–5.0 권장(0이면 끄기).</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.AntiLag.On" xml:space="preserve">
         <source>Anti-Lag 2 开启</source>
@@ -25510,16 +25482,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>저지연 프레임 제한</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameCapAuto.FSR.Help" xml:space="preserve">
-        <source>根据当前显示器刷新率与 FreeSync / VRR 状态自动设定最佳帧率上限；启用 FreeSync 时自动预留防撕裂余量，无需手动换算。</source>
-        <target>모니터 주사율과 FreeSync / VRR 상태에 맞춰 최적의 프레임 상한을 자동 설정하며, FreeSync 활성화 시 티어링 방지 여유를 확보합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.ManageUpscaling.FSR" xml:space="preserve">
-        <source>自动设为 AMD FSR</source>
-        <target>AMD FSR로 자동 전환</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.ManageUpscaling.FSR.Help" xml:space="preserve">
-        <source>自动将游戏图像设置中的画质缩放切换为 AMD FSR，使内置 FSR 3.1 时域超分辨率正常接管渲染管线。</source>
-        <target>게임 내 업스케일링을 자동으로 AMD FSR로 설정해 내장 FSR 3.1 시간적 초해상도가 정상 동작하도록 합니다.</target>
+        <source>按显示器刷新率与 FreeSync/VRR 自动定上限，开启帧生成时自动按倍率折算。</source>
+        <target>모니터 주사율과 FreeSync/VRR에 맞춰 최대 프레임을 자동 설정하며 프레임 생성 배율도 자동 반영합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusNonIntelArc" xml:space="preserve">
         <source>未检测到 Intel 显卡：原生 D3D11 Intel XeSS 仅支持 Intel Arc 显卡，建议切换回当前显卡方案或 AMD FSR 3.1。</source>
@@ -25542,8 +25506,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>Intel XeSS 적용 대기 중 (게임 그래픽 설정에서 AMD FSR을 선택하거나 3D 화면 진입을 기다려 주세요).</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusXeSSDownloading" xml:space="preserve">
-        <source>正在下载 Intel XeSS D3D11 运行库（{0:0}%）…</source>
-        <target>Intel XeSS D3D11 런타임 다운로드 중 ({0:0}%)...</target>
+        <source>正在下载 Intel XeSS D3D11 运行库（{0:0}% · {1}）…</source>
+        <target>Intel XeSS D3D11 런타임 다운로드 중 ({0:0}% · {1})...</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusXeSSNeedsRuntime" xml:space="preserve">
         <source>尚未安装 libxess_dx11.dll：请点击下方下载或从本地导入后即可启用 Intel XeSS。</source>
@@ -25566,52 +25530,24 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>{0:0.##} Hz (Adaptive-Sync)</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Backend.Intel" xml:space="preserve">
-        <source>Intel（XeSS）</source>
-        <target>Intel (XeSS)</target>
+        <source>Intel XeSS</source>
+        <target>Intel XeSS</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Backend.Intel.Current" xml:space="preserve">
-        <source>Intel（XeSS · 当前显卡）</source>
-        <target>Intel (XeSS · 현재 GPU)</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Backend.Intel.Help" xml:space="preserve">
-        <source>通过游戏时域超分通道运行原生 D3D11 Intel XeSS（需 Intel Arc 显卡与官方 libxess_dx11.dll），支持 Native AA、特效防拖影与画面锐化。</source>
-        <target>게임의 시간적 초해상도 경로를 통해 네이티브 D3D11 Intel XeSS(Intel Arc GPU 및 공식 libxess_dx11.dll 필요)를 실행하며, 네이티브 AA·이펙트 잔상 억제·화면 선명화를 지원합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality.XeSS.Help" xml:space="preserve">
-        <source>100% 原生分辨率 Intel XeSS Native AA 抗锯齿并锁定清晰度，搭配特效防拖影与自动最高帧率，默认关闭额外锐化；适合性能充裕的 Intel Arc 显卡。</source>
-        <target>100% 네이티브 해상도 Intel XeSS Native AA로 고정하며, 이펙트 잔상 억제와 자동 최대 프레임 제한을 적용합니다(기본 선명화 끔). 여유 성능이 충분한 Intel Arc GPU에 적합합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Preset.Quality.XeSS.Help" xml:space="preserve">
-        <source>67% 渲染比例（Intel XeSS 质量模式）并锁定分辨率，搭配特效防拖影与自动最高帧率，默认关闭额外锐化；兼顾 2K/4K 清晰度与稳定帧率。</source>
-        <target>67% 렌더링 비율(Intel XeSS 품질)로 고정하며, 이펙트 잔상 억제와 자동 최대 프레임 제한을 적용합니다(기본 선명화 끔). 2K/4K 선명도와 안정적인 프레임을 함께 확보합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Preset.Balanced.XeSS.Help" xml:space="preserve">
-        <source>58% 渲染比例（Intel XeSS 平衡模式）并锁定分辨率，搭配特效防拖影与自动最高帧率，默认关闭额外锐化；适合 4K 或高刷屏稳帧游玩。</source>
-        <target>58% 렌더링 비율(Intel XeSS 균형)로 고정하며, 이펙트 잔상 억제와 자동 최대 프레임 제한을 적용합니다(기본 선명화 끔). 4K 또는 고주사율 모니터에 적합합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.Preset.Performance.XeSS.Help" xml:space="preserve">
-        <source>50% 渲染比例（Intel XeSS 性能模式）并锁定分辨率，搭配特效防拖影与自动最高帧率，默认关闭额外锐化；适合高刷新率显示器或中端 Intel Arc 显卡。</source>
-        <target>50% 렌더링 비율(Intel XeSS 성능)로 고정하며, 이펙트 잔상 억제와 자동 최대 프레임 제한을 적용합니다(기본 선명화 끔). 고주사율 모니터 또는 중급 Intel Arc GPU에 적합합니다.</target>
+        <source>Intel XeSS（当前）</source>
+        <target>Intel XeSS (현재)</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.SectionXeSS" xml:space="preserve">
         <source>Intel XeSS 超分辨率与画质：</source>
         <target>Intel XeSS 초해상도 및 화질:</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.XeSSMode.Help" xml:space="preserve">
-        <source>选择 Intel XeSS 时域超分辨率的内部渲染比例：比例越高画面越清晰，比例越低帧率越高；支持原生抗锯齿、自定义比例或交给游戏默认。</source>
-        <target>Intel XeSS 시간적 초해상도의 내부 렌더링 비율을 선택합니다. 비율이 높을수록 선명하고 낮을수록 프레임이 높아지며, 네이티브 AA·사용자 지정 비율·게임 기본값을 지원합니다.</target>
+        <source>控制 XeSS 内部渲染比例：低于 100% 提帧、高于 100% 超采样提画质，100% 为原生抗锯齿。</source>
+        <target>XeSS 내부 렌더링 비율을 설정합니다. 100% 미만은 프레임 향상, 100% 초과는 고화질, 100%는 네이티브 AA입니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameCapAuto.XeSS.Help" xml:space="preserve">
-        <source>根据当前显示器刷新率与 Adaptive-Sync / VRR 状态自动设定最佳帧率上限；启用 VRR 时自动预留防撕裂余量，无需手动换算。</source>
-        <target>현재 모니터 주사율과 Adaptive-Sync / VRR 상태에 따라 최적의 최대 프레임을 자동 설정하며, VRR 활성 시 티어링 방지 여유분을 자동 확보합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.ManageUpscaling.XeSS" xml:space="preserve">
-        <source>自动设为 AMD FSR（供 XeSS 接管）</source>
-        <target>자동으로 AMD FSR 설정 (XeSS용)</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.ManageUpscaling.XeSS.Help" xml:space="preserve">
-        <source>自动将游戏图像设置中的画质缩放切换为 AMD FSR，使 Intel XeSS 正常接管游戏时域超分通道。</source>
-        <target>게임 내 업스케일링을 자동으로 AMD FSR로 설정해 Intel XeSS가 게임의 시간적 초해상도 경로를 정상적으로 인계받도록 합니다.</target>
+        <source>按显示器刷新率与 VRR 状态自动定上限，开启帧生成时自动按倍率折算。</source>
+        <target>모니터 주사율과 Adaptive-Sync/VRR에 맞춰 최대 프레임을 자동 설정하며 프레임 생성 배율도 자동 반영합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.XeSS.Download" xml:space="preserve">
         <source>下载运行库</source>
@@ -25636,6 +25572,286 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.FrameOptimization.XeSS.RuntimeError" xml:space="preserve">
         <source>运行库处理失败：{0}</source>
         <target>런타임 처리 실패: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.XeSS.ImportDialogTitle.DX12" xml:space="preserve">
+        <source>选择 Intel XeSS DX12 跨显卡运行库（libxess.dll）</source>
+        <target>Intel XeSS DX12 런타임 선택 (libxess.dll)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FSREngineSection" xml:space="preserve">
+        <source>FSR 引擎</source>
+        <target>FSR 엔진</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FSREngineSection.Help" xml:space="preserve">
+        <source>FSR 3.1 走原生 DX11、开销更低；FSR 4 经旁路 DX12 运行，边缘更稳且全显卡可用。</source>
+        <target>FSR 3.1은 네이티브 DX11로 부하가 낮고, FSR 4는 DX12 브리지로 경계가 더 안정적이며 모든 GPU에서 동작합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FSREngine.Native31" xml:space="preserve">
+        <source>FSR 3.1（原生 DX11）</source>
+        <target>FSR 3.1 (네이티브 DX11)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FSREngine.DX12FSR4" xml:space="preserve">
+        <source>FSR 4（DX12 桥接）</source>
+        <target>FSR 4 (DX12 브리지)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSSTransportSection" xml:space="preserve">
+        <source>DLSS 通道</source>
+        <target>DLSS 경로</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSSTransportSection.Help" xml:space="preserve">
+        <source>原生 DX11（推荐）开销最低且支持超采样；DX12 桥接借旁路 DX12 运行，供开启 DLSS 5 神经渲染。</source>
+        <target>네이티브 DX11(권장)은 오버헤드가 가장 낮고 슈퍼샘플링을 지원합니다. DX12 브리지는 실험적 DLSS 5 뉴럴 렌더링용입니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSSTransport.NativeDX11" xml:space="preserve">
+        <source>原生 DX11（推荐）</source>
+        <target>네이티브 DX11 (권장)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSSTransport.DX12Bridge" xml:space="preserve">
+        <source>DX12 桥接</source>
+        <target>DX12 브리지</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.TransportSection" xml:space="preserve">
+        <source>渲染通道</source>
+        <target>렌더링 경로</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.TransportSection.Help" xml:space="preserve">
+        <source>按当前显卡自动选择通道：Intel Arc 走原生 DX11，其余显卡走 DX12 桥接。</source>
+        <target>GPU에 따라 자동 선택됩니다. Intel Arc는 네이티브 DX11, 그 외 GPU는 DX12 브리지를 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Transport.AutoDX12" xml:space="preserve">
+        <source>DX12 桥接（自动）</source>
+        <target>DX12 브리지 (자동)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Transport.AutoDX11" xml:space="preserve">
+        <source>原生 DX11（自动）</source>
+        <target>네이티브 DX11 (자동)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.Transport.NeedsRTX" xml:space="preserve">
+        <source>需 RTX 显卡</source>
+        <target>RTX GPU 필요</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusRuntimeActive" xml:space="preserve">
+        <source>{0}：{1}x{2} → {3}x{4}（{5:0.0}% · {6}）</source>
+        <target>{0}: {1}x{2} → {3}x{4} ({5:0.0}% · {6})</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFSR4Missing" xml:space="preserve">
+        <source>未下载 FSR 4 运行库</source>
+        <target>FSR 4 런타임 없음</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFSR4Downloading" xml:space="preserve">
+        <source>正在下载 AMD FSR 4 DX12 运行库（{0:0}% · {1}）…</source>
+        <target>AMD FSR 4 DX12 런타임 다운로드 중 ({0:0}% · {1})...</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusFSR4NeedsRuntime" xml:space="preserve">
+        <source>尚未安装 AMD FSR 4 DX12 运行库（amd_fidelityfx_loader_dx12.dll 与 amd_fidelityfx_upscaler_dx12.dll）：请点击下方下载或从本地导入。</source>
+        <target>AMD FSR 4 DX12 런타임(amd_fidelityfx_loader_dx12.dll 및 amd_fidelityfx_upscaler_dx12.dll)이 설치되지 않았습니다. 아래에서 다운로드하거나 로컬에서 가져오세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FSR4.ImportDialogTitle" xml:space="preserve">
+        <source>选择 AMD FidelityFX DX12 运行库（amd_fidelityfx_loader_dx12.dll / amd_fidelityfx_upscaler_dx12.dll）</source>
+        <target>AMD FidelityFX DX12 런타임 선택 (amd_fidelityfx_loader_dx12.dll / amd_fidelityfx_upscaler_dx12.dll)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FSR4.PartialHint" xml:space="preserve">
+        <source>已检测到部分运行库文件，请继续导入缺失的同目录签名 DLL（或直接点击下载自动补齐）。</source>
+        <target>AMD FidelityFX DLL 두 개 중 하나만 감지되었습니다. 나머지 서명 DLL을 가져오거나 다운로드를 눌러 자동으로 받으세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSDX12Info" xml:space="preserve">
+        <source>当前为非 Intel 显卡：将通过 DX12 桥接运行跨显卡 Intel XeSS（libxess.dll，DP4a 通用路径）。</source>
+        <target>비 Intel GPU 감지: DX12 브리지를 통해 범용 Intel XeSS(libxess.dll, DP4a 경로)로 실행됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSDX12Downloading" xml:space="preserve">
+        <source>正在下载 Intel XeSS DX12 跨显卡运行库（{0:0}% · {1}）…</source>
+        <target>Intel XeSS DX12 범용 런타임 다운로드 중 ({0:0}% · {1})...</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusXeSSDX12NeedsRuntime" xml:space="preserve">
+        <source>尚未安装跨显卡 libxess.dll：请点击下方下载或从本地导入后即可启用 DX12 XeSS。</source>
+        <target>범용 libxess.dll이 설치되지 않았습니다. 아래에서 다운로드하거나 로컬에서 가져오면 DX12 XeSS를 사용할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusDLSS12Waiting" xml:space="preserve">
+        <source>等待 DX12 桥接 DLSS 画面生效（请在游戏图像设置中开启 AMD FSR 以由桥接管线接管，或等待进入游戏画面）。</source>
+        <target>DX12 브리지 DLSS 활성화 대기 중(게임 설정에서 AMD FSR을 켜거나 3D 화면 진입을 기다려 주세요).</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.StatusDLSS12Error" xml:space="preserve">
+        <source>DX12 桥接 DLSS 未能启动（{0}），已回退游戏默认缩放。</source>
+        <target>DX12 브리지 DLSS 시작 실패({0}). 게임 기본 스케일링으로 복귀했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.Enable" xml:space="preserve">
+        <source>DLSS 5 神经渲染（实验性）</source>
+        <target>DLSS 5 뉴럴 렌더링 (실험적)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.Enable.Help" xml:space="preserve">
+        <source>实验性 AI 光影与材质重塑（需 RTX 50 及 nvngx_dlssnr.dll），不支持时自动跳过，不影响超分。</source>
+        <target>실험적 AI 조명·재질 강화(RTX 50 및 nvngx_dlssnr.dll 필요). 미지원 시 자동으로 건너뜁니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.DownloadCommunity" xml:space="preserve">
+        <source>下载社区镜像（非官方 · {0}）</source>
+        <target>커뮤니티 미러 다운로드 (비공식 · {0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.OpenMirror" xml:space="preserve">
+        <source>镜像发布页</source>
+        <target>미러 릴리스</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.MirrorNotice" xml:space="preserve">
+        <source>说明：一键下载来自非官方第三方 GitHub 社区镜像（RankFTW/rhi-repo，原版签名 310.9.16，下载包约 176.1 MB，仅手动点击触发并校验固定 SHA-256），适用于 RTX 50 系列；RTX 20/30/40 请改用本地导入。</source>
+        <target>안내: 원클릭 다운로드는 비공식 서드파티 GitHub 커뮤니티 미러(RankFTW/rhi-repo, 원본 서명 310.9.16, 약 176.1 MB, 수동 클릭 시에만 고정 SHA-256 검증 후 저장)를 사용하며 RTX 50 전용입니다. RTX 20/30/40은 로컬 가져오기를 사용하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.Downloading" xml:space="preserve">
+        <source>正在从非官方社区镜像下载并校验 nvngx_dlssnr.dll（{0:0}% · {1}）…</source>
+        <target>비공식 커뮤니티 미러에서 nvngx_dlssnr.dll 다운로드 및 검증 중 ({0:0}% · {1})...</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.ImportLocal" xml:space="preserve">
+        <source>导入 nvngx_dlssnr.dll…</source>
+        <target>nvngx_dlssnr.dll 가져오기...</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.ImportDialogTitle" xml:space="preserve">
+        <source>选择本地 DLSS 5 神经渲染运行库（nvngx_dlssnr.dll）</source>
+        <target>로컬 DLSS 5 뉴럴 렌더링 런타임 선택 (nvngx_dlssnr.dll)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.NeedsDLL" xml:space="preserve">
+        <source>未检测到 nvngx_dlssnr.dll：可点击上方社区镜像下载按钮或“导入 nvngx_dlssnr.dll…”，也可将其放至游戏目录后启用。</source>
+        <target>nvngx_dlssnr.dll을 찾을 수 없습니다. 위의 커뮤니티 미러 다운로드 버튼 또는 "nvngx_dlssnr.dll 가져오기..."를 누르거나 게임 폴더에 배치하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.StatusReady" xml:space="preserve">
+        <source>本地运行库已就绪：{0}</source>
+        <target>로컬 런타임 준비됨: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.StatusActive" xml:space="preserve">
+        <source>神经渲染运行中：{0}</source>
+        <target>뉴럴 렌더링 작동 중: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.StatusBypassed" xml:space="preserve">
+        <source>神经渲染已旁路（{0}）</source>
+        <target>뉴럴 렌더링 우회됨 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.Style" xml:space="preserve">
+        <source>渲染风格</source>
+        <target>렌더링 스타일</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.Style.Standard" xml:space="preserve">
+        <source>标准</source>
+        <target>표준</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.Style.Enhanced" xml:space="preserve">
+        <source>增强</source>
+        <target>강화</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.Style.Soft" xml:space="preserve">
+        <source>柔和</source>
+        <target>부드럽게</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.Style.Help" xml:space="preserve">
+        <source>切换光影重塑风格（实时生效）：标准自然均衡，增强层次更突出，柔和过渡更平滑。</source>
+        <target>뉴럴 렌더링 스타일을 실시간 전환합니다. 표준은 균형, 강화는 대비 강조, 부드러움은 자연스러운 톤입니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.Intensity" xml:space="preserve">
+        <source>神经渲染强度</source>
+        <target>NR 강도</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.Intensity.Help" xml:space="preserve">
+        <source>调节神经渲染整体效果强度（0.00–1.00），实时生效。</source>
+        <target>뉴럴 렌더링 전체 강도(0.00–1.00)를 실시간 조절합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.LocalStructure" xml:space="preserve">
+        <source>局部细节强度</source>
+        <target>로컬 디테일</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.LocalStructure.Help" xml:space="preserve">
+        <source>增强表面微纹理与细节立体感（0.00–2.00），过高易显锐利。</source>
+        <target>미세 표면 질감과 디테일을 강조합니다(0.00–2.00, 과하면 날카로워짐).</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.LocalTone" xml:space="preserve">
+        <source>局部光影强度</source>
+        <target>로컬 조명 강도</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.DLSS5.LocalTone.Help" xml:space="preserve">
+        <source>增强局部明暗对比与光影层次（0.00–2.00），0.00 为关闭。</source>
+        <target>국소 명암 대비와 조명 입체감을 강조합니다(0.00–2.00, 0.00은 끄기).</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGenSection" xml:space="preserve">
+        <source>帧生成</source>
+        <target>프레임 생성</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.Enable.Help" xml:space="preserve">
+        <source>利用运动矢量在两帧之间 AI 插帧提升流畅度（非真帧，不降输入延迟），自动分离 UI 防拖影。RTX 40/50 走驱动原生 DLSS 帧生成（最高 2×/6×），其余走 FSR 2×。</source>
+        <target>모션 벡터로 프레임 사이를 AI 보간해 화면을 부드럽게 합니다(입력 지연은 줄지 않음). UI를 분리 합성해 잔상을 막으며, RTX 40/50은 DLSS FG(최대 2×/6×), 그 외에는 FSR 2×를 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.Mode.Off" xml:space="preserve">
+        <source>关闭</source>
+        <target>끄기</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.Mode.FSR2x" xml:space="preserve">
+        <source>FSR 2×</source>
+        <target>FSR 2×</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.Mode.DLSS2x" xml:space="preserve">
+        <source>DLSS 2×</source>
+        <target>DLSS 2×</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.Mode.DLSS3x" xml:space="preserve">
+        <source>DLSS 3×</source>
+        <target>DLSS 3×</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.Mode.DLSS4x" xml:space="preserve">
+        <source>DLSS 4×</source>
+        <target>DLSS 4×</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.Mode.DLSS6x" xml:space="preserve">
+        <source>DLSS 6×</source>
+        <target>DLSS 6×</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.DLSSFallbackHint" xml:space="preserve">
+        <source>当前显卡不支持 NVIDIA DLSS 帧生成（需 RTX 40 / 50 系列），已自动切换为 AMD FSR 2× 帧生成。</source>
+        <target>NVIDIA DLSS 프레임 생성은 RTX 40 / 50 시리즈 GPU가 필요합니다. AMD FSR 2× 프레임 생성으로 자동 전환되었습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.ImportDialogTitle" xml:space="preserve">
+        <source>选择 amd_fidelityfx_framegeneration_dx12.dll 或 amd_fidelityfx_loader_dx12.dll</source>
+        <target>amd_fidelityfx_framegeneration_dx12.dll 또는 amd_fidelityfx_loader_dx12.dll 선택</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.PartialHint" xml:space="preserve">
+        <source>当前仅检测到部分 FidelityFX 帧生成组件，请同时放入 amd_fidelityfx_loader_dx12.dll 与 amd_fidelityfx_framegeneration_dx12.dll，或点击上方按钮一键下载官方包。</source>
+        <target>FidelityFX 프레임 생성 런타임 일부만 감지되었습니다. amd_fidelityfx_loader_dx12.dll과 amd_fidelityfx_framegeneration_dx12.dll을 모두 넣거나 위 버튼으로 공식 패키지를 다운로드하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.Downloading" xml:space="preserve">
+        <source>正在下载官方 FidelityFX 帧生成运行库：{0:0}%（{1}）</source>
+        <target>공식 FidelityFX 프레임 생성 런타임 다운로드 중: {0:0}% ({1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.NeedsRuntime" xml:space="preserve">
+        <source>启用帧生成需要先下载或导入官方 amd_fidelityfx_framegeneration_dx12.dll 与 amd_fidelityfx_loader_dx12.dll。</source>
+        <target>프레임 생성을 사용하려면 공식 amd_fidelityfx_framegeneration_dx12.dll 및 amd_fidelityfx_loader_dx12.dll이 필요합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.HooksUnavailable" xml:space="preserve">
+        <source>当前游戏版本界面分离挂钩未就绪，帧生成暂不可用。</source>
+        <target>현재 클라이언트 버전에서는 UI 분리 훅을 사용할 수 없어 프레임 생성이 비활성화됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.DriverConflict" xml:space="preserve">
+        <source>检测到驱动级帧生成（NVIDIA Smooth Motion）已启用，内置帧生成已自动暂停以免叠加冲突。</source>
+        <target>드라이버 프레임 생성(NVIDIA Smooth Motion)이 활성화되어 충돌 방지를 위해 내장 프레임 생성을 일시 중지했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.Paused" xml:space="preserve">
+        <source>帧生成已暂停（后台、暂离或过图期间自动让出）。</source>
+        <target>프레임 생성 일시 중지됨 (백그라운드, 자리 비움 또는 로딩 중).</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.WaitingUpscaler" xml:space="preserve">
+        <source>帧生成等待超分辨率就绪（需开启 DLSS、FSR 或 XeSS）。</source>
+        <target>업스케일러(DLSS, FSR 또는 XeSS) 활성화 대기 중입니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.Starting" xml:space="preserve">
+        <source>正在初始化 DX12 帧生成上下文...</source>
+        <target>DX12 프레임 생성 컨텍스트 초기화 중...</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.StatusActive" xml:space="preserve">
+        <source>帧生成运行中：{0}（{1}× · 界面分离）</source>
+        <target>프레임 생성 작동 중: {0} ({1}× · UI 분리)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.StatusSlow" xml:space="preserve">
+        <source>帧生成运行中（{0} · {1}×），当前场景渲染耗时偏高，建议调低最高帧率上限、帧生成倍率或画质档位。</source>
+        <target>프레임 생성 작동 중({0} · {1}×), 현재 장면 렌더링 부하가 높습니다. 최대 프레임 제한, 배율 또는 화질 프리셋을 낮춰 보세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.StatusError" xml:space="preserve">
+        <source>帧生成异常（关闭重开可重试）：{0}</source>
+        <target>프레임 생성 오류 (껐다 켜면 재시도): {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.StatusReady" xml:space="preserve">
+        <source>帧生成运行库已就绪（{0}），启用本功能后生效。</source>
+        <target>프레임 생성 런타임 준비 완료 ({0}). 기능을 켜면 적용됩니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMemoryCleanup.RegionSystemSection" xml:space="preserve">
         <source>系统清理内容（需管理员权限）：</source>
@@ -25924,24 +26140,24 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>최대 절전 (3D 렌더링 끄기)</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.Mode.Disable3DRender.Help" xml:space="preserve">
-        <source>切到后台后跳过 3D 场景渲染并锁定后台帧率，最大幅度降低显卡与处理器功耗；游戏界面、铭牌、自动生产、寻路与自动打本逻辑照常运转，切回前台立即恢复画面。</source>
-        <target>백그라운드에서 3D 장면 렌더링을 건너뛰고 프레임률을 제한해 GPU·CPU 전력 소모를 최대로 줄입니다. UI, 이름표, 자동 제작, 길찾기, 자동 임무 로직은 정상 작동하며 창으로 돌아오면 화면이 즉시 복구됩니다.</target>
+        <source>切后台后关闭 3D 画面并限帧，省电幅度最大；UI 与挂机逻辑照常运行，切回前台立即恢复。</source>
+        <target>백그라운드에서 3D 렌더링을 끄고 프레임을 제한해 절전 효과를 최대화합니다. UI와 자동화 로직은 계속 작동하며 창으로 돌아오면 즉시 복구됩니다.</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.Mode.FrameLimitOnly" xml:space="preserve">
         <source>仅限帧（保留画面）</source>
         <target>프레임 제한만 (화면 유지)</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.Mode.FrameLimitOnly.Help" xml:space="preserve">
-        <source>切到后台后保留 3D 游戏画面，仅通过休眠锁定后台帧率；适合副屏观察画面，省电幅度弱于极速省电。</source>
-        <target>3D 화면을 유지한 채 백그라운드 프레임률만 제한합니다. 보조 모니터로 화면을 확인할 때 적합하며, 절전 효과는 3D 렌더링 끄기보다 적습니다.</target>
+        <source>切后台后保留 3D 画面，仅限制帧率；适合副屏查看，省电幅度弱于极速省电。</source>
+        <target>3D 화면은 유지한 채 백그라운드 프레임만 제한합니다. 보조 모니터 확인에 적합하며 최대 절전보다 절전 폭은 적습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS" xml:space="preserve">
         <source>前台帧率限制</source>
         <target>포그라운드 FPS 제한</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS.Help" xml:space="preserve">
-        <source>限制游戏处于前台时的最高帧率（0 到当前显示器刷新率 {0} Hz）。设为 0（不限制）或拉至最右（无限制）时不限制前台帧率。</source>
-        <target>게임이 포그라운드에 있을 때의 최대 프레임률을 제한합니다(0부터 현재 모니터 주사율 {0} Hz까지). 0(제한 없음) 또는 맨 오른쪽(무제한)으로 두면 제한하지 않습니다.</target>
+        <source>限制前台最高帧率；拉至最左或最右时不限帧。</source>
+        <target>포그라운드 최대 FPS를 제한합니다. 맨 왼쪽이나 맨 오른쪽으로 두면 제한하지 않습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS.UnlimitedLeft" xml:space="preserve">
         <source>不限制</source>
@@ -25956,48 +26172,48 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>백그라운드 FPS 제한</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.TargetFPS.Help" xml:space="preserve">
-        <source>可设置范围 15–40 FPS，默认 30 FPS（仅在后台生效；关闭 3D 渲染模式依赖此上限防止主循环空转耗电）。
-
-为什么默认 30 帧：
-后台限帧会同步降低游戏主循环（位移采样、技能冷却、AI 反应与界面轮询）的更新频率；30 帧既能明显省电，又能稳定覆盖自动打本与各类日常挂机。
-
-不同场景参考：
-• 自动打本 / 战斗 / 寻路：建议 ≥ 25–30 帧（推荐 30 帧）。低于 20 帧时单帧位移过大，精准停点与拐弯容易过冲卡死，技能冷却与躲避反应也会明显变慢。
-• 自动生产 / 定点采集 / 挂雇员：建议 15–20 帧（追求单步更快响应可设 25–30 帧）。生产与定点采集主要受服务端回包与动作时长限制，15–20 帧即可稳定运行。
-• 纯挂机发呆 / 等排本 / 夜间待机：15 帧即可兼顾低功耗与切回前台的恢复手感。</source>
-        <target>설정 범위는 15–40 FPS, 기본값은 30 FPS입니다 (백그라운드에서만 적용; 3D 렌더링 끄기 모드에서 메인 루프 공회전으로 인한 CPU 전력 소모를 방지합니다).
-
-기본 30 FPS 이유:
-백그라운드 제한은 이동 판정, 쿨타임, AI 반응, UI 갱신을 포함한 메인 루프 주기를 함께 낮춥니다. 30 FPS는 절전 효과와 자동 임무·일반 자동화의 안정성을 균형 있게 챙기는 기본값입니다.
-
-상황별 권장 프레임률:
-• 자동 임무 / 전투 / 길찾기: 25–30 FPS 이상 권장 (30 FPS 추천). 20 FPS 미만에서는 프레임당 이동 거리가 커져 경유지 이탈·끼임이 생기기 쉽고 쿨타임 및 회피 반응도 느려집니다.
-• 자동 제작 / 고정 채집 / 집사: 15–20 FPS로 안정 작동합니다 (더 빠른 단계 반응을 원하면 25–30 FPS). 서버 응답과 고정 모션 시간이 주된 병목이므로 낮은 프레임으로도 충분합니다.
-• 단순 대기 / 매칭 대기 / 야간 방치: 15 FPS면 낮은 전력과 매끄러운 창 복귀를 모두 챙길 수 있습니다.</target>
+        <source>限制后台最高帧率，越低越省电。
+• 打本 / 战斗 / 寻路：建议 25–30 FPS，过低易卡位或反应变慢。
+• 生产 / 采集 / 挂机：15–20 FPS 即可稳定运行。</source>
+        <target>백그라운드 최대 FPS를 제한합니다. 낮을수록 더 절전됩니다.
+• 자동 임무 / 전투 / 이동: 25–30 FPS 권장. 너무 낮으면 길찾기 끼임이나 반응 지연이 생길 수 있습니다.
+• 제작 / 채집 / 대기: 15–20 FPS로 안정 작동합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.BackgroundDelay" xml:space="preserve">
+        <source>后台触发延迟</source>
+        <target>백그라운드 적용 지연</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.BackgroundDelay.Help" xml:space="preserve">
+        <source>切后台后等待指定时间再触发省电；设为「立即」则立刻生效，期间切回前台会重置计时。</source>
+        <target>백그라운드 전환 후 지정한 시간이 지나면 절전을 시작합니다. '즉시'로 두면 바로 적용되며, 대기 중 창으로 돌아오면 타이머가 초기화됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.BackgroundDelay.Immediate" xml:space="preserve">
+        <source>立即</source>
+        <target>즉시</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.PauseDuringLoading" xml:space="preserve">
         <source>过图加载时临时放宽</source>
         <target>로딩 중 임시 완화</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.PauseDuringLoading.Help" xml:space="preserve">
-        <source>切换地图或进出副本加载期间临时放宽后台限帧，避免低帧率拉长过图等待时间。</source>
-        <target>지역 이동이나 임무 출입 로딩 중 백그라운드 프레임 제한을 잠시 완화해 로딩 지연 현상을 줄입니다.</target>
+        <source>过图加载期间临时放宽后台限帧，避免拖慢加载速度。</source>
+        <target>로딩 중에는 백그라운드 프레임 제한을 잠시 완화해 로딩 지연을 방지합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ShowBlackScreenNotice" xml:space="preserve">
         <source>黑屏时显示省电提示条</source>
         <target>검은 화면에 절전 안내 표시</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ShowBlackScreenNotice.Help" xml:space="preserve">
-        <source>关闭 3D 渲染期间，在游戏画面顶部显示一条不拦截操作的提示条，避免副屏看到纯黑画面误以为游戏卡死。</source>
-        <target>3D 렌더링이 꺼진 동안 입력을 가로채지 않는 안내 배너를 상단에 표시해 검은 화면을 프리징으로 오해하지 않도록 합니다.</target>
+        <source>关闭 3D 渲染时在顶部显示不拦截操作的提示条，避免黑屏被误认为卡死。</source>
+        <target>3D 렌더링이 꺼진 동안 입력을 가로채지 않는 안내 배너를 상단에 표시해 검은 화면을 프리징으로 오해하지 않게 합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ShowDtrBar" xml:space="preserve">
         <source>显示 DTR 信息栏</source>
         <target>DTR 정보바 표시</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ShowDtrBar.Help" xml:space="preserve">
-        <source>在服务器信息栏显示当前实时帧率，左键点击可弹出快捷面板切换省电模式并调整后台帧率限制。</source>
-        <target>서버 정보바에 현재 실시간 FPS를 표시합니다. 좌클릭으로 빠른 제어 패널을 열어 절전 모드를 전환하고 백그라운드 FPS 제한을 조절할 수 있습니다.</target>
+        <source>在服务器信息栏显示实时帧率，左键点击可打开快捷控制面板。</source>
+        <target>서버 정보바에 실시간 FPS를 표시합니다. 좌클릭으로 빠른 제어 패널을 엽니다.</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.DtrTooltip" xml:space="preserve">
         <source>后台省电：{0}（目标 {1} FPS）
@@ -26048,6 +26264,10 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Settings.Tooltip.Supplement.Title" xml:space="preserve">
         <source>悬浮窗补充：</source>
         <target>툴팁 보충 정보:</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.TaskUsages.Title" xml:space="preserve">
+        <source>任务用途：</source>
+        <target>임무 용도:</target>
       </trans-unit>
       <trans-unit id="Settings.CollectionTracking.Title" xml:space="preserve">
         <source>收录追踪：</source>
@@ -26368,30 +26588,22 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>사용자 지정 무작위 탈것</target>
       </trans-unit>
       <trans-unit id="CustomMountRouletteDescription" xml:space="preserve">
-        <source>使用游戏的随机坐骑时，按正常地图（PVE）与 PVP 地图分别从设定列表中随机召唤已拥有的坐骑。</source>
-        <target>무작위 탈것 사용 시 일반 지역(PVE)과 PVP 지역별로 설정한 목록에서 보유 중인 탈것을 무작위로 소환합니다.</target>
+        <source>使用游戏的随机坐骑时，按常规地图与 PVP 地图分别从设定列表中随机召唤已拥有的坐骑。</source>
+        <target>무작위 탈것 사용 시 일반 지역과 PVP 지역별로 설정한 목록에서 보유 중인 탈것을 무작위로 소환합니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.CustomMountRoulette.Mode.PVE" xml:space="preserve">
-        <source>正常地图 (PVE) ({0})</source>
-        <target>일반 (PVE) ({0})</target>
+      <trans-unit id="Feature.CustomMountRoulette.Mode.Normal" xml:space="preserve">
+        <source>常规地图 ({0})</source>
+        <target>일반 지역 ({0})</target>
       </trans-unit>
       <trans-unit id="Feature.CustomMountRoulette.Mode.PVP" xml:space="preserve">
         <source>PVP 地图 ({0})</source>
-        <target>PVP ({0})</target>
+        <target>PVP 지역 ({0})</target>
       </trans-unit>
       <trans-unit id="Feature.CustomMountRoulette.Help" xml:space="preserve">
         <source>使用游戏的随机坐骑或随机飞行坐骑时，仅从当前地图类型对应的列表中召唤角色已拥有的坐骑，未拥有的坐骑会自动跳过。
 列表为空或当前角色未拥有列表中任何坐骑时，保持游戏原本的随机坐骑行为。</source>
         <target>무작위 탈것 또는 무작위 나는 탈것 사용 시 현재 지역 유형에 해당하는 목록에서 보유 중인 탈것만 소환하며, 미보유 탈것은 자동으로 건너뜁니다.
 목록이 비어 있거나 현재 캐릭터가 목록의 탈것을 하나도 보유하지 않은 경우 게임의 기본 무작위 탈것이 실행됩니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.CustomMountRoulette.Summary" xml:space="preserve">
-        <source>已选 {0} 个（当前角色可用 {1} 个）</source>
-        <target>{0}개 선택됨 (현재 캐릭터 사용 가능 {1}개)</target>
-      </trans-unit>
-      <trans-unit id="Feature.CustomMountRoulette.SummaryOffline" xml:space="preserve">
-        <source>已选 {0} 个</source>
-        <target>{0}개 선택됨</target>
       </trans-unit>
       <trans-unit id="Feature.CustomMountRoulette.SearchHint" xml:space="preserve">
         <source>搜索坐骑名称或 ID...</source>
@@ -26409,9 +26621,1097 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>清空列表</source>
         <target>목록 비우기</target>
       </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.SyncToPVP" xml:space="preserve">
+        <source>同步至 PVP 地图</source>
+        <target>PVP 지역으로 동기화</target>
+      </trans-unit>
+      <trans-unit id="Feature.CustomMountRoulette.SyncToNormal" xml:space="preserve">
+        <source>同步至常规地图</source>
+        <target>일반 지역으로 동기화</target>
+      </trans-unit>
       <trans-unit id="Feature.CustomMountRoulette.NoMatches" xml:space="preserve">
         <source>没有符合条件的坐骑</source>
         <target>조건에 맞는 탈것이 없습니다</target>
+      </trans-unit>
+      <trans-unit id="CursorHighlightTitle" xml:space="preserve">
+        <source>鼠标高亮</source>
+        <target>커서 강조</target>
+      </trans-unit>
+      <trans-unit id="CursorHighlightDescription" xml:space="preserve">
+        <source>在鼠标指针周围绘制简洁的光圈泛光、圆环或准星指示器，提供多种预设样式，便于在复杂画面中快速定位鼠标。</source>
+        <target>마우스 커서 주변에 깔끔한 방사형 광채, 링 또는 십자선을 그려 복잡한 화면에서도 쉽게 찾을 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.Presets" xml:space="preserve">
+        <source>预设</source>
+        <target>프리셋</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.Preset.SoftGlow" xml:space="preserve">
+        <source>柔光光圈</source>
+        <target>부드러운 광채</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.Preset.CleanRing" xml:space="preserve">
+        <source>简洁圆环</source>
+        <target>심플 링</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.Preset.Crosshair" xml:space="preserve">
+        <source>十字准星</source>
+        <target>십자 조준선</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.Preset.MinimalDot" xml:space="preserve">
+        <source>极简圆点</source>
+        <target>미니멀 점</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.Style" xml:space="preserve">
+        <source>样式</source>
+        <target>스타일</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.Style.Glow" xml:space="preserve">
+        <source>光圈泛光</source>
+        <target>방사형 광채</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.Style.Ring" xml:space="preserve">
+        <source>圆环</source>
+        <target>원형 링</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.Style.Reticle" xml:space="preserve">
+        <source>准星环</source>
+        <target>조준 링</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.Style.Crosshair" xml:space="preserve">
+        <source>十字线</source>
+        <target>십자선</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.Style.Dot" xml:space="preserve">
+        <source>圆点</source>
+        <target>원형 점</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.Color" xml:space="preserve">
+        <source>颜色</source>
+        <target>색상</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.Size" xml:space="preserve">
+        <source>大小</source>
+        <target>크기</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.Thickness" xml:space="preserve">
+        <source>线宽</source>
+        <target>두께</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.GlowSoftness" xml:space="preserve">
+        <source>柔和度</source>
+        <target>부드러움</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.ShowOutline" xml:space="preserve">
+        <source>深色描边</source>
+        <target>어두운 외곽선</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.ShowCenterDot" xml:space="preserve">
+        <source>中心圆点</source>
+        <target>중심 점</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.FullScreenCrosshair" xml:space="preserve">
+        <source>全屏十字</source>
+        <target>전체 화면 십자선</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.CameraDrag" xml:space="preserve">
+        <source>转动视角</source>
+        <target>카메라 회전 시</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.CameraDrag.Help" xml:space="preserve">
+        <source>按住鼠标左右键隐藏指针并转动视角时，可选择隐藏高亮、在按压位置显示锚点，或保持原样。</source>
+        <target>카메라 회전으로 커서가 숨겨진 동안 강조를 숨기거나, 시작 위치에 기준점을 표시하거나, 그대로 유지할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.CameraDrag.Hide" xml:space="preserve">
+        <source>隐藏高亮</source>
+        <target>숨기기</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.CameraDrag.AnchorDot" xml:space="preserve">
+        <source>显示锚点</source>
+        <target>기준점 표시</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.CameraDrag.Keep" xml:space="preserve">
+        <source>保持显示</source>
+        <target>유지</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.OnlyInCombat" xml:space="preserve">
+        <source>仅战斗中</source>
+        <target>전투 중만</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.OnlyInDuty" xml:space="preserve">
+        <source>仅副本中</source>
+        <target>임무 중만</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.HideWhenUIHidden" xml:space="preserve">
+        <source>隐藏界面时隐藏</source>
+        <target>UI 숨김 시 숨기기</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.ShakeToReveal" xml:space="preserve">
+        <source>晃动唤出</source>
+        <target>흔들어 표시</target>
+      </trans-unit>
+      <trans-unit id="Feature.CursorHighlight.ShakeToReveal.Help" xml:space="preserve">
+        <source>平时不常驻显示，快速左右晃动鼠标时临时显示高亮，便于找回光标位置。</source>
+        <target>평소에는 숨기고 마우스를 빠르게 좌우로 흔들 때만 잠시 강조를 표시합니다.</target>
+      </trans-unit>
+      <trans-unit id="StatusOrderTitle" xml:space="preserve">
+        <source>状态栏排序</source>
+        <target>상태 표시 순서</target>
+      </trans-unit>
+      <trans-unit id="StatusOrderDescription" xml:space="preserve">
+        <source>自定义自身增益和减益状态栏的显示顺序，支持按剩余时间少在前或多在前排列。</source>
+        <target>자신의 강화 및 약화 상태 표시 순서를 남은 시간 기준(짧은 순/긴 순)으로 정렬합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.StatusOrder.BuffOrder" xml:space="preserve">
+        <source>增益状态排序</source>
+        <target>강화 효과 정렬</target>
+      </trans-unit>
+      <trans-unit id="Feature.StatusOrder.BuffOrder.Help" xml:space="preserve">
+        <source>按剩余时间排列增益与前置条件状态，无倒计时状态按无限时长排列。</source>
+        <target>강화 및 조건부 강화 효과를 남은 시간순으로 정렬하며, 무제한 상태는 무한 지속으로 처리합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.StatusOrder.DebuffOrder" xml:space="preserve">
+        <source>减益状态排序</source>
+        <target>약화 효과 정렬</target>
+      </trans-unit>
+      <trans-unit id="Feature.StatusOrder.DebuffOrder.Help" xml:space="preserve">
+        <source>按剩余时间排列减益状态；同时施加的无倒计时减益会紧邻其配对减益。</source>
+        <target>약화 효과를 남은 시간순으로 정렬하며, 동시에 부여된 무제한 약화는 바로 옆에 배치됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.StatusOrder.Mode.Default" xml:space="preserve">
+        <source>游戏默认</source>
+        <target>게임 기본값</target>
+      </trans-unit>
+      <trans-unit id="Feature.StatusOrder.Mode.ShortestFirst" xml:space="preserve">
+        <source>剩余时间少在前</source>
+        <target>남은 시간 짧은 순</target>
+      </trans-unit>
+      <trans-unit id="Feature.StatusOrder.Mode.LongestFirst" xml:space="preserve">
+        <source>剩余时间多在前</source>
+        <target>남은 시간 긴 순</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Title" xml:space="preserve">
+        <source>自动青魔法</source>
+        <target>자동 청마법</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Description" xml:space="preserve">
+        <source>自动学习野外青魔法，并提供各玩法青魔法技能组一键配装。</source>
+        <target>필드 청마법을 자동으로 습득하고 콘텐츠별 추천 청마법 세트를 한 번에 적용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.CommandOpen" xml:space="preserve">
+        <source>打开自动青魔法窗口</source>
+        <target>자동 청마법 창 열기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Start" xml:space="preserve">
+        <source>启动</source>
+        <target>실행</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Stop" xml:space="preserve">
+        <source>停止</source>
+        <target>중지</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Expand" xml:space="preserve">
+        <source>展开</source>
+        <target>펼치기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Collapse" xml:space="preserve">
+        <source>收起</source>
+        <target>접기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Mode" xml:space="preserve">
+        <source>模式</source>
+        <target>모드</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Mode.OpenWorld" xml:space="preserve">
+        <source>野外学习</source>
+        <target>필드 습득</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Mode.DutyPlaceholder" xml:space="preserve">
+        <source>副本学习（开发中）</source>
+        <target>임무 습득 (개발 중)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Mode.Loadouts" xml:space="preserve">
+        <source>技能配装</source>
+        <target>기술 세트</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.DutyPlaceholderAction" xml:space="preserve">
+        <source>敬请期待</source>
+        <target>준비 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.DutyPlaceholderNotice" xml:space="preserve">
+        <source>副本自动学习功能开发中</source>
+        <target>임무 자동 습득 기능은 개발 중입니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.DutyPlaceholderDetail" xml:space="preserve">
+        <source>当前版本支持野外青魔法自动学习与全场景技能配装；副本内青魔法学习流程将在后续版本补充。</source>
+        <target>현재 버전에서는 필드 청마법 자동 습득과 추천 기술 세트 적용을 지원합니다. 임무 내 청마법 습득 기능은 추후 업데이트될 예정입니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.SkillWaitTimeout" xml:space="preserve">
+        <source>等技超时</source>
+        <target>기술 대기 시간 제한</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.SkillWaitTimeoutHelp" xml:space="preserve">
+        <source>拉怪后等待目标施放可学习技能的最长时间。超时仍未观测到施法时直接击杀目标，避免卡死；部分低血量触发技能会在等待中途轻度压血一次。</source>
+        <target>적을 유인한 뒤 습득 대상 기술 시전을 기다리는 최대 시간입니다. 제한 시간 안에 시전이 확인되지 않으면 바로 처치하며, 체력 조건 기술은 대기 도중 체력을 약간 깎습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.CurrentTarget" xml:space="preserve">
+        <source>当前目标</source>
+        <target>현재 대상</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.ObservedSkill" xml:space="preserve">
+        <source>已观测：{0}</source>
+        <target>확인됨: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.WaitCountdown" xml:space="preserve">
+        <source>等待施法 {0} 秒</source>
+        <target>시전 대기 {0}초</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.AttemptCount" xml:space="preserve">
+        <source>第 {0} 次尝试</source>
+        <target>{0}회차 시도</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.SpellSearch" xml:space="preserve">
+        <source>搜索青魔法编号、名称、地图或怪物</source>
+        <target>청마법 번호, 이름, 지역 또는 몬스터 검색</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Completion" xml:space="preserve">
+        <source>完成</source>
+        <target>완료</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.UncollectedOnly" xml:space="preserve">
+        <source>仅看未收录</source>
+        <target>미등록만 보기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.AllExpansions" xml:space="preserve">
+        <source>全部资料片</source>
+        <target>모든 확장팩</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.UnknownExpansion" xml:space="preserve">
+        <source>资料片未知</source>
+        <target>알 수 없는 확장팩</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.SpellColumn" xml:space="preserve">
+        <source>青魔法</source>
+        <target>청마법</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.SourceColumn" xml:space="preserve">
+        <source>获取来源</source>
+        <target>획득처</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.NoUncollectedInView" xml:space="preserve">
+        <source>当前筛选下没有未学习的野外青魔法</source>
+        <target>현재 필터에 미습득 필드 청마법이 없습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.NoMatches" xml:space="preserve">
+        <source>没有匹配的青魔法</source>
+        <target>일치하는 청마법이 없습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Blocked" xml:space="preserve">
+        <source>受阻</source>
+        <target>차단됨</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.OperationBlocked" xml:space="preserve">
+        <source>当前操作无法继续</source>
+        <target>현재 작업을 계속할 수 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Tooltip.Instant" xml:space="preserve">
+        <source>即时</source>
+        <target>즉시 발동</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Tooltip.Cast" xml:space="preserve">
+        <source>咏唱时间</source>
+        <target>시전 시간</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Tooltip.Recast" xml:space="preserve">
+        <source>复唱时间</source>
+        <target>재사용</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Tooltip.Range" xml:space="preserve">
+        <source>距离</source>
+        <target>거리</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Stage.Stopped" xml:space="preserve">
+        <source>已停止</source>
+        <target>중지됨</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Stage.Planning" xml:space="preserve">
+        <source>选择下一目标</source>
+        <target>다음 목표 선택</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Stage.Travelling" xml:space="preserve">
+        <source>传送中</source>
+        <target>텔레포 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Stage.Crossing" xml:space="preserve">
+        <source>前往相邻区域</source>
+        <target>인접 지역으로 이동</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Stage.Navigating" xml:space="preserve">
+        <source>前往目标点</source>
+        <target>목표 지점으로 이동 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Stage.Searching" xml:space="preserve">
+        <source>搜索目标怪物</source>
+        <target>대상 몬스터 탐색 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Stage.Approaching" xml:space="preserve">
+        <source>接近目标怪物</source>
+        <target>대상 몬스터에게 접근 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Stage.Pulling" xml:space="preserve">
+        <source>拉取目标怪物</source>
+        <target>대상 몬스터 유인 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Stage.WaitingForSkill" xml:space="preserve">
+        <source>等待目标施法</source>
+        <target>적 기술 시전 대기 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Stage.Killing" xml:space="preserve">
+        <source>击杀目标怪物</source>
+        <target>대상 몬스터 처치 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Stage.CheckingUnlock" xml:space="preserve">
+        <source>确认技能学习状态</source>
+        <target>기술 습득 여부 확인 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Stage.Completed" xml:space="preserve">
+        <source>本轮结束</source>
+        <target>이번 회차 종료</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.catalog_loading" xml:space="preserve">
+        <source>正在准备青魔法数据</source>
+        <target>청마법 데이터를 준비하는 중입니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.already_running" xml:space="preserve">
+        <source>自动青魔法正在运行</source>
+        <target>자동 청마법이 이미 실행 중입니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.loadout_busy" xml:space="preserve">
+        <source>正在应用技能配装，请稍后再试</source>
+        <target>기술 세트를 적용하는 중입니다. 잠시 후 다시 시도하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.not_logged_in" xml:space="preserve">
+        <source>请先登录角色</source>
+        <target>먼저 캐릭터에 로그인하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.blue_mage_required" xml:space="preserve">
+        <source>请先切换为青魔法师</source>
+        <target>먼저 청마도사로 직업을 변경하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.in_duty" xml:space="preserve">
+        <source>当前位于副本或切图过程中，无法执行野外学习</source>
+        <target>임무 진행 중이거나 지역 이동 중에는 필드 습득을 실행할 수 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.autopath_disabled" xml:space="preserve">
+        <source>请先开启自动寻路模块</source>
+        <target>먼저 자동 길찾기 모듈을 활성화하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.navigation_busy" xml:space="preserve">
+        <source>其他功能正在控制寻路或传送</source>
+        <target>다른 기능이 길찾기나 텔레포를 제어 중입니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.no_selected_spells" xml:space="preserve">
+        <source>请至少勾选一个未学习的野外青魔法</source>
+        <target>미습득 필드 청마법을 하나 이상 선택하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.player_dead" xml:space="preserve">
+        <source>角色已倒下，请处理后重新开始</source>
+        <target>캐릭터가 전투불능입니다. 복구한 뒤 다시 시작하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.all_targets_blocked" xml:space="preserve">
+        <source>已选目标均受阻，本轮已结束</source>
+        <target>선택한 목표가 모두 차단되어 이번 회차를 종료했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.source_unreachable" xml:space="preserve">
+        <source>目标来源点均无法到达</source>
+        <target>모든 출현 위치에 도달할 수 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.area_locked" xml:space="preserve">
+        <source>区域未解锁：{0}</source>
+        <target>미개방 지역: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.area_route_unavailable" xml:space="preserve">
+        <source>暂无可用路线：{0}</source>
+        <target>현재 경로 없음: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.travel_ownership_changed" xml:space="preserve">
+        <source>传送或移动控制已由其他操作接管</source>
+        <target>다른 작업이 텔레포 또는 이동 제어를 가져갔습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.combat_stalled" xml:space="preserve">
+        <source>战斗长时间没有进展，请检查目标与战斗插件</source>
+        <target>전투가 오랫동안 진행되지 않았습니다. 대상과 전투 플러그인을 확인하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.combat_start_unconfirmed" xml:space="preserve">
+        <source>未能确认战斗循环启动，请检查战斗插件状态</source>
+        <target>전투 로테이션 시작을 확인하지 못했습니다. 전투 플러그인 상태를 확인하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.combat_stop_unconfirmed" xml:space="preserve">
+        <source>未能确认战斗循环停止，请检查战斗插件状态</source>
+        <target>전투 로테이션 중지를 확인하지 못했습니다. 전투 플러그인 상태를 확인하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Error.dismount_failed" xml:space="preserve">
+        <source>下坐骑超时，请手动下坐骑后重试</source>
+        <target>탈것 내리기 시간이 초과되었습니다. 직접 내린 뒤 다시 시도하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply" xml:space="preserve">
+        <source>应用配装</source>
+        <target>세트 적용</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.EndAndApply" xml:space="preserve">
+        <source>解除状态并应用</source>
+        <target>상태 해제 후 적용</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Category" xml:space="preserve">
+        <source>玩法分类</source>
+        <target>콘텐츠 분류</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Profile" xml:space="preserve">
+        <source>方案</source>
+        <target>프리셋</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Role" xml:space="preserve">
+        <source>职能</source>
+        <target>역할</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Category.General" xml:space="preserve">
+        <source>常规与单人</source>
+        <target>일반 및 솔로</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Category.Dungeons" xml:space="preserve">
+        <source>迷宫挑战</source>
+        <target>던전</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Category.TrialsAndRaids" xml:space="preserve">
+        <source>讨伐与大型任务</source>
+        <target>토벌전 및 레이드</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Category.Carnivale" xml:space="preserve">
+        <source>假面狂欢</source>
+        <target>가면 무투회</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Role.Tank" xml:space="preserve">
+        <source>防护职业</source>
+        <target>방어 역할</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Role.Healer" xml:space="preserve">
+        <source>治疗职业</source>
+        <target>회복 역할</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Role.DPS" xml:space="preserve">
+        <source>进攻职业</source>
+        <target>공격 역할</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.PrevStage" xml:space="preserve">
+        <source>上一关</source>
+        <target>이전</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.NextStage" xml:space="preserve">
+        <source>下一关</source>
+        <target>다음</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.StageLabel" xml:space="preserve">
+        <source>第 {0} 关 · {1}</source>
+        <target>{0}단계 · {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.StageLabelShort" xml:space="preserve">
+        <source>第 {0} 关</source>
+        <target>{0}단계</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.CarnivaleAct" xml:space="preserve">
+        <source>第 {0} 幕：{1}</source>
+        <target>{0}막: {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.KeepSlots" xml:space="preserve">
+        <source>保留已有槽位</source>
+        <target>기존 슬롯 위치 유지</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.KeepSlotsHelp" xml:space="preserve">
+        <source>保留当前已装备且在目标配装中的技能所在槽位，仅将新增技能填入空位或被替换的位置。</source>
+        <target>현재 장착 중이며 목표 세트에도 포함된 청마법은 기존 슬롯 위치를 유지하고, 새로 추가되는 기술만 빈 칸에 배치합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.AutoEndStatuses" xml:space="preserve">
+        <source>自动解除阻挡状态</source>
+        <target>차단 상태 자동 해제</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.AutoEndStatusesHelp" xml:space="preserve">
+        <source>切换技能组前，自动解除强力守护、以太复制等会阻止更换青魔法的自身状态。</source>
+        <target>강력 방어, 에테르 복사처럼 청마법 변경을 막는 자신의 상태를 적용 전에 자동으로 해제합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.OpenSpellbook" xml:space="preserve">
+        <source>应用后打开青魔法书</source>
+        <target>적용 후 청마도서 열기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.OpenSpellbookHelp" xml:space="preserve">
+        <source>技能组写入完成后，若青魔法书未打开则自动打开，便于立即查看或保存套装。</source>
+        <target>기술 세트 적용이 끝난 뒤 청마도서가 닫혀 있으면 자동으로 엽니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.MissingRequired" xml:space="preserve">
+        <source>缺少必需技能：{0}</source>
+        <target>필수 청마법 미습득: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.RequiredExcluded" xml:space="preserve">
+        <source>必需技能已被排除：{0}</source>
+        <target>필수 청마법이 제외됨: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.JumpOpenWorld" xml:space="preserve">
+        <source>前往野外学习（{0}）</source>
+        <target>필드 습득으로 이동 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Tab.Chosen" xml:space="preserve">
+        <source>已选技能</source>
+        <target>선택된 기술</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Tab.Missing" xml:space="preserve">
+        <source>缺失技能</source>
+        <target>미습득 기술</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Tab.Excluded" xml:space="preserve">
+        <source>已排除</source>
+        <target>제외된 기술</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.ReasonColumn" xml:space="preserve">
+        <source>选用说明</source>
+        <target>선택 이유</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.ActionColumn" xml:space="preserve">
+        <source>操作</source>
+        <target>동작</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Exclude" xml:space="preserve">
+        <source>排除</source>
+        <target>제외</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Restore" xml:space="preserve">
+        <source>恢复</source>
+        <target>복원</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Tag.Active" xml:space="preserve">
+        <source>已装配</source>
+        <target>장착 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Tag.Extra" xml:space="preserve">
+        <source>补位</source>
+        <target>보충</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Tag.Required" xml:space="preserve">
+        <source>必需</source>
+        <target>필수</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.StandInFor" xml:space="preserve">
+        <source>替代 {0}</source>
+        <target>{0} 대체</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.CoveredBy" xml:space="preserve">
+        <source>已由 {0} 替代</source>
+        <target>{0}(으)로 대체됨</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.NoMissingSpells" xml:space="preserve">
+        <source>当前配装所需技能均已学会</source>
+        <target>이 세트에 필요한 청마법을 모두 습득했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.NoExcluded" xml:space="preserve">
+        <source>当前没有已排除的青魔法</source>
+        <target>제외된 청마법이 없습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.OtherJobNotice" xml:space="preserve">
+        <source>当前职业并非青魔法师，只能编辑有效技能组的技能。如果想要保存热键栏上的青魔法设置，请将职业转换成青魔法师。</source>
+        <target>현재 청마도사가 아니므로 활성 기술 세트만 편집할 수 있습니다. 청마법이 등록된 단축바 정보를 저장하려면 청마도사로 직업을 변경하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Block.InCombat" xml:space="preserve">
+        <source>战斗中无法更改青魔法技能组</source>
+        <target>전투 중에는 청마법 세트를 변경할 수 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Block.Casting" xml:space="preserve">
+        <source>咏唱中无法更改青魔法技能组</source>
+        <target>시전 중에는 청마법 세트를 변경할 수 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Block.BetweenAreas" xml:space="preserve">
+        <source>切换区域时无法更改青魔法技能组</source>
+        <target>지역 이동 중에는 청마법 세트를 변경할 수 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Block.Cutscene" xml:space="preserve">
+        <source>过场动画中无法更改青魔法技能组</source>
+        <target>컷신 재생 중에는 청마법 세트를 변경할 수 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.Busy" xml:space="preserve">
+        <source>正在应用技能配装，请稍候</source>
+        <target>기술 세트를 적용하는 중입니다. 잠시 기다려 주세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.Cancelled" xml:space="preserve">
+        <source>已取消应用技能配装</source>
+        <target>기술 세트 적용이 취소되었습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.NoLearnedSpells" xml:space="preserve">
+        <source>没有可用于该配装的已学会青魔法</source>
+        <target>이 세트에 사용할 수 있는 습득 청마법이 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.AlreadyActive" xml:space="preserve">
+        <source>当前已装配：{0}</source>
+        <target>이미 적용 중입니다: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.Success" xml:space="preserve">
+        <source>已应用「{0}」（{1} 个技能）</source>
+        <target>"{0}" 적용 완료 ({1}개 기술)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.Failed" xml:space="preserve">
+        <source>无法访问技能管理器，应用配装失败</source>
+        <target>기술 관리자에 접근할 수 없어 세트 적용에 실패했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.Refused" xml:space="preserve">
+        <source>游戏拒绝了青魔法技能组变更，请检查当前状态或冷却</source>
+        <target>게임에서 청마법 세트 변경이 거부되었습니다. 현재 상태나 재사용 대기 시간을 확인하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.RefusedRetryEnd" xml:space="preserve">
+        <source>由于存在状态「{0}」，变更被拒绝；再次点击可尝试解除后应用</source>
+        <target>"{0}" 상태가 유지 중이라 변경이 거부되었습니다. 다시 클릭해 해제 후 재시도하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.RefusedWait" xml:space="preserve">
+        <source>由于存在状态「{0}」，变更被拒绝，请等待其结束后重试</source>
+        <target>"{0}" 상태가 유지 중이라 변경이 거부되었습니다. 상태가 끝난 뒤 다시 시도하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.WaitStatuses" xml:space="preserve">
+        <source>请等待以下状态结束：{0}</source>
+        <target>다음 상태가 끝날 때까지 기다려 주세요: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.StatusesActive" xml:space="preserve">
+        <source>存在阻挡状态，请先解除：{0}</source>
+        <target>차단 상태를 먼저 해제하세요: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.EndingStatuses" xml:space="preserve">
+        <source>正在解除状态：{0}</source>
+        <target>상태 해제 중: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.StatusTimeout" xml:space="preserve">
+        <source>等待状态解除超时：{0}</source>
+        <target>상태 해제 대기 시간 초과: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.CooldownTimeout" xml:space="preserve">
+        <source>等待技能冷却结束超时</source>
+        <target>기술 재사용 대기 시간 대기 초과</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.StatusFailed" xml:space="preserve">
+        <source>未能自动解除状态：{0}</source>
+        <target>상태 자동 해제 실패: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.WaitingCooldowns" xml:space="preserve">
+        <source>等待冷却结束：{0}</source>
+        <target>재사용 대기 시간 대기 중: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.RecastReminder" xml:space="preserve">
+        <source>此前自动解除了 {0}，如需使用请手动重新开启。</source>
+        <target>이전에 {0} 상태를 해제했습니다. 필요하면 직접 다시 켜 주세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.NotSlottedForRecast" xml:space="preserve">
+        <source>状态「{0}」需再次施放「{1}」解除，但该技能未装配</source>
+        <target>"{0}" 상태를 해제하려면 "{1}"을(를) 다시 사용해야 하지만 현재 장착되어 있지 않습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.RecastBlocked" xml:space="preserve">
+        <source>无法施放「{0}」解除状态：{1}</source>
+        <target>"{0}"을(를) 사용해 상태를 해제할 수 없습니다: {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Loadout.Apply.RecastFailed" xml:space="preserve">
+        <source>施放「{0}」解除状态失败</source>
+        <target>"{0}" 사용으로 상태 해제에 실패했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Vuln.Slow" xml:space="preserve">
+        <source>减速</source>
+        <target>둔화</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Vuln.Petrify" xml:space="preserve">
+        <source>石化、冻结</source>
+        <target>석화/빙결</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Vuln.Paralysis" xml:space="preserve">
+        <source>麻痹</source>
+        <target>마비</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Vuln.Interrupt" xml:space="preserve">
+        <source>咏唱中断</source>
+        <target>시전 중단</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Vuln.Blind" xml:space="preserve">
+        <source>失明</source>
+        <target>실명</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Vuln.Stun" xml:space="preserve">
+        <source>眩晕</source>
+        <target>기절</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Vuln.Sleep" xml:space="preserve">
+        <source>睡眠</source>
+        <target>수면</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Vuln.Bind" xml:space="preserve">
+        <source>止步</source>
+        <target>속박</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Vuln.Heavy" xml:space="preserve">
+        <source>加重</source>
+        <target>과중력</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Vuln.InstantDeath" xml:space="preserve">
+        <source>即死、比例伤害</source>
+        <target>즉사/백분율 피해</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.Solo.Name" xml:space="preserve">
+        <source>野外单刷</source>
+        <target>필드 솔로</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.Solo.Desc" xml:space="preserve">
+        <source>适合野外练级、刷怪与日常活动，兼顾生存、自疗与清怪效率。</source>
+        <target>필드 육성과 사냥에 맞춰 생존력, 자가 회복, 광역 처치 효율을 고루 갖춘 구성입니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.SoloDuty.Name" xml:space="preserve">
+        <source>单人副本（斗争本能）</source>
+        <target>솔로 임무 (투쟁 본능)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.SoloDuty.Desc" xml:space="preserve">
+        <source>围绕斗争本能与强力守护构建，适合单人解除限制攻略迷宫与青魔记录。</source>
+        <target>투쟁 본능과 강력 방어를 중심으로 솔로 조율 해제 공략과 청마도사 임무에 맞춘 구성입니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.DungeonTank.Name" xml:space="preserve">
+        <source>迷宫 · 防护</source>
+        <target>던전 · 방어 역할</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.DungeonTank.Desc" xml:space="preserve">
+        <source>面向迷宫挑战的防护职能配装，强化范围拉仇恨、冻结清怪与多层减伤。</source>
+        <target>던전 방어 역할용 구성으로, 광역 적개심 확보와 빙결 처치, 다중 피해 감소를 중시합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.DungeonHealer.Name" xml:space="preserve">
+        <source>迷宫 · 治疗</source>
+        <target>던전 · 회복 역할</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.DungeonHealer.Desc" xml:space="preserve">
+        <source>面向迷宫挑战的治疗职能配装，兼顾全队治疗、护盾驱散与小怪范围输出。</source>
+        <target>던전 회복 역할용 구성으로, 파티 회복·보호막·해제와 일반 몬스터 광역 화력을 겸비합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.DungeonDps.Name" xml:space="preserve">
+        <source>迷宫 · 进攻</source>
+        <target>던전 · 공격 역할</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.DungeonDps.Desc" xml:space="preserve">
+        <source>面向迷宫挑战的进攻职能配装，侧重冻结超振动清怪与范围爆发循环。</source>
+        <target>던전 공격 역할용 구성으로, 빙결+초진동 처치와 강력한 광역 폭발 화력에 집중합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.TrialTank.Name" xml:space="preserve">
+        <source>讨伐/大型任务 · 防护</source>
+        <target>토벌전/레이드 · 방어 역할</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.TrialTank.Desc" xml:space="preserve">
+        <source>面向首领战的防护职能配装，强化单体减伤、防死刑与团队增伤辅助。</source>
+        <target>보스전 방어 역할용 구성으로, 강공격 대비 피해 감소와 생존기, 보조 화력을 강화합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.TrialHealer.Name" xml:space="preserve">
+        <source>讨伐/大型任务 · 治疗</source>
+        <target>토벌전/레이드 · 회복 역할</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.TrialHealer.Desc" xml:space="preserve">
+        <source>面向首领战的治疗职能配装，优先全队团血、护盾减伤、复活与驱散。</source>
+        <target>보스전 회복 역할용 구성으로, 파티 회복·보호막·피해 감소·부활·해제를 우선합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.TrialDps.Name" xml:space="preserve">
+        <source>讨伐/大型任务 · 进攻</source>
+        <target>토벌전/레이드 · 공격 역할</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.TrialDps.Desc" xml:space="preserve">
+        <source>面向首领战的进攻职能配装，围绕月之笛爆发窗口最大化单体输出。</source>
+        <target>보스전 공격 역할용 구성으로, 달의 피리 폭발 구간을 중심으로 단일 화력을 극대화합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.Carnivale.StageDesc" xml:space="preserve">
+        <source>按本关卡机制与敌人弱点优先编入必需与推荐技能，空余槽位以通用技能补齐。</source>
+        <target>이 단계의 기믹과 적 약점에 맞춰 필수·추천 기술을 우선 배치하고, 남은 칸을 범용 기술로 채웁니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Profile.Carnivale.GeneralDesc" xml:space="preserve">
+        <source>该关卡无固定必需技能，使用通用假面狂欢输出、控制与属性技能组合。</source>
+        <target>고정 필수 기술이 없는 단계입니다. 가면 무투회 범용 화력·제어·속성 기술 조합을 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.TankStanceSurvival" xml:space="preserve">
+        <source>强力守护姿态，大幅减伤提高生存</source>
+        <target>강력 방어 태세로 피해 감소 및 생존력 확보</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.TankStanceBasicInstinct" xml:space="preserve">
+        <source>配合斗争本能抵消伤害惩罚，保留高额减伤</source>
+        <target>투쟁 본능과 함께 피해 감소 패널티를 상쇄하며 방어 효과 유지</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.TankStance" xml:space="preserve">
+        <source>防护姿态，提供减伤与高额仇恨</source>
+        <target>피해 감소와 높은 적개심을 얻는 방어 태세</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.MeleeFillerMighty" xml:space="preserve">
+        <source>强力守护下威力提升的高效近战填充</source>
+        <target>강력 방어 상태에서 위력이 올라가는 근접 기본 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.RangedFiller" xml:space="preserve">
+        <source>常规远程填充输出技能</source>
+        <target>기본 원거리 채우기 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.RangedPull" xml:space="preserve">
+        <source>远程开怪与常规填充技能</source>
+        <target>원거리 풀링 및 기본 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.WhiteWind" xml:space="preserve">
+        <source>白风群体瞬间抬血，同时提供高仇恨</source>
+        <target>하얀 바람으로 즉시 광역 회복 및 높은 적개심 확보</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.SingleHeal" xml:space="preserve">
+        <source>单体常规治疗技能</source>
+        <target>안정적인 단일 회복 기술</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.SelfHeal" xml:space="preserve">
+        <source>自我急救回血技能</source>
+        <target>강력한 자가 회복 기술</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.EmergencyHeal" xml:space="preserve">
+        <source>紧急情况下的全队瞬间抬血</source>
+        <target>위급 상황용 파티 즉시 회복</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.AreaPack" xml:space="preserve">
+        <source>群怪清理范围伤害技能</source>
+        <target>무리 처치용 광역 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.AreaAggro" xml:space="preserve">
+        <source>群体伤害并建立范围仇恨</source>
+        <target>광역 피해와 함께 적개심 확보</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.FrontalArea" xml:space="preserve">
+        <source>前方扇形范围伤害技能</source>
+        <target>전방 부채꼴 광역 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.GroundArea" xml:space="preserve">
+        <source>范围伤害与持续灼烧/脱手输出</source>
+        <target>광역 피해 및 지속·즉발 범위 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.FreezeSetup" xml:space="preserve">
+        <source>范围冻结起手，配合超振动清场</source>
+        <target>초진동 연계용 광역 빙결 시작기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.Ultravibration" xml:space="preserve">
+        <source>超振动立即击杀处于冻结状态的小怪</source>
+        <target>초진동으로 빙결된 일반 몬스터 즉시 처치</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.AreaParalyze" xml:space="preserve">
+        <source>范围雷属性伤害并附加麻痹控制</source>
+        <target>마비 제어 효과가 있는 광역 번개 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.LineSetupMustard" xml:space="preserve">
+        <source>直线范围伤害并附加轻度麻痹，强化芥末爆弹</source>
+        <target>직선 광역으로 경미한 마비를 걸어 겨자 폭탄 강화</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.MustardBomb" xml:space="preserve">
+        <source>芥末爆弹范围伤害，对轻度麻痹目标附加高额持续伤害</source>
+        <target>경미한 마비 대상에게 높은 지속 피해를 주는 겨자 폭탄</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.ChanneledFrontal" xml:space="preserve">
+        <source>引导型前方高爆发范围伤害</source>
+        <target>전방 집중형 고화력 광역 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.BigAreaCooldown" xml:space="preserve">
+        <source>高威力长冷却范围能力技爆发</source>
+        <target>고위력 긴 재사용 대기 시간 광역 폭발기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.BigChanneledCooldown" xml:space="preserve">
+        <source>引导型长冷却高威力爆发技能</source>
+        <target>고위력 집중형 긴 재사용 폭발기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.BigDamageCooldown" xml:space="preserve">
+        <source>高威力范围能力技爆发伤害</source>
+        <target>고위력 광역 재사용 화력기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.AreaCooldown" xml:space="preserve">
+        <source>范围能力技补充输出</source>
+        <target>화력을 보강하는 광역 재사용 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.BoostMagic" xml:space="preserve">
+        <source>强化下一次魔法技能威力</source>
+        <target>다음 마법 기술의 위력 강화</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.BoostPhysical" xml:space="preserve">
+        <source>强化下一次物理技能威力</source>
+        <target>다음 물리 기술의 위력 강화</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.Tingle" xml:space="preserve">
+        <source>哔哩哔哩附加增伤，提高下一次物理攻击威力</source>
+        <target>찌릿찌릿으로 다음 물리 공격 위력 강화</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.StackingCharges" xml:space="preserve">
+        <source>连续叠加增伤的多层爆发技能</source>
+        <target>연속 사용으로 위력이 중첩되는 폭발기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.StackingCooldown" xml:space="preserve">
+        <source>可叠加层数的高威力能力技</source>
+        <target>중첩을 쌓는 고위력 재사용 기술</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.MultiHitSingle" xml:space="preserve">
+        <source>单体多段高威力输出技能</source>
+        <target>단일 대상 다단 고위력 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.StrongSingleCooldown" xml:space="preserve">
+        <source>单体高威力短冷却输出技能</source>
+        <target>짧은 재사용 대기 시간의 단일 고위력 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.GapCloserBurst" xml:space="preserve">
+        <source>突进近身并造成范围爆发伤害</source>
+        <target>돌진과 광역 폭발 피해를 겸하는 이동기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.HeavyPhysical" xml:space="preserve">
+        <source>高威力物理爆发（适合配合口笛与哔哩哔哩）</source>
+        <target>호루라기·찌릿찌릿과 궁합이 좋은 고위력 물리 폭발기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.EmergencyMitigation" xml:space="preserve">
+        <source>高额紧急减伤与防击退，应对致命机制</source>
+        <target>치명적인 기믹과 밀쳐내기를 버티는 긴급 강감소기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.Dash" xml:space="preserve">
+        <source>快速位移躲避范围机制</source>
+        <target>기믹 회피용 빠른 이동기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.Interrupt" xml:space="preserve">
+        <source>瞬发咏唱中断技能</source>
+        <target>적 시전을 즉시 끊는 시전 중단 기술</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.EarlyLineArea" xml:space="preserve">
+        <source>前期即可获取的直线范围输出</source>
+        <target>초반부터 쓸 수 있는 직선 광역 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.LongDot" xml:space="preserve">
+        <source>永久持续伤害，适合首领长线战斗</source>
+        <target>장기 보스전에 유리한 영구 지속 피해</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.Dot" xml:space="preserve">
+        <source>持续伤害技能，稳定提高总输出</source>
+        <target>꾸준한 화력을 내는 지속 피해 기술</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.DotCooldown" xml:space="preserve">
+        <source>长冷却高额持续伤害爆发</source>
+        <target>고위력 긴 재사용 지속 피해 폭발기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.BasicInstinct" xml:space="preserve">
+        <source>斗争本能：单人副本大幅增伤加速，消除强力守护惩罚</source>
+        <target>투쟁 본능: 솔로 임무에서 화력·속도 대폭 강화 및 강력 방어 패널티 제거</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.Devour" xml:space="preserve">
+        <source>捕食：提高最大体力并恢复自身血量</source>
+        <target>포식: 최대 HP 증가 및 자가 회복</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.ChelonianGate" xml:space="preserve">
+        <source>玄结界：高额减伤并蓄力触发反击</source>
+        <target>현무 결계: 높은 피해 감소와 반격 연계</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.MimicTank" xml:space="preserve">
+        <source>以太复制（防护）：强化减伤与防护技能效果</source>
+        <target>에테르 복사(방어): 방어 및 피해 감소 기술 강화</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.MimicHealer" xml:space="preserve">
+        <source>以太复制（治疗）：强化治疗与护盾技能效果</source>
+        <target>에테르 복사(회복): 회복 및 보호막 기술 강화</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.MimicDps" xml:space="preserve">
+        <source>以太复制（进攻）：提高暴击与直击率</source>
+        <target>에테르 복사(공격): 극대화 및 직격 확률 증가</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.DamageReduction" xml:space="preserve">
+        <source>高额自身减伤技能</source>
+        <target>높은 배율의 자가 피해 감소기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.DefensiveCooldown" xml:space="preserve">
+        <source>常规防御减伤能力技</source>
+        <target>안정적인 방어 피해 감소기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.Evasion" xml:space="preserve">
+        <source>提高闪避率以减少普攻承伤</source>
+        <target>회피율을 높여 받는 피해 감소</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.WeakenEnemies" xml:space="preserve">
+        <source>降低敌人伤害并附加多种弱化状态</source>
+        <target>적 공격력을 낮추고 여러 약화 효과 부여</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.PullTarget" xml:space="preserve">
+        <source>远程拉拽单个目标并附加眩晕</source>
+        <target>먼 대상을 끌어당기고 기절 부여</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.Raise" xml:space="preserve">
+        <source>复活无法战斗的队友</source>
+        <target>전투불능 파티원 부활</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.Cleanse" xml:space="preserve">
+        <source>群体治疗并解除可驱散的弱化状态</source>
+        <target>광역 회복과 동시에 해제 가능한 약화 효과 제거</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.PartyRegen" xml:space="preserve">
+        <source>为全队提供持续恢复效果</source>
+        <target>파티 전체 지속 회복 부여</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.PartyBarrier" xml:space="preserve">
+        <source>为全队附加伤害吸收护盾</source>
+        <target>파티 전체 피해 흡수 보호막 부여</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.PartyHeal" xml:space="preserve">
+        <source>群体直接治疗技能</source>
+        <target>파티 전체 직접 회복</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.TankMitigation" xml:space="preserve">
+        <source>为单个队友提供高额减伤</source>
+        <target>방어 역할 등 아군 단일 피해 감소 부여</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.WeakenRestoreMp" xml:space="preserve">
+        <source>降低敌人魔法伤害并恢复自身魔力</source>
+        <target>적 마법 피해를 줄이며 MP 회복</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.DamageTakenUp" xml:space="preserve">
+        <source>提高目标受到的伤害</source>
+        <target>대상이 받는 피해 증가</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.MagicDamageUp" xml:space="preserve">
+        <source>提高目标受到的魔法伤害</source>
+        <target>대상이 받는 마법 피해 증가</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.MoonFlute" xml:space="preserve">
+        <source>月之笛：爆发窗口大幅增伤</source>
+        <target>달의 피리: 폭발 구간 화력 대폭 강화</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.Stun" xml:space="preserve">
+        <source>施加眩晕打断并控制敌人</source>
+        <target>기절로 적 행동 제어 및 방해</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.ElementLightning" xml:space="preserve">
+        <source>雷属性攻击，克制弱雷敌人</source>
+        <target>번개 약점에 유리한 번개 속성 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.ElementFire" xml:space="preserve">
+        <source>火属性攻击，克制弱火敌人</source>
+        <target>불 약점에 유리한 불 속성 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.ElementIce" xml:space="preserve">
+        <source>冰属性攻击，克制弱冰敌人</source>
+        <target>얼음 약점에 유리한 얼음 속성 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.ElementEarth" xml:space="preserve">
+        <source>土属性攻击，克制弱土敌人</source>
+        <target>땅 약점에 유리한 땅 속성 공격</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.CarnivaleRequired" xml:space="preserve">
+        <source>假面狂欢本关必需技能</source>
+        <target>이 가면 무투회 단계 필수 기술</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.CarnivaleRequiredAny" xml:space="preserve">
+        <source>假面狂欢本关必需（备选其一）</source>
+        <target>이 단계 필수 (후보 중 하나 선택)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.CarnivaleRequiredExample" xml:space="preserve">
+        <source>假面狂欢本关必需技能示例</source>
+        <target>이 단계 필수 기술 예시</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.CarnivaleRecommended" xml:space="preserve">
+        <source>假面狂欢本关推荐技能</source>
+        <target>이 가면 무투회 단계 추천 기술</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.CarnivaleRecommendedAny" xml:space="preserve">
+        <source>假面狂欢本关推荐（备选其一）</source>
+        <target>이 단계 추천 (후보 중 하나 선택)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoBlueMage.Why.CarnivaleRecommendedExample" xml:space="preserve">
+        <source>假面狂欢本关推荐技能示例</source>
+        <target>이 단계 추천 기술 예시</target>
       </trans-unit>
     </body>
   </file>
