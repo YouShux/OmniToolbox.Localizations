@@ -15320,6 +15320,10 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>下载</source>
         <target>下載</target>
       </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Action.Restore" xml:space="preserve">
+        <source>复原</source>
+        <target>復原</target>
+      </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.Column.Actions" xml:space="preserve">
         <source>操作</source>
         <target>操作</target>
@@ -15335,14 +15339,6 @@ Mount（坐騎）、Retainer（雇員）等。</target>
       <trans-unit id="Feature.HighResolutionUI.Column.Status" xml:space="preserve">
         <source>状态</source>
         <target>狀態</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.EnableCustomFont" xml:space="preserve">
-        <source>启用自定义游戏字体</source>
-        <target>啟用自定義游戲字體</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.EnableCustomFont.Help" xml:space="preserve">
-        <source>按需下载并启用 AtmoOmen/FFXIVFonts 字体模组或导入本地 .ttmp2 字体包，无需重启游戏即可热切换原生界面字体。插件本体不内置任何字体文件。</source>
-        <target>按需下載并啟用 AtmoOmen/FFXIVFonts 字體模組或導入本地 .ttmp2 字體包，無需重啟游戲即可熱切換原生界面字體。插件本體不內置任何字體文件。</target>
       </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.Error.AtlasLimitExceeded" xml:space="preserve">
         <source>字体包图集数量（{0}）超出客户端上限（{1}），已拒绝加载以防止崩溃。</source>
@@ -15371,14 +15367,6 @@ Mount（坐騎）、Retainer（雇員）等。</target>
       <trans-unit id="Feature.HighResolutionUI.Error.PathTooLong" xml:space="preserve">
         <source>字体解压路径长度超过游戏文件描述符 260 字符上限。</source>
         <target>字體解壓路徑長度超過游戲文件描述符 260 字符上限。</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.ExcludeNamePlate" xml:space="preserve">
-        <source>跳过名牌文本</source>
-        <target>跳過名牌文本</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.ExcludeNamePlate.Help" xml:space="preserve">
-        <source>保持头顶名牌原有的固定字号策略，避免拉远或拉近镜头时名牌文字因跨字号档位产生粗细跳变。</source>
-        <target>保持頭頂名牌原有的固定字號策略，避免拉遠或拉近鏡頭時名牌文字因跨字號檔位產生粗細跳變。</target>
       </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.ImportDialogTitle" xml:space="preserve">
         <source>选择字体模组包 (.ttmp2)</source>
@@ -15448,14 +15436,6 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>Source Han Sans SC Bold（思源黑体 Bold）</source>
         <target>Source Han Sans SC Bold（思源黑體 Bold）</target>
       </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.RestoreDefaultFont" xml:space="preserve">
-        <source>恢复默认字体</source>
-        <target>恢復默認字體</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.RestoreDefaultFont.Help" xml:space="preserve">
-        <source>立即停用自定义字体重定向并重载游戏原生字库。</source>
-        <target>立即停用自定義字體重定向并重載游戲原生字庫。</target>
-      </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.SectionFont" xml:space="preserve">
         <source>字体切换</source>
         <target>字體切換</target>
@@ -15468,41 +15448,13 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>FFXIVFonts 在线</source>
         <target>FFXIVFonts 在線</target>
       </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusFontActive" xml:space="preserve">
-        <source>{0}（{1} 个文件）</source>
-        <target>{0}（{1} 個文件）</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusFontDefault" xml:space="preserve">
-        <source>游戏默认字体</source>
-        <target>游戲默認字體</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusFontMissing" xml:space="preserve">
-        <source>所选字体包不存在，请重新下载或导入</source>
-        <target>所選字體包不存在，請重新下載或導入</target>
-      </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.StatusFontReloading" xml:space="preserve">
         <source>正在重载字体...</source>
         <target>正在重載字體...</target>
       </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusIconDetail" xml:space="preserve">
-        <source>2x 高清（当前 {0} 个高清图标，本次热升级 {1} 个，16x 各向异性）</source>
-        <target>2x 高清（當前 {0} 個高清圖標，本次熱升級 {1} 個，16x 各向異性）</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusOff" xml:space="preserve">
-        <source>已关闭</source>
-        <target>已關閉</target>
-      </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.StatusPenumbraConflict" xml:space="preserve">
         <source>检测到 Penumbra 已接管游戏字体路径，内置字体文件重定向已自动避让以避免字形图集混用。</source>
         <target>檢測到 Penumbra 已接管游戲字體路徑，內置字體文件重定向已自動避讓以避免字形圖集混用。</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusSummary" xml:space="preserve">
-        <source>文本高清：{0}  |  图标与采样：{1}  |  字体：{2}</source>
-        <target>文本高清：{0}  |  圖標與采樣：{1}  |  字體：{2}</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusTextDetail" xml:space="preserve">
-        <source>已启用（已处理 {0} 个节点）</source>
-        <target>已啟用（已處理 {0} 個節點）</target>
       </trans-unit>
       <trans-unit id="Feature.HotbarAdjustments.BackgroundOpacity" xml:space="preserve">
         <source>背景不透明度</source>

@@ -26497,61 +26497,17 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>提升游戏原生界面文本与图标清晰度，并支持按需下载与热切换游戏字体。</source>
         <target>게임 기본 UI의 텍스트와 아이콘 선명도를 높이고, 필요 시 폰트 다운로드 및 실시간 전환을 지원합니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusSummary" xml:space="preserve">
-        <source>文本高清：{0}  |  图标与采样：{1}  |  字体：{2}</source>
-        <target>텍스트 고해상도: {0}  |  아이콘 및 샘플링: {1}  |  폰트: {2}</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusOff" xml:space="preserve">
-        <source>已关闭</source>
-        <target>꺼짐</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusTextDetail" xml:space="preserve">
-        <source>已启用（已处理 {0} 个节点）</source>
-        <target>활성화됨 ({0}개 노드 처리됨)</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusIconDetail" xml:space="preserve">
-        <source>2x 高清（当前 {0} 个高清图标，本次热升级 {1} 个，16x 各向异性）</source>
-        <target>2x 고해상도 (현재 고해상도 아이콘 {0}개, 실시간 업그레이드 {1}개, 16x 이방성)</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusFontDefault" xml:space="preserve">
-        <source>游戏默认字体</source>
-        <target>게임 기본 폰트</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusFontActive" xml:space="preserve">
-        <source>{0}（{1} 个文件）</source>
-        <target>{0} ({1}개 파일)</target>
-      </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.StatusFontReloading" xml:space="preserve">
         <source>正在重载字体...</source>
         <target>폰트 다시 불러오는 중...</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusFontMissing" xml:space="preserve">
-        <source>所选字体包不存在，请重新下载或导入</source>
-        <target>선택한 폰트 팩이 없습니다. 다시 다운로드하거나 가져오세요</target>
       </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.StatusPenumbraConflict" xml:space="preserve">
         <source>检测到 Penumbra 已接管游戏字体路径，内置字体文件重定向已自动避让以避免字形图集混用。</source>
         <target>Penumbra가 이미 게임 폰트 경로를 대체하고 있어 글리프 아틀라스 충돌을 방지하기 위해 내장 폰트 리디렉션을 자동으로 중단했습니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.ExcludeNamePlate" xml:space="preserve">
-        <source>跳过名牌文本</source>
-        <target>이름표 텍스트 제외</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.ExcludeNamePlate.Help" xml:space="preserve">
-        <source>保持头顶名牌原有的固定字号策略，避免拉远或拉近镜头时名牌文字因跨字号档位产生粗细跳变。</source>
-        <target>머리 위 이름표의 고정 폰트 크기 정책을 유지하여 카메라 거리를 조절할 때 글자 굵기가 급격히 변하는 현상을 방지합니다.</target>
-      </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.SectionFont" xml:space="preserve">
         <source>字体切换</source>
         <target>폰트 전환</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.EnableCustomFont" xml:space="preserve">
-        <source>启用自定义游戏字体</source>
-        <target>사용자 지정 게임 폰트 사용</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.EnableCustomFont.Help" xml:space="preserve">
-        <source>按需下载并启用 AtmoOmen/FFXIVFonts 字体模组或导入本地 .ttmp2 字体包，无需重启游戏即可热切换原生界面字体。插件本体不内置任何字体文件。</source>
-        <target>AtmoOmen/FFXIVFonts 폰트 팩을 필요할 때 다운로드하거나 로컬 .ttmp2 폰트 팩을 가져와 재시작 없이 게임 UI 폰트를 즉시 전환합니다. 플러그인 본체에는 폰트 파일이 내장되어 있지 않습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.ImportLocalPack" xml:space="preserve">
         <source>导入本地 .ttmp2</source>
@@ -26572,14 +26528,6 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.HighResolutionUI.OpenFontRepo.Help" xml:space="preserve">
         <source>在浏览器中打开 AtmoOmen/FFXIVFonts 仓库主页查看字体预览图与字重说明。</source>
         <target>브라우저에서 AtmoOmen/FFXIVFonts 저장소 홈페이지를 열어 폰트 미리보기와 굵기 설명을 확인합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.RestoreDefaultFont" xml:space="preserve">
-        <source>恢复默认字体</source>
-        <target>기본 폰트 복원</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.RestoreDefaultFont.Help" xml:space="preserve">
-        <source>立即停用自定义字体重定向并重载游戏原生字库。</source>
-        <target>사용자 지정 폰트 리디렉션을 즉시 중단하고 게임 기본 폰트를 다시 불러옵니다.</target>
       </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.Column.Name" xml:space="preserve">
         <source>字体名称</source>
@@ -26640,6 +26588,10 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.HighResolutionUI.Action.Apply" xml:space="preserve">
         <source>应用</source>
         <target>적용</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Action.Restore" xml:space="preserve">
+        <source>复原</source>
+        <target>복원</target>
       </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.Action.Delete" xml:space="preserve">
         <source>删除</source>

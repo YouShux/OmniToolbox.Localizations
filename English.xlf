@@ -26497,61 +26497,17 @@ For example, if you have already crafted "Sanctified Water" in the Crafting Log,
         <source>提升游戏原生界面文本与图标清晰度，并支持按需下载与热切换游戏字体。</source>
         <target>Sharpen native UI text and icons, with on-demand font downloads and live game font switching.</target>
       </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusSummary" xml:space="preserve">
-        <source>文本高清：{0}  |  图标与采样：{1}  |  字体：{2}</source>
-        <target>HD Text: {0}  |  Icons &amp; Sampling: {1}  |  Font: {2}</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusOff" xml:space="preserve">
-        <source>已关闭</source>
-        <target>Off</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusTextDetail" xml:space="preserve">
-        <source>已启用（已处理 {0} 个节点）</source>
-        <target>Active ({0} nodes sharpened)</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusIconDetail" xml:space="preserve">
-        <source>2x 高清（当前 {0} 个高清图标，本次热升级 {1} 个，16x 各向异性）</source>
-        <target>2x HD ({0} HD icons active, {1} upgraded live, 16x AF)</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusFontDefault" xml:space="preserve">
-        <source>游戏默认字体</source>
-        <target>Game Default Font</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusFontActive" xml:space="preserve">
-        <source>{0}（{1} 个文件）</source>
-        <target>{0} ({1} files)</target>
-      </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.StatusFontReloading" xml:space="preserve">
         <source>正在重载字体...</source>
         <target>Reloading fonts...</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.StatusFontMissing" xml:space="preserve">
-        <source>所选字体包不存在，请重新下载或导入</source>
-        <target>Selected font pack is missing; please download or import it again</target>
       </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.StatusPenumbraConflict" xml:space="preserve">
         <source>检测到 Penumbra 已接管游戏字体路径，内置字体文件重定向已自动避让以避免字形图集混用。</source>
         <target>Penumbra is currently overriding game font paths. Built-in font redirection has stepped aside automatically to prevent mixed glyph atlases.</target>
       </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.ExcludeNamePlate" xml:space="preserve">
-        <source>跳过名牌文本</source>
-        <target>Skip Nameplate Text</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.ExcludeNamePlate.Help" xml:space="preserve">
-        <source>保持头顶名牌原有的固定字号策略，避免拉远或拉近镜头时名牌文字因跨字号档位产生粗细跳变。</source>
-        <target>Preserves the fixed font tier on overhead nameplates to prevent sudden glyph weight shifts when zooming the camera.</target>
-      </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.SectionFont" xml:space="preserve">
         <source>字体切换</source>
         <target>Font Switching</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.EnableCustomFont" xml:space="preserve">
-        <source>启用自定义游戏字体</source>
-        <target>Enable Custom Game Font</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.EnableCustomFont.Help" xml:space="preserve">
-        <source>按需下载并启用 AtmoOmen/FFXIVFonts 字体模组或导入本地 .ttmp2 字体包，无需重启游戏即可热切换原生界面字体。插件本体不内置任何字体文件。</source>
-        <target>Download and apply font packs from AtmoOmen/FFXIVFonts on demand or import a local .ttmp2 pack to live-switch native UI fonts without restarting. No font files are bundled inside Omni.</target>
       </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.ImportLocalPack" xml:space="preserve">
         <source>导入本地 .ttmp2</source>
@@ -26572,14 +26528,6 @@ For example, if you have already crafted "Sanctified Water" in the Crafting Log,
       <trans-unit id="Feature.HighResolutionUI.OpenFontRepo.Help" xml:space="preserve">
         <source>在浏览器中打开 AtmoOmen/FFXIVFonts 仓库主页查看字体预览图与字重说明。</source>
         <target>Open the AtmoOmen/FFXIVFonts repository in your browser to view font previews and weight details.</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.RestoreDefaultFont" xml:space="preserve">
-        <source>恢复默认字体</source>
-        <target>Restore Default Font</target>
-      </trans-unit>
-      <trans-unit id="Feature.HighResolutionUI.RestoreDefaultFont.Help" xml:space="preserve">
-        <source>立即停用自定义字体重定向并重载游戏原生字库。</source>
-        <target>Immediately disable custom font redirection and reload the game's original fonts.</target>
       </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.Column.Name" xml:space="preserve">
         <source>字体名称</source>
@@ -26640,6 +26588,10 @@ For example, if you have already crafted "Sanctified Water" in the Crafting Log,
       <trans-unit id="Feature.HighResolutionUI.Action.Apply" xml:space="preserve">
         <source>应用</source>
         <target>Apply</target>
+      </trans-unit>
+      <trans-unit id="Feature.HighResolutionUI.Action.Restore" xml:space="preserve">
+        <source>复原</source>
+        <target>Restore</target>
       </trans-unit>
       <trans-unit id="Feature.HighResolutionUI.Action.Delete" xml:space="preserve">
         <source>删除</source>
