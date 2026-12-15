@@ -15847,6 +15847,18 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWindowClosed" xml:space="preserve">
         <source>等待下次报名开放（倒计时 {0}）</source>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGates" xml:space="preserve">
+        <source>等待期间执行金碟机遇任务（XSZToolbox）</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGatesHelp" xml:space="preserve">
+        <source>仅在官方锦标赛未开放的等待期间自动启动 XSZToolbox 的金碟机遇任务，并沿用你在 XSZToolbox 中的小游戏配置。开赛前 3 分钟会自动停止；若此时仍在机遇任务副本中，会等待自然出本或手动退本后再继续报名。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGatesUnavailable" xml:space="preserve">
+        <source>未检测到已就绪的 XSZToolbox，等待期间将保持原地待机。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGatesRunning" xml:space="preserve">
+        <source>金碟机遇任务：运行中（开赛前 3 分钟自动停止）</source>
+      </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentCompleted" xml:space="preserve">
         <source>完成场次</source>
       </trans-unit>
@@ -15870,6 +15882,9 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_window" xml:space="preserve">
         <source>等待下一场官方锦标赛报名开放</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_duty_exit" xml:space="preserve">
+        <source>等待离开当前副本后报名官方锦标赛</source>
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_queue" xml:space="preserve">
         <source>等待官方锦标赛匹配确认</source>

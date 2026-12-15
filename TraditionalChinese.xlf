@@ -10074,6 +10074,10 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <source>等待目标 NPC 出现</source>
         <target>等待目標 NPC 出現</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_duty_exit" xml:space="preserve">
+        <source>等待离开当前副本后报名官方锦标赛</source>
+        <target>等待離開當前副本后報名官方錦標賽</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_queue" xml:space="preserve">
         <source>等待官方锦标赛匹配确认</source>
         <target>等待官方錦標賽匹配確認</target>
@@ -10205,6 +10209,22 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
       <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentRules" xml:space="preserve">
         <source>本场规则</source>
         <target>本場規則</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGates" xml:space="preserve">
+        <source>等待期间执行金碟机遇任务（XSZToolbox）</source>
+        <target>等待期間執行金碟機遇任務（XSZToolbox）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGatesHelp" xml:space="preserve">
+        <source>仅在官方锦标赛未开放的等待期间自动启动 XSZToolbox 的金碟机遇任务，并沿用你在 XSZToolbox 中的小游戏配置。开赛前 3 分钟会自动停止；若此时仍在机遇任务副本中，会等待自然出本或手动退本后再继续报名。</source>
+        <target>僅在官方錦標賽未開放的等待期間自動啟動 XSZToolbox 的金碟機遇任務，并沿用你在 XSZToolbox 中的小游戲配置。開賽前 3 分鐘會自動停止；若此時仍在機遇任務副本中，會等待自然出本或手動退本后再繼續報名。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGatesRunning" xml:space="preserve">
+        <source>金碟机遇任务：运行中（开赛前 3 分钟自动停止）</source>
+        <target>金碟機遇任務：運行中（開賽前 3 分鐘自動停止）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGatesUnavailable" xml:space="preserve">
+        <source>未检测到已就绪的 XSZToolbox，等待期间将保持原地待机。</source>
+        <target>未檢測到已就緒的 XSZToolbox，等待期間將保持原地待機。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWindowClosed" xml:space="preserve">
         <source>等待下次报名开放（倒计时 {0}）</source>

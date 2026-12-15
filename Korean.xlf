@@ -23863,6 +23863,22 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>等待下次报名开放（倒计时 {0}）</source>
         <target>다음 참가 신청 시작까지 {0}</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGates" xml:space="preserve">
+        <source>等待期间执行金碟机遇任务（XSZToolbox）</source>
+        <target>대기 중 골드 소서 돌발 게임 실행 (XSZToolbox)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGatesHelp" xml:space="preserve">
+        <source>仅在官方锦标赛未开放的等待期间自动启动 XSZToolbox 的金碟机遇任务，并沿用你在 XSZToolbox 中的小游戏配置。开赛前 3 分钟会自动停止；若此时仍在机遇任务副本中，会等待自然出本或手动退本后再继续报名。</source>
+        <target>공식 토너먼트 개최 대기 중에만 기존 XSZToolbox 설정 그대로 골드 소서 돌발 게임 자동화를 시작합니다. 참가 신청 3분 전에 자동 중지되며, 돌발 게임 인스턴스 안에 남아 있으면 자연 퇴장 또는 수동 퇴장 후 신청을 진행합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGatesUnavailable" xml:space="preserve">
+        <source>未检测到已就绪的 XSZToolbox，等待期间将保持原地待机。</source>
+        <target>사용 가능한 XSZToolbox가 감지되지 않아 대기 중에는 제자리에서 대기합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGatesRunning" xml:space="preserve">
+        <source>金碟机遇任务：运行中（开赛前 3 分钟自动停止）</source>
+        <target>골드 소서 돌발 게임: 실행 중 (시작 3분 전 자동 중지)</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentCompleted" xml:space="preserve">
         <source>完成场次</source>
         <target>완료한 토너먼트</target>
@@ -23894,6 +23910,10 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_window" xml:space="preserve">
         <source>等待下一场官方锦标赛报名开放</source>
         <target>다음 공식 토너먼트 참가 신청 시작을 기다리는 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_duty_exit" xml:space="preserve">
+        <source>等待离开当前副本后报名官方锦标赛</source>
+        <target>현재 임무에서 퇴장한 뒤 공식 토너먼트에 신청합니다</target>
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_queue" xml:space="preserve">
         <source>等待官方锦标赛匹配确认</source>

@@ -23863,6 +23863,22 @@ The game does not track first wins for Lewena or the 8 tournament opponents, so 
         <source>等待下次报名开放（倒计时 {0}）</source>
         <target>Next Registration Window in {0}</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGates" xml:space="preserve">
+        <source>等待期间执行金碟机遇任务（XSZToolbox）</source>
+        <target>Run Gold Saucer GATEs while waiting (XSZToolbox)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGatesHelp" xml:space="preserve">
+        <source>仅在官方锦标赛未开放的等待期间自动启动 XSZToolbox 的金碟机遇任务，并沿用你在 XSZToolbox 中的小游戏配置。开赛前 3 分钟会自动停止；若此时仍在机遇任务副本中，会等待自然出本或手动退本后再继续报名。</source>
+        <target>Automatically starts XSZToolbox Gold Saucer GATEs only while waiting for the next Open Tournament window, using your existing XSZToolbox settings. Stops 3 minutes before registration opens; if still inside a GATE instance, waits for you to exit naturally or manually before registering.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGatesUnavailable" xml:space="preserve">
+        <source>未检测到已就绪的 XSZToolbox，等待期间将保持原地待机。</source>
+        <target>Ready XSZToolbox plugin not detected; will wait in place during downtime.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentWaitGatesRunning" xml:space="preserve">
+        <source>金碟机遇任务：运行中（开赛前 3 分钟自动停止）</source>
+        <target>Gold Saucer GATEs: Running (stops 3 min before open)</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.OpenTournamentCompleted" xml:space="preserve">
         <source>完成场次</source>
         <target>Tournaments Completed</target>
@@ -23894,6 +23910,10 @@ The game does not track first wins for Lewena or the 8 tournament opponents, so 
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_window" xml:space="preserve">
         <source>等待下一场官方锦标赛报名开放</source>
         <target>Waiting for the next Open Tournament registration window</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_duty_exit" xml:space="preserve">
+        <source>等待离开当前副本后报名官方锦标赛</source>
+        <target>Waiting to leave the current duty before registering for Open Tournament</target>
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.waiting_open_tournament_queue" xml:space="preserve">
         <source>等待官方锦标赛匹配确认</source>
