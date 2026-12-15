@@ -16044,6 +16044,18 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>即刻传送</source>
         <target>即刻傳送</target>
       </trans-unit>
+      <trans-unit id="Feature.InterruptibleCastHighlight.HighlightCastBar" xml:space="preserve">
+        <source>咏唱条脉冲动画</source>
+        <target>詠唱條脈沖動畫</target>
+      </trans-unit>
+      <trans-unit id="Feature.InterruptibleCastHighlight.HighlightHotbarAction" xml:space="preserve">
+        <source>高亮热键栏打断技能</source>
+        <target>高亮熱鍵欄打斷技能</target>
+      </trans-unit>
+      <trans-unit id="Feature.InterruptibleCastHighlight.OnlyWhenReady" xml:space="preserve">
+        <source>仅技能就绪时提示</source>
+        <target>僅技能就緒時提示</target>
+      </trans-unit>
       <trans-unit id="Feature.InvulnerableMode.Description" xml:space="preserve">
         <source>使用指令切换无敌模式，期间无法使用技能和传送。</source>
         <target>使用指令切換無敵模式，期間無法使用技能和傳送。</target>
@@ -16151,6 +16163,18 @@ Mount（坐騎）、Retainer（雇員）等。</target>
       <trans-unit id="Feature.LandLotteryCountdown.Remaining" xml:space="preserve">
         <source>剩余 {0}:{1:00}</source>
         <target>剩余 {0}:{1:00}</target>
+      </trans-unit>
+      <trans-unit id="Feature.LargeConfigWindow.CharacterAdditionalHeight" xml:space="preserve">
+        <source>角色设置增加高度</source>
+        <target>角色設置增加高度</target>
+      </trans-unit>
+      <trans-unit id="Feature.LargeConfigWindow.ScrollSpeedMultiplier" xml:space="preserve">
+        <source>滚轮滚动倍率</source>
+        <target>滾輪滾動倍率</target>
+      </trans-unit>
+      <trans-unit id="Feature.LargeConfigWindow.SystemAdditionalHeight" xml:space="preserve">
+        <source>系统设置增加高度</source>
+        <target>系統設置增加高度</target>
       </trans-unit>
       <trans-unit id="Feature.LargeCooldownCounter.Font" xml:space="preserve">
         <source>字体</source>
@@ -16489,6 +16513,54 @@ Mount（坐騎）、Retainer（雇員）等。</target>
       <trans-unit id="Feature.LootRollHistory.Winner" xml:space="preserve">
         <source>获得者</source>
         <target>獲得者</target>
+      </trans-unit>
+      <trans-unit id="Feature.LootWindowEnhancement.AutoOpenLootWindow" xml:space="preserve">
+        <source>新掉落自动打开战利品窗口</source>
+        <target>新掉落自動打開戰利品窗口</target>
+      </trans-unit>
+      <trans-unit id="Feature.LootWindowEnhancement.AutoSelectNextItem" xml:space="preserve">
+        <source>掷骰后自动选中下一项</source>
+        <target>擲骰后自動選中下一項</target>
+      </trans-unit>
+      <trans-unit id="Feature.LootWindowEnhancement.FadeLootNotification" xml:space="preserve">
+        <source>全部掷骰后淡化战利品提示</source>
+        <target>全部擲骰后淡化戰利品提示</target>
+      </trans-unit>
+      <trans-unit id="Feature.LootWindowEnhancement.Marker.Collected" xml:space="preserve">
+        <source>已收录</source>
+        <target>已收錄</target>
+      </trans-unit>
+      <trans-unit id="Feature.LootWindowEnhancement.Marker.Collected.Help" xml:space="preserve">
+        <source>已解锁的乐谱、情感动作、九宫幻卡、时尚配饰等可收录收藏品。</source>
+        <target>已解鎖的樂譜、情感動作、九宮幻卡、時尚配飾等可收錄收藏品。</target>
+      </trans-unit>
+      <trans-unit id="Feature.LootWindowEnhancement.Marker.OwnedInStorage" xml:space="preserve">
+        <source>仓库已有</source>
+        <target>倉庫已有</target>
+      </trans-unit>
+      <trans-unit id="Feature.LootWindowEnhancement.Marker.OwnedInStorage.Help" xml:space="preserve">
+        <source>随身背包、兵装库、投影台、收藏柜、雇员、陆行鸟鞍囊、部队箱与房屋仓库中已持有的物品。</source>
+        <target>隨身背包、兵裝庫、投影臺、收藏柜、雇員、陸行鳥鞍囊、部隊箱與房屋倉庫中已持有的物品。</target>
+      </trans-unit>
+      <trans-unit id="Feature.LootWindowEnhancement.Marker.Uncollected" xml:space="preserve">
+        <source>未收录</source>
+        <target>未收錄</target>
+      </trans-unit>
+      <trans-unit id="Feature.LootWindowEnhancement.Marker.Uncollected.Help" xml:space="preserve">
+        <source>尚未解锁的宠物、坐骑、乐谱、九宫幻卡等可收录收藏品。</source>
+        <target>尚未解鎖的寵物、坐騎、樂譜、九宮幻卡等可收錄收藏品。</target>
+      </trans-unit>
+      <trans-unit id="Feature.LootWindowEnhancement.Marker.Unobtainable" xml:space="preserve">
+        <source>不可获取</source>
+        <target>不可獲取</target>
+      </trans-unit>
+      <trans-unit id="Feature.LootWindowEnhancement.Marker.Unobtainable.Help" xml:space="preserve">
+        <source>随身背包、装备栏或兵装库中已有的独占物品，以及已解锁的宠物与坐骑。</source>
+        <target>隨身背包、裝備欄或兵裝庫中已有的獨占物品，以及已解鎖的寵物與坐騎。</target>
+      </trans-unit>
+      <trans-unit id="Feature.LootWindowEnhancement.NotificationFadePercent" xml:space="preserve">
+        <source>提示按钮淡化程度</source>
+        <target>提示按鈕淡化程度</target>
       </trans-unit>
       <trans-unit id="Feature.LowHPHighlight.CombatOnly" xml:space="preserve">
         <source>仅战斗中生效</source>
@@ -20080,6 +20152,38 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>禁止游泳</source>
         <target>禁止游泳</target>
       </trans-unit>
+      <trans-unit id="Feature.QuickPanelAdjustments.AutoCloseInCombat" xml:space="preserve">
+        <source>进入战斗自动关闭</source>
+        <target>進入戰斗自動關閉</target>
+      </trans-unit>
+      <trans-unit id="Feature.QuickPanelAdjustments.BackgroundClickThrough" xml:space="preserve">
+        <source>背景鼠标穿透</source>
+        <target>背景鼠標穿透</target>
+      </trans-unit>
+      <trans-unit id="Feature.QuickPanelAdjustments.BackgroundClickThrough.Help" xml:space="preserve">
+        <source>使快捷面板的空白背景与边框区域鼠标穿透至下层界面，不影响槽位、页签和按钮交互；需要拖动面板位置时临时取消勾选即可。</source>
+        <target>使快捷面板的空白背景與邊框區域鼠標穿透至下層界面，不影響槽位、頁簽和按鈕交互；需要拖動面板位置時臨時取消勾選即可。</target>
+      </trans-unit>
+      <trans-unit id="Feature.QuickPanelAdjustments.HideEmptySlots" xml:space="preserve">
+        <source>隐藏空槽边框</source>
+        <target>隱藏空槽邊框</target>
+      </trans-unit>
+      <trans-unit id="Feature.QuickPanelAdjustments.HideFocusBorder" xml:space="preserve">
+        <source>隐藏聚焦边框</source>
+        <target>隱藏聚焦邊框</target>
+      </trans-unit>
+      <trans-unit id="Feature.QuickPanelAdjustments.HideHighlighting" xml:space="preserve">
+        <source>隐藏边框高光</source>
+        <target>隱藏邊框高光</target>
+      </trans-unit>
+      <trans-unit id="Feature.QuickPanelAdjustments.HidePanelBackground" xml:space="preserve">
+        <source>隐藏面板背景</source>
+        <target>隱藏面板背景</target>
+      </trans-unit>
+      <trans-unit id="Feature.QuickPanelAdjustments.MoveButtons" xml:space="preserve">
+        <source>调整按钮位置</source>
+        <target>調整按鈕位置</target>
+      </trans-unit>
       <trans-unit id="Feature.RaiseDispelEnhancement.Alliance" xml:space="preserve">
         <source>团队</source>
         <target>團隊</target>
@@ -21621,8 +21725,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>自動挖寶</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Automation.Tooltip" xml:space="preserve">
-        <source>标有「全自动」的藏宝图可单人完成买图、解图、赶路、挖掘及宝物库；其他藏宝图仅自动备图。全自动按本轮张数运行，缺图时按价格限制补购，需要启用自动寻路并安装 vnavmesh（推荐 CN 版）和 BossMod Reborn。</source>
-        <target>標有「全自動」的藏寶圖可單人完成買圖、解圖、趕路、挖掘及寶物庫；其他藏寶圖僅自動備圖。全自動按本輪張數運行，缺圖時按價格限制補購，需要啟用自動尋路并安裝 vnavmesh（推薦 CN 版）和 BossMod Reborn。</target>
+        <source>标有「全自动」的藏宝图可单人完成买图、解图、赶路、挖掘及宝物库；其他藏宝图仅自动备图。全自动按本轮张数运行，缺图时按价格限制补购，需要启用自动寻路并安装 vnavmesh（推荐 CN 版）、BossMod Reborn 和一个循环插件（AEAssist / PromeRotation / Rotation Solver Reborn）。</source>
+        <target>標有「全自動」的藏寶圖可單人完成買圖、解圖、趕路、挖掘及寶物庫；其他藏寶圖僅自動備圖。全自動按本輪張數運行，缺圖時按價格限制補購，需要啟用自動尋路并安裝 vnavmesh（推薦 CN 版）、BossMod Reborn 和一個循環插件（AEAssist / PromeRotation / Rotation Solver Reborn）。</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.BlockOthers" xml:space="preserve">
         <source>不选中他人宝箱怪</source>
@@ -21693,8 +21797,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>挖寶流程已停止</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.CombatUnavailable" xml:space="preserve">
-        <source>无法启动自动战斗，请检查 BossMod Reborn 配置</source>
-        <target>無法啟動自動戰斗，請檢查 BossMod Reborn 配置</target>
+        <source>无法启动自动战斗，请检查循环插件与 BossMod Reborn 配置</source>
+        <target>無法啟動自動戰斗，請檢查循環插件與 BossMod Reborn 配置</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.Completed" xml:space="preserve">
         <source>三张藏宝图已准备完成</source>
@@ -21713,8 +21817,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>正在使用解讀技能</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.DependenciesMissing" xml:space="preserve">
-        <source>请启用自动寻路、vnavmesh / vnavmesh CN 和 BossMod Reborn，并停用原版 BossMod。</source>
-        <target>請啟用自動尋路、vnavmesh / vnavmesh CN 和 BossMod Reborn，并停用原版 BossMod。</target>
+        <source>请启用自动寻路、vnavmesh / vnavmesh CN、BossMod Reborn 和一个循环插件（AEAssist / PromeRotation / Rotation Solver Reborn），并停用原版 BossMod。</source>
+        <target>請啟用自動尋路、vnavmesh / vnavmesh CN、BossMod Reborn 和一個循環插件（AEAssist / PromeRotation / Rotation Solver Reborn），并停用原版 BossMod。</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.Digging" xml:space="preserve">
         <source>正在挖掘宝箱</source>
@@ -22723,6 +22827,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="InstantReviveTitle" xml:space="preserve">
         <source>原地复活</source>
         <target>原地復活</target>
+      </trans-unit>
+      <trans-unit id="InterruptibleCastHighlightDescription" xml:space="preserve">
+        <source>为可打断技能的咏唱条叠加醒目脉冲动画，并高亮热键栏上的插言、伤头与飞鱼。</source>
+        <target>為可打斷技能的詠唱條疊加醒目脈沖動畫，并高亮熱鍵欄上的插言、傷頭與飛魚。</target>
+      </trans-unit>
+      <trans-unit id="InterruptibleCastHighlightTitle" xml:space="preserve">
+        <source>可打断技能高亮</source>
+        <target>可打斷技能高亮</target>
       </trans-unit>
       <trans-unit id="ItemAnimationLockRemovalDescription" xml:space="preserve">
         <source>清除使用食物、药品等物品时的本地动画锁。</source>
@@ -24100,6 +24212,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>土地抽选倒计时</source>
         <target>土地抽選倒計時</target>
       </trans-unit>
+      <trans-unit id="LargeConfigWindowDescription" xml:space="preserve">
+        <source>增加系统设置与角色设置窗口的高度，支持实时调整与滚轮加速。</source>
+        <target>增加系統設置與角色設置窗口的高度，支持實時調整與滾輪加速。</target>
+      </trans-unit>
+      <trans-unit id="LargeConfigWindowTitle" xml:space="preserve">
+        <source>更大尺寸的设置窗口</source>
+        <target>更大尺寸的設置窗口</target>
+      </trans-unit>
       <trans-unit id="LargeCooldownCounterDescription" xml:space="preserve">
         <source>放大并居中显示技能热键栏上的冷却时间数字。</source>
         <target>放大并居中顯示技能熱鍵欄上的冷卻時間數字。</target>
@@ -24109,8 +24229,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>更大的冷卻數字</target>
       </trans-unit>
       <trans-unit id="LeveCompletionMarkDescription" xml:space="preserve">
-        <source>在理符任务接取窗口左侧列表中为已完成的理符显示完成标记，方便快速筛选未完成的委托。</source>
-        <target>在理符任務接取窗口左側列表中為已完成的理符顯示完成標記，方便快速篩選未完成的委托。</target>
+        <source>在理符任务接取窗口列表中为已完成的理符显示完成标记。</source>
+        <target>在理符任務接取窗口列表中為已完成的理符顯示完成標記。</target>
       </trans-unit>
       <trans-unit id="LeveCompletionMarkTitle" xml:space="preserve">
         <source>理符完成标记</source>
@@ -24163,6 +24283,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="LootRollHistoryTitle" xml:space="preserve">
         <source>战利品记录</source>
         <target>戰利品記錄</target>
+      </trans-unit>
+      <trans-unit id="LootWindowEnhancementDescription" xml:space="preserve">
+        <source>在战利品窗口右下角标注不可获取、已收录、未收录或仓库已有物品，支持掷骰后自动选中下一项、淡化已掷骰提示按钮及自动打开战利品窗口。</source>
+        <target>在戰利品窗口右下角標注不可獲取、已收錄、未收錄或倉庫已有物品，支持擲骰后自動選中下一項、淡化已擲骰提示按鈕及自動打開戰利品窗口。</target>
+      </trans-unit>
+      <trans-unit id="LootWindowEnhancementTitle" xml:space="preserve">
+        <source>战利品窗口增强</source>
+        <target>戰利品窗口增強</target>
       </trans-unit>
       <trans-unit id="LowHPHighlightDescription" xml:space="preserve">
         <source>战斗中队员生命值低于设定阈值时，将小队列表血条高亮并叠加醒目脉冲边框。</source>
@@ -25961,6 +26089,14 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="PluginUpdate.Verifying" xml:space="preserve">
         <source>正在校验更新…</source>
         <target>正在校驗更新…</target>
+      </trans-unit>
+      <trans-unit id="QuickPanelAdjustmentsDescription" xml:space="preserve">
+        <source>自定义快捷面板的边框、背景、空槽与按钮位置，支持空白背景鼠标穿透及进入战斗自动关闭。</source>
+        <target>自定義快捷面板的邊框、背景、空槽與按鈕位置，支持空白背景鼠標穿透及進入戰斗自動關閉。</target>
+      </trans-unit>
+      <trans-unit id="QuickPanelAdjustmentsTitle" xml:space="preserve">
+        <source>快捷面板调整</source>
+        <target>快捷面板調整</target>
       </trans-unit>
       <trans-unit id="RaiseDispelEnhancementDescription" xml:space="preserve">
         <source>在世界内标记已复活、正在复活、可驱散与正在驱散目标，并在小队/团队列表中显示提醒。</source>
