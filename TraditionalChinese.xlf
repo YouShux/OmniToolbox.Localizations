@@ -14692,9 +14692,17 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>帧率上限</source>
         <target>幀率上限</target>
       </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.DLSSDownloading" xml:space="preserve">
+        <source>正在下载官方 NVIDIA DLSS 帧生成运行库：{0:0}%（{1}）</source>
+        <target>正在下載官方 NVIDIA DLSS 幀生成運行庫：{0:0}%（{1}）</target>
+      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.DLSSFallbackHint" xml:space="preserve">
         <source>当前显卡不支持 NVIDIA DLSS 帧生成（需 RTX 40 / 50 系列），已自动切换为 AMD FSR 2× 帧生成。</source>
         <target>當前顯卡不支持 NVIDIA DLSS 幀生成（需 RTX 40 / 50 系列），已自動切換為 AMD FSR 2× 幀生成。</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.DLSSImportDialogTitle" xml:space="preserve">
+        <source>选择 nvngx_dlssg.dll（DLSS 帧生成）</source>
+        <target>選擇 nvngx_dlssg.dll（DLSS 幀生成）</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.Downloading" xml:space="preserve">
         <source>正在下载官方 FidelityFX 帧生成运行库：{0:0}%（{1}）</source>

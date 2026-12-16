@@ -18854,6 +18854,12 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       <trans-unit id="Feature.FrameOptimization.FrameGen.DLSSFallbackHint" xml:space="preserve">
         <source>当前显卡不支持 NVIDIA DLSS 帧生成（需 RTX 40 / 50 系列），已自动切换为 AMD FSR 2× 帧生成。</source>
       </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.DLSSImportDialogTitle" xml:space="preserve">
+        <source>选择 nvngx_dlssg.dll（DLSS 帧生成）</source>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.DLSSDownloading" xml:space="preserve">
+        <source>正在下载官方 NVIDIA DLSS 帧生成运行库：{0:0}%（{1}）</source>
+      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.ImportDialogTitle" xml:space="preserve">
         <source>选择 amd_fidelityfx_framegeneration_dx12.dll 或 amd_fidelityfx_loader_dx12.dll</source>
       </trans-unit>

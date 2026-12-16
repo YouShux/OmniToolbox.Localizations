@@ -25825,6 +25825,14 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>当前显卡不支持 NVIDIA DLSS 帧生成（需 RTX 40 / 50 系列），已自动切换为 AMD FSR 2× 帧生成。</source>
         <target>NVIDIA DLSS 프레임 생성은 RTX 40 / 50 시리즈 GPU가 필요합니다. AMD FSR 2× 프레임 생성으로 자동 전환되었습니다.</target>
       </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.DLSSImportDialogTitle" xml:space="preserve">
+        <source>选择 nvngx_dlssg.dll（DLSS 帧生成）</source>
+        <target>nvngx_dlssg.dll(DLSS 프레임 생성) 선택</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.DLSSDownloading" xml:space="preserve">
+        <source>正在下载官方 NVIDIA DLSS 帧生成运行库：{0:0}%（{1}）</source>
+        <target>공식 NVIDIA DLSS 프레임 생성 런타임 다운로드 중: {0:0}% ({1})</target>
+      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.ImportDialogTitle" xml:space="preserve">
         <source>选择 amd_fidelityfx_framegeneration_dx12.dll 或 amd_fidelityfx_loader_dx12.dll</source>
         <target>amd_fidelityfx_framegeneration_dx12.dll 또는 amd_fidelityfx_loader_dx12.dll 선택</target>

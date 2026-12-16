@@ -25825,6 +25825,14 @@ Right-click: Open the Item Monitor tab.</target>
         <source>当前显卡不支持 NVIDIA DLSS 帧生成（需 RTX 40 / 50 系列），已自动切换为 AMD FSR 2× 帧生成。</source>
         <target>NVIDIA DLSS Frame Generation requires an RTX 40 or 50 series GPU; automatically switched to AMD FSR 2x Frame Generation.</target>
       </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.DLSSImportDialogTitle" xml:space="preserve">
+        <source>选择 nvngx_dlssg.dll（DLSS 帧生成）</source>
+        <target>Select nvngx_dlssg.dll (DLSS Frame Generation)</target>
+      </trans-unit>
+      <trans-unit id="Feature.FrameOptimization.FrameGen.DLSSDownloading" xml:space="preserve">
+        <source>正在下载官方 NVIDIA DLSS 帧生成运行库：{0:0}%（{1}）</source>
+        <target>Downloading official NVIDIA DLSS Frame Generation runtime: {0:0}% ({1})</target>
+      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.ImportDialogTitle" xml:space="preserve">
         <source>选择 amd_fidelityfx_framegeneration_dx12.dll 或 amd_fidelityfx_loader_dx12.dll</source>
         <target>Select amd_fidelityfx_framegeneration_dx12.dll or amd_fidelityfx_loader_dx12.dll</target>
