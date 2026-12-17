@@ -15974,8 +15974,8 @@ Universalis のデータを使用するため、プレイヤーのアップロ�
         <target>アイテム価格の検索</target>
       </trans-unit>
       <trans-unit id="ItemQueryDescription" xml:space="preserve">
-        <source>在物品悬浮窗中显示持有数量、存放位置、版本号与制作修理信息。</source>
-        <target>ツールチップに所持数・保管場所・パッチ・製作修理情報を表示します。</target>
+        <source>控制物品查询页签、物品信息右键菜单，以及物品悬浮窗中的持有数量、存放位置、版本号与制作修理信息。</source>
+        <target>アイテム検索タブ、右クリックのアイテム情報メニュー、およびツールチップ内の所持数・保管場所・パッチ・製作修理情報の表示を制御します。</target>
       </trans-unit>
       <trans-unit id="ItemQueryTitle" xml:space="preserve">
         <source>物品查询</source>
@@ -19672,15 +19672,15 @@ NPC ショップの遠隔操作：経路案内と NPC ショップでの購入�
         <target>ローカル</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Category.New" xml:space="preserve">
-        <source>新增功能</source>
-        <target>新機能</target>
+        <source>新增</source>
+        <target>新着</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Category.Online" xml:space="preserve">
         <source>在线</source>
         <target>オンライン</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Category.Popular" xml:space="preserve">
-        <source>最受欢迎</source>
+        <source>热门</source>
         <target>人気</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Commands.Copy" xml:space="preserve">
@@ -27942,6 +27942,70 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       <trans-unit id="Feature.InterruptibleCastHighlight.OnlyWhenReady" xml:space="preserve">
         <source>仅技能就绪时提示</source>
         <target>リキャスト完了時のみ通知</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Category.System" xml:space="preserve">
+        <source>系统</source>
+        <target>システム</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.StatusAll" xml:space="preserve">
+        <source>状态: 全部</source>
+        <target>状態: すべて</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.StatusEnabled" xml:space="preserve">
+        <source>状态: 已启用</source>
+        <target>状態: 有効</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.StatusDisabled" xml:space="preserve">
+        <source>状态: 未启用</source>
+        <target>状態: 無効</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.MenuAll" xml:space="preserve">
+        <source>全部状态</source>
+        <target>すべての状態</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.MenuEnabled" xml:space="preserve">
+        <source>仅已启用</source>
+        <target>有効のみ</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.MenuDisabled" xml:space="preserve">
+        <source>仅未启用</source>
+        <target>無効のみ</target>
+      </trans-unit>
+      <trans-unit id="ItemCollectionTitle" xml:space="preserve">
+        <source>物品收录</source>
+        <target>アイテム収集</target>
+      </trans-unit>
+      <trans-unit id="ItemCollectionDescription" xml:space="preserve">
+        <source>按需加载特殊武器、坐骑、宠物、幻卡等收集进度与主窗口物品收录页签。</source>
+        <target>特殊武器・マウント・ミニオン・トリプルトライアドなどの収集状況と「アイテム収集」タブを必要に応じて読み込みます。</target>
+      </trans-unit>
+      <trans-unit id="ItemMonitorTitle" xml:space="preserve">
+        <source>物品监控</source>
+        <target>アイテム監視</target>
+      </trans-unit>
+      <trans-unit id="ItemMonitorDescription" xml:space="preserve">
+        <source>按需加载物品数量监控、自动补货菜单、货币收支记录与主窗口物品监控页签。</source>
+        <target>アイテム所持数監視・自動補充メニュー・通貨収支記録および「アイテム監視」タブを必要に応じて読み込みます。</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemQuery.EntryTitle" xml:space="preserve">
+        <source>界面与菜单入口</source>
+        <target>ウィンドウと右クリックメニュー</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemQuery.ShowSearchTab" xml:space="preserve">
+        <source>显示主窗口“物品查询”页签</source>
+        <target>メインウィンドウに「アイテム検索」タブを表示</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemQuery.ShowSearchTab.Help" xml:space="preserve">
+        <source>开启后在主窗口左侧导航栏显示“物品查询”页签；关闭后隐藏该页签，不影响悬浮窗与右键菜单。</source>
+        <target>有効にするとメインウィンドウ左側のナビゲーションに「アイテム検索」タブを表示します。無効にしてもツールチップや右クリックメニューには影響しません。</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemQuery.ShowContextMenu" xml:space="preserve">
+        <source>物品右键菜单显示“[OT] 物品信息”</source>
+        <target>アイテムの右クリックメニューに「[OT] アイテム情報」を表示</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemQuery.ShowContextMenu.Help" xml:space="preserve">
+        <source>开启后在游戏内右键点击物品时显示“[OT] 物品信息”快捷入口。</source>
+        <target>有効にするとゲーム内でアイテムを右クリックした際に「[OT] アイテム情報」ショートカットを表示します。</target>
       </trans-unit>
     </body>
   </file>

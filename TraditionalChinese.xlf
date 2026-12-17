@@ -16136,6 +16136,26 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>时尚配饰：</source>
         <target>時尚配飾：</target>
       </trans-unit>
+      <trans-unit id="Feature.ItemQuery.EntryTitle" xml:space="preserve">
+        <source>界面与菜单入口</source>
+        <target>界面與菜單入口</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemQuery.ShowContextMenu" xml:space="preserve">
+        <source>物品右键菜单显示“[OT] 物品信息”</source>
+        <target>物品右鍵菜單顯示“[OT] 物品信息”</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemQuery.ShowContextMenu.Help" xml:space="preserve">
+        <source>开启后在游戏内右键点击物品时显示“[OT] 物品信息”快捷入口。</source>
+        <target>開啟后在游戲內右鍵點擊物品時顯示“[OT] 物品信息”快捷入口。</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemQuery.ShowSearchTab" xml:space="preserve">
+        <source>显示主窗口“物品查询”页签</source>
+        <target>顯示主窗口“物品查詢”頁簽</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemQuery.ShowSearchTab.Help" xml:space="preserve">
+        <source>开启后在主窗口左侧导航栏显示“物品查询”页签；关闭后隐藏该页签，不影响悬浮窗与右键菜单。</source>
+        <target>開啟后在主窗口左側導航欄顯示“物品查詢”頁簽；關閉后隱藏該頁簽，不影響懸浮窗與右鍵菜單。</target>
+      </trans-unit>
       <trans-unit id="Feature.ItemTooltipRemark.Color" xml:space="preserve">
         <source>备注颜色</source>
         <target>備注顏色</target>
@@ -22852,6 +22872,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>物品动画锁移除</source>
         <target>物品動畫鎖移除</target>
       </trans-unit>
+      <trans-unit id="ItemCollectionDescription" xml:space="preserve">
+        <source>按需加载特殊武器、坐骑、宠物、幻卡等收集进度与主窗口物品收录页签。</source>
+        <target>按需加載特殊武器、坐騎、寵物、幻卡等收集進度與主窗口物品收錄頁簽。</target>
+      </trans-unit>
+      <trans-unit id="ItemCollectionTitle" xml:space="preserve">
+        <source>物品收录</source>
+        <target>物品收錄</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.Action.ClearPreview" xml:space="preserve">
         <source>清理试穿</source>
         <target>清理試穿</target>
@@ -23564,6 +23592,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>物品管理</source>
         <target>物品管理</target>
       </trans-unit>
+      <trans-unit id="ItemMonitorDescription" xml:space="preserve">
+        <source>按需加载物品数量监控、自动补货菜单、货币收支记录与主窗口物品监控页签。</source>
+        <target>按需加載物品數量監控、自動補貨菜單、貨幣收支記錄與主窗口物品監控頁簽。</target>
+      </trans-unit>
+      <trans-unit id="ItemMonitorTitle" xml:space="preserve">
+        <source>物品监控</source>
+        <target>物品監控</target>
+      </trans-unit>
       <trans-unit id="ItemPreviewDescription" xml:space="preserve">
         <source>补充物品悬浮窗信息，在物品详情窗口旁显示预览图，并在选中目标的头顶箭头旁预览外观与动作信息。</source>
         <target>補充物品懸浮窗信息，在物品詳情窗口旁顯示預覽圖，并在選中目標的頭頂箭頭旁預覽外觀與動作信息。</target>
@@ -23581,8 +23617,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>物品價格查詢</target>
       </trans-unit>
       <trans-unit id="ItemQueryDescription" xml:space="preserve">
-        <source>在物品悬浮窗中显示持有数量、存放位置、版本号与制作修理信息。</source>
-        <target>在物品懸浮窗中顯示持有數量、存放位置、版本號與制作修理信息。</target>
+        <source>控制物品查询页签、物品信息右键菜单，以及物品悬浮窗中的持有数量、存放位置、版本号与制作修理信息。</source>
+        <target>控制物品查詢頁簽、物品信息右鍵菜單，以及物品懸浮窗中的持有數量、存放位置、版本號與制作修理信息。</target>
       </trans-unit>
       <trans-unit id="ItemQueryTitle" xml:space="preserve">
         <source>物品查询</source>
@@ -27377,16 +27413,20 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>本地</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Category.New" xml:space="preserve">
-        <source>新增功能</source>
-        <target>新增功能</target>
+        <source>新增</source>
+        <target>新增</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Category.Online" xml:space="preserve">
         <source>在线</source>
         <target>在線</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Category.Popular" xml:space="preserve">
-        <source>最受欢迎</source>
-        <target>最受歡迎</target>
+        <source>热门</source>
+        <target>熱門</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Category.System" xml:space="preserve">
+        <source>系统</source>
+        <target>系統</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Commands.Copy" xml:space="preserve">
         <source>复制</source>
@@ -27459,6 +27499,30 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="TreeHouse.Favorite.SelectGroup" xml:space="preserve">
         <source>选择收藏分组</source>
         <target>選擇收藏分組</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.MenuAll" xml:space="preserve">
+        <source>全部状态</source>
+        <target>全部狀態</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.MenuDisabled" xml:space="preserve">
+        <source>仅未启用</source>
+        <target>僅未啟用</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.MenuEnabled" xml:space="preserve">
+        <source>仅已启用</source>
+        <target>僅已啟用</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.StatusAll" xml:space="preserve">
+        <source>状态: 全部</source>
+        <target>狀態: 全部</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.StatusDisabled" xml:space="preserve">
+        <source>状态: 未启用</source>
+        <target>狀態: 未啟用</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.StatusEnabled" xml:space="preserve">
+        <source>状态: 已启用</source>
+        <target>狀態: 已啟用</target>
       </trans-unit>
       <trans-unit id="TreeHouse.ModuleCount" xml:space="preserve">
         <source>模块：{0}/{1}</source>

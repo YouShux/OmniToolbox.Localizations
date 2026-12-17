@@ -15974,8 +15974,8 @@ Retrieval is unsupported for inventory, equipped items, market listings, housing
         <target>Item Price Lookup</target>
       </trans-unit>
       <trans-unit id="ItemQueryDescription" xml:space="preserve">
-        <source>在物品悬浮窗中显示持有数量、存放位置、版本号与制作修理信息。</source>
-        <target>Show owned quantities, storage locations, patch versions, and crafting/repair information in item tooltips.</target>
+        <source>控制物品查询页签、物品信息右键菜单，以及物品悬浮窗中的持有数量、存放位置、版本号与制作修理信息。</source>
+        <target>Controls the Item Search tab, the Item Information context menu entry, and owned quantities, storage locations, patch versions, and crafting/repair details in item tooltips.</target>
       </trans-unit>
       <trans-unit id="ItemQueryTitle" xml:space="preserve">
         <source>物品查询</source>
@@ -19672,16 +19672,16 @@ Hold right-click to drag the icon</target>
         <target>Local</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Category.New" xml:space="preserve">
-        <source>新增功能</source>
-        <target>New Features</target>
+        <source>新增</source>
+        <target>New</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Category.Online" xml:space="preserve">
         <source>在线</source>
         <target>Online</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Category.Popular" xml:space="preserve">
-        <source>最受欢迎</source>
-        <target>Most Popular</target>
+        <source>热门</source>
+        <target>Popular</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Commands.Copy" xml:space="preserve">
         <source>复制</source>
@@ -27942,6 +27942,70 @@ If the list is empty or the current character owns none of the listed mounts, th
       <trans-unit id="Feature.InterruptibleCastHighlight.OnlyWhenReady" xml:space="preserve">
         <source>仅技能就绪时提示</source>
         <target>Only Alert When Ready</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Category.System" xml:space="preserve">
+        <source>系统</source>
+        <target>System</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.StatusAll" xml:space="preserve">
+        <source>状态: 全部</source>
+        <target>Status: All</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.StatusEnabled" xml:space="preserve">
+        <source>状态: 已启用</source>
+        <target>Status: Enabled</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.StatusDisabled" xml:space="preserve">
+        <source>状态: 未启用</source>
+        <target>Status: Disabled</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.MenuAll" xml:space="preserve">
+        <source>全部状态</source>
+        <target>All States</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.MenuEnabled" xml:space="preserve">
+        <source>仅已启用</source>
+        <target>Enabled Only</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Filter.MenuDisabled" xml:space="preserve">
+        <source>仅未启用</source>
+        <target>Disabled Only</target>
+      </trans-unit>
+      <trans-unit id="ItemCollectionTitle" xml:space="preserve">
+        <source>物品收录</source>
+        <target>Item Collection</target>
+      </trans-unit>
+      <trans-unit id="ItemCollectionDescription" xml:space="preserve">
+        <source>按需加载特殊武器、坐骑、宠物、幻卡等收集进度与主窗口物品收录页签。</source>
+        <target>Loads relic weapon, mount, minion, Triple Triad, and other collection tracking on demand along with the Item Collection tab.</target>
+      </trans-unit>
+      <trans-unit id="ItemMonitorTitle" xml:space="preserve">
+        <source>物品监控</source>
+        <target>Item Monitor</target>
+      </trans-unit>
+      <trans-unit id="ItemMonitorDescription" xml:space="preserve">
+        <source>按需加载物品数量监控、自动补货菜单、货币收支记录与主窗口物品监控页签。</source>
+        <target>Loads item quantity alerts, auto-restock menu actions, currency ledger tracking, and the Item Monitor tab on demand.</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemQuery.EntryTitle" xml:space="preserve">
+        <source>界面与菜单入口</source>
+        <target>Window and Context Menu Entries</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemQuery.ShowSearchTab" xml:space="preserve">
+        <source>显示主窗口“物品查询”页签</source>
+        <target>Show "Item Search" tab in main window</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemQuery.ShowSearchTab.Help" xml:space="preserve">
+        <source>开启后在主窗口左侧导航栏显示“物品查询”页签；关闭后隐藏该页签，不影响悬浮窗与右键菜单。</source>
+        <target>Shows the Item Search tab in the main window sidebar when enabled; hiding it leaves tooltips and context menus unaffected.</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemQuery.ShowContextMenu" xml:space="preserve">
+        <source>物品右键菜单显示“[OT] 物品信息”</source>
+        <target>Show "[OT] Item Information" in item context menu</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemQuery.ShowContextMenu.Help" xml:space="preserve">
+        <source>开启后在游戏内右键点击物品时显示“[OT] 物品信息”快捷入口。</source>
+        <target>Adds the "[OT] Item Information" shortcut when right-clicking items in game.</target>
       </trans-unit>
     </body>
   </file>
