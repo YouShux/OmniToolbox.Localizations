@@ -18872,6 +18872,8 @@ Quantities include stored and placed items. "-" means not read.</target>
       <trans-unit id="Settings.Ui.RecommendedFeatures.Help" xml:space="preserve">
         <source>物品价格查询：显示市场价格、请求报价；
 物品查询：显示持有数量、存放位置等信息；
+物品收录：按需加载特殊武器、坐骑、宠物、幻卡等收集进度及“物品收录”页签；
+物品监控：按需加载数量监控、自动补货、货币收支记录及“物品监控”页签；
 物品预览：补充物品信息、图片及目标外观预览；
 虚空市场板：在允许的地图打开市场板、购买物品；
 虚空 NPC 商店：寻路并完成 NPC 商店购买；
@@ -18887,6 +18889,8 @@ Quantities include stored and placed items. "-" means not read.</target>
 自动内存清理：自动回收插件冗余内存与游戏闲置缓存。</source>
         <target>Item Price Lookup: display market prices and request listings.
 Item Lookup: display owned quantities, storage locations, and related information.
+Item Collection: load collection progress for relic weapons, mounts, minions, cards, and the Item Collection tab on demand.
+Item Monitoring: load quantity monitoring, automatic restocking, currency ledger, and the Item Monitoring tab on demand.
 Item Previews: add item information, images, and target appearance previews.
 Remote Market Board: open the market board and buy in permitted areas.
 Remote NPC Shop: navigate to NPC shops and complete purchases.
