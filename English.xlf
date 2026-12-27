@@ -59,8 +59,8 @@
         <target>Auto Accept Raise</target>
       </trans-unit>
       <trans-unit id="AutoCutsceneSkipDescription" xml:space="preserve">
-        <source>自动跳过过场动画，包括主线副本、出海垂钓、水晶冲突及片尾字幕等。</source>
-        <target>Automatically skip cutscenes, including main scenario duties, Ocean Fishing, Crystalline Conflict, and credits.</target>
+        <source>自动跳过过场动画，包括主线副本、出海垂钓、水晶冲突、陆行鸟喂食及片尾字幕等。</source>
+        <target>Automatically skip cutscenes, including main scenario duties, Ocean Fishing, Crystalline Conflict, chocobo feeding, and credits.</target>
       </trans-unit>
       <trans-unit id="AutoCutsceneSkipTitle" xml:space="preserve">
         <source>自动跳过过场动画</source>
@@ -2206,6 +2206,18 @@ Stages marked "(One-time)": the quantity required once for the entire series, ra
         <source>/omni macroicon &lt;图标ID&gt;</source>
         <target>/omni macroicon &lt;icon ID&gt;</target>
       </trans-unit>
+      <trans-unit id="Command.macroredirection.Description" xml:space="preserve">
+        <source>打开宏重定向配置窗口</source>
+        <target>Open the Macro Redirection configuration window</target>
+      </trans-unit>
+      <trans-unit id="Command.macroredirection.Name" xml:space="preserve">
+        <source>宏重定向</source>
+        <target>Macro Redirection</target>
+      </trans-unit>
+      <trans-unit id="Command.macroredirection.Usage" xml:space="preserve">
+        <source>/omni macroredirection</source>
+        <target>/omni macroredirection</target>
+      </trans-unit>
       <trans-unit id="Command.marketboard.Description" xml:space="preserve">
         <source>打开市场板购买界面</source>
         <target>Open market board purchases</target>
@@ -2495,16 +2507,16 @@ Stages marked "(One-time)": the quantity required once for the entire series, ra
         <target>/omni tp &lt;destination name&gt;</target>
       </trans-unit>
       <trans-unit id="Command.treasuremap.Description" xml:space="preserve">
-        <source>开始指定宝图流程</source>
-        <target>Start the specified treasure map routine</target>
+        <source>打开自动挖宝窗口或开始指定宝图流程</source>
+        <target>Open Auto Treasure Hunt or start the specified treasure map routine</target>
       </trans-unit>
       <trans-unit id="Command.treasuremap.Name" xml:space="preserve">
-        <source>挖宝</source>
-        <target>Treasure Hunt</target>
+        <source>自动挖宝</source>
+        <target>Auto Treasure Hunt</target>
       </trans-unit>
       <trans-unit id="Command.treasuremap.Usage" xml:space="preserve">
-        <source>/omni treasuremap &lt;宝图ID&gt; &lt;价格限制&gt;</source>
-        <target>/omni treasuremap &lt;map ID&gt; &lt;price limit&gt;</target>
+        <source>/omni treasuremap [宝图ID 价格限制]</source>
+        <target>/omni treasuremap [map ID price limit]</target>
       </trans-unit>
       <trans-unit id="Command.tree.Description" xml:space="preserve">
         <source>打开树树妙妙屋</source>
@@ -9291,6 +9303,18 @@ Estimated remaining: {1}</target>
         <source>查询已取消。</source>
         <target>Query canceled.</target>
       </trans-unit>
+      <trans-unit id="Feature.HousingSales.ChatGoTo" xml:space="preserve">
+        <source>[前往]</source>
+        <target>[Go]</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.ChatNotify" xml:space="preserve">
+        <source>聊天框提醒</source>
+        <target>Chat alert</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.ChatNotifyHelp" xml:space="preserve">
+        <source>参与抽签的房屋开奖时在聊天栏提醒，可点击 [前往] 自动前往对应门牌。</source>
+        <target>Sends a chat reminder when lottery results open for your entered plot. Click [Go] to travel to the placard.</target>
+      </trans-unit>
       <trans-unit id="Feature.HousingSales.Command" xml:space="preserve">
         <source>打开/关闭售房查询窗口</source>
         <target>Open or close Housing Search</target>
@@ -9356,6 +9380,42 @@ Reported winning number: {3}</target>
       <trans-unit id="Feature.HousingSales.Loading" xml:space="preserve">
         <source>正在查询，已有列表保留供参考……</source>
         <target>Querying. Existing listings remain for reference...</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryDrawNotification" xml:space="preserve">
+        <source>{0}已开奖，请前往门牌确认结果。</source>
+        <target>Lottery results for {0} are ready. Check the placard.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryDrawReady" xml:space="preserve">
+        <source>当前角色：已开奖（待确认）</source>
+        <target>Current Character: Results Ready (Unchecked)</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryDrawReadyWithNumber" xml:space="preserve">
+        <source>当前角色：已开奖（#{0}，待确认）</source>
+        <target>Current Character: Results Ready (#{0}, Unchecked)</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryEntered" xml:space="preserve">
+        <source>当前角色：已参与抽签</source>
+        <target>Current Character: Entered</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryEnteredWithNumber" xml:space="preserve">
+        <source>当前角色：已参与抽签（#{0}）</source>
+        <target>Current Character: Entered (#{0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryForfeitedUnclaimed" xml:space="preserve">
+        <source>当前角色：中签逾期（待领半额退款）</source>
+        <target>Current Character: Win Expired (50% Refund Pending)</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryLostUnclaimed" xml:space="preserve">
+        <source>当前角色：未中签（待领退款）</source>
+        <target>Current Character: Not Selected (Refund Pending)</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryUnpin" xml:space="preserve">
+        <source>取消当前角色抽签置顶</source>
+        <target>Unpin current character's lottery plot</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryWonUnclaimed" xml:space="preserve">
+        <source>当前角色：已中签（待购地确认）</source>
+        <target>Current Character: Won (Purchase Pending)</target>
       </trans-unit>
       <trans-unit id="Feature.HousingSales.MapUnavailable" xml:space="preserve">
         <source>无法读取该房屋的地图预览。</source>
@@ -9938,6 +9998,286 @@ Not rolled:
       <trans-unit id="Feature.LowHPHighlight.Threshold.Help" xml:space="preserve">
         <source>队员当前生命值百分比小于或等于该值时触发血条高亮与脉冲边框，可自定义高亮颜色；设为 0% 时不进行血条高亮，仅对非满血存活队员显示脉冲边框；阵亡（0 HP）不触发。</source>
         <target>Highlights the HP bar and shows the pulsing border when a member's HP percentage is at or below this value, using the selected highlight color. At 0%, HP bar highlighting is disabled and only injured living members show the pulsing border. Dead members (0 HP) are excluded.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.AddCompact" xml:space="preserve">
+        <source>+ 添加</source>
+        <target>+ Add</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.AddTarget" xml:space="preserve">
+        <source>添加目标</source>
+        <target>Add Target</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ClearAll" xml:space="preserve">
+        <source>一键清空配置</source>
+        <target>Clear All</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Clipboard.Cleared" xml:space="preserve">
+        <source>已清除：{0} 条</source>
+        <target>Cleared: {0} entries</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Clipboard.Empty" xml:space="preserve">
+        <source>剪贴板为空</source>
+        <target>Clipboard is empty</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Clipboard.Exported" xml:space="preserve">
+        <source>已导出到剪贴板：{0} 条</source>
+        <target>Exported to clipboard: {0} entries</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Clipboard.Imported" xml:space="preserve">
+        <source>已从剪贴板导入：{0} 条</source>
+        <target>Imported from clipboard: {0} entries</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Clipboard.NoEntries" xml:space="preserve">
+        <source>没有可清除的配置</source>
+        <target>No entries to clear</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.CollapseCard" xml:space="preserve">
+        <source>收起为摘要</source>
+        <target>Collapse to summary</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.CastColor" xml:space="preserve">
+        <source>施法锁定</source>
+        <target>Casting</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.Draw" xml:space="preserve">
+        <source>显示准星</source>
+        <target>Show Crosshair</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.Draw.Help" xml:space="preserve">
+        <source>在屏幕背景层绘制准星十字，按无目标、捕获目标与施法状态变色。</source>
+        <target>Draws a crosshair on the background layer and colors it by no target, acquired target, or casting state.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.InvalidColor" xml:space="preserve">
+        <source>无目标</source>
+        <target>No Target</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.Section" xml:space="preserve">
+        <source>准星设置</source>
+        <target>Crosshair Settings</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.Size" xml:space="preserve">
+        <source>大小</source>
+        <target>Size</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.Thickness" xml:space="preserve">
+        <source>线宽</source>
+        <target>Thickness</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.ValidColor" xml:space="preserve">
+        <source>已捕获目标</source>
+        <target>Target Acquired</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.X" xml:space="preserve">
+        <source>X 坐标</source>
+        <target>X Position</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.Y" xml:space="preserve">
+        <source>Y 坐标</source>
+        <target>Y Position</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.DefaultCursorMouseover" xml:space="preserve">
+        <source>地面技能默认光标施放</source>
+        <target>Cast ground actions at cursor by default</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.DefaultCursorMouseover.Help" xml:space="preserve">
+        <source>未命中规则时，地面技能直接在鼠标当前位置施放。</source>
+        <target>When no rule matches, casts ground-targeted actions directly at the cursor position.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Delete" xml:space="preserve">
+        <source>删除</source>
+        <target>Delete</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.EmptyActions" xml:space="preserve">
+        <source>未找到匹配的技能</source>
+        <target>No matching actions</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.EnableMacroQueueing" xml:space="preserve">
+        <source>允许宏技能排队</source>
+        <target>Allow macro action queueing</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.EnableMacroQueueing.Help" xml:space="preserve">
+        <source>将宏触发的技能按普通施法模式提交，使其进入技能队列。</source>
+        <target>Submits macro-triggered actions with normal cast mode so they can enter the action queue.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Error.InvalidTarget" xml:space="preserve">
+        <source>无效目标</source>
+        <target>Invalid target</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Error.OutOfLoS" xml:space="preserve">
+        <source>目标不在视线范围内</source>
+        <target>Target is not in line of sight</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Error.OutOfRange" xml:space="preserve">
+        <source>目标不在范围内</source>
+        <target>Target is out of range</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ExpandCard" xml:space="preserve">
+        <source>展开编辑</source>
+        <target>Expand editor</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ExportClipboard" xml:space="preserve">
+        <source>导出</source>
+        <target>Export</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ExportFailed" xml:space="preserve">
+        <source>导出失败</source>
+        <target>Export failed</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.HoldCtrlShiftHint" xml:space="preserve">
+        <source>删除与一键清除按钮需按住 Ctrl+Shift 才能点击。</source>
+        <target>Hold Ctrl+Shift to enable Delete and Clear All buttons.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.IgnoreErrors" xml:space="preserve">
+        <source>忽略施法报错</source>
+        <target>Ignore cast errors</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.IgnoreErrors.Help" xml:space="preserve">
+        <source>目标超出距离或视线范围时不弹出错误提示。</source>
+        <target>Suppresses error toasts when a target is out of range or line of sight.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ImportClipboard" xml:space="preserve">
+        <source>导入</source>
+        <target>Import</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ImportClipboard.Help" xml:space="preserve">
+        <source>支持导入原 Macro Redirection 剪贴板导出、配置文件中的 Redirections JSON 以及 MOAction 格式预设。</source>
+        <target>Supports importing original Macro Redirection clipboard exports, Redirections JSON from config files, and MOAction presets.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ImportFailed" xml:space="preserve">
+        <source>导入失败</source>
+        <target>Import failed</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Modifier.None" xml:space="preserve">
+        <source>无</source>
+        <target>None</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ModifierLabel" xml:space="preserve">
+        <source>修饰键：{0}</source>
+        <target>Modifier: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Preset.Description" xml:space="preserve">
+        <source>一键导入常用技能目标优先级预设，同技能、职业与修饰键条目将被覆盖。</source>
+        <target>Import common action target priority presets. Matching action, job, and modifier entries are overwritten.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Preset.Healer" xml:space="preserve">
+        <source>导入：奶妈基础技能</source>
+        <target>Import: Healer Basics</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Preset.Imported" xml:space="preserve">
+        <source>已导入：{0}（{1} 条）</source>
+        <target>Imported: {0} ({1} entries)</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Preset.Movement" xml:space="preserve">
+        <source>导入：位移技能</source>
+        <target>Import: Movement Actions</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Preset.Section" xml:space="preserve">
+        <source>快捷预设</source>
+        <target>Quick Presets</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.RangeCheck" xml:space="preserve">
+        <source>启用范围检查</source>
+        <target>Enable range check</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.RangeCheck.Help" xml:space="preserve">
+        <source>施法前校验目标距离与视线，避免超出射程导致技能无法释放。</source>
+        <target>Checks target range and line of sight before casting to avoid failed actions.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Reorder" xml:space="preserve">
+        <source>拖动调整顺序</source>
+        <target>Drag to reorder</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Reset" xml:space="preserve">
+        <source>重置</source>
+        <target>Reset</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.RoleActions" xml:space="preserve">
+        <source>职能技能</source>
+        <target>Role Actions</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.SearchHint" xml:space="preserve">
+        <source>搜索技能...</source>
+        <target>Search actions...</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Section.Configured" xml:space="preserve">
+        <source>已配置重定向 ({0})</source>
+        <target>Configured ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Section.Unconfigured" xml:space="preserve">
+        <source>未配置技能 ({0})</source>
+        <target>Unconfigured ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.SelectJobPrompt" xml:space="preserve">
+        <source>请选择一个职业进行配置</source>
+        <target>Select a job to configure</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.StatsSummary" xml:space="preserve">
+        <source>已配置 {0} / 共 {1}</source>
+        <target>{0} configured / {1} total</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Tab.Actions" xml:space="preserve">
+        <source>技能配置</source>
+        <target>Actions</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Tab.Settings" xml:space="preserve">
+        <source>设置</source>
+        <target>Settings</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.Crosshair" xml:space="preserve">
+        <source>准星</source>
+        <target>Crosshair</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.FieldMouseover" xml:space="preserve">
+        <source>场景 鼠标悬停</source>
+        <target>Field Mouseover</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.FocusTarget" xml:space="preserve">
+        <source>焦点目标</source>
+        <target>Focus Target</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.MouseLocation" xml:space="preserve">
+        <source>鼠标位置</source>
+        <target>Mouse Location</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.PartySlot" xml:space="preserve">
+        <source>队友 {0}</source>
+        <target>Party Member {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.Self" xml:space="preserve">
+        <source>自己</source>
+        <target>Self</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.Target" xml:space="preserve">
+        <source>当前目标</source>
+        <target>Target</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.TargetOfTarget" xml:space="preserve">
+        <source>目标的目标</source>
+        <target>Target of Target</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.UIMouseover" xml:space="preserve">
+        <source>列表 鼠标悬停</source>
+        <target>UI Mouseover</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.TargetPriority" xml:space="preserve">
+        <source>目标优先级：</source>
+        <target>Target Priority:</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.TargetType.Ally" xml:space="preserve">
+        <source>队员</source>
+        <target>Ally</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.TargetType.Any" xml:space="preserve">
+        <source>通用</source>
+        <target>Any</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.TargetType.Ground" xml:space="preserve">
+        <source>地面</source>
+        <target>Ground</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.TargetType.Hostile" xml:space="preserve">
+        <source>敌对</source>
+        <target>Hostile</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.AutoConfirm" xml:space="preserve">
         <source>自动确认购买</source>
@@ -12641,6 +12981,14 @@ Gil shops, special exchanges, and company seal shops purchase automatically. Com
         <source>自动寻路不可用或无法靠近商人</source>
         <target>Automatic navigation is unavailable or unable to approach the vendor.</target>
       </trans-unit>
+      <trans-unit id="Feature.NpcShopPurchase.Warning.AutoPathDisabled" xml:space="preserve">
+        <source>当前距离商人过远，请先在 Omni 设置中开启“自动寻路”后再购买</source>
+        <target>Too far from the vendor. Please enable Automatic Navigation in Omni settings before purchasing.</target>
+      </trans-unit>
+      <trans-unit id="Feature.NpcShopPurchase.Warning.NavexDisabled" xml:space="preserve">
+        <source>当前距离商人过远，请先安装并启用 Navex 插件后再购买</source>
+        <target>Too far from the vendor. Please install and enable the Navex plugin before purchasing.</target>
+      </trans-unit>
       <trans-unit id="Feature.NpcShopPurchase.Status.Cancelled" xml:space="preserve">
         <source>购买已取消</source>
         <target>Purchase canceled</target>
@@ -14919,6 +15267,14 @@ Some living enemies in Zadnor zone 1</target>
         <source>标有「全自动」的藏宝图可单人完成买图、解图、赶路、挖掘及宝物库；其他藏宝图仅自动备图。全自动按本轮张数运行，缺图时按价格限制补购，需要启用自动寻路并安装 Navex、BossMod Reborn 和一个循环插件（AEAssist / PromeRotation / Rotation Solver Reborn）。</source>
         <target>Maps marked Fully Automatic support solo purchasing, deciphering, travel, digging, and treasure dungeons. Other maps are prepared automatically only. Runs for the configured map count and buys missing maps within the price limit. Requires Automatic Navigation, Navex, BossMod Reborn, and one rotation plugin (AEAssist, PromeRotation, or Rotation Solver Reborn).</target>
       </trans-unit>
+      <trans-unit id="Feature.TreasureMap.Collapse" xml:space="preserve">
+        <source>收起</source>
+        <target>Collapse</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.Expand" xml:space="preserve">
+        <source>展开</source>
+        <target>Expand</target>
+      </trans-unit>
       <trans-unit id="Feature.TreasureMap.BlockOthers" xml:space="preserve">
         <source>不选中他人宝箱怪</source>
         <target>Do Not Target Other Players' Treasure Enemies</target>
@@ -14932,8 +15288,28 @@ Some living enemies in Zadnor zone 1</target>
         <target>In treasure dungeons, teleport to and collect gil bags first, then teleport to an interactable magic circle and confirm automatically.</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.CommandDescription" xml:space="preserve">
-        <source>一键买三张宝图并存入鞍囊后解读</source>
-        <target>Buy three treasure maps, store them in saddlebags, and decipher one</target>
+        <source>先去主城跨服买齐三张宝图并存入鞍囊后解读</source>
+        <target>Travel to a major city for cross-world purchasing to prepare three treasure maps, store in saddlebags, and decipher one</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.CommandOpenWindow" xml:space="preserve">
+        <source>打开自动挖宝窗口</source>
+        <target>Open Auto Treasure Hunt window</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.ParticipateLureCoffer" xml:space="preserve">
+        <source>参与强欲陷阱</source>
+        <target>Challenge Gambler's Lure</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.ParticipateLureCoffer.Tooltip" xml:space="preserve">
+        <source>在宝物库遇到强欲陷阱时按设定次数挑战解除（最多 5 次）；未勾选则直接开启宝箱。</source>
+        <target>When Gambler's Lure triggers in treasure dungeons, challenge it up to the configured number of rounds (max 5). Leave unchecked to open the coffer directly.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.LureChallengeCount" xml:space="preserve">
+        <source>挑战次数</source>
+        <target>Challenge Rounds</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.LureChallengeCountFormat" xml:space="preserve">
+        <source>%d 次</source>
+        <target>%d times</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Map" xml:space="preserve">
         <source>藏宝图</source>
@@ -15138,6 +15514,14 @@ Some living enemies in Zadnor zone 1</target>
       <trans-unit id="Feature.TreasureMap.Status.UnsupportedMap" xml:space="preserve">
         <source>请选择 G17 或 G18 普通藏宝图</source>
         <target>Select a normal G17 or G18 treasure map</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.Status.AutoOpenTreasuresRequired" xml:space="preserve">
+        <source>请先在树树妙妙屋启用“自动开启宝箱”</source>
+        <target>Enable "Auto Open Treasure Coffers" in Tree House first</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.Status.InDuty" xml:space="preserve">
+        <source>当前处于其他副本中，无法启动野外挖宝</source>
+        <target>Cannot start field treasure hunting while inside another duty</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.WaitingDecipher" xml:space="preserve">
         <source>正在等待藏宝图解读完成</source>
@@ -15580,8 +15964,8 @@ and add a text hint.</target>
         <target>Track potions, food, or crafting materials across characters with low-stock alerts and quick restocking, alongside a currency ledger for gil and tomestones.</target>
       </trans-unit>
       <trans-unit id="Guide.Nav.Settings.Desc" xml:space="preserve">
-        <source>集中管理语言、主题、字体、悬浮图标、全局打断热键、默认推荐功能开关、插件依赖检查以及在线/本地模块。</source>
-        <target>Configure language, theme, font, floating icon, global abort keys, Recommended Features toggle, plugin dependency checks, and online/local modules.</target>
+        <source>集中管理语言、主题、字体、悬浮图标、全局打断热键、功能开关、插件依赖检查以及在线/本地模块。</source>
+        <target>Configure language, theme, font, floating icon, global abort keys, feature toggles, plugin dependency checks, and online/local modules.</target>
       </trans-unit>
       <trans-unit id="Guide.Nav.TreeHouse.Desc" xml:space="preserve">
         <source>插件核心功能中心，集中开关、配置、搜索和收藏所有内置、在线与本地模块；下一步将在 1:1 沙盒中亲手体验。</source>
@@ -15632,16 +16016,16 @@ and add a text hint.</target>
         <target>Global automation abort key</target>
       </trans-unit>
       <trans-unit id="Guide.SettingsRec.CalloutRecommended" xml:space="preserve">
-        <source>默认开启，请勿随意关闭</source>
-        <target>Enabled by default — keep on</target>
+        <source>按需开关默认保留功能</source>
+        <target>Toggle the retained default features as needed</target>
       </trans-unit>
       <trans-unit id="Guide.SettingsRec.Intro" xml:space="preserve">
-        <source>主界面已切换到“插件设置”的“交互与功能”卡片，请重点留意高亮标注的“推荐功能”开关：</source>
-        <target>The main window is now showing the Interaction &amp; Features card in Plugin Settings. Pay special attention to the highlighted Recommended Features toggle:</target>
+        <source>主界面已切换到“插件设置”的“交互与功能”卡片，请重点留意高亮标注的“功能开关”：</source>
+        <target>The main window is now showing the Interaction &amp; Features card in Plugin Settings. Pay special attention to the highlighted Feature Toggles:</target>
       </trans-unit>
       <trans-unit id="Guide.SettingsRec.Warning" xml:space="preserve">
-        <source>重要提示：“推荐功能”默认处于开启状态，其中每个默认开启的功能都是 Omni 正常运行期间依赖的基础组件（悬停右侧 i 图标可查看清单）。关闭后可能导致其他功能异常或无法使用，不了解具体作用时请勿关闭。</source>
-        <target>Important: Recommended Features is enabled by default. Every module enabled under it provides core capabilities Omni relies on during normal operation (hover the info icon for the full list). Disabling it may break other features—do not turn it off unless you know the impact.</target>
+        <source>提示：新安装默认开启“自动寻路”“防止暂离状态”与“自动内存清理”，其余模块可在树树妙妙屋按需启用。</source>
+        <target>Note: Fresh installs enable Automatic Navigation, Prevent AFK, and Automatic Memory Cleanup by default; other modules can be enabled individually in the module hub.</target>
       </trans-unit>
       <trans-unit id="Guide.Step.Launcher.Title" xml:space="preserve">
         <source>悬浮图标与基础外观</source>
@@ -15660,8 +16044,8 @@ and add a text hint.</target>
         <target>Game Settings &amp; Quick Setup</target>
       </trans-unit>
       <trans-unit id="Guide.Step.SettingsRec.Title" xml:space="preserve">
-        <source>推荐功能与安全中断</source>
-        <target>Recommended Features &amp; Abort</target>
+        <source>功能开关与安全中断</source>
+        <target>Feature Toggles &amp; Abort</target>
       </trans-unit>
       <trans-unit id="Guide.Step.TreeHouse.Title" xml:space="preserve">
         <source>树树妙妙屋卡片演练</source>
@@ -16473,6 +16857,10 @@ Right-click to pin or unpin the tooltip.</target>
         <source>雇员仓库</source>
         <target>Retainer Inventory</target>
       </trans-unit>
+      <trans-unit id="ItemSearch.Location.RetainerEquipped" xml:space="preserve">
+        <source>雇员装备</source>
+        <target>Retainer Equipped</target>
+      </trans-unit>
       <trans-unit id="ItemSearch.Location.RetainerMarket" xml:space="preserve">
         <source>雇员上架</source>
         <target>Retainer Listings</target>
@@ -16820,6 +17208,14 @@ Right-click to pin or unpin the tooltip.</target>
       <trans-unit id="LowHPHighlightTitle" xml:space="preserve">
         <source>低血量队友高亮</source>
         <target>Low HP Party Highlight</target>
+      </trans-unit>
+      <trans-unit id="MacroRedirectionDescription" xml:space="preserve">
+        <source>按职业、修饰键与目标优先级重定向技能施法目标，支持鼠标悬停、准星、地面光标施放与宏技能排队。</source>
+        <target>Redirects action targets by job, modifier key, and target priority. Supports mouseover, crosshair, cursor ground targeting, and macro action queueing.</target>
+      </trans-unit>
+      <trans-unit id="MacroRedirectionTitle" xml:space="preserve">
+        <source>宏重定向</source>
+        <target>Macro Redirection</target>
       </trans-unit>
       <trans-unit id="MaxGrandCompanyRankDescription" xml:space="preserve">
         <source>将客户端军衔查询结果设为 17 级，仅影响本地显示与条件判断。</source>
@@ -19044,50 +19440,6 @@ Quantities include stored and placed items. "-" means not read.</target>
       <trans-unit id="Settings.Ui.PreventAFK.Help" xml:space="preserve">
         <source>禁用暂离状态计时器，避免在线状态被自动切换、因长时间无操作被移出副本或在标题界面自动播放版本动画；移动时自动取消暂离状态。</source>
         <target>Disables AFK timers to prevent automatic Away status changes, inactivity kicks from duties, and title-screen demo playback. Automatically clears Away status when you move.</target>
-      </trans-unit>
-      <trans-unit id="Settings.Ui.RecommendedFeatures" xml:space="preserve">
-        <source>推荐功能</source>
-        <target>Recommended Features</target>
-      </trans-unit>
-      <trans-unit id="Settings.Ui.RecommendedFeatures.DisableConfirm" xml:space="preserve">
-        <source>确认关闭Omni默认推荐的功能吗？可能会导致部分功能无法正常运行，请勿在对功能不了解时盲目关闭！！！</source>
-        <target>Disable Omni's default recommended features? Some features may stop working correctly. Do not disable unfamiliar features indiscriminately.</target>
-      </trans-unit>
-      <trans-unit id="Settings.Ui.RecommendedFeatures.Help" xml:space="preserve">
-        <source>物品价格查询：显示市场价格、请求报价；
-物品查询：显示持有数量、存放位置等信息；
-物品收录：按需加载特殊武器、坐骑、宠物、幻卡等收集进度及“物品收录”页签；
-物品监控：按需加载数量监控、自动补货、货币收支记录及“物品监控”页签；
-物品预览：补充物品信息、图片及目标外观预览；
-虚空市场板：在允许的地图打开市场板、购买物品；
-虚空 NPC 商店：寻路并完成 NPC 商店购买；
-虚空投影台/收藏柜：使用收藏柜、在旅馆打开投影台；
-虚空部队箱：当前地图有部队箱时，寻路并交互打开；
-快捷跨界传送：快捷选择服务器、跨界传送；
-更好的传送管理：水晶交互、地图水晶点击传送等；
-自动上下坐骑：自动召唤坐骑、起飞，使用技能时自动下坐骑；
-自动跳过对话：自动点击普通对话窗口；
-自动跳过过场动画：自动跳过动画；
-自动确认区域通行：自动确认已识别的免费区域传送；
-更快的搜索结果：加速市场板、制作笔记和部队箱搜索；
-自动内存清理：自动回收插件冗余内存与游戏闲置缓存。</source>
-        <target>Item Price Lookup: display market prices and request listings.
-Item Lookup: display owned quantities, storage locations, and related information.
-Item Collection: load collection progress for relic weapons, mounts, minions, cards, and the Item Collection tab on demand.
-Item Monitoring: load quantity monitoring, automatic restocking, currency ledger, and the Item Monitoring tab on demand.
-Item Previews: add item information, images, and target appearance previews.
-Remote Market Board: open the market board and buy in permitted areas.
-Remote NPC Shop: navigate to NPC shops and complete purchases.
-Remote Glamour Dresser / Armoire: use the armoire and open glamour dressers in inn rooms.
-Remote Company Chest: navigate to and open a company chest in the current area.
-Quick World Travel: quickly select Worlds and travel between them.
-Better Teleport Management: interact with aetherytes and teleport from map icons.
-Auto Mount/Dismount: automatically summon mounts, take off, and dismount when using actions.
-Auto Advance Dialogue: automatically click standard dialogue windows.
-Auto Skip Cutscenes: automatically skip cutscenes.
-Auto Confirm Area Transitions: confirm recognized free area transitions.
-Faster Search Results: accelerate market board, Crafting Log, and company chest searches.
-Auto Memory Cleanup: automatically reclaim idle plugin memory and unused game caches.</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.ResetSize" xml:space="preserve">
         <source>默认设置</source>
@@ -23830,6 +24182,120 @@ Unknown instances use the known minimum count until more are discovered.</target
       <trans-unit id="Feature.AutoBoboFarm.Failure" xml:space="preserve">
         <source>流程发生错误，已停止。</source>
         <target>An error occurred during the run. Stopped.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Title" xml:space="preserve">
+        <source>自动陆行鸟养成</source>
+        <target>Auto Chocobo Raising</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Description" xml:space="preserve">
+        <source>自动喂食圆葱突破搭档等级，并可寻路至陆行鸟房自动训练专属陆行鸟。</source>
+        <target>Auto-feeds Thavnairian Onions to raise companion rank cap and navigates to nearby stables to train your chocobo.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.AutoFeedOnion" xml:space="preserve">
+        <source>自动突破等级</source>
+        <target>Auto rank cap</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.AutoFeedOnionHelp" xml:space="preserve">
+        <source>野外搭档满经验时使用萨维奈圆葱突破至 20 级。</source>
+        <target>Uses a Thavnairian Onion in open-world zones when companion EXP is full (up to rank 20).</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.AutoTrainStable" xml:space="preserve">
+        <source>自动训练</source>
+        <target>Auto train</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.AutoTrainStableHelp" xml:space="preserve">
+        <source>寄养且冷却结束时，20 米内有陆行鸟房会自动寻路并开始训练；手动点击训练时也会自动选择蔬菜。</source>
+        <target>When stabled and off cooldown, auto-pathfinds to a stable within 20m to train. Also auto-selects feed when you click Train manually.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.TargetFood" xml:space="preserve">
+        <source>训练蔬菜</source>
+        <target>Training feed</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.TargetFoodBuffFormat" xml:space="preserve">
+        <source>通常：{0}（{1}）
+最爱：{2}（{3}）</source>
+        <target>Normal: {0} ({1})
+Favorite: {2} ({3})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.Idle" xml:space="preserve">
+        <source>待命中</source>
+        <target>Idle</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.MaxRank" xml:space="preserve">
+        <source>已达满级（20 级），不再喂食圆葱。</source>
+        <target>Companion is at max rank (20). Stopped feeding onions.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.NoOnion" xml:space="preserve">
+        <source>背包中无萨维奈圆葱，已暂停突破。</source>
+        <target>No Thavnairian Onion in inventory. Breakthrough paused.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.OnionSent" xml:space="preserve">
+        <source>已使用萨维奈圆葱，等待等级上限更新…</source>
+        <target>Used Thavnairian Onion. Waiting for rank cap update...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.WaitingExp" xml:space="preserve">
+        <source>当前技能等级 {0}，经验未满（{1}/{2}）。</source>
+        <target>Companion rank {0}, EXP not full ({1}/{2}).</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.FavoriteReached" xml:space="preserve">
+        <source>目标蔬菜已成为喜欢的饲料，已停止自动训练。</source>
+        <target>Target feed is now your chocobo's favorite. Auto training stopped.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.NoFood" xml:space="preserve">
+        <source>背包中无所选训练蔬菜，已暂停自动训练。</source>
+        <target>Selected feed not found in inventory. Auto training paused.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.CoolingDown" xml:space="preserve">
+        <source>陆行鸟休息中，剩余 {0}。</source>
+        <target>Chocobo is resting. {0} remaining.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.Navigating" xml:space="preserve">
+        <source>正在寻路前往陆行鸟房…</source>
+        <target>Navigating to chocobo stable...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.WaitingFoodSelect" xml:space="preserve">
+        <source>已打开训练菜单，请在背包中选择目标蔬菜完成本次训练。</source>
+        <target>Training menu opened. Select the target feed from inventory to finish training.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.RankFullNeedsOnion" xml:space="preserve">
+        <source>经验已满无法继续训练，请领出搭档到野外使用萨维奈圆葱突破等级。</source>
+        <target>EXP is full and cannot train further. Retrieve your companion and feed a Thavnairian Onion in the field.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.StableMissing" xml:space="preserve">
+        <source>附近 20 米内未找到陆行鸟房。</source>
+        <target>No chocobo stable found within 20m.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.ChatNotify" xml:space="preserve">
+        <source>聊天框提醒</source>
+        <target>Chat alert</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.ChatNotifyHelp" xml:space="preserve">
+        <source>陆行鸟休息结束时在聊天栏提醒，可点击 [前往] 自动前往陆行鸟房。</source>
+        <target>Sends a chat reminder when chocobo rest ends. Click [Go] to travel to the chocobo stable.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.TrainReadyMessage" xml:space="preserve">
+        <source>专属陆行鸟休息已结束，可继续训练。</source>
+        <target>Your chocobo has finished resting and is ready to train.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.ChatGoTo" xml:space="preserve">
+        <source>[前往]</source>
+        <target>[Go]</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSummonChocobo.Title" xml:space="preserve">
+        <source>自动召唤陆行鸟</source>
+        <target>Auto Summon Chocobo</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSummonChocobo.Description" xml:space="preserve">
+        <source>野外搭档未召唤或剩余时间不足5分钟时，自动使用基萨尔野菜召唤并自动切换战术。</source>
+        <target>Automatically summons your chocobo companion with Gysahl Greens when missing or under 5 minutes remaining, and switches stance automatically.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSummonChocobo.AutoSwitchStance" xml:space="preserve">
+        <source>自动切换战术</source>
+        <target>Auto switch stance</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSummonChocobo.AllowNonCombatJobs" xml:space="preserve">
+        <source>非战斗职业也召唤</source>
+        <target>Summon on DoH/DoL</target>
       </trans-unit>
       <trans-unit id="Feature.AutoPlayerCommend.Title" xml:space="preserve">
         <source>自动最优队员推荐</source>
@@ -29160,6 +29626,30 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       <trans-unit id="Command.itematlasplanner.Usage" xml:space="preserve">
         <source>/omni itematlasplanner</source>
         <target>/omni itematlasplanner</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemAtlas.Command.OpenItemInfo" xml:space="preserve">
+        <source>打开物品信息窗口</source>
+        <target>Open the Item Information window</target>
+      </trans-unit>
+      <trans-unit id="Command.iteminfo.Name" xml:space="preserve">
+        <source>物品信息</source>
+        <target>Item Info</target>
+      </trans-unit>
+      <trans-unit id="Command.iteminfo.Description" xml:space="preserve">
+        <source>打开物品信息窗口，可指定物品 ID 或名称</source>
+        <target>Open the Item Information window, optionally specifying an item ID or name</target>
+      </trans-unit>
+      <trans-unit id="Command.iteminfo.Usage" xml:space="preserve">
+        <source>/omni iteminfo [物品ID|名称]</source>
+        <target>/omni iteminfo [itemID|name]</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Search.Hint" xml:space="preserve">
+        <source>搜索物品/ID</source>
+        <target>Search item / ID</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Search.EmptyHint" xml:space="preserve">
+        <source>在左侧搜索框输入物品名称或 ID，或在游戏内将鼠标悬停于物品上</source>
+        <target>Enter an item name or ID in the search box on the left, or hover over an item in game</target>
       </trans-unit>
       <trans-unit id="Command.itematlassetup.Name">
         <source>物品百科依赖一键配置</source>

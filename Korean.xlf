@@ -59,8 +59,8 @@
         <target>부활 자동 수락</target>
       </trans-unit>
       <trans-unit id="AutoCutsceneSkipDescription" xml:space="preserve">
-        <source>自动跳过过场动画，包括主线副本、出海垂钓、水晶冲突及片尾字幕等。</source>
-        <target>주요 퀘스트 던전, 먼바다 낚시, 크리스탈라인 컨플릭트와 엔딩 크레딧 등의 영상을 자동으로 건너뜁니다.</target>
+        <source>自动跳过过场动画，包括主线副本、出海垂钓、水晶冲突、陆行鸟喂食及片尾字幕等。</source>
+        <target>주요 퀘스트 던전, 먼바다 낚시, 크리스탈라인 컨플릭트, 초코보 먹이 주기와 엔딩 크레딧 등의 영상을 자동으로 건너뜁니다.</target>
       </trans-unit>
       <trans-unit id="AutoCutsceneSkipTitle" xml:space="preserve">
         <source>自动跳过过场动画</source>
@@ -2206,6 +2206,18 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <source>/omni macroicon &lt;图标ID&gt;</source>
         <target>/omni macroicon &lt;아이콘 ID&gt;</target>
       </trans-unit>
+      <trans-unit id="Command.macroredirection.Description" xml:space="preserve">
+        <source>打开宏重定向配置窗口</source>
+        <target>매크로 리디렉션 설정 창 열기</target>
+      </trans-unit>
+      <trans-unit id="Command.macroredirection.Name" xml:space="preserve">
+        <source>宏重定向</source>
+        <target>매크로 리디렉션</target>
+      </trans-unit>
+      <trans-unit id="Command.macroredirection.Usage" xml:space="preserve">
+        <source>/omni macroredirection</source>
+        <target>/omni macroredirection</target>
+      </trans-unit>
       <trans-unit id="Command.marketboard.Description" xml:space="preserve">
         <source>打开市场板购买界面</source>
         <target>장터 구매 창 열기</target>
@@ -2495,16 +2507,16 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <target>/omni tp &lt;장소 이름&gt;</target>
       </trans-unit>
       <trans-unit id="Command.treasuremap.Description" xml:space="preserve">
-        <source>开始指定宝图流程</source>
-        <target>지정한 보물 지도 탐사 시작</target>
+        <source>打开自动挖宝窗口或开始指定宝图流程</source>
+        <target>자동 보물찾기 창을 열거나 지정한 보물 지도 탐사 시작</target>
       </trans-unit>
       <trans-unit id="Command.treasuremap.Name" xml:space="preserve">
-        <source>挖宝</source>
-        <target>보물찾기</target>
+        <source>自动挖宝</source>
+        <target>자동 보물찾기</target>
       </trans-unit>
       <trans-unit id="Command.treasuremap.Usage" xml:space="preserve">
-        <source>/omni treasuremap &lt;宝图ID&gt; &lt;价格限制&gt;</source>
-        <target>/omni treasuremap &lt;보물 지도 ID&gt; &lt;가격 제한&gt;</target>
+        <source>/omni treasuremap [宝图ID 价格限制]</source>
+        <target>/omni treasuremap [보물 지도 ID 가격 제한]</target>
       </trans-unit>
       <trans-unit id="Command.tree.Description" xml:space="preserve">
         <source>打开树树妙妙屋</source>
@@ -9291,6 +9303,18 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <source>查询已取消。</source>
         <target>조회를 취소했습니다.</target>
       </trans-unit>
+      <trans-unit id="Feature.HousingSales.ChatGoTo" xml:space="preserve">
+        <source>[前往]</source>
+        <target>[이동]</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.ChatNotify" xml:space="preserve">
+        <source>聊天框提醒</source>
+        <target>채팅 알림</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.ChatNotifyHelp" xml:space="preserve">
+        <source>参与抽签的房屋开奖时在聊天栏提醒，可点击 [前往] 自动前往对应门牌。</source>
+        <target>추첨에 참여한 토지의 결과가 발표되면 채팅으로 알리며, [이동]을 눌러 간판으로 이동할 수 있습니다.</target>
+      </trans-unit>
       <trans-unit id="Feature.HousingSales.Command" xml:space="preserve">
         <source>打开/关闭售房查询窗口</source>
         <target>토지 매물 조회 창 열기/닫기</target>
@@ -9356,6 +9380,42 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
       <trans-unit id="Feature.HousingSales.Loading" xml:space="preserve">
         <source>正在查询，已有列表保留供参考……</source>
         <target>조회 중입니다. 기존 목록은 참고용으로 유지합니다…</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryDrawNotification" xml:space="preserve">
+        <source>{0}已开奖，请前往门牌确认结果。</source>
+        <target>{0} 추첨 결과가 발표되었습니다. 간판에서 확인하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryDrawReady" xml:space="preserve">
+        <source>当前角色：已开奖（待确认）</source>
+        <target>현재 캐릭터: 결과 발표됨 (미확인)</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryDrawReadyWithNumber" xml:space="preserve">
+        <source>当前角色：已开奖（#{0}，待确认）</source>
+        <target>현재 캐릭터: 결과 발표됨 (#{0}, 미확인)</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryEntered" xml:space="preserve">
+        <source>当前角色：已参与抽签</source>
+        <target>현재 캐릭터: 응모 완료</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryEnteredWithNumber" xml:space="preserve">
+        <source>当前角色：已参与抽签（#{0}）</source>
+        <target>현재 캐릭터: 응모 완료 (#{0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryForfeitedUnclaimed" xml:space="preserve">
+        <source>当前角色：中签逾期（待领半额退款）</source>
+        <target>현재 캐릭터: 당첨 기한 만료 (50% 환불 대기)</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryLostUnclaimed" xml:space="preserve">
+        <source>当前角色：未中签（待领退款）</source>
+        <target>현재 캐릭터: 낙첨 (환불 대기)</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryUnpin" xml:space="preserve">
+        <source>取消当前角色抽签置顶</source>
+        <target>현재 캐릭터의 추첨 상단 고정 해제</target>
+      </trans-unit>
+      <trans-unit id="Feature.HousingSales.LotteryWonUnclaimed" xml:space="preserve">
+        <source>当前角色：已中签（待购地确认）</source>
+        <target>현재 캐릭터: 당첨 (토지 구매 대기)</target>
       </trans-unit>
       <trans-unit id="Feature.HousingSales.MapUnavailable" xml:space="preserve">
         <source>无法读取该房屋的地图预览。</source>
@@ -9938,6 +9998,286 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
       <trans-unit id="Feature.LowHPHighlight.Threshold.Help" xml:space="preserve">
         <source>队员当前生命值百分比小于或等于该值时触发血条高亮与脉冲边框，可自定义高亮颜色；设为 0% 时不进行血条高亮，仅对非满血存活队员显示脉冲边框；阵亡（0 HP）不触发。</source>
         <target>현재 HP 비율이 이 값 이하인 파티원에게 지정한 색상으로 HP 바 강조와 펄스 테두리를 표시합니다. 0%로 설정하면 HP 바 강조 없이 피해 입은 생존 파티원에게 펄스 테두리만 표시합니다. 전투불능(0 HP)은 제외됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.AddCompact" xml:space="preserve">
+        <source>+ 添加</source>
+        <target>+ 추가</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.AddTarget" xml:space="preserve">
+        <source>添加目标</source>
+        <target>대상 추가</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ClearAll" xml:space="preserve">
+        <source>一键清空配置</source>
+        <target>전체 삭제</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Clipboard.Cleared" xml:space="preserve">
+        <source>已清除：{0} 条</source>
+        <target>삭제됨: {0}건</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Clipboard.Empty" xml:space="preserve">
+        <source>剪贴板为空</source>
+        <target>클립보드가 비어 있습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Clipboard.Exported" xml:space="preserve">
+        <source>已导出到剪贴板：{0} 条</source>
+        <target>클립보드로 내보냄: {0}건</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Clipboard.Imported" xml:space="preserve">
+        <source>已从剪贴板导入：{0} 条</source>
+        <target>클립보드에서 가져옴: {0}건</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Clipboard.NoEntries" xml:space="preserve">
+        <source>没有可清除的配置</source>
+        <target>삭제할 설정이 없습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.CollapseCard" xml:space="preserve">
+        <source>收起为摘要</source>
+        <target>요약으로 접기</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.CastColor" xml:space="preserve">
+        <source>施法锁定</source>
+        <target>시전 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.Draw" xml:space="preserve">
+        <source>显示准星</source>
+        <target>조준선 표시</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.Draw.Help" xml:space="preserve">
+        <source>在屏幕背景层绘制准星十字，按无目标、捕获目标与施法状态变色。</source>
+        <target>배경 레이어에 조준선을 그리며 대상 없음, 대상 포착, 시전 상태에 따라 색상을 바꿉니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.InvalidColor" xml:space="preserve">
+        <source>无目标</source>
+        <target>대상 없음</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.Section" xml:space="preserve">
+        <source>准星设置</source>
+        <target>조준선 설정</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.Size" xml:space="preserve">
+        <source>大小</source>
+        <target>크기</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.Thickness" xml:space="preserve">
+        <source>线宽</source>
+        <target>두께</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.ValidColor" xml:space="preserve">
+        <source>已捕获目标</source>
+        <target>대상 포착</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.X" xml:space="preserve">
+        <source>X 坐标</source>
+        <target>X 좌표</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Crosshair.Y" xml:space="preserve">
+        <source>Y 坐标</source>
+        <target>Y 좌표</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.DefaultCursorMouseover" xml:space="preserve">
+        <source>地面技能默认光标施放</source>
+        <target>지면 기술 기본 커서 위치 시전</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.DefaultCursorMouseover.Help" xml:space="preserve">
+        <source>未命中规则时，地面技能直接在鼠标当前位置施放。</source>
+        <target>일치하는 규칙이 없을 때 지면 지정 기술을 커서 위치에 바로 시전합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Delete" xml:space="preserve">
+        <source>删除</source>
+        <target>삭제</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.EmptyActions" xml:space="preserve">
+        <source>未找到匹配的技能</source>
+        <target>일치하는 기술이 없습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.EnableMacroQueueing" xml:space="preserve">
+        <source>允许宏技能排队</source>
+        <target>매크로 기술 선입력 허용</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.EnableMacroQueueing.Help" xml:space="preserve">
+        <source>将宏触发的技能按普通施法模式提交，使其进入技能队列。</source>
+        <target>매크로로 실행된 기술을 일반 시전 모드로 처리해 기술 대기열에 넣습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Error.InvalidTarget" xml:space="preserve">
+        <source>无效目标</source>
+        <target>유효하지 않은 대상</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Error.OutOfLoS" xml:space="preserve">
+        <source>目标不在视线范围内</source>
+        <target>대상이 시야 밖에 있습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Error.OutOfRange" xml:space="preserve">
+        <source>目标不在范围内</source>
+        <target>대상이 사거리 밖에 있습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ExpandCard" xml:space="preserve">
+        <source>展开编辑</source>
+        <target>편집 펼치기</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ExportClipboard" xml:space="preserve">
+        <source>导出</source>
+        <target>내보내기</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ExportFailed" xml:space="preserve">
+        <source>导出失败</source>
+        <target>내보내기 실패</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.HoldCtrlShiftHint" xml:space="preserve">
+        <source>删除与一键清除按钮需按住 Ctrl+Shift 才能点击。</source>
+        <target>삭제 및 전체 삭제 버튼은 Ctrl+Shift를 누른 채로 클릭해야 합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.IgnoreErrors" xml:space="preserve">
+        <source>忽略施法报错</source>
+        <target>시전 오류 무시</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.IgnoreErrors.Help" xml:space="preserve">
+        <source>目标超出距离或视线范围时不弹出错误提示。</source>
+        <target>대상이 사거리 또는 시야 밖에 있어도 오류 알림을 표시하지 않습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ImportClipboard" xml:space="preserve">
+        <source>导入</source>
+        <target>가져오기</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ImportClipboard.Help" xml:space="preserve">
+        <source>支持导入原 Macro Redirection 剪贴板导出、配置文件中的 Redirections JSON 以及 MOAction 格式预设。</source>
+        <target>기존 Macro Redirection 클립보드 내보내기, 설정 파일의 Redirections JSON 및 MOAction 형식 프리셋 가져오기를 지원합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ImportFailed" xml:space="preserve">
+        <source>导入失败</source>
+        <target>가져오기 실패</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Modifier.None" xml:space="preserve">
+        <source>无</source>
+        <target>없음</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.ModifierLabel" xml:space="preserve">
+        <source>修饰键：{0}</source>
+        <target>보조 키: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Preset.Description" xml:space="preserve">
+        <source>一键导入常用技能目标优先级预设，同技能、职业与修饰键条目将被覆盖。</source>
+        <target>자주 쓰는 기술 대상 우선순위 프리셋을 가져옵니다. 같은 기술, 직업, 보조 키 항목은 덮어씁니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Preset.Healer" xml:space="preserve">
+        <source>导入：奶妈基础技能</source>
+        <target>가져오기: 치유사 기본 기술</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Preset.Imported" xml:space="preserve">
+        <source>已导入：{0}（{1} 条）</source>
+        <target>가져옴: {0} ({1}건)</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Preset.Movement" xml:space="preserve">
+        <source>导入：位移技能</source>
+        <target>가져오기: 이동 기술</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Preset.Section" xml:space="preserve">
+        <source>快捷预设</source>
+        <target>빠른 프리셋</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.RangeCheck" xml:space="preserve">
+        <source>启用范围检查</source>
+        <target>사거리 확인 사용</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.RangeCheck.Help" xml:space="preserve">
+        <source>施法前校验目标距离与视线，避免超出射程导致技能无法释放。</source>
+        <target>시전 전에 대상의 거리와 시야를 확인하여 사거리 밖 실패를 방지합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Reorder" xml:space="preserve">
+        <source>拖动调整顺序</source>
+        <target>드래그하여 순서 변경</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Reset" xml:space="preserve">
+        <source>重置</source>
+        <target>초기화</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.RoleActions" xml:space="preserve">
+        <source>职能技能</source>
+        <target>역할 기술</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.SearchHint" xml:space="preserve">
+        <source>搜索技能...</source>
+        <target>기술 검색...</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Section.Configured" xml:space="preserve">
+        <source>已配置重定向 ({0})</source>
+        <target>설정됨 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Section.Unconfigured" xml:space="preserve">
+        <source>未配置技能 ({0})</source>
+        <target>미설정 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.SelectJobPrompt" xml:space="preserve">
+        <source>请选择一个职业进行配置</source>
+        <target>설정할 직업을 선택하세요</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.StatsSummary" xml:space="preserve">
+        <source>已配置 {0} / 共 {1}</source>
+        <target>설정 {0} / 전체 {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Tab.Actions" xml:space="preserve">
+        <source>技能配置</source>
+        <target>기술 설정</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Tab.Settings" xml:space="preserve">
+        <source>设置</source>
+        <target>설정</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.Crosshair" xml:space="preserve">
+        <source>准星</source>
+        <target>조준선</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.FieldMouseover" xml:space="preserve">
+        <source>场景 鼠标悬停</source>
+        <target>필드 마우스오버</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.FocusTarget" xml:space="preserve">
+        <source>焦点目标</source>
+        <target>주시 대상</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.MouseLocation" xml:space="preserve">
+        <source>鼠标位置</source>
+        <target>커서 위치</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.PartySlot" xml:space="preserve">
+        <source>队友 {0}</source>
+        <target>파티원 {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.Self" xml:space="preserve">
+        <source>自己</source>
+        <target>자신</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.Target" xml:space="preserve">
+        <source>当前目标</source>
+        <target>현재 대상</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.TargetOfTarget" xml:space="preserve">
+        <source>目标的目标</source>
+        <target>대상의 대상</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.Target.UIMouseover" xml:space="preserve">
+        <source>列表 鼠标悬停</source>
+        <target>UI 마우스오버</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.TargetPriority" xml:space="preserve">
+        <source>目标优先级：</source>
+        <target>대상 우선순위:</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.TargetType.Ally" xml:space="preserve">
+        <source>队员</source>
+        <target>아군</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.TargetType.Any" xml:space="preserve">
+        <source>通用</source>
+        <target>공용</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.TargetType.Ground" xml:space="preserve">
+        <source>地面</source>
+        <target>지면</target>
+      </trans-unit>
+      <trans-unit id="Feature.MacroRedirection.TargetType.Hostile" xml:space="preserve">
+        <source>敌对</source>
+        <target>적대</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.AutoConfirm" xml:space="preserve">
         <source>自动确认购买</source>
@@ -12641,6 +12981,14 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <source>自动寻路不可用或无法靠近商人</source>
         <target>자동 길찾기를 사용할 수 없거나 상인에게 다가갈 수 없습니다.</target>
       </trans-unit>
+      <trans-unit id="Feature.NpcShopPurchase.Warning.AutoPathDisabled" xml:space="preserve">
+        <source>当前距离商人过远，请先在 Omni 设置中开启“自动寻路”后再购买</source>
+        <target>상인과 너무 멉니다. 구매하기 전에 Omni 설정에서 자동 길찾기를 켜 주세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.NpcShopPurchase.Warning.NavexDisabled" xml:space="preserve">
+        <source>当前距离商人过远，请先安装并启用 Navex 插件后再购买</source>
+        <target>상인과 너무 멉니다. 구매하기 전에 Navex 플러그인을 설치하고 활성화해 주세요.</target>
+      </trans-unit>
       <trans-unit id="Feature.NpcShopPurchase.Status.Cancelled" xml:space="preserve">
         <source>购买已取消</source>
         <target>구매를 취소했습니다.</target>
@@ -14919,6 +15267,14 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <source>标有「全自动」的藏宝图可单人完成买图、解图、赶路、挖掘及宝物库；其他藏宝图仅自动备图。全自动按本轮张数运行，缺图时按价格限制补购，需要启用自动寻路并安装 Navex、BossMod Reborn 和一个循环插件（AEAssist / PromeRotation / Rotation Solver Reborn）。</source>
         <target>'완전 자동' 표시가 있는 보물 지도는 혼자서 지도 구매, 해독, 이동, 탐색과 보물고를 완료할 수 있습니다. 다른 지도는 자동 준비만 합니다. 완전 자동은 이번 회차 지도 수만큼 진행하며 부족하면 가격 제한에 맞춰 추가 구매합니다. 자동 길찾기를 켜고 Navex, BossMod Reborn과 전투 플러그인(AEAssist, PromeRotation 또는 Rotation Solver Reborn 중 하나)을 설치해야 합니다.</target>
       </trans-unit>
+      <trans-unit id="Feature.TreasureMap.Collapse" xml:space="preserve">
+        <source>收起</source>
+        <target>접기</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.Expand" xml:space="preserve">
+        <source>展开</source>
+        <target>펼치기</target>
+      </trans-unit>
       <trans-unit id="Feature.TreasureMap.BlockOthers" xml:space="preserve">
         <source>不选中他人宝箱怪</source>
         <target>다른 사람의 보물상자 몬스터 선택 안 함</target>
@@ -14932,8 +15288,28 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>보물 임무에서 먼저 돈주머니로 텔레포하여 수집한 뒤 상호작용 가능한 마법진으로 텔레포하고 자동으로 확인합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.CommandDescription" xml:space="preserve">
-        <source>一键买三张宝图并存入鞍囊后解读</source>
-        <target>보물 지도 3장을 한 번에 구매해 초코보 가방에 보관한 뒤 해독</target>
+        <source>先去主城跨服买齐三张宝图并存入鞍囊后解读</source>
+        <target>대도시로 이동해 서버 간 구매로 보물 지도 3장을 맞춰 초코보 가방에 보관한 뒤 해독</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.CommandOpenWindow" xml:space="preserve">
+        <source>打开自动挖宝窗口</source>
+        <target>자동 보물찾기 창 열기</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.ParticipateLureCoffer" xml:space="preserve">
+        <source>参与强欲陷阱</source>
+        <target>과욕의 함정 도전</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.ParticipateLureCoffer.Tooltip" xml:space="preserve">
+        <source>在宝物库遇到强欲陷阱时按设定次数挑战解除（最多 5 次）；未勾选则直接开启宝箱。</source>
+        <target>보물고에서 '과욕의 함정'이 발동하면 설정한 횟수만큼 해제를 시도합니다(최대 5회). 체크하지 않으면 보물상자를 바로 엽니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.LureChallengeCount" xml:space="preserve">
+        <source>挑战次数</source>
+        <target>도전 횟수</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.LureChallengeCountFormat" xml:space="preserve">
+        <source>%d 次</source>
+        <target>%d회</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Map" xml:space="preserve">
         <source>藏宝图</source>
@@ -15138,6 +15514,14 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
       <trans-unit id="Feature.TreasureMap.Status.UnsupportedMap" xml:space="preserve">
         <source>请选择 G17 或 G18 普通藏宝图</source>
         <target>일반 G17 또는 G18 보물 지도를 선택하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.Status.AutoOpenTreasuresRequired" xml:space="preserve">
+        <source>请先在树树妙妙屋启用“自动开启宝箱”</source>
+        <target>먼저 트리하우스에서 '보물상자 자동 열기'를 활성화하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.TreasureMap.Status.InDuty" xml:space="preserve">
+        <source>当前处于其他副本中，无法启动野外挖宝</source>
+        <target>다른 임무 중에는 필드 보물찾기를 시작할 수 없습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.WaitingDecipher" xml:space="preserve">
         <source>正在等待藏宝图解读完成</source>
@@ -15580,8 +15964,8 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>탕약, 음식, 제작 재료를 감시 목록에 등록해 다중 캐릭터 재고와 부족 알림을 확인하고 보충할 수 있으며 화폐 장부로 길과 화폐 입출을 추적합니다.</target>
       </trans-unit>
       <trans-unit id="Guide.Nav.Settings.Desc" xml:space="preserve">
-        <source>集中管理语言、主题、字体、悬浮图标、全局打断热键、默认推荐功能开关、插件依赖检查以及在线/本地模块。</source>
-        <target>언어, 테마, 글꼴, 아이콘 UI, 전역 중단 키, 기본 추천 기능 토글, 플러그인 의존성 확인 및 온라인/로컬 모듈을 관리합니다.</target>
+        <source>集中管理语言、主题、字体、悬浮图标、全局打断热键、功能开关、插件依赖检查以及在线/本地模块。</source>
+        <target>언어, 테마, 글꼴, 아이콘 UI, 전역 중단 키, 기능 스위치, 플러그인 의존성 확인 및 온라인/로컬 모듈을 관리합니다.</target>
       </trans-unit>
       <trans-unit id="Guide.Nav.TreeHouse.Desc" xml:space="preserve">
         <source>插件核心功能中心，集中开关、配置、搜索和收藏所有内置、在线与本地模块；下一步将在 1:1 沙盒中亲手体验。</source>
@@ -15632,16 +16016,16 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>자동화 전역 중단 키</target>
       </trans-unit>
       <trans-unit id="Guide.SettingsRec.CalloutRecommended" xml:space="preserve">
-        <source>默认开启，请勿随意关闭</source>
-        <target>기본 활성화 — 임의로 끄지 마세요</target>
+        <source>按需开关默认保留功能</source>
+        <target>필요 시 기본 유지 기능을 전환</target>
       </trans-unit>
       <trans-unit id="Guide.SettingsRec.Intro" xml:space="preserve">
-        <source>主界面已切换到“插件设置”的“交互与功能”卡片，请重点留意高亮标注的“推荐功能”开关：</source>
-        <target>'플러그인 설정'의 상호작용 및 기능 카드를 표시했습니다. 강조 표시된 '추천 기능' 스위치를 꼭 확인하세요.</target>
+        <source>主界面已切换到“插件设置”的“交互与功能”卡片，请重点留意高亮标注的“功能开关”：</source>
+        <target>'플러그인 설정'의 상호작용 및 기능 카드를 표시했습니다. 강조 표시된 '기능 스위치'를 확인하세요.</target>
       </trans-unit>
       <trans-unit id="Guide.SettingsRec.Warning" xml:space="preserve">
-        <source>重要提示：“推荐功能”默认处于开启状态，其中每个默认开启的功能都是 Omni 正常运行期间依赖的基础组件（悬停右侧 i 图标可查看清单）。关闭后可能导致其他功能异常或无法使用，不了解具体作用时请勿关闭。</source>
-        <target>중요 안내: '추천 기능'은 기본으로 켜져 있으며, 포함된 각 기능은 Omni가 정상 작동하는 데 필요한 핵심 기반 구성 요소입니다(오른쪽 i 아이콘에서 목록 확인 가능). 끄면 다른 기능이 오작동할 수 있으므로 내용을 정확히 알지 못할 경우 끄지 마세요.</target>
+        <source>提示：新安装默认开启“自动寻路”“防止暂离状态”与“自动内存清理”，其余模块可在树树妙妙屋按需启用。</source>
+        <target>안내: 새로 설치하면 '자동 길찾기', '자리 비움 방지', '자동 메모리 정리'가 기본 활성화되며, 나머지 모듈은 트리하우스에서 필요 시 개별 활성화할 수 있습니다.</target>
       </trans-unit>
       <trans-unit id="Guide.Step.Launcher.Title" xml:space="preserve">
         <source>悬浮图标与基础外观</source>
@@ -15660,8 +16044,8 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>게임 설정 및 일괄 설정</target>
       </trans-unit>
       <trans-unit id="Guide.Step.SettingsRec.Title" xml:space="preserve">
-        <source>推荐功能与安全中断</source>
-        <target>추천 기능 및 안전 중단</target>
+        <source>功能开关与安全中断</source>
+        <target>기능 스위치 및 안전 중단</target>
       </trans-unit>
       <trans-unit id="Guide.Step.TreeHouse.Title" xml:space="preserve">
         <source>树树妙妙屋卡片演练</source>
@@ -16473,6 +16857,10 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <source>雇员仓库</source>
         <target>집사 소지품</target>
       </trans-unit>
+      <trans-unit id="ItemSearch.Location.RetainerEquipped" xml:space="preserve">
+        <source>雇员装备</source>
+        <target>집사 장비</target>
+      </trans-unit>
       <trans-unit id="ItemSearch.Location.RetainerMarket" xml:space="preserve">
         <source>雇员上架</source>
         <target>집사 출품</target>
@@ -16820,6 +17208,14 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
       <trans-unit id="LowHPHighlightTitle" xml:space="preserve">
         <source>低血量队友高亮</source>
         <target>저체력 파티원 강조</target>
+      </trans-unit>
+      <trans-unit id="MacroRedirectionDescription" xml:space="preserve">
+        <source>按职业、修饰键与目标优先级重定向技能施法目标，支持鼠标悬停、准星、地面光标施放与宏技能排队。</source>
+        <target>직업, 보조 키, 대상 우선순위에 따라 기술 대상을 리디렉션합니다. 마우스오버, 조준선, 커서 지면 시전, 매크로 선입력을 지원합니다.</target>
+      </trans-unit>
+      <trans-unit id="MacroRedirectionTitle" xml:space="preserve">
+        <source>宏重定向</source>
+        <target>매크로 리디렉션</target>
       </trans-unit>
       <trans-unit id="MaxGrandCompanyRankDescription" xml:space="preserve">
         <source>将客户端军衔查询结果设为 17 级，仅影响本地显示与条件判断。</source>
@@ -19044,50 +19440,6 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
       <trans-unit id="Settings.Ui.PreventAFK.Help" xml:space="preserve">
         <source>禁用暂离状态计时器，避免在线状态被自动切换、因长时间无操作被移出副本或在标题界面自动播放版本动画；移动时自动取消暂离状态。</source>
         <target>자리 비움 타이머를 비활성화하여 온라인 상태 자동 전환, 미조작으로 인한 임무 퇴장, 타이틀 화면 데모 자동 재생을 방지합니다. 이동 시 자리 비움 상태를 자동으로 해제합니다.</target>
-      </trans-unit>
-      <trans-unit id="Settings.Ui.RecommendedFeatures" xml:space="preserve">
-        <source>推荐功能</source>
-        <target>추천 기능</target>
-      </trans-unit>
-      <trans-unit id="Settings.Ui.RecommendedFeatures.DisableConfirm" xml:space="preserve">
-        <source>确认关闭Omni默认推荐的功能吗？可能会导致部分功能无法正常运行，请勿在对功能不了解时盲目关闭！！！</source>
-        <target>Omni의 기본 추천 기능을 끄시겠습니까? 일부 기능이 정상적으로 작동하지 않을 수 있습니다. 기능을 잘 모르는 상태에서 임의로 끄지 마세요.</target>
-      </trans-unit>
-      <trans-unit id="Settings.Ui.RecommendedFeatures.Help" xml:space="preserve">
-        <source>物品价格查询：显示市场价格、请求报价；
-物品查询：显示持有数量、存放位置等信息；
-物品收录：按需加载特殊武器、坐骑、宠物、幻卡等收集进度及“物品收录”页签；
-物品监控：按需加载数量监控、自动补货、货币收支记录及“物品监控”页签；
-物品预览：补充物品信息、图片及目标外观预览；
-虚空市场板：在允许的地图打开市场板、购买物品；
-虚空 NPC 商店：寻路并完成 NPC 商店购买；
-虚空投影台/收藏柜：使用收藏柜、在旅馆打开投影台；
-虚空部队箱：当前地图有部队箱时，寻路并交互打开；
-快捷跨界传送：快捷选择服务器、跨界传送；
-更好的传送管理：水晶交互、地图水晶点击传送等；
-自动上下坐骑：自动召唤坐骑、起飞，使用技能时自动下坐骑；
-自动跳过对话：自动点击普通对话窗口；
-自动跳过过场动画：自动跳过动画；
-自动确认区域通行：自动确认已识别的免费区域传送；
-更快的搜索结果：加速市场板、制作笔记和部队箱搜索；
-自动内存清理：自动回收插件冗余内存与游戏闲置缓存。</source>
-        <target>아이템 가격 조회: 장터 가격 표시 및 가격 정보 요청;
-아이템 조회: 보유 수량과 보관 위치 등의 정보 표시;
-아이템 수집: 특수 무기, 탈것, 미니언, 카드 등의 수집 현황과 '아이템 수집' 탭을 필요할 때 불러오기.
-아이템 감시: 수량 감시, 자동 보충, 화폐 수입·지출과 '아이템 감시' 탭을 필요할 때 불러오기.
-아이템 미리보기: 아이템 정보, 이미지와 대상 외형 미리보기 보완;
-원격 장터: 허용된 지도에서 장터 열기 및 아이템 구매;
-NPC 원격 상점: 길찾기 및 NPC 상점 구매;
-원격 환상의 옷장/추억의 보관함: 추억의 보관함 사용 및 여관에서 환상의 옷장 열기;
-원격 부대 금고: 현재 지도에 부대 금고가 있으면 길찾기 및 상호작용;
-빠른 서버 이동: 서버 빠른 선택 및 이동;
-텔레포 관리 개선: 에테라이트 상호작용 및 지도 에테라이트 클릭 텔레포 등;
-탈것 자동 타기/내리기: 탈것 자동 소환 및 이륙, 기술 사용 시 자동 내리기;
-대화 자동 넘기기: 일반 대화창 자동 클릭;
-영상 자동 건너뛰기: 영상 자동 생략;
-지역 이동 자동 확인: 인식한 무료 지역 이동 자동 확인;
-검색 결과 가속: 장터, 제작수첩과 부대 금고 검색 가속;
-자동 메모리 정리: 플러그인 유휴 메모리와 게임 미사용 캐시 자동 회수.</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.ResetSize" xml:space="preserve">
         <source>默认设置</source>
@@ -23830,6 +24182,120 @@ NPC 원격 상점: 길찾기 및 NPC 상점 구매;
       <trans-unit id="Feature.AutoBoboFarm.Failure" xml:space="preserve">
         <source>流程发生错误，已停止。</source>
         <target>진행 중 오류가 발생하여 중지했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Title" xml:space="preserve">
+        <source>自动陆行鸟养成</source>
+        <target>자동 버디 육성</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Description" xml:space="preserve">
+        <source>自动喂食圆葱突破搭档等级，并可寻路至陆行鸟房自动训练专属陆行鸟。</source>
+        <target>사베네어 양파로 버디 랭크 상한을 자동 돌파하고 초코보 축사로 이동해 내 초코보를 자동 훈련합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.AutoFeedOnion" xml:space="preserve">
+        <source>自动突破等级</source>
+        <target>자동 한계 돌파</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.AutoFeedOnionHelp" xml:space="preserve">
+        <source>野外搭档满经验时使用萨维奈圆葱突破至 20 级。</source>
+        <target>필드에서 경험치가 가득 차면 사베네어 양파로 20랭크까지 돌파합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.AutoTrainStable" xml:space="preserve">
+        <source>自动训练</source>
+        <target>자동 훈련</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.AutoTrainStableHelp" xml:space="preserve">
+        <source>寄养且冷却结束时，20 米内有陆行鸟房会自动寻路并开始训练；手动点击训练时也会自动选择蔬菜。</source>
+        <target>축사에 맡긴 뒤 휴식이 끝나면 20m 이내 축사로 자동 이동해 훈련합니다. 수동으로 훈련을 눌러도 채소를 자동 선택합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.TargetFood" xml:space="preserve">
+        <source>训练蔬菜</source>
+        <target>훈련 채소</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.TargetFoodBuffFormat" xml:space="preserve">
+        <source>通常：{0}（{1}）
+最爱：{2}（{3}）</source>
+        <target>일반: {0} ({1})
+선호: {2} ({3})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.Idle" xml:space="preserve">
+        <source>待命中</source>
+        <target>대기 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.MaxRank" xml:space="preserve">
+        <source>已达满级（20 级），不再喂食圆葱。</source>
+        <target>최대 랭크(20)에 도달하여 양파를 사용하지 않습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.NoOnion" xml:space="preserve">
+        <source>背包中无萨维奈圆葱，已暂停突破。</source>
+        <target>소지품에 사베네어 양파가 없어 한계 돌파를 일시 중지했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.OnionSent" xml:space="preserve">
+        <source>已使用萨维奈圆葱，等待等级上限更新…</source>
+        <target>사베네어 양파를 사용했습니다. 랭크 상한 갱신 대기 중…</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.WaitingExp" xml:space="preserve">
+        <source>当前技能等级 {0}，经验未满（{1}/{2}）。</source>
+        <target>현재 랭크 {0}, 경험치가 가득 차지 않았습니다({1}/{2}).</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.FavoriteReached" xml:space="preserve">
+        <source>目标蔬菜已成为喜欢的饲料，已停止自动训练。</source>
+        <target>목표 채소가 좋아하는 먹이가 되어 자동 훈련을 중지했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.NoFood" xml:space="preserve">
+        <source>背包中无所选训练蔬菜，已暂停自动训练。</source>
+        <target>선택한 훈련 채소가 소지품에 없어 자동 훈련을 일시 중지했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.CoolingDown" xml:space="preserve">
+        <source>陆行鸟休息中，剩余 {0}。</source>
+        <target>버디가 휴식 중입니다. 남은 시간 {0}.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.Navigating" xml:space="preserve">
+        <source>正在寻路前往陆行鸟房…</source>
+        <target>초코보 축사로 이동 중…</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.WaitingFoodSelect" xml:space="preserve">
+        <source>已打开训练菜单，请在背包中选择目标蔬菜完成本次训练。</source>
+        <target>훈련 메뉴를 열었습니다. 소지품에서 목표 채소를 선택해 훈련을 완료하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.RankFullNeedsOnion" xml:space="preserve">
+        <source>经验已满无法继续训练，请领出搭档到野外使用萨维奈圆葱突破等级。</source>
+        <target>경험치가 가득 차 더 이상 훈련할 수 없습니다. 버디를 데리고 필드로 나가 사베네어 양파를 사용하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.Status.StableMissing" xml:space="preserve">
+        <source>附近 20 米内未找到陆行鸟房。</source>
+        <target>주변 20m 내에 초코보 축사를 찾지 못했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.ChatNotify" xml:space="preserve">
+        <source>聊天框提醒</source>
+        <target>채팅 알림</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.ChatNotifyHelp" xml:space="preserve">
+        <source>陆行鸟休息结束时在聊天栏提醒，可点击 [前往] 自动前往陆行鸟房。</source>
+        <target>초코보 휴식이 끝나면 채팅으로 알리며, [이동]을 눌러 초코보 축사로 이동할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.TrainReadyMessage" xml:space="preserve">
+        <source>专属陆行鸟休息已结束，可继续训练。</source>
+        <target>내 초코보의 휴식이 끝나 훈련할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoChocobo.ChatGoTo" xml:space="preserve">
+        <source>[前往]</source>
+        <target>[이동]</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSummonChocobo.Title" xml:space="preserve">
+        <source>自动召唤陆行鸟</source>
+        <target>자동 버디 소환</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSummonChocobo.Description" xml:space="preserve">
+        <source>野外搭档未召唤或剩余时间不足5分钟时，自动使用基萨尔野菜召唤并自动切换战术。</source>
+        <target>필드에서 버디가 소환되지 않았거나 남은 시간이 5분 이하일 때 기살의 야채로 자동 소환하고 태세를 자동 전환합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSummonChocobo.AutoSwitchStance" xml:space="preserve">
+        <source>自动切换战术</source>
+        <target>태세 자동 전환</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSummonChocobo.AllowNonCombatJobs" xml:space="preserve">
+        <source>非战斗职业也召唤</source>
+        <target>제작/채집 직업에서도 소환</target>
       </trans-unit>
       <trans-unit id="Feature.AutoPlayerCommend.Title" xml:space="preserve">
         <source>自动最优队员推荐</source>
@@ -29160,6 +29626,30 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Command.itematlasplanner.Usage" xml:space="preserve">
         <source>/omni itematlasplanner</source>
         <target>/omni itematlasplanner</target>
+      </trans-unit>
+      <trans-unit id="Feature.ItemAtlas.Command.OpenItemInfo" xml:space="preserve">
+        <source>打开物品信息窗口</source>
+        <target>아이템 정보 창 열기</target>
+      </trans-unit>
+      <trans-unit id="Command.iteminfo.Name" xml:space="preserve">
+        <source>物品信息</source>
+        <target>아이템 정보</target>
+      </trans-unit>
+      <trans-unit id="Command.iteminfo.Description" xml:space="preserve">
+        <source>打开物品信息窗口，可指定物品 ID 或名称</source>
+        <target>아이템 정보 창을 엽니다. 아이템 ID 또는 이름을 지정할 수 있습니다</target>
+      </trans-unit>
+      <trans-unit id="Command.iteminfo.Usage" xml:space="preserve">
+        <source>/omni iteminfo [物品ID|名称]</source>
+        <target>/omni iteminfo [아이템ID|이름]</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Search.Hint" xml:space="preserve">
+        <source>搜索物品/ID</source>
+        <target>아이템/ID 검색</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Search.EmptyHint" xml:space="preserve">
+        <source>在左侧搜索框输入物品名称或 ID，或在游戏内将鼠标悬停于物品上</source>
+        <target>왼쪽 검색창에 아이템 이름이나 ID를 입력하거나 게임에서 아이템에 마우스를 올리세요</target>
       </trans-unit>
       <trans-unit id="Command.itematlassetup.Name">
         <source>物品百科依赖一键配置</source>
