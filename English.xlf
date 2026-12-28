@@ -10514,8 +10514,8 @@ Buy Selected: buys only checked listings, regardless of the price limit.</target
         <target>Timed out retrieving market listings</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.Status.Unavailable" xml:space="preserve">
-        <source>市场购买功能未启用</source>
-        <target>Market purchasing is disabled</target>
+        <source>请先在树树妙妙屋中启用虚空市场板</source>
+        <target>Enable Remote Market Board in Tree House first.</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.Status.WaitingPurchase" xml:space="preserve">
         <source>正在等待购买结果</source>
@@ -12924,8 +12924,8 @@ Right-click: remotely interact with aetheryte teleportation; special-area aether
 Gil shops, special exchanges, and company seal shops purchase automatically. Company credit, category exchange, and collectable shops open the appropriate interface.</target>
       </trans-unit>
       <trans-unit id="Feature.NpcShopPurchase.Browser.Title" xml:space="preserve">
-        <source>虚空商店</source>
-        <target>Remote Shops</target>
+        <source>虚空NPC商店</source>
+        <target>Remote NPC Shop</target>
       </trans-unit>
       <trans-unit id="Feature.NpcShopPurchase.Browser.Unavailable" xml:space="preserve">
         <source>请结束当前交互后发起购买</source>
@@ -15264,8 +15264,8 @@ Some living enemies in Zadnor zone 1</target>
         <target>Auto Treasure Hunt</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Automation.Tooltip" xml:space="preserve">
-        <source>标有「全自动」的藏宝图可单人完成买图、解图、赶路、挖掘及宝物库；其他藏宝图仅自动备图。全自动按本轮张数运行，缺图时按价格限制补购，需要启用自动寻路并安装 Navex、BossMod Reborn 和一个循环插件（AEAssist / PromeRotation / Rotation Solver Reborn）。</source>
-        <target>Maps marked Fully Automatic support solo purchasing, deciphering, travel, digging, and treasure dungeons. Other maps are prepared automatically only. Runs for the configured map count and buys missing maps within the price limit. Requires Automatic Navigation, Navex, BossMod Reborn, and one rotation plugin (AEAssist, PromeRotation, or Rotation Solver Reborn).</target>
+        <source>标有「全自动」的藏宝图可单人完成买图、解图、赶路、挖掘及宝物库；其他藏宝图仅自动备图。全自动按本轮张数运行，缺图时按价格限制补购。</source>
+        <target>Maps marked Fully Automatic support solo purchasing, deciphering, travel, digging, and treasure dungeons. Other maps are prepared automatically only. Runs for the configured map count and buys missing maps within the price limit.</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Collapse" xml:space="preserve">
         <source>收起</source>
@@ -15452,8 +15452,8 @@ Some living enemies in Zadnor zone 1</target>
         <target>Treasure map deciphered</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.MarketUnavailable" xml:space="preserve">
-        <source>市场购买未启用或当前区域没有市场板</source>
-        <target>Market purchasing is disabled or no market board is available in the current area</target>
+        <source>虚空市场板未启用或当前区域没有市场板</source>
+        <target>Remote Market Board is disabled or no market board is available in the current area</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.NavigationFailed" xml:space="preserve">
         <source>无法到达目标，挖宝已停止</source>
@@ -15496,7 +15496,7 @@ Some living enemies in Zadnor zone 1</target>
         <target>Failed to store the treasure map in the chocobo saddlebag</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.StoreUnavailable" xml:space="preserve">
-        <source>自动存取未启用或无法存入陆行鸟鞍囊</source>
+        <source>自动存取物品未启用或无法存入陆行鸟鞍囊</source>
         <target>Auto Item Transfers is disabled or unable to store the map in the chocobo saddlebag</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.Storing" xml:space="preserve">
@@ -15900,8 +15900,8 @@ and add a text hint.</target>
         <target>Your account is not yet verified. Basic and public features are ready now; restricted modules require activation on the highlighted Verification page.</target>
       </trans-unit>
       <trans-unit id="Guide.Finish.ChangelogAndReplay" xml:space="preserve">
-        <source>更新日志入口：点击主窗口侧边栏的版本号（含 NEW! 提示）随时打开；想重看本引导，可在“插件设置”底部点击“新手引导”。</source>
-        <target>Changelog: click the version number (with NEW! badge) in the sidebar anytime. To replay this guide later, click Getting Started at the bottom of Plugin Settings.</target>
+        <source>侧边栏快捷入口：点击左上图标可进 Discord 社区，点击“Omni Toolbox”标题可打开 GitHub；点击版本号（含 NEW! 提示）可打开更新日志；点击左下授权状态可直达 Discord 验证频道（悬停查看精确到期时间）。想重看本引导，可在“插件设置”顶部点击“新手引导”。</source>
+        <target>Sidebar shortcuts: click the top-left icon for Discord, the "Omni Toolbox" title for GitHub, the version number (with NEW! badge) for the Changelog, and the bottom-left authorization status to jump straight to the Discord verification channel (hover for exact expiry). To replay this guide, click Getting Started at the top of Plugin Settings.</target>
       </trans-unit>
       <trans-unit id="Guide.Launcher.BlockHint" xml:space="preserve">
         <source>新手引导进行中：请先关闭主窗口，或再次左键悬浮图标以继续。</source>
@@ -15942,6 +15942,14 @@ and add a text hint.</target>
       <trans-unit id="Guide.Nav.CalloutChangelog" xml:space="preserve">
         <source>点版本号进入更新日志</source>
         <target>Click version for Changelog</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.CalloutSidebarTop" xml:space="preserve">
+        <source>点图标进 Discord · 点标题进 GitHub</source>
+        <target>Icon: Discord · Title: GitHub</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.CalloutSidebarAuth" xml:space="preserve">
+        <source>点授权状态直达验证频道</source>
+        <target>Click status for verification channel</target>
       </trans-unit>
       <trans-unit id="Guide.Nav.ChangelogTip" xml:space="preserve">
         <source>侧边栏入口：点击左上方版本号（含 NEW! 提示）可随时进入“更新日志”界面；点击 Logo 访问 Discord，点击标题打开 GitHub。</source>
@@ -16025,7 +16033,7 @@ and add a text hint.</target>
       </trans-unit>
       <trans-unit id="Guide.SettingsRec.Warning" xml:space="preserve">
         <source>提示：新安装默认开启“自动寻路”“防止暂离状态”与“自动内存清理”，其余模块可在树树妙妙屋按需启用。</source>
-        <target>Note: Fresh installs enable Automatic Navigation, Prevent AFK, and Automatic Memory Cleanup by default; other modules can be enabled individually in the module hub.</target>
+        <target>Note: Fresh installs enable Automatic Navigation, Prevent AFK, and Auto Memory Cleanup by default; other modules can be enabled individually in Tree House.</target>
       </trans-unit>
       <trans-unit id="Guide.Step.Launcher.Title" xml:space="preserve">
         <source>悬浮图标与基础外观</source>
@@ -16435,6 +16443,10 @@ and add a text hint.</target>
         <source>位置</source>
         <target>Location</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.Owned.OutfitSets.Title" xml:space="preserve">
+        <source>套装收录：</source>
+        <target>Outfit Sets:</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.Owned.Retrieve.Help" xml:space="preserve">
         <source>需开启自动存取物品功能。按现有取货流程，将当前角色各个存储位置中的该物品取回背包。
 背包、已装备、市场在售、住宅仓库和其他角色的记录不支持取货。</source>
@@ -16518,8 +16530,8 @@ Retrieval is unsupported for inventory, equipped items, market listings, housing
         <target>Item Previews</target>
       </trans-unit>
       <trans-unit id="ItemPriceQueryDescription" xml:space="preserve">
-        <source>控制物品查询结果与物品悬浮窗中的市场价格显示和报价请求。</source>
-        <target>Control market price displays and listing requests in item search results and tooltips.</target>
+        <source>控制物品百科与物品悬浮窗中的市场价格显示和报价请求。</source>
+        <target>Control market price displays and listing requests in Item Encyclopedia and tooltips.</target>
       </trans-unit>
       <trans-unit id="ItemPriceQueryTitle" xml:space="preserve">
         <source>物品价格查询</source>
@@ -16607,9 +16619,9 @@ Retrieval is unsupported for inventory, equipped items, market listings, housing
       </trans-unit>
       <trans-unit id="ItemSearch.Column.Action.Help" xml:space="preserve">
         <source>取货：需开启树树妙妙屋的 自动存取物品{0}；
-购买：需开启树树妙妙屋的 虚空购买{0}；</source>
+购买：需开启树树妙妙屋的 虚空市场板 或 虚空NPC商店{0}；</source>
         <target>Retrieve: requires Auto Item Transfers{0} in Tree House.
-Buy: requires Remote Purchases{0} in Tree House.</target>
+Buy: requires Remote Market Board or Remote NPC Shop{0} in Tree House.</target>
       </trans-unit>
       <trans-unit id="ItemSearch.Column.Item" xml:space="preserve">
         <source>物品</source>
@@ -18925,11 +18937,11 @@ The token is saved in Windows Credential Manager, not plugin configuration. If s
       </trans-unit>
       <trans-unit id="Settings.CharacterCache.AutoPathHelp" xml:space="preserve">
         <source>陆行鸟鞍囊登录后自动请求。收藏柜在当前地图直接请求物品数据，无需打开界面。投影台通过原界面获取数据，当前场景不可用时尝试进入旅馆；界面打开后约 10 秒仍未加载数据则结束操作，保留原物品缓存。
-传唤铃会在 100 米范围内使用一键打开雇员铃，超出范围时尝试进入旅馆。部队箱打开后直接请求各页，无需逐页切换；自动前往部队箱需要启用 Navex。
-每次获取仅记录当前登录角色；角色统计范围会影响物品悬浮窗和物品查询中显示的个人物品来源。</source>
+传唤铃会在 100 米范围内使用“一键交互雇员铃”，超出范围时尝试进入旅馆。部队箱打开后直接请求各页，无需逐页切换；自动前往部队箱需要启用 Navex。
+每次获取仅记录当前登录角色；角色统计范围会影响物品悬浮窗和物品百科中显示的个人物品来源。</source>
         <target>Chocobo saddlebag data is requested automatically after login. Armoire item data is requested directly in the current area without opening its interface. Glamour dresser data is obtained through its original interface; if unavailable in the current area, an inn room is attempted. If data is still unavailable about 10 seconds after the interface opens, stop and retain the previous item cache.
-Summoning bells use quick interaction within 100 m; otherwise an inn room is attempted. Company chest pages are requested directly after opening, without switching through each page. Automatically traveling to the company chest requires Navex.
-Each retrieval records only the currently logged-in character. Character scope affects personal item sources shown in tooltips and Item Lookup.</target>
+Summoning bells use Quick Summoning Bell within 100 m; otherwise an inn room is attempted. Company chest pages are requested directly after opening, without switching through each page. Automatically traveling to the company chest requires Navex.
+Each retrieval records only the currently logged-in character. Character scope affects personal item sources shown in tooltips and Item Encyclopedia.</target>
       </trans-unit>
       <trans-unit id="Settings.CharacterCache.Captured" xml:space="preserve">
         <source>已获取</source>
@@ -19301,6 +19313,10 @@ Quantities include stored and placed items. "-" means not read.</target>
         <source>显示与格式</source>
         <target>Display &amp; Format</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.Group.ThemeGallery" xml:space="preserve">
+        <source>界面主题</source>
+        <target>Interface Theme</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.Group.AppearanceWindow" xml:space="preserve">
         <source>外观与窗口</source>
         <target>Appearance &amp; Window</target>
@@ -19372,6 +19388,10 @@ Quantities include stored and placed items. "-" means not read.</target>
       <trans-unit id="Settings.Ui.LocalModules" xml:space="preserve">
         <source>本地模块</source>
         <target>Local Modules</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.LocalModules.Empty" xml:space="preserve">
+        <source>尚未加载本地模块。</source>
+        <target>No local modules loaded.</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.LocalModules.Load" xml:space="preserve">
         <source>加载本地模块</source>
@@ -19449,6 +19469,10 @@ Quantities include stored and placed items. "-" means not read.</target>
         <source>重置插件设置</source>
         <target>Reset Plugin Settings</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.ResetWindowSizeButton" xml:space="preserve">
+        <source>默认窗口大小</source>
+        <target>Default Window Size</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.ShowLauncherIcon" xml:space="preserve">
         <source>图标UI</source>
         <target>Plugin Icon UI</target>
@@ -19481,6 +19505,30 @@ Quantities include stored and placed items. "-" means not read.</target>
         <source>液态玻璃</source>
         <target>Liquid Glass</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.Tab.CacheAndEnvironment" xml:space="preserve">
+        <source>缓存与环境</source>
+        <target>Cache &amp; Environment</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Tab.GeneralAppearance" xml:space="preserve">
+        <source>常规与外观</source>
+        <target>General &amp; Appearance</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Tab.ModuleRepositories" xml:space="preserve">
+        <source>模块仓库</source>
+        <target>Module Repositories</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.ThemeMode.Dark" xml:space="preserve">
+        <source>深色</source>
+        <target>Dark</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.ThemeMode.Glass" xml:space="preserve">
+        <source>光学毛玻璃</source>
+        <target>Optical Glass</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.ThemeMode.Light" xml:space="preserve">
+        <source>浅色</source>
+        <target>Light</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings" xml:space="preserve">
         <source>游戏设置</source>
         <target>Game Settings</target>
@@ -19498,8 +19546,8 @@ Quantities include stored and placed items. "-" means not read.</target>
         <target>Apply Now</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.Auto" xml:space="preserve">
-        <source>启动自动配置</source>
-        <target>Auto on Startup</target>
+        <source>自动配置游戏设置</source>
+        <target>Auto-Configure Game Settings</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.Help" xml:space="preserve">
         <source>开启后，启动插件或登录角色时自动启用游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（同时同步键鼠与手柄设置），避免原生悬浮窗被关闭；不改按键、显示位置与尺寸。随时可点击「一键配置」立即重新应用。</source>
@@ -20425,6 +20473,10 @@ Hold right-click to drag the icon</target>
         <source>已截取 {0}×{1}</source>
         <target>Captured {0}×{1}</target>
       </trans-unit>
+      <trans-unit id="Screenshot.Status.CapturedCopied" xml:space="preserve">
+        <source>已截取并复制 {0}×{1}</source>
+        <target>Captured &amp; copied {0}×{1}</target>
+      </trans-unit>
       <trans-unit id="Screenshot.Status.SlotCaptured" xml:space="preserve">
         <source>已截取图 {0}（{1}×{2}），请继续截取另一张图生成对比图</source>
         <target>Captured image {0} ({1}×{2}); capture the other image to generate a comparison</target>
@@ -20440,6 +20492,10 @@ Hold right-click to drag the icon</target>
       <trans-unit id="Screenshot.Status.Saved" xml:space="preserve">
         <source>已保存：{0}</source>
         <target>Saved: {0}</target>
+      </trans-unit>
+      <trans-unit id="Screenshot.Status.SavedCopied" xml:space="preserve">
+        <source>已保存并复制：{0}</source>
+        <target>Saved &amp; copied: {0}</target>
       </trans-unit>
       <trans-unit id="Screenshot.Status.SaveFailed" xml:space="preserve">
         <source>保存 PNG 失败</source>
@@ -20513,6 +20569,10 @@ Hold right-click to drag the icon</target>
         <source>凭证无效</source>
         <target>Invalid Credential</target>
       </trans-unit>
+      <trans-unit id="Verification.Credentials.Title" xml:space="preserve">
+        <source>凭证与授权状态</source>
+        <target>Credentials &amp; Authorization</target>
+      </trans-unit>
       <trans-unit id="Verification.CredentialRevoked" xml:space="preserve">
         <source>凭证已撤销</source>
         <target>Credential Revoked</target>
@@ -20524,6 +20584,34 @@ Hold right-click to drag the icon</target>
       <trans-unit id="Verification.DescriptionTitle" xml:space="preserve">
         <source>插件说明</source>
         <target>About</target>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FreeTitle" xml:space="preserve">
+        <source>免费声明与防骗提醒</source>
+        <target>Freeware &amp; Anti-Scam Notice</target>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FreeBody" xml:space="preserve">
+        <source>本插件完全免费，从未委托任何个人或平台售卖，付费购得请立即退款并差评举报。测试码仅限参与本体开发或 QQ 群活跃获取，不接受赞助解锁，凡售卖测试码均为骗局。</source>
+        <target>This plugin is completely free and has never been authorized for sale by any person or platform. If you paid for it, request a refund and report the seller immediately. Test codes are only granted to contributors or active QQ group members; sponsorship does not unlock them, and any paid test code is a scam.</target>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FeedbackTitle" xml:space="preserve">
+        <source>问题反馈与凭证说明</source>
+        <target>Feedback &amp; Credentials</target>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FeedbackBody" xml:space="preserve">
+        <source>使用异常、功能建议或账号激活问题，请点击顶部「Discord」前往对应频道反馈。点击机器/账号凭证框即可自动申请并复制一次性混淆凭证（30 秒内有效）。</source>
+        <target>For bugs, suggestions, or activation issues, click Discord at the top and post in the relevant channel. Click the machine or account credential box to generate and copy a one-time obfuscated token (valid for 30s).</target>
+      </trans-unit>
+      <trans-unit id="Verification.Credential.InlineCopy" xml:space="preserve">
+        <source>点击复制 · 30秒有效</source>
+        <target>Click to copy · 30s</target>
+      </trans-unit>
+      <trans-unit id="Verification.Credential.InlineCopied" xml:space="preserve">
+        <source>已复制 ({0})</source>
+        <target>Copied ({0})</target>
+      </trans-unit>
+      <trans-unit id="Verification.TestCode.InlineEnter" xml:space="preserve">
+        <source>回车生效</source>
+        <target>Enter to apply</target>
       </trans-unit>
       <trans-unit id="Verification.DiscordChannel" xml:space="preserve">
         <source>Discord 验证频道</source>
@@ -24946,10 +25034,10 @@ The game does not track first wins for Lewena or the 8 tournament opponents, so 
         <target>Stop</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.StartHelp" xml:space="preserve">
-        <source>本功能需要同步开启“自动开启宝箱”“自动修理”等推荐功能，关于修理部分，最好是自行修理或者委托一个队内玩家帮忙修理。出本时会预留一分钟的时间寻找NPC修理，最好停留在修理NPC附近。自动深读功能运行期间，临时屏蔽玩家检测，目的是执行“原地复活”与“自动防击退”逻辑。
+        <source>本功能需要同步开启“自动开启宝箱”“自动修理”等推荐功能，关于修理部分，最好是自行修理或者委托一个队内玩家帮忙修理。出本时会预留一分钟的时间寻找NPC修理，最好停留在修理NPC附近。“自动深读商客奇谭”运行期间，临时屏蔽玩家检测，目的是执行“原地复活”与“自动防击退”逻辑。
 另外，如果使用奶妈请使用AE或PR版本的ACR，RSR我的体感是奶人逻辑很差，而且不会释放减伤，因为本人RSR用的比较少，所以也可能是设置不对。
 队伍组成部分：四人小队最好是 1T 1N 2D，队内一个人带多变复活与多变治疗，其余技能随意。
-特别说明：为什么强制要求开启Omni的“自动调整移速”，首先是部分机制移动需要时间，其次就是人鱼这个BOSS的强制移动机制，原本只需要移动18m的距离，开启移速后会根据移速的倍率移动出超出安全计算的距离，比如30多米的情况都可能，直接就走出电网外了，所以这个机制触发时会强制移速为1x。</source>
+特别说明：为什么强制要求开启Omni的“自动调整移动速度”，首先是部分机制移动需要时间，其次就是人鱼这个BOSS的强制移动机制，原本只需要移动18m的距离，开启移速后会根据移速的倍率移动出超出安全计算的距离，比如30多米的情况都可能，直接就走出电网外了，所以这个机制触发时会强制移速为1x。</source>
         <target>Requires recommended modules such as Auto Open Treasure Coffers and Auto Repair. For repairs, self-repair or delegating repair to a party member is recommended. After leaving the duty, a 1-minute window is reserved for NPC repair, so staying near a repair NPC is recommended. Nearby-player detection is temporarily suppressed while running to execute Revive in Place and Auto Anti-Knockback.
 Additionally, for healers please use AEAssist or PromeRotation ACRs; in my experience RSR has weak healing logic and skips mitigation (though I rarely use RSR so it could also be a configuration issue).
 Recommended party composition: 1 Tank, 1 Healer, 2 DPS for a 4-player party, with one member equipping Variant Raise and Variant Cure (other variant actions are flexible).
@@ -26709,11 +26797,11 @@ Right-click: Open the Item Monitor tab.</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.autotalk_skip_required" xml:space="preserve">
         <source>请先启用前置功能“自动跳过对话”。</source>
-        <target>Enable the prerequisite feature "Auto Talk Skip" first.</target>
+        <target>Enable the prerequisite feature "Auto Advance Dialogue" first.</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.autoquest_item_required" xml:space="preserve">
-        <source>请先启用前置功能“自动提交任务物品”。</source>
-        <target>Enable the prerequisite feature "Auto Quest Item" first.</target>
+        <source>请先启用前置功能“自动缴纳任务道具”。</source>
+        <target>Enable the prerequisite feature "Auto Quest Item Turn-In" first.</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.teleport_management_required" xml:space="preserve">
         <source>请先启用前置功能“更好的传送管理”。</source>
@@ -27210,8 +27298,8 @@ Right-click: Toggle pinned performance HUD.</target>
         <target>{0} more exchangeable collectibles</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ItemSet.Status.InOutfit" xml:space="preserve">
-        <source>（套装幻影）</source>
-        <target> (Outfit Glamour)</target>
+        <source>（套装已存）</source>
+        <target> (Outfit Stored)</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.Supplement.Title" xml:space="preserve">
         <source>悬浮窗补充：</source>
@@ -27906,8 +27994,8 @@ If the list is empty or the current character owns none of the listed mounts, th
         <target>Cannot run open-world learning inside a duty or while changing areas</target>
       </trans-unit>
       <trans-unit id="Feature.AutoBlueMage.Error.autopath_disabled" xml:space="preserve">
-        <source>请先开启自动寻路模块</source>
-        <target>Enable Auto Path first</target>
+        <source>请先在插件设置中开启“自动寻路”</source>
+        <target>Enable "Automatic Navigation" in Plugin Settings first</target>
       </trans-unit>
       <trans-unit id="Feature.AutoBlueMage.Error.navigation_busy" xml:space="preserve">
         <source>其他功能正在控制寻路或传送</source>
@@ -29523,6 +29611,14 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
         <source>{0} ×{1} 随身</source>
         <target>{0} ×{1} On-hand</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Holdings.SetDetailPrefix" xml:space="preserve">
+        <source>套装部件：</source>
+        <target>Set Pieces:</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Holdings.SetExpandHelp" xml:space="preserve">
+        <source>已持有 {0}/{1} 件套装部件，点击展开查看明细</source>
+        <target>Owned {0}/{1} outfit set pieces. Click to expand details.</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Queue.QuickAddOneHelp" xml:space="preserve">
         <source>加入 1 份到队列</source>
         <target>Add 1 to queue</target>
@@ -29545,7 +29641,7 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       </trans-unit>
       <trans-unit id="Feature.AutoGather.MountRequired" xml:space="preserve">
         <source>请先在树树妙妙屋启用“自动上下坐骑”。</source>
-        <target>Enable "Auto Mount" in Tree House first.</target>
+        <target>Enable "Auto Mount/Dismount" in Tree House first.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoGather.WaitingTimed" xml:space="preserve">
         <source>等待限时采集点刷新：{0}（{1}，当前 ET {2}）</source>
@@ -29569,11 +29665,11 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSpearfish.MountRequired" xml:space="preserve">
         <source>请先在树树妙妙屋启用“自动上下坐骑”。</source>
-        <target>Enable "Auto Mount" in Tree House first.</target>
+        <target>Enable "Auto Mount/Dismount" in Tree House first.</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Queue.AutoMountRequired" xml:space="preserve">
         <source>请先在树树妙妙屋启用“自动上下坐骑”。</source>
-        <target>Enable "Auto Mount" in Tree House first.</target>
+        <target>Enable "Auto Mount/Dismount" in Tree House first.</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Queue.Mounting" xml:space="preserve">
         <source>正在召唤坐骑前往：{0}</source>
@@ -29604,12 +29700,12 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
         <target>screenshot</target>
       </trans-unit>
       <trans-unit id="Command.screenshot.Description" xml:space="preserve">
-        <source>打开截图与对比图窗口，或直接截取图 A / 图 B</source>
-        <target>Open the screenshot and comparison window, or capture image A / B directly.</target>
+        <source>打开截图与对比图窗口，截取图 A / 图 B，或截取指定模块卡片</source>
+        <target>Open the screenshot and comparison window, capture image A / B, or capture a module card directly.</target>
       </trans-unit>
       <trans-unit id="Command.screenshot.Usage" xml:space="preserve">
-        <source>/omni screenshot [a|b]</source>
-        <target>/omni screenshot [a|b]</target>
+        <source>/omni screenshot [a|b|card &lt;模块名称&gt; [expand|collapse] [silent]]</source>
+        <target>/omni screenshot [a|b|card &lt;module&gt; [expand|collapse] [silent]]</target>
       </trans-unit>
       <trans-unit id="Feature.ItemAtlas.Command.OpenPlanner" xml:space="preserve">
         <source>打开物品百科工坊清单窗口</source>
@@ -29777,7 +29873,7 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.FastWorldTravel">
         <source>快捷跨界传送</source>
-        <target>Fast World Travel</target>
+        <target>Quick World Travel</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.DisconnectProtect">
         <source>10 分钟断线验证保护</source>
@@ -29785,7 +29881,7 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.VoidMarketBoard">
         <source>虚空市场板</source>
-        <target>Void Market Board</target>
+        <target>Remote Market Board</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.CrossWorld">
         <source>跨服传送 (主城大水晶)</source>
@@ -29793,15 +29889,15 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.VoidNpcShop">
         <source>虚空NPC商店</source>
-        <target>Void NPC Shop</target>
+        <target>Remote NPC Shop</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.AutoStore">
         <source>自动存取物品</source>
-        <target>Auto Store</target>
+        <target>Auto Item Transfers</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.AutoMount">
         <source>自动上下坐骑</source>
-        <target>Auto Mount</target>
+        <target>Auto Mount/Dismount</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.AutoGather">
         <source>自动采集</source>
@@ -29813,7 +29909,7 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.NavexMount">
         <source>Navex + 自动上下坐骑</source>
-        <target>Navex + Auto Mount</target>
+        <target>Navex + Auto Mount/Dismount</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Artisan">
         <source>Artisan 自动制作</source>
@@ -29829,7 +29925,7 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.PublicSetupOff">
         <source>请在树树妙妙屋开启「物品百科依赖一键配置」模块。</source>
-        <target>Enable &quot;Item Encyclopedia Dependency Setup&quot; in TreeHouse.</target>
+        <target>Enable &quot;Item Encyclopedia Dependency Setup&quot; in Tree House.</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.AutoLoginOk">
         <source>自动登录已启用且当前角色已勾选，掉线后可自动重登续跑。</source>
@@ -29857,7 +29953,7 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.VoidMarketOff">
         <source>请在妙妙屋启用「虚空市场板」并确认当前区域可用市场板。</source>
-        <target>Enable VoidMarketBoard in TreeHouse and ensure market board access is available.</target>
+        <target>Enable &quot;Remote Market Board&quot; in Tree House and ensure market board access is available.</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.CrossWorldOk">
         <source>已共鸣三大主城大水晶，支持默认跨服比价。</source>
@@ -29869,15 +29965,15 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.ModuleOff">
         <source>对应妙妙屋模块未开启。</source>
-        <target>Corresponding TreeHouse module is disabled.</target>
+        <target>Corresponding Tree House module is disabled.</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.NavexMissing">
-        <source>请先启用 Navex 插件（可在公开依赖自配中一键安装）。</source>
-        <target>Enable Navex plugin first (can auto-install via Workshop Auto-Setup).</target>
+        <source>请先启用 Navex 插件（可在“物品百科依赖一键配置”中一键安装）。</source>
+        <target>Enable Navex plugin first (can auto-install via &quot;Item Encyclopedia Dependency Setup&quot;).</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.NavexPreserved">
-        <source>Navex 与 AutoMount 已就绪（已正常安装，不替换）。</source>
-        <target>Navex and AutoMount ready (normal install preserved).</target>
+        <source>Navex 与“自动上下坐骑”已就绪（已正常安装，不替换）。</source>
+        <target>Navex and &quot;Auto Mount/Dismount&quot; ready (normal install preserved).</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.AutoHookMissing">
         <source>未检测到 AutoHook 插件，钓鱼队列将受限。</source>
@@ -29957,7 +30053,7 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.DepsGroupFunc">
         <source>妙妙屋功能</source>
-        <target>TreeHouse Features</target>
+        <target>Tree House Features</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.DepsGroupPlugin">
         <source>依赖插件（已装不替换）</source>
@@ -30128,8 +30224,8 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
         <target>Cross-world unavailable -&gt; downgraded to local</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.NpcFallbackToMarket">
-        <source>虚空商店未开启，改由市场板采购</source>
-        <target>Void NPC Shop disabled; using Market Board</target>
+        <source>虚空NPC商店未开启，改由市场板采购</source>
+        <target>Remote NPC Shop disabled; using Market Board</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.Modal.BuyTitle">
         <source>跨服比价 · {0} ({1}/{2})</source>
@@ -30293,7 +30389,7 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.OpenTreeHouse">
         <source>前往妙妙屋开启</source>
-        <target>Open TreeHouse</target>
+        <target>Open Tree House</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.AddAutoLoginChar">
         <source>将当前角色加入自动登录</source>
@@ -30794,6 +30890,126 @@ Left-click view, right-click refresh</target>
       <trans-unit id="Feature.AutoBlockStatus.BlockedNotification" xml:space="preserve">
         <source>已屏蔽状态：{0} ({1})</source>
         <target>Blocked status: {0} ({1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Title" xml:space="preserve">
+        <source>自动使用失传技能</source>
+        <target>Auto Use Lost Actions</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Description" xml:space="preserve">
+        <source>在博兹雅与扎杜诺尔高原按各技能的独立开关与条件自动释放已装备的失传技能，次数耗尽时自动从失传技能库补充。</source>
+        <target>Automatically uses slotted Lost Actions in Bozja and Zadnor based on per-action toggles and conditions, and replenishes depleted actions from the Lost Finds Holster.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.AutoReplenish" xml:space="preserve">
+        <source>自动补充失传技能</source>
+        <target>Auto Replenish Lost Actions</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.AutoReplenish.Help" xml:space="preserve">
+        <source>已装备的失传技能使用次数耗尽时，自动从失传技能库重新装备同名技能。</source>
+        <target>Automatically re-equips the same Lost Action from the Lost Finds Holster when its charges run out.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Category.All" xml:space="preserve">
+        <source>全部</source>
+        <target>All</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.SelfCombatBuff" xml:space="preserve">
+        <source>战斗中缺少此状态且目标血量不低于此阈值时自动释放。</source>
+        <target>Uses in combat when missing this buff and enemy HP is at or above this threshold.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.BannerBuff" xml:space="preserve">
+        <source>战斗中无其他境地状态且目标血量不低于此阈值时自动释放。</source>
+        <target>Uses in combat when no other Banner status is active and enemy HP is at or above this threshold.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.BannerMeditation" xml:space="preserve">
+        <source>战斗中无其他境地状态、角色静止且目标血量不低于此阈值时自动释放；移动或施放技能会解除该状态。</source>
+        <target>Uses in combat while stationary with no other Banner active and enemy HP at or above this threshold; moving or acting cancels it.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Focus" xml:space="preserve">
+        <source>战斗中自身蓄力档数低于此阈值时自动叠加。</source>
+        <target>Stacks Boost in combat while current stacks are below this value.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileCooldown" xml:space="preserve">
+        <source>战斗中目标血量不低于此阈值时冷却结束即释放。</source>
+        <target>Uses on cooldown in combat when target HP is at or above this value.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileDot" xml:space="preserve">
+        <source>战斗中范围内敌人缺少此状态（或剩余不足3秒）且血量不低于此阈值时自动释放。</source>
+        <target>Uses in combat when a nearby enemy lacks this DoT (or under 3 s left) and HP is at or above this value.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileDebuff" xml:space="preserve">
+        <source>战斗中目标缺少此状态（或剩余不足3秒）且血量不低于此阈值时自动释放。</source>
+        <target>Uses in combat when the target lacks this debuff (or under 3 s left) and HP is at or above this value.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileLowHp" xml:space="preserve">
+        <source>战斗中目标血量不高于此阈值且角色静止时自动释放。</source>
+        <target>Uses in combat while stationary on an enemy at or below this HP percentage.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.AversionAoe" xml:space="preserve">
+        <source>附近存在对应弱点目标或可打断咏唱时自动释放；阈值大于0时，附近敌人数量达到该值也会作为范围技能释放。</source>
+        <target>Uses on matching aversion targets or interruptible casts; if set above 0, also uses as an AoE when nearby enemies reach this count.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.EmergencyDefense" xml:space="preserve">
+        <source>死刑、AOE或自身血量低于此阈值且缺少该减伤时立即释放。</source>
+        <target>Uses immediately on incoming tankbusters, AoEs, or when HP drops below this threshold without the buff.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.ProvokeBuff" xml:space="preserve">
+        <source>战斗中自身状态剩余时间低于此阈值时对敌方释放。</source>
+        <target>Uses on a hostile target in combat when the self buff remaining time drops below this threshold.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.SingleHeal" xml:space="preserve">
+        <source>自身或射程内队友血量低于此阈值时自动释放。</source>
+        <target>Heals self or an in-range party member when their HP drops below this threshold.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.AreaHeal" xml:space="preserve">
+        <source>自身或范围内队友血量低于此阈值时自动释放。</source>
+        <target>Heals self or nearby party members when HP drops below this threshold.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Raise" xml:space="preserve">
+        <source>队友倒地超过此延迟且无复活状态时自动复活。</source>
+        <target>Raises a KO'd party member after this delay if they do not already have Raise.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Sacrifice" xml:space="preserve">
+        <source>队友倒地超过此延迟且自身无献祭状态时自动复活；施放后自身将获得10秒献祭倒计时。</source>
+        <target>Raises a KO'd party member after this delay when you do not have Sacrifice; inflicts a 10 s Doom countdown on yourself.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.PartyBuff" xml:space="preserve">
+        <source>自身或射程内队友缺少此状态或剩余时间低于此阈值时自动释放。</source>
+        <target>Applies to self or in-range party members when missing or below this remaining time threshold.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.SelfBuff" xml:space="preserve">
+        <source>自身缺少此状态或剩余时间低于此阈值时自动释放。</source>
+        <target>Applies to self when missing or below this remaining time threshold.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.AversionBuff" xml:space="preserve">
+        <source>战斗中目标带有对应属性弱点且自身或队友缺少此状态（或剩余低于阈值）时自动释放。</source>
+        <target>Applies to self or party members in combat when an enemy has the matching aversion and the buff is missing or below this threshold.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Dispel" xml:space="preserve">
+        <source>战斗中目标带有可驱散的强化状态时自动释放。</source>
+        <target>Casts in combat when a hostile target has a dispellable buff.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Swift" xml:space="preserve">
+        <source>移动中且自身缺少失传敏捷状态时自动释放。</source>
+        <target>Uses while moving when missing Lost Swift.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Stealth" xml:space="preserve">
+        <source>非战斗状态且自身缺少失传潜行状态时自动释放。</source>
+        <target>Uses out of combat when missing Lost Stealth.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Impetus" xml:space="preserve">
+        <source>移动中且自身缺少失传敏捷状态时自动向前突进并施加加速。</source>
+        <target>Dashes forward and applies Lost Swift while moving when missing Lost Swift.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Perception" xml:space="preserve">
+        <source>仅在女王古殿中冷却结束时自动探测周围陷阱。</source>
+        <target>Detects nearby traps on cooldown inside Delubrum Reginae only.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.FairTrade" xml:space="preserve">
+        <source>战斗中目标血量不低于此阈值时冷却结束即释放；会随机消耗失传技能库中的一个技能。</source>
+        <target>Uses on cooldown in combat when target HP is at or above this value; consumes a random action from your holster.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.FontOfSkill" xml:space="preserve">
+        <source>战斗中目标血量不低于此阈值时冷却结束即释放，重置职业与职能技能冷却。</source>
+        <target>Uses on cooldown in combat when target HP is at or above this value to reset job and role action cooldowns.</target>
       </trans-unit>
     </body>
   </file>

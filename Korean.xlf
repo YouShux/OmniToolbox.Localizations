@@ -10514,8 +10514,8 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <target>장터 출품 정보 조회 시간 초과</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.Status.Unavailable" xml:space="preserve">
-        <source>市场购买功能未启用</source>
-        <target>장터 구매 기능이 비활성화되어 있습니다.</target>
+        <source>请先在树树妙妙屋中启用虚空市场板</source>
+        <target>먼저 트리하우스에서 원격 장터를 활성화하세요.</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.Status.WaitingPurchase" xml:space="preserve">
         <source>正在等待购买结果</source>
@@ -12924,8 +12924,8 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
 길 상점, 특수 교환 상점과 군표 상점에서는 자동 구매하며, 부대 명성, 분류별 교환 및 소장품 상점은 해당 창을 엽니다.</target>
       </trans-unit>
       <trans-unit id="Feature.NpcShopPurchase.Browser.Title" xml:space="preserve">
-        <source>虚空商店</source>
-        <target>원격 상점</target>
+        <source>虚空NPC商店</source>
+        <target>NPC 원격 상점</target>
       </trans-unit>
       <trans-unit id="Feature.NpcShopPurchase.Browser.Unavailable" xml:space="preserve">
         <source>请结束当前交互后发起购买</source>
@@ -15264,8 +15264,8 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>자동 보물찾기</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Automation.Tooltip" xml:space="preserve">
-        <source>标有「全自动」的藏宝图可单人完成买图、解图、赶路、挖掘及宝物库；其他藏宝图仅自动备图。全自动按本轮张数运行，缺图时按价格限制补购，需要启用自动寻路并安装 Navex、BossMod Reborn 和一个循环插件（AEAssist / PromeRotation / Rotation Solver Reborn）。</source>
-        <target>'완전 자동' 표시가 있는 보물 지도는 혼자서 지도 구매, 해독, 이동, 탐색과 보물고를 완료할 수 있습니다. 다른 지도는 자동 준비만 합니다. 완전 자동은 이번 회차 지도 수만큼 진행하며 부족하면 가격 제한에 맞춰 추가 구매합니다. 자동 길찾기를 켜고 Navex, BossMod Reborn과 전투 플러그인(AEAssist, PromeRotation 또는 Rotation Solver Reborn 중 하나)을 설치해야 합니다.</target>
+        <source>标有「全自动」的藏宝图可单人完成买图、解图、赶路、挖掘及宝物库；其他藏宝图仅自动备图。全自动按本轮张数运行，缺图时按价格限制补购。</source>
+        <target>'완전 자동' 표시가 있는 보물 지도는 혼자서 지도 구매, 해독, 이동, 탐색과 보물고를 완료할 수 있습니다. 다른 지도는 자동 준비만 합니다. 완전 자동은 이번 회차 지도 수만큼 진행하며 부족하면 가격 제한에 맞춰 추가 구매합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Collapse" xml:space="preserve">
         <source>收起</source>
@@ -15452,8 +15452,8 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>보물 지도를 해독했습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.MarketUnavailable" xml:space="preserve">
-        <source>市场购买未启用或当前区域没有市场板</source>
-        <target>장터 구매가 비활성화되어 있거나 현재 지역에 장터가 없습니다.</target>
+        <source>虚空市场板未启用或当前区域没有市场板</source>
+        <target>원격 장터가 비활성화되어 있거나 현재 지역에 장터가 없습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.NavigationFailed" xml:space="preserve">
         <source>无法到达目标，挖宝已停止</source>
@@ -15496,8 +15496,8 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>보물 지도를 초코보 가방에 보관하지 못했습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.StoreUnavailable" xml:space="preserve">
-        <source>自动存取未启用或无法存入陆行鸟鞍囊</source>
-        <target>자동 보관/회수가 비활성화되어 있거나 초코보 가방에 보관할 수 없습니다.</target>
+        <source>自动存取物品未启用或无法存入陆行鸟鞍囊</source>
+        <target>아이템 자동 보관/회수가 비활성화되어 있거나 초코보 가방에 보관할 수 없습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.Storing" xml:space="preserve">
         <source>正在把藏宝图存入陆行鸟鞍囊</source>
@@ -15900,8 +15900,8 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>현재 계정은 아직 인증되지 않았습니다. 기본 및 공개 기능은 바로 사용할 수 있으며, 제한 모듈은 강조 표시된 '인증 관리'에서 활성화하세요.</target>
       </trans-unit>
       <trans-unit id="Guide.Finish.ChangelogAndReplay" xml:space="preserve">
-        <source>更新日志入口：点击主窗口侧边栏的版本号（含 NEW! 提示）随时打开；想重看本引导，可在“插件设置”底部点击“新手引导”。</source>
-        <target>업데이트 내역은 왼쪽 사이드바의 버전 번호(NEW! 배지 포함)를 눌러 언제든 열 수 있습니다. 가이드를 다시 보려면 '플러그인 설정' 하단의 '초보자 가이드'를 누르세요.</target>
+        <source>侧边栏快捷入口：点击左上图标可进 Discord 社区，点击“Omni Toolbox”标题可打开 GitHub；点击版本号（含 NEW! 提示）可打开更新日志；点击左下授权状态可直达 Discord 验证频道（悬停查看精确到期时间）。想重看本引导，可在“插件设置”顶部点击“新手引导”。</source>
+        <target>사이드바 바로가기: 좌측 상단 아이콘은 Discord 커뮤니티, "Omni Toolbox" 제목은 GitHub, 버전 번호(NEW! 배지 포함)는 업데이트 내역, 좌측 하단 인증 상태는 Discord 인증 채널로 바로 이동합니다(마우스를 올리면 정확한 만료 시각 표시). 가이드를 다시 보려면 '플러그인 설정' 상단의 '초보자 가이드'를 누르세요.</target>
       </trans-unit>
       <trans-unit id="Guide.Launcher.BlockHint" xml:space="preserve">
         <source>新手引导进行中：请先关闭主窗口，或再次左键悬浮图标以继续。</source>
@@ -15942,6 +15942,14 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
       <trans-unit id="Guide.Nav.CalloutChangelog" xml:space="preserve">
         <source>点版本号进入更新日志</source>
         <target>버전을 눌러 업데이트 내역 열기</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.CalloutSidebarTop" xml:space="preserve">
+        <source>点图标进 Discord · 点标题进 GitHub</source>
+        <target>아이콘: Discord · 제목: GitHub</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.CalloutSidebarAuth" xml:space="preserve">
+        <source>点授权状态直达验证频道</source>
+        <target>인증 상태를 눌러 인증 채널 이동</target>
       </trans-unit>
       <trans-unit id="Guide.Nav.ChangelogTip" xml:space="preserve">
         <source>侧边栏入口：点击左上方版本号（含 NEW! 提示）可随时进入“更新日志”界面；点击 Logo 访问 Discord，点击标题打开 GitHub。</source>
@@ -16435,6 +16443,10 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <source>位置</source>
         <target>위치</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.Owned.OutfitSets.Title" xml:space="preserve">
+        <source>套装收录：</source>
+        <target>세트 장비:</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.Owned.Retrieve.Help" xml:space="preserve">
         <source>需开启自动存取物品功能。按现有取货流程，将当前角色各个存储位置中的该物品取回背包。
 背包、已装备、市场在售、住宅仓库和其他角色的记录不支持取货。</source>
@@ -16518,8 +16530,8 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>아이템 미리보기</target>
       </trans-unit>
       <trans-unit id="ItemPriceQueryDescription" xml:space="preserve">
-        <source>控制物品查询结果与物品悬浮窗中的市场价格显示和报价请求。</source>
-        <target>아이템 검색 결과와 도움말의 장터 가격 표시 및 가격 조회 요청을 제어합니다.</target>
+        <source>控制物品百科与物品悬浮窗中的市场价格显示和报价请求。</source>
+        <target>아이템 백과와 도움말의 장터 가격 표시 및 가격 조회 요청을 제어합니다.</target>
       </trans-unit>
       <trans-unit id="ItemPriceQueryTitle" xml:space="preserve">
         <source>物品价格查询</source>
@@ -16607,9 +16619,9 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
       </trans-unit>
       <trans-unit id="ItemSearch.Column.Action.Help" xml:space="preserve">
         <source>取货：需开启树树妙妙屋的 自动存取物品{0}；
-购买：需开启树树妙妙屋的 虚空购买{0}；</source>
+购买：需开启树树妙妙屋的 虚空市场板 或 虚空NPC商店{0}；</source>
         <target>회수: 트리하우스의 아이템 자동 보관/회수{0}을(를) 켜야 합니다.
-구매: 트리하우스의 원격 구매{0}을(를) 켜야 합니다.</target>
+구매: 트리하우스의 원격 장터 또는 NPC 원격 상점{0}을(를) 켜야 합니다.</target>
       </trans-unit>
       <trans-unit id="ItemSearch.Column.Item" xml:space="preserve">
         <source>物品</source>
@@ -18925,11 +18937,11 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
       </trans-unit>
       <trans-unit id="Settings.CharacterCache.AutoPathHelp" xml:space="preserve">
         <source>陆行鸟鞍囊登录后自动请求。收藏柜在当前地图直接请求物品数据，无需打开界面。投影台通过原界面获取数据，当前场景不可用时尝试进入旅馆；界面打开后约 10 秒仍未加载数据则结束操作，保留原物品缓存。
-传唤铃会在 100 米范围内使用一键打开雇员铃，超出范围时尝试进入旅馆。部队箱打开后直接请求各页，无需逐页切换；自动前往部队箱需要启用 Navex。
-每次获取仅记录当前登录角色；角色统计范围会影响物品悬浮窗和物品查询中显示的个人物品来源。</source>
+传唤铃会在 100 米范围内使用“一键交互雇员铃”，超出范围时尝试进入旅馆。部队箱打开后直接请求各页，无需逐页切换；自动前往部队箱需要启用 Navex。
+每次获取仅记录当前登录角色；角色统计范围会影响物品悬浮窗和物品百科中显示的个人物品来源。</source>
         <target>초코보 가방은 로그인 후 자동으로 요청합니다. 추억의 보관함은 현재 지도에서 창을 열지 않고 아이템 데이터를 직접 요청합니다. 환상의 옷장은 기존 창을 통해 데이터를 가져오며 현재 장소에서 사용할 수 없으면 여관 입장을 시도합니다. 창을 연 뒤 약 10초 동안 데이터가 로드되지 않으면 작업을 종료하고 기존 아이템 캐시를 유지합니다.
-초인종은 100미터 이내에서 원클릭 열기를 사용하며 범위를 벗어나면 여관 입장을 시도합니다. 부대 금고는 연 뒤 페이지를 넘기지 않고 각 페이지를 직접 요청합니다. 부대 금고로 자동 이동하려면 Navex가 필요합니다.
-데이터를 가져올 때마다 현재 로그인한 캐릭터만 기록합니다. 캐릭터 집계 범위는 아이템 도움말과 조회에 표시할 개인 아이템 출처에 영향을 줍니다.</target>
+초인종은 100미터 이내에서 '초인종 원클릭 상호작용'을 사용하며 범위를 벗어나면 여관 입장을 시도합니다. 부대 금고는 연 뒤 페이지를 넘기지 않고 각 페이지를 직접 요청합니다. 부대 금고로 자동 이동하려면 Navex가 필요합니다.
+데이터를 가져올 때마다 현재 로그인한 캐릭터만 기록합니다. 캐릭터 집계 범위는 아이템 도움말과 아이템 백과에 표시할 개인 아이템 출처에 영향을 줍니다.</target>
       </trans-unit>
       <trans-unit id="Settings.CharacterCache.Captured" xml:space="preserve">
         <source>已获取</source>
@@ -19301,6 +19313,10 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
         <source>显示与格式</source>
         <target>표시 및 형식</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.Group.ThemeGallery" xml:space="preserve">
+        <source>界面主题</source>
+        <target>인터페이스 테마</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.Group.AppearanceWindow" xml:space="preserve">
         <source>外观与窗口</source>
         <target>외관 및 창</target>
@@ -19372,6 +19388,10 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
       <trans-unit id="Settings.Ui.LocalModules" xml:space="preserve">
         <source>本地模块</source>
         <target>로컬 모듈</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.LocalModules.Empty" xml:space="preserve">
+        <source>尚未加载本地模块。</source>
+        <target>로드된 로컬 모듈이 없습니다.</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.LocalModules.Load" xml:space="preserve">
         <source>加载本地模块</source>
@@ -19449,6 +19469,10 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
         <source>重置插件设置</source>
         <target>플러그인 설정 초기화</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.ResetWindowSizeButton" xml:space="preserve">
+        <source>默认窗口大小</source>
+        <target>기본 창 크기</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.ShowLauncherIcon" xml:space="preserve">
         <source>图标UI</source>
         <target>아이콘 UI</target>
@@ -19481,6 +19505,30 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
         <source>液态玻璃</source>
         <target>리퀴드 글라스</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.Tab.CacheAndEnvironment" xml:space="preserve">
+        <source>缓存与环境</source>
+        <target>캐시 및 환경</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Tab.GeneralAppearance" xml:space="preserve">
+        <source>常规与外观</source>
+        <target>일반 및 외관</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Tab.ModuleRepositories" xml:space="preserve">
+        <source>模块仓库</source>
+        <target>모듈 저장소</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.ThemeMode.Dark" xml:space="preserve">
+        <source>深色</source>
+        <target>다크</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.ThemeMode.Glass" xml:space="preserve">
+        <source>光学毛玻璃</source>
+        <target>광학 글래스</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.ThemeMode.Light" xml:space="preserve">
+        <source>浅色</source>
+        <target>라이트</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings" xml:space="preserve">
         <source>游戏设置</source>
         <target>게임 설정</target>
@@ -19498,8 +19546,8 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
         <target>일괄 설정</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.Auto" xml:space="preserve">
-        <source>启动自动配置</source>
-        <target>시작 시 자동 설정</target>
+        <source>自动配置游戏设置</source>
+        <target>게임 설정 자동 적용</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.Help" xml:space="preserve">
         <source>开启后，启动插件或登录角色时自动启用游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（同时同步键鼠与手柄设置），避免原生悬浮窗被关闭；不改按键、显示位置与尺寸。随时可点击「一键配置」立即重新应用。</source>
@@ -20425,6 +20473,10 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
         <source>已截取 {0}×{1}</source>
         <target>{0}×{1} 캡처됨</target>
       </trans-unit>
+      <trans-unit id="Screenshot.Status.CapturedCopied" xml:space="preserve">
+        <source>已截取并复制 {0}×{1}</source>
+        <target>{0}×{1} 캡처 및 복사됨</target>
+      </trans-unit>
       <trans-unit id="Screenshot.Status.SlotCaptured" xml:space="preserve">
         <source>已截取图 {0}（{1}×{2}），请继续截取另一张图生成对比图</source>
         <target>이미지 {0}({1}×{2}) 캡처 완료. 다른 이미지를 캡처하면 비교 이미지가 생성됩니다</target>
@@ -20440,6 +20492,10 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
       <trans-unit id="Screenshot.Status.Saved" xml:space="preserve">
         <source>已保存：{0}</source>
         <target>저장됨: {0}</target>
+      </trans-unit>
+      <trans-unit id="Screenshot.Status.SavedCopied" xml:space="preserve">
+        <source>已保存并复制：{0}</source>
+        <target>저장 및 복사됨: {0}</target>
       </trans-unit>
       <trans-unit id="Screenshot.Status.SaveFailed" xml:space="preserve">
         <source>保存 PNG 失败</source>
@@ -20513,6 +20569,10 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
         <source>凭证无效</source>
         <target>잘못된 자격 증명</target>
       </trans-unit>
+      <trans-unit id="Verification.Credentials.Title" xml:space="preserve">
+        <source>凭证与授权状态</source>
+        <target>인증 정보 및 상태</target>
+      </trans-unit>
       <trans-unit id="Verification.CredentialRevoked" xml:space="preserve">
         <source>凭证已撤销</source>
         <target>자격 증명이 취소되었습니다.</target>
@@ -20524,6 +20584,34 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
       <trans-unit id="Verification.DescriptionTitle" xml:space="preserve">
         <source>插件说明</source>
         <target>플러그인 안내</target>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FreeTitle" xml:space="preserve">
+        <source>免费声明与防骗提醒</source>
+        <target>무료 안내 및 사기 주의</target>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FreeBody" xml:space="preserve">
+        <source>本插件完全免费，从未委托任何个人或平台售卖，付费购得请立即退款并差评举报。测试码仅限参与本体开发或 QQ 群活跃获取，不接受赞助解锁，凡售卖测试码均为骗局。</source>
+        <target>이 플러그인은 완전 무료이며 어떤 개인이나 플랫폼에도 판매를 위탁한 적이 없습니다. 유료로 구매했다면 즉시 환불을 요청하고 낮은 평점과 함께 신고해 주세요. 테스트 코드는 개발 참여 또는 QQ 그룹 활동으로만 발급되며 후원으로 해금되지 않습니다. 테스트 코드 판매는 모두 사기입니다.</target>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FeedbackTitle" xml:space="preserve">
+        <source>问题反馈与凭证说明</source>
+        <target>피드백 및 인증 코드 안내</target>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FeedbackBody" xml:space="preserve">
+        <source>使用异常、功能建议或账号激活问题，请点击顶部「Discord」前往对应频道反馈。点击机器/账号凭证框即可自动申请并复制一次性混淆凭证（30 秒内有效）。</source>
+        <target>오류 제보, 기능 건의 또는 인증 문의는 상단의 「Discord」를 눌러 해당 채널에 남겨 주세요. 기기/계정 인증 입력란을 클릭하면 일회용 난독화 인증 코드(30초 유효)를 자동 발급해 복사합니다.</target>
+      </trans-unit>
+      <trans-unit id="Verification.Credential.InlineCopy" xml:space="preserve">
+        <source>点击复制 · 30秒有效</source>
+        <target>클릭 복사 · 30초 유효</target>
+      </trans-unit>
+      <trans-unit id="Verification.Credential.InlineCopied" xml:space="preserve">
+        <source>已复制 ({0})</source>
+        <target>복사됨 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Verification.TestCode.InlineEnter" xml:space="preserve">
+        <source>回车生效</source>
+        <target>Enter 적용</target>
       </trans-unit>
       <trans-unit id="Verification.DiscordChannel" xml:space="preserve">
         <source>Discord 验证频道</source>
@@ -22803,7 +22891,7 @@ Token은 Windows 자격 증명 관리자에 저장하고 플러그인 설정에�
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.quest_module_disabled" xml:space="preserve">
         <source>完成前置任务需要自动任务，请先在妙妙屋启用。</source>
-        <target>선행 퀘스트 완료에는 자동 퀘스트가 필요합니다. 먼저 트리하우스에서 활성화하세요.</target>
+        <target>선행 퀘스트 완료에는 퀘스트 자동 진행이 필요합니다. 먼저 트리하우스에서 활성화하세요.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoTripleTriadCollection.Error.quest_busy" xml:space="preserve">
         <source>自动任务正在执行其他请求。</source>
@@ -24946,10 +25034,10 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>중지</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.StartHelp" xml:space="preserve">
-        <source>本功能需要同步开启“自动开启宝箱”“自动修理”等推荐功能，关于修理部分，最好是自行修理或者委托一个队内玩家帮忙修理。出本时会预留一分钟的时间寻找NPC修理，最好停留在修理NPC附近。自动深读功能运行期间，临时屏蔽玩家检测，目的是执行“原地复活”与“自动防击退”逻辑。
+        <source>本功能需要同步开启“自动开启宝箱”“自动修理”等推荐功能，关于修理部分，最好是自行修理或者委托一个队内玩家帮忙修理。出本时会预留一分钟的时间寻找NPC修理，最好停留在修理NPC附近。“自动深读商客奇谭”运行期间，临时屏蔽玩家检测，目的是执行“原地复活”与“自动防击退”逻辑。
 另外，如果使用奶妈请使用AE或PR版本的ACR，RSR我的体感是奶人逻辑很差，而且不会释放减伤，因为本人RSR用的比较少，所以也可能是设置不对。
 队伍组成部分：四人小队最好是 1T 1N 2D，队内一个人带多变复活与多变治疗，其余技能随意。
-特别说明：为什么强制要求开启Omni的“自动调整移速”，首先是部分机制移动需要时间，其次就是人鱼这个BOSS的强制移动机制，原本只需要移动18m的距离，开启移速后会根据移速的倍率移动出超出安全计算的距离，比如30多米的情况都可能，直接就走出电网外了，所以这个机制触发时会强制移速为1x。</source>
+特别说明：为什么强制要求开启Omni的“自动调整移动速度”，首先是部分机制移动需要时间，其次就是人鱼这个BOSS的强制移动机制，原本只需要移动18m的距离，开启移速后会根据移速的倍率移动出超出安全计算的距离，比如30多米的情况都可能，直接就走出电网外了，所以这个机制触发时会强制移速为1x。</source>
         <target>이 기능은 '보물상자 자동 열기', '자동 수리' 등 추천 기능을 함께 활성화해야 합니다. 수리는 직접 수리 또는 파티원에게 수리 의뢰를 권장합니다. 인스턴스 퇴장 후 NPC 수리를 위해 1분의 대기 시간이 확보되므로 수리공 NPC 근처에 머무르는 것을 권장합니다. 자동 실행 중에는 '제자리 부활'과 '자동 넉백 방지' 로직을 수행하기 위해 주변 플레이어 감지를 임시로 비활성화합니다.
 또한 힐러를 사용할 경우 AEAssist 또는 PromeRotation ACR 사용을 권장합니다. 체감상 RSR은 힐 로직이 아쉽고 경감기를 잘 쓰지 않지만, RSR 사용 경험이 적어 설정 문제일 수도 있습니다.
 파티 구성: 4인 파티는 1탱 1힐 2딜 구성을 권장하며, 파티원 중 1명이 변형 레이즈와 변형 케알을 장착하면 나머지 기술은 자유롭게 선택해도 됩니다.
@@ -26709,15 +26797,15 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Requirements.Failure.autotalk_skip_required" xml:space="preserve">
         <source>请先启用前置功能“自动跳过对话”。</source>
-        <target>먼저 선행 기능 "대화 자동 건너뛰기"를 켜세요.</target>
+        <target>먼저 선행 기능 "대화 자동 넘기기"를 켜세요.</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.autoquest_item_required" xml:space="preserve">
-        <source>请先启用前置功能“自动提交任务物品”。</source>
+        <source>请先启用前置功能“自动缴纳任务道具”。</source>
         <target>먼저 선행 기능 "퀘스트 아이템 자동 제출"을 켜세요.</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.teleport_management_required" xml:space="preserve">
         <source>请先启用前置功能“更好的传送管理”。</source>
-        <target>먼저 선행 기능 "더 나은 텔레포 관리"를 켜세요.</target>
+        <target>먼저 선행 기능 "텔레포 관리 개선"을 켜세요.</target>
       </trans-unit>
       <trans-unit id="Command.switchvnav.Usage" xml:space="preserve">
         <source>/omni switchvnav [navex|original]</source>
@@ -27210,8 +27298,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>외 {0}개의 교환 가능한 수집품</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ItemSet.Status.InOutfit" xml:space="preserve">
-        <source>（套装幻影）</source>
-        <target> (세트 환영화)</target>
+        <source>（套装已存）</source>
+        <target> (세트 보관됨)</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.Supplement.Title" xml:space="preserve">
         <source>悬浮窗补充：</source>
@@ -27906,8 +27994,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>임무 진행 중이거나 지역 이동 중에는 필드 습득을 실행할 수 없습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoBlueMage.Error.autopath_disabled" xml:space="preserve">
-        <source>请先开启自动寻路模块</source>
-        <target>먼저 자동 길찾기 모듈을 활성화하세요.</target>
+        <source>请先在插件设置中开启“自动寻路”</source>
+        <target>먼저 플러그인 설정에서 '자동 길찾기'를 켜세요.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoBlueMage.Error.navigation_busy" xml:space="preserve">
         <source>其他功能正在控制寻路或传送</source>
@@ -29523,6 +29611,14 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>{0} ×{1} 随身</source>
         <target>{0} ×{1} 휴대</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Holdings.SetDetailPrefix" xml:space="preserve">
+        <source>套装部件：</source>
+        <target>세트 구성:</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Holdings.SetExpandHelp" xml:space="preserve">
+        <source>已持有 {0}/{1} 件套装部件，点击展开查看明细</source>
+        <target>세트 구성품 {0}/{1}개 보유 중. 클릭하여 상세 펼치기</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Queue.QuickAddOneHelp" xml:space="preserve">
         <source>加入 1 份到队列</source>
         <target>대기열에 1개 추가</target>
@@ -29545,7 +29641,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Feature.AutoGather.MountRequired" xml:space="preserve">
         <source>请先在树树妙妙屋启用“自动上下坐骑”。</source>
-        <target>먼저 트리하우스에서 '자동 탈것 탑승/하차'를 켜세요.</target>
+        <target>먼저 트리하우스에서 '탈것 자동 타기/내리기'를 켜세요.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoGather.WaitingTimed" xml:space="preserve">
         <source>等待限时采集点刷新：{0}（{1}，当前 ET {2}）</source>
@@ -29569,11 +29665,11 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Feature.AutoSpearfish.MountRequired" xml:space="preserve">
         <source>请先在树树妙妙屋启用“自动上下坐骑”。</source>
-        <target>먼저 트리하우스에서 '자동 탈것 탑승/하차'를 켜세요.</target>
+        <target>먼저 트리하우스에서 '탈것 자동 타기/내리기'를 켜세요.</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Queue.AutoMountRequired" xml:space="preserve">
         <source>请先在树树妙妙屋启用“自动上下坐骑”。</source>
-        <target>먼저 트리하우스에서 '자동 탈것 탑승/하차'를 켜세요.</target>
+        <target>먼저 트리하우스에서 '탈것 자동 타기/내리기'를 켜세요.</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Queue.Mounting" xml:space="preserve">
         <source>正在召唤坐骑前往：{0}</source>
@@ -29604,12 +29700,12 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>스크린샷</target>
       </trans-unit>
       <trans-unit id="Command.screenshot.Description" xml:space="preserve">
-        <source>打开截图与对比图窗口，或直接截取图 A / 图 B</source>
-        <target>스크린샷 및 비교 창을 열거나 이미지 A / B를 직접 캡처합니다.</target>
+        <source>打开截图与对比图窗口，截取图 A / 图 B，或截取指定模块卡片</source>
+        <target>스크린샷 및 비교 창을 열거나 이미지 A / B 또는 지정 모듈 카드를 직접 캡처합니다.</target>
       </trans-unit>
       <trans-unit id="Command.screenshot.Usage" xml:space="preserve">
-        <source>/omni screenshot [a|b]</source>
-        <target>/omni screenshot [a|b]</target>
+        <source>/omni screenshot [a|b|card &lt;模块名称&gt; [expand|collapse] [silent]]</source>
+        <target>/omni screenshot [a|b|card &lt;모듈명&gt; [expand|collapse] [silent]]</target>
       </trans-unit>
       <trans-unit id="Feature.ItemAtlas.Command.OpenPlanner" xml:space="preserve">
         <source>打开物品百科工坊清单窗口</source>
@@ -29773,7 +29869,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.BetterTeleport">
         <source>更好的传送管理</source>
-        <target>향상된 텔레포트 관리</target>
+        <target>텔레포 관리 개선</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.FastWorldTravel">
         <source>快捷跨界传送</source>
@@ -29785,7 +29881,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.VoidMarketBoard">
         <source>虚空市场板</source>
-        <target>허공 장터 게시판</target>
+        <target>원격 장터</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.CrossWorld">
         <source>跨服传送 (主城大水晶)</source>
@@ -29793,15 +29889,15 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.VoidNpcShop">
         <source>虚空NPC商店</source>
-        <target>허공 NPC 상점</target>
+        <target>NPC 원격 상점</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.AutoStore">
         <source>自动存取物品</source>
-        <target>자동 아이템 보관/회수</target>
+        <target>아이템 자동 보관/회수</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.AutoMount">
         <source>自动上下坐骑</source>
-        <target>자동 탈것 탑승</target>
+        <target>탈것 자동 타기/내리기</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.AutoGather">
         <source>自动采集</source>
@@ -29813,7 +29909,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.NavexMount">
         <source>Navex + 自动上下坐骑</source>
-        <target>Navex + 자동 탈것 탑승</target>
+        <target>Navex + 탈것 자동 타기/내리기</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Artisan">
         <source>Artisan 自动制作</source>
@@ -29829,7 +29925,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.PublicSetupOff">
         <source>请在树树妙妙屋开启「物品百科依赖一键配置」模块。</source>
-        <target>묘묘하우스에서 "아이템 백과 의존성 일괄 설정" 모듈을 활성화하세요.</target>
+        <target>트리하우스에서 "아이템 백과 의존성 일괄 설정" 모듈을 활성화하세요.</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.AutoLoginOk">
         <source>自动登录已启用且当前角色已勾选，掉线后可自动重登续跑。</source>
@@ -29857,7 +29953,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.VoidMarketOff">
         <source>请在妙妙屋启用「虚空市场板」并确认当前区域可用市场板。</source>
-        <target>묘묘하우스에서 허공 장터 게시판을 활성화하세요.</target>
+        <target>트리하우스에서 "원격 장터"를 활성화하고 현재 지역에서 장터를 사용할 수 있는지 확인하세요.</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.CrossWorldOk">
         <source>已共鸣三大主城大水晶，支持默认跨服比价。</source>
@@ -29869,15 +29965,15 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.ModuleOff">
         <source>对应妙妙屋模块未开启。</source>
-        <target>해당 묘묘하우스 모듈이 꺼져 있습니다.</target>
+        <target>해당 트리하우스 모듈이 꺼져 있습니다.</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.NavexMissing">
-        <source>请先启用 Navex 插件（可在公开依赖自配中一键安装）。</source>
-        <target>먼저 Navex 플러그인을 활성화하세요.</target>
+        <source>请先启用 Navex 插件（可在“物品百科依赖一键配置”中一键安装）。</source>
+        <target>먼저 Navex 플러그인을 활성화하세요("아이템 백과 의존성 일괄 설정"에서 일괄 설치 가능).</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.NavexPreserved">
-        <source>Navex 与 AutoMount 已就绪（已正常安装，不替换）。</source>
-        <target>Navex 및 AutoMount 준비 완료(정상 설치본 유지).</target>
+        <source>Navex 与“自动上下坐骑”已就绪（已正常安装，不替换）。</source>
+        <target>Navex 및 "탈것 자동 타기/내리기" 준비 완료(정상 설치본 유지).</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.AutoHookMissing">
         <source>未检测到 AutoHook 插件，钓鱼队列将受限。</source>
@@ -29957,7 +30053,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.DepsGroupFunc">
         <source>妙妙屋功能</source>
-        <target>묘묘하우스 기능</target>
+        <target>트리하우스 기능</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.DepsGroupPlugin">
         <source>依赖插件（已装不替换）</source>
@@ -30128,8 +30224,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>서버 이동 불가로 현재 서버로 전환됨</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.NpcFallbackToMarket">
-        <source>虚空商店未开启，改由市场板采购</source>
-        <target>허공 NPC 상점 꺼짐, 장터로 전환</target>
+        <source>虚空NPC商店未开启，改由市场板采购</source>
+        <target>NPC 원격 상점 꺼짐, 장터로 전환</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.Modal.BuyTitle">
         <source>跨服比价 · {0} ({1}/{2})</source>
@@ -30293,7 +30389,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.OpenTreeHouse">
         <source>前往妙妙屋开启</source>
-        <target>묘묘하우스 열기</target>
+        <target>트리하우스 열기</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.AddAutoLoginChar">
         <source>将当前角色加入自动登录</source>
@@ -30709,11 +30805,11 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       </trans-unit>
       <trans-unit id="Monitor.Prerequisite.EnableRestockTab" xml:space="preserve">
         <source>请先在“树树妙妙屋 → 物品监控”中开启“补货”。</source>
-        <target>먼저 "나무의 집 → 아이템 감시"에서 "보충"을 켜 주세요.</target>
+        <target>먼저 "트리하우스 → 아이템 모니터"에서 "보충"을 켜 주세요.</target>
       </trans-unit>
       <trans-unit id="Monitor.Prerequisite.EnableWarningsTab" xml:space="preserve">
         <source>请先在“树树妙妙屋 → 物品监控”中开启“预警”。</source>
-        <target>먼저 "나무의 집 → 아이템 감시"에서 "알림"을 켜 주세요.</target>
+        <target>먼저 "트리하우스 → 아이템 모니터"에서 "알림"을 켜 주세요.</target>
       </trans-unit>
       <trans-unit id="Monitor.Prerequisite.EnableInventoryWarning" xml:space="preserve">
         <source>请先在“全局提醒设置”中开启“库存预警”。</source>
@@ -30794,6 +30890,126 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.AutoBlockStatus.BlockedNotification" xml:space="preserve">
         <source>已屏蔽状态：{0} ({1})</source>
         <target>상태 차단됨: {0} ({1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Title" xml:space="preserve">
+        <source>自动使用失传技能</source>
+        <target>로스트 액션 자동 사용</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Description" xml:space="preserve">
+        <source>在博兹雅与扎杜诺尔高原按各技能的独立开关与条件自动释放已装备的失传技能，次数耗尽时自动从失传技能库补充。</source>
+        <target>보즈야와 자트노르 고원에서 각 기술의 개별 스위치와 조건에 따라 장착된 로스트 액션을 자동 사용하며, 횟수 소진 시 홀스터에서 자동 보충합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.AutoReplenish" xml:space="preserve">
+        <source>自动补充失传技能</source>
+        <target>로스트 액션 자동 보충</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.AutoReplenish.Help" xml:space="preserve">
+        <source>已装备的失传技能使用次数耗尽时，自动从失传技能库重新装备同名技能。</source>
+        <target>장착된 로스트 액션의 사용 횟수가 모두 소진되면 홀스터에서 같은 기술을 자동으로 다시 장착합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Category.All" xml:space="preserve">
+        <source>全部</source>
+        <target>전체</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.SelfCombatBuff" xml:space="preserve">
+        <source>战斗中缺少此状态且目标血量不低于此阈值时自动释放。</source>
+        <target>전투 중 이 버프가 없고 대상 HP가 이 값 이상일 때 자동 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.BannerBuff" xml:space="preserve">
+        <source>战斗中无其他境地状态且目标血量不低于此阈值时自动释放。</source>
+        <target>전투 중 다른 경지 버프가 없고 대상 HP가 이 값 이상일 때 자동 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.BannerMeditation" xml:space="preserve">
+        <source>战斗中无其他境地状态、角色静止且目标血量不低于此阈值时自动释放；移动或施放技能会解除该状态。</source>
+        <target>전투 중 다른 경지 버프가 없고 정지 상태이며 대상 HP가 이 값 이상일 때 사용합니다. 이동하거나 기술을 쓰면 해제됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Focus" xml:space="preserve">
+        <source>战斗中自身蓄力档数低于此阈值时自动叠加。</source>
+        <target>전투 중 자신의 기 모으기 중첩이 이 값 미만일 때 자동으로 쌓습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileCooldown" xml:space="preserve">
+        <source>战斗中目标血量不低于此阈值时冷却结束即释放。</source>
+        <target>전투 중 대상 HP가 이 값 이상이면 쿨다운 완료 시 즉시 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileDot" xml:space="preserve">
+        <source>战斗中范围内敌人缺少此状态（或剩余不足3秒）且血量不低于此阈值时自动释放。</source>
+        <target>전투 중 범위 내 적에게 이 DoT가 없거나 남은 시간이 3초 미만이고 HP가 이 값 이상일 때 자동 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileDebuff" xml:space="preserve">
+        <source>战斗中目标缺少此状态（或剩余不足3秒）且血量不低于此阈值时自动释放。</source>
+        <target>전투 중 대상에게 이 디버프가 없거나 남은 시간이 3초 미만이고 HP가 이 값 이상일 때 자동 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileLowHp" xml:space="preserve">
+        <source>战斗中目标血量不高于此阈值且角色静止时自动释放。</source>
+        <target>전투 중 정지 상태에서 대상 HP가 이 값 이하일 때 자동 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.AversionAoe" xml:space="preserve">
+        <source>附近存在对应弱点目标或可打断咏唱时自动释放；阈值大于0时，附近敌人数量达到该值也会作为范围技能释放。</source>
+        <target>주변에 해당 약점 대상이나 차단 가능한 시전이 있으면 자동 사용합니다. 값이 0보다 크면 주변 적 수가 이 값 이상일 때도 광역기로 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.EmergencyDefense" xml:space="preserve">
+        <source>死刑、AOE或自身血量低于此阈值且缺少该减伤时立即释放。</source>
+        <target>탱크 버스터·광역 공격이 오거나 자신 HP가 이 값 미만이고 해당 경감이 없으면 즉시 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.ProvokeBuff" xml:space="preserve">
+        <source>战斗中自身状态剩余时间低于此阈值时对敌方释放。</source>
+        <target>전투 중 자신 버프의 남은 시간이 이 값 미만이면 적에게 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.SingleHeal" xml:space="preserve">
+        <source>自身或射程内队友血量低于此阈值时自动释放。</source>
+        <target>자신 또는 사거리 내 파티원의 HP가 이 값 미만일 때 자동 회복합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.AreaHeal" xml:space="preserve">
+        <source>自身或范围内队友血量低于此阈值时自动释放。</source>
+        <target>자신 또는 범위 내 파티원의 HP가 이 값 미만일 때 자동 회복합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Raise" xml:space="preserve">
+        <source>队友倒地超过此延迟且无复活状态时自动复活。</source>
+        <target>파티원이 전투 불능이 된 뒤 이 시간이 지나고 부활 상태가 없으면 자동 부활합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Sacrifice" xml:space="preserve">
+        <source>队友倒地超过此延迟且自身无献祭状态时自动复活；施放后自身将获得10秒献祭倒计时。</source>
+        <target>파티원이 전투 불능이 된 뒤 이 시간이 지나고 자신에게 희생 상태가 없으면 자동 부활합니다. 시전 후 10초 뒤 전투 불능이 됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.PartyBuff" xml:space="preserve">
+        <source>自身或射程内队友缺少此状态或剩余时间低于此阈值时自动释放。</source>
+        <target>자신 또는 사거리 내 파티원에게 이 버프가 없거나 남은 시간이 이 값 미만이면 자동 부여합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.SelfBuff" xml:space="preserve">
+        <source>自身缺少此状态或剩余时间低于此阈值时自动释放。</source>
+        <target>자신에게 이 버프가 없거나 남은 시간이 이 값 미만이면 자동 부여합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.AversionBuff" xml:space="preserve">
+        <source>战斗中目标带有对应属性弱点且自身或队友缺少此状态（或剩余低于阈值）时自动释放。</source>
+        <target>전투 중 적에게 해당 속성 약점이 있고 자신이나 파티원에게 이 버프가 없거나 남은 시간이 기준 미만일 때 자동 부여합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Dispel" xml:space="preserve">
+        <source>战斗中目标带有可驱散的强化状态时自动释放。</source>
+        <target>전투 중 적에게 해제 가능한 강화 상태가 있으면 자동 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Swift" xml:space="preserve">
+        <source>移动中且自身缺少失传敏捷状态时自动释放。</source>
+        <target>이동 중 로스트 신속 상태가 없을 때 자동 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Stealth" xml:space="preserve">
+        <source>非战斗状态且自身缺少失传潜行状态时自动释放。</source>
+        <target>비전투 중 로스트 은신 상태가 없을 때 자동 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Impetus" xml:space="preserve">
+        <source>移动中且自身缺少失传敏捷状态时自动向前突进并施加加速。</source>
+        <target>이동 중 로스트 신속 상태가 없을 때 전방으로 돌진하며 가속을 부여합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Perception" xml:space="preserve">
+        <source>仅在女王古殿中冷却结束时自动探测周围陷阱。</source>
+        <target>군힐드 디루브럼 내부에서만 쿨다운 완료 시 주변 함정을 자동 탐지합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.FairTrade" xml:space="preserve">
+        <source>战斗中目标血量不低于此阈值时冷却结束即释放；会随机消耗失传技能库中的一个技能。</source>
+        <target>전투 중 대상 HP가 이 값 이상이면 쿨다운 완료 시 사용하며, 홀스터에서 무작위 기술 1개를 소모합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.FontOfSkill" xml:space="preserve">
+        <source>战斗中目标血量不低于此阈值时冷却结束即释放，重置职业与职能技能冷却。</source>
+        <target>전투 중 대상 HP가 이 값 이상이면 쿨다운 완료 시 사용하여 직업 및 역할 기술 쿨다운을 초기화합니다.</target>
       </trans-unit>
     </body>
   </file>

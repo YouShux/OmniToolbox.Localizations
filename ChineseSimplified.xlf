@@ -7838,7 +7838,7 @@ Mount（坐骑）、Retainer（雇员）等。</source>
         <source>获取市场报价超时</source>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.Status.Unavailable" xml:space="preserve">
-        <source>市场购买功能未启用</source>
+        <source>请先在树树妙妙屋中启用虚空市场板</source>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.Status.WaitingPurchase" xml:space="preserve">
         <source>正在等待购买结果</source>
@@ -9632,7 +9632,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
 金币商店、特殊兑换商店和军票商店自动购买；部队点数、分类兑换及收藏品商店打开对应界面</source>
       </trans-unit>
       <trans-unit id="Feature.NpcShopPurchase.Browser.Title" xml:space="preserve">
-        <source>虚空商店</source>
+        <source>虚空NPC商店</source>
       </trans-unit>
       <trans-unit id="Feature.NpcShopPurchase.Browser.Unavailable" xml:space="preserve">
         <source>请结束当前交互后发起购买</source>
@@ -11370,7 +11370,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>自动挖宝</source>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Automation.Tooltip" xml:space="preserve">
-        <source>标有「全自动」的藏宝图可单人完成买图、解图、赶路、挖掘及宝物库；其他藏宝图仅自动备图。全自动按本轮张数运行，缺图时按价格限制补购，需要启用自动寻路并安装 Navex、BossMod Reborn 和一个循环插件（AEAssist / PromeRotation / Rotation Solver Reborn）。</source>
+        <source>标有「全自动」的藏宝图可单人完成买图、解图、赶路、挖掘及宝物库；其他藏宝图仅自动备图。全自动按本轮张数运行，缺图时按价格限制补购。</source>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Collapse" xml:space="preserve">
         <source>收起</source>
@@ -11511,7 +11511,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>藏宝图已解读</source>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.MarketUnavailable" xml:space="preserve">
-        <source>市场购买未启用或当前区域没有市场板</source>
+        <source>虚空市场板未启用或当前区域没有市场板</source>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.NavigationFailed" xml:space="preserve">
         <source>无法到达目标，挖宝已停止</source>
@@ -11544,7 +11544,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>藏宝图存入陆行鸟鞍囊失败</source>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.StoreUnavailable" xml:space="preserve">
-        <source>自动存取未启用或无法存入陆行鸟鞍囊</source>
+        <source>自动存取物品未启用或无法存入陆行鸟鞍囊</source>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.Storing" xml:space="preserve">
         <source>正在把藏宝图存入陆行鸟鞍囊</source>
@@ -11846,7 +11846,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>当前账号尚未激活验证：基础与公开功能可立即使用，受限模块需先在左侧高亮的“验证管理”页面完成激活。</source>
       </trans-unit>
       <trans-unit id="Guide.Finish.ChangelogAndReplay" xml:space="preserve">
-        <source>更新日志入口：点击主窗口侧边栏的版本号（含 NEW! 提示）随时打开；想重看本引导，可在“插件设置”底部点击“新手引导”。</source>
+        <source>侧边栏快捷入口：点击左上图标可进 Discord 社区，点击“Omni Toolbox”标题可打开 GitHub；点击版本号（含 NEW! 提示）可打开更新日志；点击左下授权状态可直达 Discord 验证频道（悬停查看精确到期时间）。想重看本引导，可在“插件设置”顶部点击“新手引导”。</source>
       </trans-unit>
       <trans-unit id="Guide.Launcher.BlockHint" xml:space="preserve">
         <source>新手引导进行中：请先关闭主窗口，或再次左键悬浮图标以继续。</source>
@@ -11877,6 +11877,12 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       </trans-unit>
       <trans-unit id="Guide.Nav.CalloutChangelog" xml:space="preserve">
         <source>点版本号进入更新日志</source>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.CalloutSidebarTop" xml:space="preserve">
+        <source>点图标进 Discord · 点标题进 GitHub</source>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.CalloutSidebarAuth" xml:space="preserve">
+        <source>点授权状态直达验证频道</source>
       </trans-unit>
       <trans-unit id="Guide.Nav.ChangelogTip" xml:space="preserve">
         <source>侧边栏入口：点击左上方版本号（含 NEW! 提示）可随时进入“更新日志”界面；点击 Logo 访问 Discord，点击标题打开 GitHub。</source>
@@ -12247,6 +12253,9 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       <trans-unit id="ItemInfo.Owned.Location" xml:space="preserve">
         <source>位置</source>
       </trans-unit>
+      <trans-unit id="ItemInfo.Owned.OutfitSets.Title" xml:space="preserve">
+        <source>套装收录：</source>
+      </trans-unit>
       <trans-unit id="ItemInfo.Owned.Retrieve.Help" xml:space="preserve">
         <source>需开启自动存取物品功能。按现有取货流程，将当前角色各个存储位置中的该物品取回背包。
 背包、已装备、市场在售、住宅仓库和其他角色的记录不支持取货。</source>
@@ -12309,7 +12318,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>物品预览</source>
       </trans-unit>
       <trans-unit id="ItemPriceQueryDescription" xml:space="preserve">
-        <source>控制物品查询结果与物品悬浮窗中的市场价格显示和报价请求。</source>
+        <source>控制物品百科与物品悬浮窗中的市场价格显示和报价请求。</source>
       </trans-unit>
       <trans-unit id="ItemPriceQueryTitle" xml:space="preserve">
         <source>物品价格查询</source>
@@ -12376,7 +12385,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       </trans-unit>
       <trans-unit id="ItemSearch.Column.Action.Help" xml:space="preserve">
         <source>取货：需开启树树妙妙屋的 自动存取物品{0}；
-购买：需开启树树妙妙屋的 虚空购买{0}；</source>
+购买：需开启树树妙妙屋的 虚空市场板 或 虚空NPC商店{0}；</source>
       </trans-unit>
       <trans-unit id="ItemSearch.Column.Item" xml:space="preserve">
         <source>物品</source>
@@ -14109,8 +14118,8 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       </trans-unit>
       <trans-unit id="Settings.CharacterCache.AutoPathHelp" xml:space="preserve">
         <source>陆行鸟鞍囊登录后自动请求。收藏柜在当前地图直接请求物品数据，无需打开界面。投影台通过原界面获取数据，当前场景不可用时尝试进入旅馆；界面打开后约 10 秒仍未加载数据则结束操作，保留原物品缓存。
-传唤铃会在 100 米范围内使用一键打开雇员铃，超出范围时尝试进入旅馆。部队箱打开后直接请求各页，无需逐页切换；自动前往部队箱需要启用 Navex。
-每次获取仅记录当前登录角色；角色统计范围会影响物品悬浮窗和物品查询中显示的个人物品来源。</source>
+传唤铃会在 100 米范围内使用“一键交互雇员铃”，超出范围时尝试进入旅馆。部队箱打开后直接请求各页，无需逐页切换；自动前往部队箱需要启用 Navex。
+每次获取仅记录当前登录角色；角色统计范围会影响物品悬浮窗和物品百科中显示的个人物品来源。</source>
       </trans-unit>
       <trans-unit id="Settings.CharacterCache.Captured" xml:space="preserve">
         <source>已获取</source>
@@ -14388,6 +14397,9 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       <trans-unit id="Settings.Ui.Group.DisplayFormat" xml:space="preserve">
         <source>显示与格式</source>
       </trans-unit>
+      <trans-unit id="Settings.Ui.Group.ThemeGallery" xml:space="preserve">
+        <source>界面主题</source>
+      </trans-unit>
       <trans-unit id="Settings.Ui.Group.AppearanceWindow" xml:space="preserve">
         <source>外观与窗口</source>
       </trans-unit>
@@ -14441,6 +14453,9 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       </trans-unit>
       <trans-unit id="Settings.Ui.LocalModules" xml:space="preserve">
         <source>本地模块</source>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.LocalModules.Empty" xml:space="preserve">
+        <source>尚未加载本地模块。</source>
       </trans-unit>
       <trans-unit id="Settings.Ui.LocalModules.Load" xml:space="preserve">
         <source>加载本地模块</source>
@@ -14499,6 +14514,9 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       <trans-unit id="Settings.Ui.ResetSizeButton" xml:space="preserve">
         <source>重置插件设置</source>
       </trans-unit>
+      <trans-unit id="Settings.Ui.ResetWindowSizeButton" xml:space="preserve">
+        <source>默认窗口大小</source>
+      </trans-unit>
       <trans-unit id="Settings.Ui.ShowLauncherIcon" xml:space="preserve">
         <source>图标UI</source>
       </trans-unit>
@@ -14523,6 +14541,24 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       <trans-unit id="Settings.Ui.Theme.LiquidGlass" xml:space="preserve">
         <source>液态玻璃</source>
       </trans-unit>
+      <trans-unit id="Settings.Ui.Tab.CacheAndEnvironment" xml:space="preserve">
+        <source>缓存与环境</source>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Tab.GeneralAppearance" xml:space="preserve">
+        <source>常规与外观</source>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Tab.ModuleRepositories" xml:space="preserve">
+        <source>模块仓库</source>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.ThemeMode.Dark" xml:space="preserve">
+        <source>深色</source>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.ThemeMode.Glass" xml:space="preserve">
+        <source>光学毛玻璃</source>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.ThemeMode.Light" xml:space="preserve">
+        <source>浅色</source>
+      </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings" xml:space="preserve">
         <source>游戏设置</source>
       </trans-unit>
@@ -14536,7 +14572,7 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <source>一键配置</source>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.Auto" xml:space="preserve">
-        <source>启动自动配置</source>
+        <source>自动配置游戏设置</source>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.Help" xml:space="preserve">
         <source>开启后，启动插件或登录角色时自动启用游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（同时同步键鼠与手柄设置），避免原生悬浮窗被关闭；不改按键、显示位置与尺寸。随时可点击「一键配置」立即重新应用。</source>
@@ -14977,6 +15013,9 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       <trans-unit id="Screenshot.Status.Captured" xml:space="preserve">
         <source>已截取 {0}×{1}</source>
       </trans-unit>
+      <trans-unit id="Screenshot.Status.CapturedCopied" xml:space="preserve">
+        <source>已截取并复制 {0}×{1}</source>
+      </trans-unit>
       <trans-unit id="Screenshot.Status.SlotCaptured" xml:space="preserve">
         <source>已截取图 {0}（{1}×{2}），请继续截取另一张图生成对比图</source>
       </trans-unit>
@@ -14988,6 +15027,9 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       </trans-unit>
       <trans-unit id="Screenshot.Status.Saved" xml:space="preserve">
         <source>已保存：{0}</source>
+      </trans-unit>
+      <trans-unit id="Screenshot.Status.SavedCopied" xml:space="preserve">
+        <source>已保存并复制：{0}</source>
       </trans-unit>
       <trans-unit id="Screenshot.Status.SaveFailed" xml:space="preserve">
         <source>保存 PNG 失败</source>
@@ -15043,6 +15085,9 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       <trans-unit id="Verification.CredentialInvalid" xml:space="preserve">
         <source>凭证无效</source>
       </trans-unit>
+      <trans-unit id="Verification.Credentials.Title" xml:space="preserve">
+        <source>凭证与授权状态</source>
+      </trans-unit>
       <trans-unit id="Verification.CredentialRevoked" xml:space="preserve">
         <source>凭证已撤销</source>
       </trans-unit>
@@ -15051,6 +15096,27 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       </trans-unit>
       <trans-unit id="Verification.DescriptionTitle" xml:space="preserve">
         <source>插件说明</source>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FreeTitle" xml:space="preserve">
+        <source>免费声明与防骗提醒</source>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FreeBody" xml:space="preserve">
+        <source>本插件完全免费，从未委托任何个人或平台售卖，付费购得请立即退款并差评举报。测试码仅限参与本体开发或 QQ 群活跃获取，不接受赞助解锁，凡售卖测试码均为骗局。</source>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FeedbackTitle" xml:space="preserve">
+        <source>问题反馈与凭证说明</source>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FeedbackBody" xml:space="preserve">
+        <source>使用异常、功能建议或账号激活问题，请点击顶部「Discord」前往对应频道反馈。点击机器/账号凭证框即可自动申请并复制一次性混淆凭证（30 秒内有效）。</source>
+      </trans-unit>
+      <trans-unit id="Verification.Credential.InlineCopy" xml:space="preserve">
+        <source>点击复制 · 30秒有效</source>
+      </trans-unit>
+      <trans-unit id="Verification.Credential.InlineCopied" xml:space="preserve">
+        <source>已复制 ({0})</source>
+      </trans-unit>
+      <trans-unit id="Verification.TestCode.InlineEnter" xml:space="preserve">
+        <source>回车生效</source>
       </trans-unit>
       <trans-unit id="Verification.DiscordChannel" xml:space="preserve">
         <source>Discord 验证频道</source>
@@ -18204,10 +18270,10 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>停止</source>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.StartHelp" xml:space="preserve">
-        <source>本功能需要同步开启“自动开启宝箱”“自动修理”等推荐功能，关于修理部分，最好是自行修理或者委托一个队内玩家帮忙修理。出本时会预留一分钟的时间寻找NPC修理，最好停留在修理NPC附近。自动深读功能运行期间，临时屏蔽玩家检测，目的是执行“原地复活”与“自动防击退”逻辑。
+        <source>本功能需要同步开启“自动开启宝箱”“自动修理”等推荐功能，关于修理部分，最好是自行修理或者委托一个队内玩家帮忙修理。出本时会预留一分钟的时间寻找NPC修理，最好停留在修理NPC附近。“自动深读商客奇谭”运行期间，临时屏蔽玩家检测，目的是执行“原地复活”与“自动防击退”逻辑。
 另外，如果使用奶妈请使用AE或PR版本的ACR，RSR我的体感是奶人逻辑很差，而且不会释放减伤，因为本人RSR用的比较少，所以也可能是设置不对。
 队伍组成部分：四人小队最好是 1T 1N 2D，队内一个人带多变复活与多变治疗，其余技能随意。
-特别说明：为什么强制要求开启Omni的“自动调整移速”，首先是部分机制移动需要时间，其次就是人鱼这个BOSS的强制移动机制，原本只需要移动18m的距离，开启移速后会根据移速的倍率移动出超出安全计算的距离，比如30多米的情况都可能，直接就走出电网外了，所以这个机制触发时会强制移速为1x。</source>
+特别说明：为什么强制要求开启Omni的“自动调整移动速度”，首先是部分机制移动需要时间，其次就是人鱼这个BOSS的强制移动机制，原本只需要移动18m的距离，开启移速后会根据移速的倍率移动出超出安全计算的距离，比如30多米的情况都可能，直接就走出电网外了，所以这个机制触发时会强制移速为1x。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.RequiredModules" xml:space="preserve">
         <source>请先启用推荐功能：{0}。</source>
@@ -19524,7 +19590,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>请先启用前置功能“自动跳过对话”。</source>
       </trans-unit>
       <trans-unit id="Requirements.Failure.autoquest_item_required" xml:space="preserve">
-        <source>请先启用前置功能“自动提交任务物品”。</source>
+        <source>请先启用前置功能“自动缴纳任务道具”。</source>
       </trans-unit>
       <trans-unit id="Requirements.Failure.teleport_management_required" xml:space="preserve">
         <source>请先启用前置功能“更好的传送管理”。</source>
@@ -19902,7 +19968,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>另有 {0} 个可兑换收藏</source>
       </trans-unit>
       <trans-unit id="ItemTooltip.ItemSet.Status.InOutfit" xml:space="preserve">
-        <source>（套装幻影）</source>
+        <source>（套装已存）</source>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.Supplement.Title" xml:space="preserve">
         <source>悬浮窗补充：</source>
@@ -20421,7 +20487,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>当前位于副本或切图过程中，无法执行野外学习</source>
       </trans-unit>
       <trans-unit id="Feature.AutoBlueMage.Error.autopath_disabled" xml:space="preserve">
-        <source>请先开启自动寻路模块</source>
+        <source>请先在插件设置中开启“自动寻路”</source>
       </trans-unit>
       <trans-unit id="Feature.AutoBlueMage.Error.navigation_busy" xml:space="preserve">
         <source>其他功能正在控制寻路或传送</source>
@@ -21633,6 +21699,12 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       <trans-unit id="ItemAtlas.Holdings.ChipOnChar" xml:space="preserve">
         <source>{0} ×{1} 随身</source>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Holdings.SetDetailPrefix" xml:space="preserve">
+        <source>套装部件：</source>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Holdings.SetExpandHelp" xml:space="preserve">
+        <source>已持有 {0}/{1} 件套装部件，点击展开查看明细</source>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Queue.QuickAddOneHelp" xml:space="preserve">
         <source>加入 1 份到队列</source>
       </trans-unit>
@@ -21695,12 +21767,12 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <target>截图</target>
       </trans-unit>
       <trans-unit id="Command.screenshot.Description" xml:space="preserve">
-        <source>打开截图与对比图窗口，或直接截取图 A / 图 B</source>
-        <target>打开截图与对比图窗口，或直接截取图 A / 图 B</target>
+        <source>打开截图与对比图窗口，截取图 A / 图 B，或截取指定模块卡片</source>
+        <target>打开截图与对比图窗口，截取图 A / 图 B，或截取指定模块卡片</target>
       </trans-unit>
       <trans-unit id="Command.screenshot.Usage" xml:space="preserve">
-        <source>/omni screenshot [a|b]</source>
-        <target>/omni screenshot [a|b]</target>
+        <source>/omni screenshot [a|b|card &lt;模块名称&gt; [expand|collapse] [silent]]</source>
+        <target>/omni screenshot [a|b|card &lt;模块名称&gt; [expand|collapse] [silent]]</target>
       </trans-unit>
       <trans-unit id="Feature.ItemAtlas.Command.OpenPlanner" xml:space="preserve">
         <source>打开物品百科工坊清单窗口</source>
@@ -21963,12 +22035,12 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <target>对应妙妙屋模块未开启。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.NavexMissing">
-        <source>请先启用 Navex 插件（可在公开依赖自配中一键安装）。</source>
-        <target>请先启用 Navex 插件（可在公开依赖自配中一键安装）。</target>
+        <source>请先启用 Navex 插件（可在“物品百科依赖一键配置”中一键安装）。</source>
+        <target>请先启用 Navex 插件（可在“物品百科依赖一键配置”中一键安装）。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.NavexPreserved">
-        <source>Navex 与 AutoMount 已就绪（已正常安装，不替换）。</source>
-        <target>Navex 与 AutoMount 已就绪（已正常安装，不替换）。</target>
+        <source>Navex 与“自动上下坐骑”已就绪（已正常安装，不替换）。</source>
+        <target>Navex 与“自动上下坐骑”已就绪（已正常安装，不替换）。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.AutoHookMissing">
         <source>未检测到 AutoHook 插件，钓鱼队列将受限。</source>
@@ -22219,8 +22291,8 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <target>未满足跨服条件 → 已自动降级本服</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.NpcFallbackToMarket">
-        <source>虚空商店未开启，改由市场板采购</source>
-        <target>虚空商店未开启，改由市场板采购</target>
+        <source>虚空NPC商店未开启，改由市场板采购</source>
+        <target>虚空NPC商店未开启，改由市场板采购</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.Modal.BuyTitle">
         <source>跨服比价 · {0} ({1}/{2})</source>
@@ -22805,6 +22877,96 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       </trans-unit>
       <trans-unit id="Feature.AutoBlockStatus.BlockedNotification" xml:space="preserve">
         <source>已屏蔽状态：{0} ({1})</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Title" xml:space="preserve">
+        <source>自动使用失传技能</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Description" xml:space="preserve">
+        <source>在博兹雅与扎杜诺尔高原按各技能的独立开关与条件自动释放已装备的失传技能，次数耗尽时自动从失传技能库补充。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.AutoReplenish" xml:space="preserve">
+        <source>自动补充失传技能</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.AutoReplenish.Help" xml:space="preserve">
+        <source>已装备的失传技能使用次数耗尽时，自动从失传技能库重新装备同名技能。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Category.All" xml:space="preserve">
+        <source>全部</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.SelfCombatBuff" xml:space="preserve">
+        <source>战斗中缺少此状态且目标血量不低于此阈值时自动释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.BannerBuff" xml:space="preserve">
+        <source>战斗中无其他境地状态且目标血量不低于此阈值时自动释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.BannerMeditation" xml:space="preserve">
+        <source>战斗中无其他境地状态、角色静止且目标血量不低于此阈值时自动释放；移动或施放技能会解除该状态。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Focus" xml:space="preserve">
+        <source>战斗中自身蓄力档数低于此阈值时自动叠加。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileCooldown" xml:space="preserve">
+        <source>战斗中目标血量不低于此阈值时冷却结束即释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileDot" xml:space="preserve">
+        <source>战斗中范围内敌人缺少此状态（或剩余不足3秒）且血量不低于此阈值时自动释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileDebuff" xml:space="preserve">
+        <source>战斗中目标缺少此状态（或剩余不足3秒）且血量不低于此阈值时自动释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileLowHp" xml:space="preserve">
+        <source>战斗中目标血量不高于此阈值且角色静止时自动释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.AversionAoe" xml:space="preserve">
+        <source>附近存在对应弱点目标或可打断咏唱时自动释放；阈值大于0时，附近敌人数量达到该值也会作为范围技能释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.EmergencyDefense" xml:space="preserve">
+        <source>死刑、AOE或自身血量低于此阈值且缺少该减伤时立即释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.ProvokeBuff" xml:space="preserve">
+        <source>战斗中自身状态剩余时间低于此阈值时对敌方释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.SingleHeal" xml:space="preserve">
+        <source>自身或射程内队友血量低于此阈值时自动释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.AreaHeal" xml:space="preserve">
+        <source>自身或范围内队友血量低于此阈值时自动释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Raise" xml:space="preserve">
+        <source>队友倒地超过此延迟且无复活状态时自动复活。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Sacrifice" xml:space="preserve">
+        <source>队友倒地超过此延迟且自身无献祭状态时自动复活；施放后自身将获得10秒献祭倒计时。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.PartyBuff" xml:space="preserve">
+        <source>自身或射程内队友缺少此状态或剩余时间低于此阈值时自动释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.SelfBuff" xml:space="preserve">
+        <source>自身缺少此状态或剩余时间低于此阈值时自动释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.AversionBuff" xml:space="preserve">
+        <source>战斗中目标带有对应属性弱点且自身或队友缺少此状态（或剩余低于阈值）时自动释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Dispel" xml:space="preserve">
+        <source>战斗中目标带有可驱散的强化状态时自动释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Swift" xml:space="preserve">
+        <source>移动中且自身缺少失传敏捷状态时自动释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Stealth" xml:space="preserve">
+        <source>非战斗状态且自身缺少失传潜行状态时自动释放。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Impetus" xml:space="preserve">
+        <source>移动中且自身缺少失传敏捷状态时自动向前突进并施加加速。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Perception" xml:space="preserve">
+        <source>仅在女王古殿中冷却结束时自动探测周围陷阱。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.FairTrade" xml:space="preserve">
+        <source>战斗中目标血量不低于此阈值时冷却结束即释放；会随机消耗失传技能库中的一个技能。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.FontOfSkill" xml:space="preserve">
+        <source>战斗中目标血量不低于此阈值时冷却结束即释放，重置职业与职能技能冷却。</source>
       </trans-unit>
     </body>
   </file>

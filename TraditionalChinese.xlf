@@ -2747,16 +2747,16 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>/omni retrieve &lt;物品ID&gt;</target>
       </trans-unit>
       <trans-unit id="Command.screenshot.Description" xml:space="preserve">
-        <source>打开截图与对比图窗口，或直接截取图 A / 图 B</source>
-        <target>打開截圖與對比圖窗口，或直接截取圖 A / 圖 B</target>
+        <source>打开截图与对比图窗口，截取图 A / 图 B，或截取指定模块卡片</source>
+        <target>打開截圖與對比圖窗口，截取圖 A / 圖 B，或截取指定模塊卡片</target>
       </trans-unit>
       <trans-unit id="Command.screenshot.Name" xml:space="preserve">
         <source>截图</source>
         <target>截圖</target>
       </trans-unit>
       <trans-unit id="Command.screenshot.Usage" xml:space="preserve">
-        <source>/omni screenshot [a|b]</source>
-        <target>/omni screenshot [a|b]</target>
+        <source>/omni screenshot [a|b|card &lt;模块名称&gt; [expand|collapse] [silent]]</source>
+        <target>/omni screenshot [a|b|card &lt;模塊名稱&gt; [expand|collapse] [silent]]</target>
       </trans-unit>
       <trans-unit id="Command.search.Description" xml:space="preserve">
         <source>搜索指定功能</source>
@@ -3733,8 +3733,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>暫無可用路線：{0}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoBlueMage.Error.autopath_disabled" xml:space="preserve">
-        <source>请先开启自动寻路模块</source>
-        <target>請先開啟自動尋路模塊</target>
+        <source>请先在插件设置中开启“自动寻路”</source>
+        <target>請先在插件設置中開啟“自動尋路”</target>
       </trans-unit>
       <trans-unit id="Feature.AutoBlueMage.Error.blue_mage_required" xml:space="preserve">
         <source>请先切换为青魔法师</source>
@@ -7953,14 +7953,14 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>開始</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.StartHelp" xml:space="preserve">
-        <source>本功能需要同步开启“自动开启宝箱”“自动修理”等推荐功能，关于修理部分，最好是自行修理或者委托一个队内玩家帮忙修理。出本时会预留一分钟的时间寻找NPC修理，最好停留在修理NPC附近。自动深读功能运行期间，临时屏蔽玩家检测，目的是执行“原地复活”与“自动防击退”逻辑。
+        <source>本功能需要同步开启“自动开启宝箱”“自动修理”等推荐功能，关于修理部分，最好是自行修理或者委托一个队内玩家帮忙修理。出本时会预留一分钟的时间寻找NPC修理，最好停留在修理NPC附近。“自动深读商客奇谭”运行期间，临时屏蔽玩家检测，目的是执行“原地复活”与“自动防击退”逻辑。
 另外，如果使用奶妈请使用AE或PR版本的ACR，RSR我的体感是奶人逻辑很差，而且不会释放减伤，因为本人RSR用的比较少，所以也可能是设置不对。
 队伍组成部分：四人小队最好是 1T 1N 2D，队内一个人带多变复活与多变治疗，其余技能随意。
-特别说明：为什么强制要求开启Omni的“自动调整移速”，首先是部分机制移动需要时间，其次就是人鱼这个BOSS的强制移动机制，原本只需要移动18m的距离，开启移速后会根据移速的倍率移动出超出安全计算的距离，比如30多米的情况都可能，直接就走出电网外了，所以这个机制触发时会强制移速为1x。</source>
-        <target>本功能需要同步開啟“自動開啟寶箱”“自動修理”等推薦功能，關于修理部分，最好是自行修理或者委托一個隊內玩家幫忙修理。出本時會預留一分鐘的時間尋找NPC修理，最好停留在修理NPC附近。自動深讀功能運行期間，臨時屏蔽玩家檢測，目的是執行“原地復活”與“自動防擊退”邏輯。
+特别说明：为什么强制要求开启Omni的“自动调整移动速度”，首先是部分机制移动需要时间，其次就是人鱼这个BOSS的强制移动机制，原本只需要移动18m的距离，开启移速后会根据移速的倍率移动出超出安全计算的距离，比如30多米的情况都可能，直接就走出电网外了，所以这个机制触发时会强制移速为1x。</source>
+        <target>本功能需要同步開啟“自動開啟寶箱”“自動修理”等推薦功能，關于修理部分，最好是自行修理或者委托一個隊內玩家幫忙修理。出本時會預留一分鐘的時間尋找NPC修理，最好停留在修理NPC附近。“自動深讀商客奇譚”運行期間，臨時屏蔽玩家檢測，目的是執行“原地復活”與“自動防擊退”邏輯。
 另外，如果使用奶媽請使用AE或PR版本的ACR，RSR我的體感是奶人邏輯很差，而且不會釋放減傷，因為本人RSR用的比較少，所以也可能是設置不對。
 隊伍組成部分：四人小隊最好是 1T 1N 2D，隊內一個人帶多變復活與多變治療，其余技能隨意。
-特別說明：為什么強制要求開啟Omni的“自動調整移速”，首先是部分機制移動需要時間，其次就是人魚這個BOSS的強制移動機制，原本只需要移動18m的距離，開啟移速后會根據移速的倍率移動出超出安全計算的距離，比如30多米的情況都可能，直接就走出電網外了，所以這個機制觸發時會強制移速為1x。</target>
+特別說明：為什么強制要求開啟Omni的“自動調整移動速度”，首先是部分機制移動需要時間，其次就是人魚這個BOSS的強制移動機制，原本只需要移動18m的距離，開啟移速后會根據移速的倍率移動出超出安全計算的距離，比如30多米的情況都可能，直接就走出電網外了，所以這個機制觸發時會強制移速為1x。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoMerchantsTale.StartOutside" xml:space="preserve">
         <source>请在副本外或深读商客奇谭内开始。</source>
@@ -11187,6 +11187,126 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
       <trans-unit id="Feature.AutoTripleTriadCollection.Wins" xml:space="preserve">
         <source>胜</source>
         <target>勝</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.AutoReplenish" xml:space="preserve">
+        <source>自动补充失传技能</source>
+        <target>自動補充失傳技能</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.AutoReplenish.Help" xml:space="preserve">
+        <source>已装备的失传技能使用次数耗尽时，自动从失传技能库重新装备同名技能。</source>
+        <target>已裝備的失傳技能使用次數耗盡時，自動從失傳技能庫重新裝備同名技能。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Category.All" xml:space="preserve">
+        <source>全部</source>
+        <target>全部</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Description" xml:space="preserve">
+        <source>在博兹雅与扎杜诺尔高原按各技能的独立开关与条件自动释放已装备的失传技能，次数耗尽时自动从失传技能库补充。</source>
+        <target>在博茲雅與扎杜諾爾高原按各技能的獨立開關與條件自動釋放已裝備的失傳技能，次數耗盡時自動從失傳技能庫補充。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.AreaHeal" xml:space="preserve">
+        <source>自身或范围内队友血量低于此阈值时自动释放。</source>
+        <target>自身或范圍內隊友血量低于此閾值時自動釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.AversionAoe" xml:space="preserve">
+        <source>附近存在对应弱点目标或可打断咏唱时自动释放；阈值大于0时，附近敌人数量达到该值也会作为范围技能释放。</source>
+        <target>附近存在對應弱點目標或可打斷詠唱時自動釋放；閾值大于0時，附近敵人數量達到該值也會作為范圍技能釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.AversionBuff" xml:space="preserve">
+        <source>战斗中目标带有对应属性弱点且自身或队友缺少此状态（或剩余低于阈值）时自动释放。</source>
+        <target>戰斗中目標帶有對應屬性弱點且自身或隊友缺少此狀態（或剩余低于閾值）時自動釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.BannerBuff" xml:space="preserve">
+        <source>战斗中无其他境地状态且目标血量不低于此阈值时自动释放。</source>
+        <target>戰斗中無其他境地狀態且目標血量不低于此閾值時自動釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.BannerMeditation" xml:space="preserve">
+        <source>战斗中无其他境地状态、角色静止且目标血量不低于此阈值时自动释放；移动或施放技能会解除该状态。</source>
+        <target>戰斗中無其他境地狀態、角色靜止且目標血量不低于此閾值時自動釋放；移動或施放技能會解除該狀態。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Dispel" xml:space="preserve">
+        <source>战斗中目标带有可驱散的强化状态时自动释放。</source>
+        <target>戰斗中目標帶有可驅散的強化狀態時自動釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.EmergencyDefense" xml:space="preserve">
+        <source>死刑、AOE或自身血量低于此阈值且缺少该减伤时立即释放。</source>
+        <target>死刑、AOE或自身血量低于此閾值且缺少該減傷時立即釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.FairTrade" xml:space="preserve">
+        <source>战斗中目标血量不低于此阈值时冷却结束即释放；会随机消耗失传技能库中的一个技能。</source>
+        <target>戰斗中目標血量不低于此閾值時冷卻結束即釋放；會隨機消耗失傳技能庫中的一個技能。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Focus" xml:space="preserve">
+        <source>战斗中自身蓄力档数低于此阈值时自动叠加。</source>
+        <target>戰斗中自身蓄力檔數低于此閾值時自動疊加。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.FontOfSkill" xml:space="preserve">
+        <source>战斗中目标血量不低于此阈值时冷却结束即释放，重置职业与职能技能冷却。</source>
+        <target>戰斗中目標血量不低于此閾值時冷卻結束即釋放，重置職業與職能技能冷卻。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileCooldown" xml:space="preserve">
+        <source>战斗中目标血量不低于此阈值时冷却结束即释放。</source>
+        <target>戰斗中目標血量不低于此閾值時冷卻結束即釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileDebuff" xml:space="preserve">
+        <source>战斗中目标缺少此状态（或剩余不足3秒）且血量不低于此阈值时自动释放。</source>
+        <target>戰斗中目標缺少此狀態（或剩余不足3秒）且血量不低于此閾值時自動釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileDot" xml:space="preserve">
+        <source>战斗中范围内敌人缺少此状态（或剩余不足3秒）且血量不低于此阈值时自动释放。</source>
+        <target>戰斗中范圍內敵人缺少此狀態（或剩余不足3秒）且血量不低于此閾值時自動釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.HostileLowHp" xml:space="preserve">
+        <source>战斗中目标血量不高于此阈值且角色静止时自动释放。</source>
+        <target>戰斗中目標血量不高于此閾值且角色靜止時自動釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Impetus" xml:space="preserve">
+        <source>移动中且自身缺少失传敏捷状态时自动向前突进并施加加速。</source>
+        <target>移動中且自身缺少失傳敏捷狀態時自動向前突進并施加加速。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.PartyBuff" xml:space="preserve">
+        <source>自身或射程内队友缺少此状态或剩余时间低于此阈值时自动释放。</source>
+        <target>自身或射程內隊友缺少此狀態或剩余時間低于此閾值時自動釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Perception" xml:space="preserve">
+        <source>仅在女王古殿中冷却结束时自动探测周围陷阱。</source>
+        <target>僅在女王古殿中冷卻結束時自動探測周圍陷阱。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.ProvokeBuff" xml:space="preserve">
+        <source>战斗中自身状态剩余时间低于此阈值时对敌方释放。</source>
+        <target>戰斗中自身狀態剩余時間低于此閾值時對敵方釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Raise" xml:space="preserve">
+        <source>队友倒地超过此延迟且无复活状态时自动复活。</source>
+        <target>隊友倒地超過此延遲且無復活狀態時自動復活。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Sacrifice" xml:space="preserve">
+        <source>队友倒地超过此延迟且自身无献祭状态时自动复活；施放后自身将获得10秒献祭倒计时。</source>
+        <target>隊友倒地超過此延遲且自身無獻祭狀態時自動復活；施放后自身將獲得10秒獻祭倒計時。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.SelfBuff" xml:space="preserve">
+        <source>自身缺少此状态或剩余时间低于此阈值时自动释放。</source>
+        <target>自身缺少此狀態或剩余時間低于此閾值時自動釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.SelfCombatBuff" xml:space="preserve">
+        <source>战斗中缺少此状态且目标血量不低于此阈值时自动释放。</source>
+        <target>戰斗中缺少此狀態且目標血量不低于此閾值時自動釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.SingleHeal" xml:space="preserve">
+        <source>自身或射程内队友血量低于此阈值时自动释放。</source>
+        <target>自身或射程內隊友血量低于此閾值時自動釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Stealth" xml:space="preserve">
+        <source>非战斗状态且自身缺少失传潜行状态时自动释放。</source>
+        <target>非戰斗狀態且自身缺少失傳潛行狀態時自動釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Help.Swift" xml:space="preserve">
+        <source>移动中且自身缺少失传敏捷状态时自动释放。</source>
+        <target>移動中且自身缺少失傳敏捷狀態時自動釋放。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoUseLostAction.Title" xml:space="preserve">
+        <source>自动使用失传技能</source>
+        <target>自動使用失傳技能</target>
       </trans-unit>
       <trans-unit id="Feature.AutoUseUncollectedItems.BlindBoxHint" xml:space="preserve">
         <source>盲盒按收录页的奖励池判断；存在未收录奖励时会持续开启，普通奖励可能重复获得，背包已满时停止。</source>
@@ -18085,8 +18205,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>正在交易，結束后重試</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.Status.Unavailable" xml:space="preserve">
-        <source>市场购买功能未启用</source>
-        <target>市場購買功能未啟用</target>
+        <source>请先在树树妙妙屋中启用虚空市场板</source>
+        <target>請先在樹樹妙妙屋中啟用虛空市場板</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.Status.Unconscious" xml:space="preserve">
         <source>角色无法行动，恢复后重试</source>
@@ -20507,8 +20627,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
 金幣商店、特殊兌換商店和軍票商店自動購買；部隊點數、分類兌換及收藏品商店打開對應界面</target>
       </trans-unit>
       <trans-unit id="Feature.NpcShopPurchase.Browser.Title" xml:space="preserve">
-        <source>虚空商店</source>
-        <target>虛空商店</target>
+        <source>虚空NPC商店</source>
+        <target>虛空NPC商店</target>
       </trans-unit>
       <trans-unit id="Feature.NpcShopPurchase.Browser.Unavailable" xml:space="preserve">
         <source>请结束当前交互后发起购买</source>
@@ -23115,8 +23235,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>自動挖寶</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Automation.Tooltip" xml:space="preserve">
-        <source>标有「全自动」的藏宝图可单人完成买图、解图、赶路、挖掘及宝物库；其他藏宝图仅自动备图。全自动按本轮张数运行，缺图时按价格限制补购，需要启用自动寻路并安装 Navex、BossMod Reborn 和一个循环插件（AEAssist / PromeRotation / Rotation Solver Reborn）。</source>
-        <target>標有「全自動」的藏寶圖可單人完成買圖、解圖、趕路、挖掘及寶物庫；其他藏寶圖僅自動備圖。全自動按本輪張數運行，缺圖時按價格限制補購，需要啟用自動尋路并安裝 Navex、BossMod Reborn 和一個循環插件（AEAssist / PromeRotation / Rotation Solver Reborn）。</target>
+        <source>标有「全自动」的藏宝图可单人完成买图、解图、赶路、挖掘及宝物库；其他藏宝图仅自动备图。全自动按本轮张数运行，缺图时按价格限制补购。</source>
+        <target>標有「全自動」的藏寶圖可單人完成買圖、解圖、趕路、挖掘及寶物庫；其他藏寶圖僅自動備圖。全自動按本輪張數運行，缺圖時按價格限制補購。</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.BlockOthers" xml:space="preserve">
         <source>不选中他人宝箱怪</source>
@@ -23311,8 +23431,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>藏寶圖已解讀</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.MarketUnavailable" xml:space="preserve">
-        <source>市场购买未启用或当前区域没有市场板</source>
-        <target>市場購買未啟用或當前區域沒有市場板</target>
+        <source>虚空市场板未启用或当前区域没有市场板</source>
+        <target>虛空市場板未啟用或當前區域沒有市場板</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.NavigationFailed" xml:space="preserve">
         <source>无法到达目标，挖宝已停止</source>
@@ -23355,8 +23475,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>藏寶圖存入陸行鳥鞍囊失敗</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.StoreUnavailable" xml:space="preserve">
-        <source>自动存取未启用或无法存入陆行鸟鞍囊</source>
-        <target>自動存取未啟用或無法存入陸行鳥鞍囊</target>
+        <source>自动存取物品未启用或无法存入陆行鸟鞍囊</source>
+        <target>自動存取物品未啟用或無法存入陸行鳥鞍囊</target>
       </trans-unit>
       <trans-unit id="Feature.TreasureMap.Status.Storing" xml:space="preserve">
         <source>正在把藏宝图存入陆行鸟鞍囊</source>
@@ -23767,8 +23887,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>當前賬號尚未激活驗證：基礎與公開功能可立即使用，受限模塊需先在左側高亮的“驗證管理”頁面完成激活。</target>
       </trans-unit>
       <trans-unit id="Guide.Finish.ChangelogAndReplay" xml:space="preserve">
-        <source>更新日志入口：点击主窗口侧边栏的版本号（含 NEW! 提示）随时打开；想重看本引导，可在“插件设置”底部点击“新手引导”。</source>
-        <target>更新日志入口：點擊主窗口側邊欄的版本號（含 NEW! 提示）隨時打開；想重看本引導，可在“插件設置”底部點擊“新手引導”。</target>
+        <source>侧边栏快捷入口：点击左上图标可进 Discord 社区，点击“Omni Toolbox”标题可打开 GitHub；点击版本号（含 NEW! 提示）可打开更新日志；点击左下授权状态可直达 Discord 验证频道（悬停查看精确到期时间）。想重看本引导，可在“插件设置”顶部点击“新手引导”。</source>
+        <target>側邊欄快捷入口：點擊左上圖標可進 Discord 社區，點擊“Omni Toolbox”標題可打開 GitHub；點擊版本號（含 NEW! 提示）可打開更新日志；點擊左下授權狀態可直達 Discord 驗證頻道（懸停查看精確到期時間）。想重看本引導，可在“插件設置”頂部點擊“新手引導”。</target>
       </trans-unit>
       <trans-unit id="Guide.Launcher.BlockHint" xml:space="preserve">
         <source>新手引导进行中：请先关闭主窗口，或再次左键悬浮图标以继续。</source>
@@ -23809,6 +23929,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="Guide.Nav.CalloutChangelog" xml:space="preserve">
         <source>点版本号进入更新日志</source>
         <target>點版本號進入更新日志</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.CalloutSidebarAuth" xml:space="preserve">
+        <source>点授权状态直达验证频道</source>
+        <target>點授權狀態直達驗證頻道</target>
+      </trans-unit>
+      <trans-unit id="Guide.Nav.CalloutSidebarTop" xml:space="preserve">
+        <source>点图标进 Discord · 点标题进 GitHub</source>
+        <target>點圖標進 Discord · 點標題進 GitHub</target>
       </trans-unit>
       <trans-unit id="Guide.Nav.ChangelogTip" xml:space="preserve">
         <source>侧边栏入口：点击左上方版本号（含 NEW! 提示）可随时进入“更新日志”界面；点击 Logo 访问 Discord，点击标题打开 GitHub。</source>
@@ -24362,6 +24490,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>展开持有明细并取货</source>
         <target>展開持有明細并取貨</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Holdings.SetDetailPrefix" xml:space="preserve">
+        <source>套装部件：</source>
+        <target>套裝部件：</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Holdings.SetExpandHelp" xml:space="preserve">
+        <source>已持有 {0}/{1} 件套装部件，点击展开查看明细</source>
+        <target>已持有 {0}/{1} 件套裝部件，點擊展開查看明細</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.JobFilter.Help" xml:space="preserve">
         <source>制作、采集、钓鱼职业筛选（全部含战斗职业）
 左键单选（再点清空），右键多选</source>
@@ -24685,8 +24821,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>商人購買</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.NpcFallbackToMarket" xml:space="preserve">
-        <source>虚空商店未开启，改由市场板采购</source>
-        <target>虛空商店未開啟，改由市場板采購</target>
+        <source>虚空NPC商店未开启，改由市场板采购</source>
+        <target>虛空NPC商店未開啟，改由市場板采購</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.OpenSetup" xml:space="preserve">
         <source>依赖自配</source>
@@ -25109,12 +25245,12 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>對應妙妙屋模塊未開啟。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.NavexMissing" xml:space="preserve">
-        <source>请先启用 Navex 插件（可在公开依赖自配中一键安装）。</source>
-        <target>請先啟用 Navex 插件（可在公開依賴自配中一鍵安裝）。</target>
+        <source>请先启用 Navex 插件（可在“物品百科依赖一键配置”中一键安装）。</source>
+        <target>請先啟用 Navex 插件（可在“物品百科依賴一鍵配置”中一鍵安裝）。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.NavexPreserved" xml:space="preserve">
-        <source>Navex 与 AutoMount 已就绪（已正常安装，不替换）。</source>
-        <target>Navex 與 AutoMount 已就緒（已正常安裝，不替換）。</target>
+        <source>Navex 与“自动上下坐骑”已就绪（已正常安装，不替换）。</source>
+        <target>Navex 與“自動上下坐騎”已就緒（已正常安裝，不替換）。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.PublicSetupOff" xml:space="preserve">
         <source>请在树树妙妙屋开启「物品百科依赖一键配置」模块。</source>
@@ -25806,6 +25942,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>位置</source>
         <target>位置</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.Owned.OutfitSets.Title" xml:space="preserve">
+        <source>套装收录：</source>
+        <target>套裝收錄：</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.Owned.Retrieve.Help" xml:space="preserve">
         <source>需开启自动存取物品功能。按现有取货流程，将当前角色各个存储位置中的该物品取回背包。
 背包、已装备、市场在售、住宅仓库和其他角色的记录不支持取货。</source>
@@ -26185,8 +26325,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>物品預覽</target>
       </trans-unit>
       <trans-unit id="ItemPriceQueryDescription" xml:space="preserve">
-        <source>控制物品查询结果与物品悬浮窗中的市场价格显示和报价请求。</source>
-        <target>控制物品查詢結果與物品懸浮窗中的市場價格顯示和報價請求。</target>
+        <source>控制物品百科与物品悬浮窗中的市场价格显示和报价请求。</source>
+        <target>控制物品百科與物品懸浮窗中的市場價格顯示和報價請求。</target>
       </trans-unit>
       <trans-unit id="ItemPriceQueryTitle" xml:space="preserve">
         <source>物品价格查询</source>
@@ -26266,9 +26406,9 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       </trans-unit>
       <trans-unit id="ItemSearch.Column.Action.Help" xml:space="preserve">
         <source>取货：需开启树树妙妙屋的 自动存取物品{0}；
-购买：需开启树树妙妙屋的 虚空购买{0}；</source>
+购买：需开启树树妙妙屋的 虚空市场板 或 虚空NPC商店{0}；</source>
         <target>取貨：需開啟樹樹妙妙屋的 自動存取物品{0}；
-購買：需開啟樹樹妙妙屋的 虛空購買{0}；</target>
+購買：需開啟樹樹妙妙屋的 虛空市場板 或 虛空NPC商店{0}；</target>
       </trans-unit>
       <trans-unit id="ItemSearch.Column.Item" xml:space="preserve">
         <source>物品</source>
@@ -26705,8 +26845,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>屬于：{0}</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ItemSet.Status.InOutfit" xml:space="preserve">
-        <source>（套装幻影）</source>
-        <target>（套裝幻影）</target>
+        <source>（套装已存）</source>
+        <target>（套裝已存）</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.LocationOwner" xml:space="preserve">
         <source>{0}（{1}）</source>
@@ -28975,8 +29115,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>請先安裝并啟用 YouShu 維護的 AutoDuty CN。</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.autoquest_item_required" xml:space="preserve">
-        <source>请先启用前置功能“自动提交任务物品”。</source>
-        <target>請先啟用前置功能“自動提交任務物品”。</target>
+        <source>请先启用前置功能“自动缴纳任务道具”。</source>
+        <target>請先啟用前置功能“自動繳納任務道具”。</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.autotalk_skip_required" xml:space="preserve">
         <source>请先启用前置功能“自动跳过对话”。</source>
@@ -29270,6 +29410,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>已截取 {0}×{1}</source>
         <target>已截取 {0}×{1}</target>
       </trans-unit>
+      <trans-unit id="Screenshot.Status.CapturedCopied" xml:space="preserve">
+        <source>已截取并复制 {0}×{1}</source>
+        <target>已截取并復制 {0}×{1}</target>
+      </trans-unit>
       <trans-unit id="Screenshot.Status.CompareReady" xml:space="preserve">
         <source>对比图已生成，拖动中间竖线可实时切换对比区域</source>
         <target>對比圖已生成，拖動中間豎線可實時切換對比區域</target>
@@ -29281,6 +29425,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Screenshot.Status.Saved" xml:space="preserve">
         <source>已保存：{0}</source>
         <target>已保存：{0}</target>
+      </trans-unit>
+      <trans-unit id="Screenshot.Status.SavedCopied" xml:space="preserve">
+        <source>已保存并复制：{0}</source>
+        <target>已保存并復制：{0}</target>
       </trans-unit>
       <trans-unit id="Screenshot.Status.SlotCaptured" xml:space="preserve">
         <source>已截取图 {0}（{1}×{2}），请继续截取另一张图生成对比图</source>
@@ -29308,11 +29456,11 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       </trans-unit>
       <trans-unit id="Settings.CharacterCache.AutoPathHelp" xml:space="preserve">
         <source>陆行鸟鞍囊登录后自动请求。收藏柜在当前地图直接请求物品数据，无需打开界面。投影台通过原界面获取数据，当前场景不可用时尝试进入旅馆；界面打开后约 10 秒仍未加载数据则结束操作，保留原物品缓存。
-传唤铃会在 100 米范围内使用一键打开雇员铃，超出范围时尝试进入旅馆。部队箱打开后直接请求各页，无需逐页切换；自动前往部队箱需要启用 Navex。
-每次获取仅记录当前登录角色；角色统计范围会影响物品悬浮窗和物品查询中显示的个人物品来源。</source>
+传唤铃会在 100 米范围内使用“一键交互雇员铃”，超出范围时尝试进入旅馆。部队箱打开后直接请求各页，无需逐页切换；自动前往部队箱需要启用 Navex。
+每次获取仅记录当前登录角色；角色统计范围会影响物品悬浮窗和物品百科中显示的个人物品来源。</source>
         <target>陸行鳥鞍囊登錄后自動請求。收藏柜在當前地圖直接請求物品數據，無需打開界面。投影臺通過原界面獲取數據，當前場景不可用時嘗試進入旅館；界面打開后約 10 秒仍未加載數據則結束操作，保留原物品緩存。
-傳喚鈴會在 100 米范圍內使用一鍵打開雇員鈴，超出范圍時嘗試進入旅館。部隊箱打開后直接請求各頁，無需逐頁切換；自動前往部隊箱需要啟用 Navex。
-每次獲取僅記錄當前登錄角色；角色統計范圍會影響物品懸浮窗和物品查詢中顯示的個人物品來源。</target>
+傳喚鈴會在 100 米范圍內使用“一鍵交互雇員鈴”，超出范圍時嘗試進入旅館。部隊箱打開后直接請求各頁，無需逐頁切換；自動前往部隊箱需要啟用 Navex。
+每次獲取僅記錄當前登錄角色；角色統計范圍會影響物品懸浮窗和物品百科中顯示的個人物品來源。</target>
       </trans-unit>
       <trans-unit id="Settings.CharacterCache.Captured" xml:space="preserve">
         <source>已获取</source>
@@ -29750,6 +29898,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>悬浮图标</source>
         <target>懸浮圖標</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.Group.ThemeGallery" xml:space="preserve">
+        <source>界面主题</source>
+        <target>界面主題</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.InteractionKey.Gamepad" xml:space="preserve">
         <source>交互按键（手柄）</source>
         <target>交互按鍵（手柄）</target>
@@ -29817,6 +29969,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Settings.Ui.LocalModules" xml:space="preserve">
         <source>本地模块</source>
         <target>本地模塊</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.LocalModules.Empty" xml:space="preserve">
+        <source>尚未加载本地模块。</source>
+        <target>尚未加載本地模塊。</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.LocalModules.Load" xml:space="preserve">
         <source>加载本地模块</source>
@@ -29902,6 +30058,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>重置插件设置</source>
         <target>重置插件設置</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.ResetWindowSizeButton" xml:space="preserve">
+        <source>默认窗口大小</source>
+        <target>默認窗口大小</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.ShowLauncherIcon" xml:space="preserve">
         <source>图标UI</source>
         <target>圖標UI</target>
@@ -29917,6 +30077,18 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Settings.Ui.ShowOTPrefix.Help" xml:space="preserve">
         <source>在插件发送的聊天消息和添加的右键菜单项前显示“OT”，便于识别来源。在线验证消息不受此开关影响，始终显示“OT”前缀。更改后立即生效。</source>
         <target>在插件發送的聊天消息和添加的右鍵菜單項前顯示“OT”，便于識別來源。在線驗證消息不受此開關影響，始終顯示“OT”前綴。更改后立即生效。</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Tab.CacheAndEnvironment" xml:space="preserve">
+        <source>缓存与环境</source>
+        <target>緩存與環境</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Tab.GeneralAppearance" xml:space="preserve">
+        <source>常规与外观</source>
+        <target>常規與外觀</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.Tab.ModuleRepositories" xml:space="preserve">
+        <source>模块仓库</source>
+        <target>模塊倉庫</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.Theme" xml:space="preserve">
         <source>主题</source>
@@ -29942,6 +30114,18 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>液态玻璃</source>
         <target>液態玻璃</target>
       </trans-unit>
+      <trans-unit id="Settings.Ui.ThemeMode.Dark" xml:space="preserve">
+        <source>深色</source>
+        <target>深色</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.ThemeMode.Glass" xml:space="preserve">
+        <source>光学毛玻璃</source>
+        <target>光學毛玻璃</target>
+      </trans-unit>
+      <trans-unit id="Settings.Ui.ThemeMode.Light" xml:space="preserve">
+        <source>浅色</source>
+        <target>淺色</target>
+      </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings" xml:space="preserve">
         <source>游戏设置</source>
         <target>游戲設置</target>
@@ -29959,8 +30143,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>一鍵配置</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.Auto" xml:space="preserve">
-        <source>启动自动配置</source>
-        <target>啟動自動配置</target>
+        <source>自动配置游戏设置</source>
+        <target>自動配置游戲設置</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.Help" xml:space="preserve">
         <source>开启后，启动插件或登录角色时自动启用游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（同时同步键鼠与手柄设置），避免原生悬浮窗被关闭；不改按键、显示位置与尺寸。随时可点击「一键配置」立即重新应用。</source>
@@ -30414,6 +30598,14 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>点击申请并复制一次性混淆凭证（30秒内有效）</source>
         <target>點擊申請并復制一次性混淆憑證（30秒內有效）</target>
       </trans-unit>
+      <trans-unit id="Verification.Credential.InlineCopied" xml:space="preserve">
+        <source>已复制 ({0})</source>
+        <target>已復制 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Verification.Credential.InlineCopy" xml:space="preserve">
+        <source>点击复制 · 30秒有效</source>
+        <target>點擊復制 · 30秒有效</target>
+      </trans-unit>
       <trans-unit id="Verification.Credential.Machine" xml:space="preserve">
         <source>机器凭证</source>
         <target>機器憑證</target>
@@ -30430,9 +30622,29 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>凭证已撤销</source>
         <target>憑證已撤銷</target>
       </trans-unit>
+      <trans-unit id="Verification.Credentials.Title" xml:space="preserve">
+        <source>凭证与授权状态</source>
+        <target>憑證與授權狀態</target>
+      </trans-unit>
       <trans-unit id="Verification.Description" xml:space="preserve">
         <source>本插件完全免费，从未委托任何人在任何渠道售卖！如果你是付费购买的本插件，请立即退款并差评举报。遇到任意问题可以点击 Discord 按钮，到对应频道进行反馈！</source>
         <target>本插件完全免費，從未委托任何人在任何渠道售賣！如果你是付費購買的本插件，請立即退款并差評舉報。遇到任意問題可以點擊 Discord 按鈕，到對應頻道進行反饋！</target>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FeedbackBody" xml:space="preserve">
+        <source>使用异常、功能建议或账号激活问题，请点击顶部「Discord」前往对应频道反馈。点击机器/账号凭证框即可自动申请并复制一次性混淆凭证（30 秒内有效）。</source>
+        <target>使用異常、功能建議或賬號激活問題，請點擊頂部「Discord」前往對應頻道反饋。點擊機器/賬號憑證框即可自動申請并復制一次性混淆憑證（30 秒內有效）。</target>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FeedbackTitle" xml:space="preserve">
+        <source>问题反馈与凭证说明</source>
+        <target>問題反饋與憑證說明</target>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FreeBody" xml:space="preserve">
+        <source>本插件完全免费，从未委托任何个人或平台售卖，付费购得请立即退款并差评举报。测试码仅限参与本体开发或 QQ 群活跃获取，不接受赞助解锁，凡售卖测试码均为骗局。</source>
+        <target>本插件完全免費，從未委托任何個人或平臺售賣，付費購得請立即退款并差評舉報。測試碼僅限參與本體開發或 QQ 群活躍獲取，不接受贊助解鎖，凡售賣測試碼均為騙局。</target>
+      </trans-unit>
+      <trans-unit id="Verification.Description.FreeTitle" xml:space="preserve">
+        <source>免费声明与防骗提醒</source>
+        <target>免費聲明與防騙提醒</target>
       </trans-unit>
       <trans-unit id="Verification.DescriptionTitle" xml:space="preserve">
         <source>插件说明</source>
@@ -30673,6 +30885,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Verification.TestCode.Inactive" xml:space="preserve">
         <source>未认证</source>
         <target>未認證</target>
+      </trans-unit>
+      <trans-unit id="Verification.TestCode.InlineEnter" xml:space="preserve">
+        <source>回车生效</source>
+        <target>回車生效</target>
       </trans-unit>
       <trans-unit id="Verification.TestCodeAccepted" xml:space="preserve">
         <source>测试码已通过</source>
