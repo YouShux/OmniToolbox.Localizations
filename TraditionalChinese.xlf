@@ -2918,6 +2918,18 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>/omni tree</source>
         <target>/omni tree</target>
       </trans-unit>
+      <trans-unit id="Command.waymark.Description" xml:space="preserve">
+        <source>打开场景标记管理窗口，或执行应用、收集、清空与自动标点开关</source>
+        <target>打開場景標記管理窗口，或執行應用、收集、清空與自動標點開關</target>
+      </trans-unit>
+      <trans-unit id="Command.waymark.Name" xml:space="preserve">
+        <source>标点</source>
+        <target>標點</target>
+      </trans-unit>
+      <trans-unit id="Command.waymark.Usage" xml:space="preserve">
+        <source>/omni waymark [place|collect|clear|auto]</source>
+        <target>/omni waymark [place|collect|clear|auto]</target>
+      </trans-unit>
       <trans-unit id="Command.worldtravel.Description" xml:space="preserve">
         <source>打开跨界传送窗口或前往指定服务器</source>
         <target>打開跨界傳送窗口或前往指定服務器</target>
@@ -3165,6 +3177,14 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="DisplayIdInformationTitle" xml:space="preserve">
         <source>显示 ID 信息</source>
         <target>顯示 ID 信息</target>
+      </trans-unit>
+      <trans-unit id="DotReminderDescription" xml:space="preserve">
+        <source>在目标身上的己方持续伤害状态临近结束或断档时，通过热键栏原生虚线高亮、目标栏图标脉冲、居中闪现与提示音提醒补毒。</source>
+        <target>在目標身上的己方持續傷害狀態臨近結束或斷檔時，通過熱鍵欄原生虛線高亮、目標欄圖標脈沖、居中閃現與提示音提醒補毒。</target>
+      </trans-unit>
+      <trans-unit id="DotReminderTitle" xml:space="preserve">
+        <source>续毒提醒</source>
+        <target>續毒提醒</target>
       </trans-unit>
       <trans-unit id="DuplicateStatusPreventionDescription" xml:space="preserve">
         <source>存在相同技能效果时，避免无效使用！</source>
@@ -14646,6 +14666,206 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>区域信息</source>
         <target>區域信息</target>
       </trans-unit>
+      <trans-unit id="Feature.DotReminder.AddRule" xml:space="preserve">
+        <source>添加规则</source>
+        <target>添加規則</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.AllJobs" xml:space="preserve">
+        <source>全部职业</source>
+        <target>全部職業</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.AlwaysMarkOwnDot" xml:space="preserve">
+        <source>常驻标记己方 DoT</source>
+        <target>常駐標記己方 DoT</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.AlwaysMarkOwnDot.Help" xml:space="preserve">
+        <source>未进入临期阈值时，也为目标栏里由自己施加的持续伤害图标显示细边框，便于在众多减益中一眼识别。</source>
+        <target>未進入臨期閾值時，也為目標欄里由自己施加的持續傷害圖標顯示細邊框，便于在眾多減益中一眼識別。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Badge.Focus" xml:space="preserve">
+        <source>焦点</source>
+        <target>焦點</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Banner.Expired" xml:space="preserve">
+        <source>{0} 已断，请立即补上</source>
+        <target>{0} 已斷，請立即補上</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Banner.Expiring" xml:space="preserve">
+        <source>请补 {0}（剩余 {1}）</source>
+        <target>請補 {0}（剩余 {1}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Banner.FocusPrefix" xml:space="preserve">
+        <source>[焦点] </source>
+        <target>[焦點] </target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Banner.Missing" xml:space="preserve">
+        <source>目标尚未附加 {0}</source>
+        <target>目標尚未附加 {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Action" xml:space="preserve">
+        <source>提醒技能</source>
+        <target>提醒技能</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Enable" xml:space="preserve">
+        <source>启用</source>
+        <target>啟用</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Job" xml:space="preserve">
+        <source>职业</source>
+        <target>職業</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Operation" xml:space="preserve">
+        <source>操作</source>
+        <target>操作</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Status" xml:space="preserve">
+        <source>监控状态</source>
+        <target>監控狀態</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Threshold" xml:space="preserve">
+        <source>阈值</source>
+        <target>閾值</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.CustomActionID" xml:space="preserve">
+        <source>技能 ID</source>
+        <target>技能 ID</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.CustomHeader" xml:space="preserve">
+        <source>自定义状态规则（{0}）</source>
+        <target>自定義狀態規則（{0}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.CustomJob" xml:space="preserve">
+        <source>限定职业</source>
+        <target>限定職業</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.CustomStatusID" xml:space="preserve">
+        <source>状态 ID</source>
+        <target>狀態 ID</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.DefaultThreshold" xml:space="preserve">
+        <source>默认提醒阈值</source>
+        <target>默認提醒閾值</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.DefaultThreshold.Help" xml:space="preserve">
+        <source>持续伤害状态剩余时间小于等于该秒数时触发提醒。龙骑士等三段连击持续伤害会自动额外提前 5 秒（未手动覆写时）。</source>
+        <target>持續傷害狀態剩余時間小于等于該秒數時觸發提醒。龍騎士等三段連擊持續傷害會自動額外提前 5 秒（未手動覆寫時）。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.DuplicateCustomRule" xml:space="preserve">
+        <source>已存在相同的自定义规则。</source>
+        <target>已存在相同的自定義規則。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.FloatingAlertScale" xml:space="preserve">
+        <source>浮层缩放</source>
+        <target>浮層縮放</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.FollowGlobal" xml:space="preserve">
+        <source>恢复跟随全局阈值</source>
+        <target>恢復跟隨全局閾值</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.HighlightHotbarAction" xml:space="preserve">
+        <source>热键栏原生虚线高亮</source>
+        <target>熱鍵欄原生虛線高亮</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.HighlightHotbarAction.Help" xml:space="preserve">
+        <source>使用游戏原生虚线边框高亮需要补毒的技能，支持原生技能槽与 /ac 宏槽，自动适配贤者均衡两段变身、诗人伶牙俐齿与龙骑士连击链。</source>
+        <target>使用游戲原生虛線邊框高亮需要補毒的技能，支持原生技能槽與 /ac 宏槽，自動適配賢者均衡兩段變身、詩人伶牙俐齒與龍騎士連擊鏈。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.HighlightTargetStatus" xml:space="preserve">
+        <source>目标栏己方 DoT 图标高亮</source>
+        <target>目標欄己方 DoT 圖標高亮</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.HighlightTargetStatus.Help" xml:space="preserve">
+        <source>自动识别合并目标栏、拆分目标状态栏与焦点目标栏中由自己施加的持续伤害图标，在临期时叠加脉冲高亮框。</source>
+        <target>自動識別合并目標欄、拆分目標狀態欄與焦點目標欄中由自己施加的持續傷害圖標，在臨期時疊加脈沖高亮框。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.InvalidCustomRule" xml:space="preserve">
+        <source>请输入有效的状态 ID 与技能 ID。</source>
+        <target>請輸入有效的狀態 ID 與技能 ID。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.KeepHighlightAfterExpire" xml:space="preserve">
+        <source>断毒后保持提醒</source>
+        <target>斷毒后保持提醒</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.KeepHighlightAfterExpire.Help" xml:space="preserve">
+        <source>对本场战斗中已上过毒的目标，持续伤害归零后仍保持高亮与提醒，直至重新补上或脱离战斗。</source>
+        <target>對本場戰斗中已上過毒的目標，持續傷害歸零后仍保持高亮與提醒，直至重新補上或脫離戰斗。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.LockFloatingAlert" xml:space="preserve">
+        <source>锁定浮层位置</source>
+        <target>鎖定浮層位置</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.LockFloatingAlert.Help" xml:space="preserve">
+        <source>取消勾选后立即显示可拖拽的预览浮层，拖放到合适位置后重新勾选锁定即可保存。</source>
+        <target>取消勾選后立即顯示可拖拽的預覽浮層，拖放到合適位置后重新勾選鎖定即可保存。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.MinTargetHP" xml:space="preserve">
+        <source>停报血量阈值</source>
+        <target>停報血量閾值</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.MinTargetHP.Help" xml:space="preserve">
+        <source>目标当前体力百分比低于此值时停止续毒提醒，设为 0% 则始终提醒。</source>
+        <target>目標當前體力百分比低于此值時停止續毒提醒，設為 0% 則始終提醒。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.PlaySoundAlert" xml:space="preserve">
+        <source>原生音效提醒</source>
+        <target>原生音效提醒</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.PresetsHeader" xml:space="preserve">
+        <source>内置职业预设（已启用 {0}/{1}）</source>
+        <target>內置職業預設（已啟用 {0}/{1}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Preview.DragHint" xml:space="preserve">
+        <source>拖动此浮层调整位置，完成后勾选「锁定浮层位置」</source>
+        <target>拖動此浮層調整位置，完成后勾選「鎖定浮層位置」</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.RemindWhenMissing" xml:space="preserve">
+        <source>未上毒也直接提醒</source>
+        <target>未上毒也直接提醒</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.RemindWhenMissing.Help" xml:space="preserve">
+        <source>进入战斗并选中存活敌对目标时，即便此前未对其上过毒也立即触发提醒。</source>
+        <target>進入戰斗并選中存活敵對目標時，即便此前未對其上過毒也立即觸發提醒。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ResetPosition" xml:space="preserve">
+        <source>重置位置</source>
+        <target>重置位置</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ShowFloatingAlert" xml:space="preserve">
+        <source>居中闪现图标提醒</source>
+        <target>居中閃現圖標提醒</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ShowFloatingAlert.Help" xml:space="preserve">
+        <source>仅在持续伤害临期或断档时在指定位置弹出带倒计时的技能图标，补完后自动隐藏；可补足黑魔云砧等原生常亮技能的视觉盲区。</source>
+        <target>僅在持續傷害臨期或斷檔時在指定位置彈出帶倒計時的技能圖標，補完后自動隱藏；可補足黑魔云砧等原生常亮技能的視覺盲區。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ShowGimmickBanner" xml:space="preserve">
+        <source>副本细条提示</source>
+        <target>副本細條提示</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ShowGimmickBanner.Help" xml:space="preserve">
+        <source>进入临期或断档时触发一次游戏原生副本顶部细条提示（每轮仅触发一次，避免刷屏）。</source>
+        <target>進入臨期或斷檔時觸發一次游戲原生副本頂部細條提示（每輪僅觸發一次，避免刷屏）。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Status.Expired" xml:space="preserve">
+        <source>已断</source>
+        <target>已斷</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Status.Missing" xml:space="preserve">
+        <source>未上</source>
+        <target>未上</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.TestSound" xml:space="preserve">
+        <source>试听</source>
+        <target>試聽</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.TrackFocusTarget" xml:space="preserve">
+        <source>同时监控焦点目标</source>
+        <target>同時監控焦點目標</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.TrackFocusTarget.Help" xml:space="preserve">
+        <source>双目标战斗中同步监控焦点目标上的持续伤害，在焦点目标栏与居中浮层标示 [焦点]（不触发主热键栏高亮以免打错目标）。</source>
+        <target>雙目標戰斗中同步監控焦點目標上的持續傷害，在焦點目標欄與居中浮層標示 [焦點]（不觸發主熱鍵欄高亮以免打錯目標）。</target>
+      </trans-unit>
       <trans-unit id="Feature.DuplicateStatusPrevention.ActionCount" xml:space="preserve">
         <source>技能列表：{0} / {1}</source>
         <target>技能列表：{0} / {1}</target>
@@ -23834,6 +24054,558 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>當市場板販賣的物品可以在NPC商店購買或兌換時，
 高亮顯示并添加文本提示！</target>
       </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Apply" xml:space="preserve">
+        <source>一键应用</source>
+        <target>一鍵應用</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.ClearField" xml:space="preserve">
+        <source>清空场地</source>
+        <target>清空場地</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.CollectCurrent" xml:space="preserve">
+        <source>收集当前标点</source>
+        <target>收集當前標點</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.ConfirmDelete" xml:space="preserve">
+        <source>确认删除</source>
+        <target>確認刪除</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.CopyJSON" xml:space="preserve">
+        <source>复制 JSON</source>
+        <target>復制 JSON</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Delete" xml:space="preserve">
+        <source>删除</source>
+        <target>刪除</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Edit" xml:space="preserve">
+        <source>编辑</source>
+        <target>編輯</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Export" xml:space="preserve">
+        <source>导出</source>
+        <target>導出</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Import" xml:space="preserve">
+        <source>导入</source>
+        <target>導入</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.LocalPreview" xml:space="preserve">
+        <source>本地预览</source>
+        <target>本地預覽</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.PickPlayerPosition" xml:space="preserve">
+        <source>拾取当前角色位置</source>
+        <target>拾取當前角色位置</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Promote" xml:space="preserve">
+        <source>收藏</source>
+        <target>收藏</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.WriteNative" xml:space="preserve">
+        <source>写原生格</source>
+        <target>寫原生格</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ActiveCount" xml:space="preserve">
+        <source>已启用 {0}/{1}</source>
+        <target>已啟用 {0}/{1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ArenaHoverHint" xml:space="preserve">
+        <source>悬停点位或坐标行联动高亮</source>
+        <target>懸停點位或坐標行聯動高亮</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.AutoStatus.Off" xml:space="preserve">
+        <source>自动标点：关</source>
+        <target>自動標點：關</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.AutoStatus.On" xml:space="preserve">
+        <source>自动标点：开</source>
+        <target>自動標點：開</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Badge.Chat" xml:space="preserve">
+        <source>[消息]</source>
+        <target>[消息]</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Badge.Start" xml:space="preserve">
+        <source>[开场]</source>
+        <target>[開場]</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Card.Arena" xml:space="preserve">
+        <source>2D 俯视示意</source>
+        <target>2D 俯視示意</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Card.Coordinates" xml:space="preserve">
+        <source>8 点位坐标</source>
+        <target>8 點位坐標</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.All" xml:space="preserve">
+        <source>全部分类</source>
+        <target>全部分類</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Criterion" xml:space="preserve">
+        <source>异闻迷宫</source>
+        <target>異聞迷宮</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Extreme" xml:space="preserve">
+        <source>讨伐歼殛战</source>
+        <target>討伐殲殛戰</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Other" xml:space="preserve">
+        <source>其他</source>
+        <target>其他</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Raid" xml:space="preserve">
+        <source>大型副本</source>
+        <target>大型副本</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Savage" xml:space="preserve">
+        <source>零式</source>
+        <target>零式</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Ultimate" xml:space="preserve">
+        <source>绝境战</source>
+        <target>絕境戰</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Active" xml:space="preserve">
+        <source>启</source>
+        <target>啟</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Condition" xml:space="preserve">
+        <source>匹配条件</source>
+        <target>匹配條件</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Delay" xml:space="preserve">
+        <source>延迟</source>
+        <target>延遲</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Operation" xml:space="preserve">
+        <source>操作</source>
+        <target>操作</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Pick" xml:space="preserve">
+        <source>位</source>
+        <target>位</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Preset" xml:space="preserve">
+        <source>预设名称</source>
+        <target>預設名稱</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Slot" xml:space="preserve">
+        <source>点</source>
+        <target>點</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.TriggerKind" xml:space="preserve">
+        <source>触发时机</source>
+        <target>觸發時機</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Zone" xml:space="preserve">
+        <source>副本</source>
+        <target>副本</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Auto" xml:space="preserve">
+        <source>开启、关闭或切换自动标点总开关</source>
+        <target>開啟、關閉或切換自動標點總開關</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Clear" xml:space="preserve">
+        <source>清空当前场地标点</source>
+        <target>清空當前場地標點</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Collect" xml:space="preserve">
+        <source>收集当前场地标点并保存为预设</source>
+        <target>收集當前場地標點并保存為預設</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Open" xml:space="preserve">
+        <source>打开场景标记管理窗口</source>
+        <target>打開場景標記管理窗口</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Place" xml:space="preserve">
+        <source>应用指定名称的场景标记预设</source>
+        <target>應用指定名稱的場景標記預設</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Coordinates.Help" xml:space="preserve">
+        <source>依次点击两个点位徽标可快速互换坐标；点击行尾按钮可将当前角色位置填入该点。数值编辑结束失焦后自动保存。</source>
+        <target>依次點擊兩個點位徽標可快速互換坐標；點擊行尾按鈕可將當前角色位置填入該點。數值編輯結束失焦后自動保存。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.CurrentBadge" xml:space="preserve">
+        <source>当前</source>
+        <target>當前</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.EmptyList" xml:space="preserve">
+        <source>暂无匹配预设，可点击上方“收集当前标点”或“导入”。</source>
+        <target>暫無匹配預設，可點擊上方“收集當前標點”或“導入”。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.EmptySeen" xml:space="preserve">
+        <source>暂无自动捕获的标点记录。</source>
+        <target>暫無自動捕獲的標點記錄。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Filter.OnlyCurrent" xml:space="preserve">
+        <source>仅看当前副本</source>
+        <target>僅看當前副本</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.Confirm" xml:space="preserve">
+        <source>解析并导入</source>
+        <target>解析并導入</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.Empty" xml:space="preserve">
+        <source>导入内容为空。</source>
+        <target>導入內容為空。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.EnableTriggers" xml:space="preserve">
+        <source>导入后立即启用其中的自动标点规则</source>
+        <target>導入后立即啟用其中的自動標點規則</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.EnableTriggers.Help" xml:space="preserve">
+        <source>默认不自动开启批量导入的触发规则，可在导入后按需逐个开启。</source>
+        <target>默認不自動開啟批量導入的觸發規則，可在導入后按需逐個開啟。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.FileDialogTitle" xml:space="preserve">
+        <source>选择标点预设文件（.xml / .json）</source>
+        <target>選擇標點預設文件（.xml / .json）</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.FileNotFound" xml:space="preserve">
+        <source>指定文件不存在。</source>
+        <target>指定文件不存在。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.FileTooLarge" xml:space="preserve">
+        <source>导入文件体积超出上限。</source>
+        <target>導入文件體積超出上限。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.FromFile" xml:space="preserve">
+        <source>从文件导入...</source>
+        <target>從文件導入...</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.NoValidEntries" xml:space="preserve">
+        <source>未解析出有效标点预设。</source>
+        <target>未解析出有效標點預設。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.Prompt" xml:space="preserve">
+        <source>粘贴 Omni JSON 或 Triggernometry 自动标点 XML，或从本地文件导入：</source>
+        <target>粘貼 Omni JSON 或 Triggernometry 自動標點 XML，或從本地文件導入：</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.ConfirmWrite" xml:space="preserve">
+        <source>确认覆盖</source>
+        <target>確認覆蓋</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.EmptySlot" xml:space="preserve">
+        <source>（空槽位）</source>
+        <target>（空槽位）</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.Help" xml:space="preserve">
+        <source>直接读取游戏内 6 页 × 5 格存档，支持导入至 Omni 预设库或将当前选中预设写回对应槽位。</source>
+        <target>直接讀取游戲內 6 頁 × 5 格存檔，支持導入至 Omni 預設庫或將當前選中預設寫回對應槽位。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.ImportToLibrary" xml:space="preserve">
+        <source>导入到库</source>
+        <target>導入到庫</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.PageSummary" xml:space="preserve">
+        <source>第 {0} / {1} 页（槽位 {2} - {3}）</source>
+        <target>第 {0} / {1} 頁（槽位 {2} - {3}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.Title" xml:space="preserve">
+        <source>游戏原生场景标记存档（共 30 格）</source>
+        <target>游戲原生場景標記存檔（共 30 格）</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.WriteSelected" xml:space="preserve">
+        <source>写入此格</source>
+        <target>寫入此格</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.NonPresetZone" xml:space="preserve">
+        <source>非预设区 / 通用</source>
+        <target>非預設區 / 通用</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.OpenWindow" xml:space="preserve">
+        <source>打开场景标记管理</source>
+        <target>打開場景標記管理</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.PresetNameHint" xml:space="preserve">
+        <source>预设名称</source>
+        <target>預設名稱</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.ChatPattern" xml:space="preserve">
+        <source>匹配消息</source>
+        <target>匹配消息</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.ChatPatternHint" xml:space="preserve">
+        <source>输入聊天关键字或正则（如：第一试炼的封锁解除了……）</source>
+        <target>輸入聊天關鍵字或正則（如：第一試煉的封鎖解除了……）</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.Delay" xml:space="preserve">
+        <source>延迟</source>
+        <target>延遲</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.DutyStartCondition" xml:space="preserve">
+        <source>副本开始</source>
+        <target>副本開始</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.Enable" xml:space="preserve">
+        <source>启用自动标点</source>
+        <target>啟用自動標點</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.Help" xml:space="preserve">
+        <source>支持进本开场自动放点，或通过聊天消息正则在异闻多 Boss / 门神转本体时自动切换标点。</source>
+        <target>支持進本開場自動放點，或通過聊天消息正則在異聞多 Boss / 門神轉本體時自動切換標點。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.SkipExisting" xml:space="preserve">
+        <source>已有标点跳过</source>
+        <target>已有標點跳過</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rules.Empty" xml:space="preserve">
+        <source>尚未配置自动标点规则，请在预设详情底部勾选“启用自动标点”。</source>
+        <target>尚未配置自動標點規則，請在預設詳情底部勾選“啟用自動標點”。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rules.Title" xml:space="preserve">
+        <source>已配置的自动标点规则</source>
+        <target>已配置的自動標點規則</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SearchHint" xml:space="preserve">
+        <source>搜索副本名、预设名、标签或 ID...</source>
+        <target>搜索副本名、預設名、標簽或 ID...</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SeenHint" xml:space="preserve">
+        <source>进本见过的标点会自动暂存，点击收藏即可永久入库</source>
+        <target>進本見過的標點會自動暫存，點擊收藏即可永久入庫</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SelectPrompt" xml:space="preserve">
+        <source>请在左侧选择一个预设以查看和编辑坐标</source>
+        <target>請在左側選擇一個預設以查看和編輯坐標</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.AutoCapture" xml:space="preserve">
+        <source>自动记录最近见过</source>
+        <target>自動記錄最近見過</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.AutoCapture.Help" xml:space="preserve">
+        <source>副本内场上有 2 个及以上标点稳定出现 2 秒后，自动记入“最近见过”供一键收藏。</source>
+        <target>副本內場上有 2 個及以上標點穩定出現 2 秒后，自動記入“最近見過”供一鍵收藏。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.AutoPlace" xml:space="preserve">
+        <source>启用自动标点</source>
+        <target>啟用自動標點</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.AutoPlace.Help" xml:space="preserve">
+        <source>关闭后所有自动标点规则暂停生效，仍可手动应用预设。</source>
+        <target>關閉后所有自動標點規則暫停生效，仍可手動應用預設。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.Hotkey" xml:space="preserve">
+        <source>窗口快捷键</source>
+        <target>窗口快捷鍵</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.Hotkey.Capturing" xml:space="preserve">
+        <source>请按键...</source>
+        <target>請按鍵...</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.Hotkey.Help" xml:space="preserve">
+        <source>左键点击后按下目标快捷键即可绑定（支持 Ctrl/Shift/Alt 组合），右键点击清除绑定。</source>
+        <target>左鍵點擊后按下目標快捷鍵即可綁定（支持 Ctrl/Shift/Alt 組合），右鍵點擊清除綁定。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.Hotkey.Unbound" xml:space="preserve">
+        <source>未绑定</source>
+        <target>未綁定</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.SafetyChecks" xml:space="preserve">
+        <source>安全校验与冷却保护</source>
+        <target>安全校驗與冷卻保護</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.SafetyChecks.Help" xml:space="preserve">
+        <source>同步放点前检查坐标在角色 200 米内并启用 3 秒冷却；非预设区自动仅本地预览。</source>
+        <target>同步放點前檢查坐標在角色 200 米內并啟用 3 秒冷卻；非預設區自動僅本地預覽。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.SkipExisting" xml:space="preserve">
+        <source>场上已有标点时跳过</source>
+        <target>場上已有標點時跳過</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.SkipExisting.Help" xml:space="preserve">
+        <source>自动标点触发时若场上已有任意标点，则跳过放置以避免覆盖队友标点。</source>
+        <target>自動標點觸發時若場上已有任意標點，則跳過放置以避免覆蓋隊友標點。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Source.AutoCaptured" xml:space="preserve">
+        <source>自动捕获</source>
+        <target>自動捕獲</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Source.Manual" xml:space="preserve">
+        <source>采集</source>
+        <target>采集</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.AutoDisabled" xml:space="preserve">
+        <source>自动标点已关闭</source>
+        <target>自動標點已關閉</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.AutoEnabled" xml:space="preserve">
+        <source>自动标点已开启</source>
+        <target>自動標點已開啟</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedCooldown" xml:space="preserve">
+        <source>标点操作冷却中，请稍后再试</source>
+        <target>標點操作冷卻中，請稍后再試</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedEmpty" xml:space="preserve">
+        <source>该预设没有启用的点位</source>
+        <target>該預設沒有啟用的點位</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedInCombat" xml:space="preserve">
+        <source>战斗中无法同步修改场景标记</source>
+        <target>戰斗中無法同步修改場景標記</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedInvalid" xml:space="preserve">
+        <source>预设包含无效坐标，已取消放置</source>
+        <target>預設包含無效坐標，已取消放置</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedOccupied" xml:space="preserve">
+        <source>当前角色状态不可放置场景标记</source>
+        <target>當前角色狀態不可放置場景標記</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedOutOfRange" xml:space="preserve">
+        <source>预设包含超过 200 米的坐标，已被安全校验拦截</source>
+        <target>預設包含超過 200 米的坐標，已被安全校驗攔截</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Collected" xml:space="preserve">
+        <source>已收集当前标点为「{0}」</source>
+        <target>已收集當前標點為「{0}」</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.CopiedJSON" xml:space="preserve">
+        <source>已复制「{0}」的 JSON 至剪贴板</source>
+        <target>已復制「{0}」的 JSON 至剪貼板</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Deleted" xml:space="preserve">
+        <source>已删除预设「{0}」</source>
+        <target>已刪除預設「{0}」</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Exported" xml:space="preserve">
+        <source>已导出预设库至：{0}</source>
+        <target>已導出預設庫至：{0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.ImportFailed" xml:space="preserve">
+        <source>导入失败：{0}</source>
+        <target>導入失敗：{0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Imported" xml:space="preserve">
+        <source>导入完成：新增 {0} 条，跳过重复/无效 {1} 条</source>
+        <target>導入完成：新增 {0} 條，跳過重復/無效 {1} 條</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.ImportedNative" xml:space="preserve">
+        <source>已从原生槽位 {0} 导入「{1}」</source>
+        <target>已從原生槽位 {0} 導入「{1}」</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.NativeError" xml:space="preserve">
+        <source>放置场景标记失败（原生错误码：{0}）</source>
+        <target>放置場景標記失敗（原生錯誤碼：{0}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.NoMarkersToCollect" xml:space="preserve">
+        <source>当前场上没有可收集的场景标记。</source>
+        <target>當前場上沒有可收集的場景標記。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.NotLoggedIn" xml:space="preserve">
+        <source>当前未登录角色</source>
+        <target>當前未登錄角色</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.PickedPos" xml:space="preserve">
+        <source>已将当前角色位置填入点位 {0}</source>
+        <target>已將當前角色位置填入點位 {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.PlacedLocal" xml:space="preserve">
+        <source>已仅在本地预览「{0}」（不同步队友）</source>
+        <target>已僅在本地預覽「{0}」（不同步隊友）</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.PlacedSynced" xml:space="preserve">
+        <source>已同步应用「{0}」</source>
+        <target>已同步應用「{0}」</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.PresetNotFound" xml:space="preserve">
+        <source>未找到名称包含「{0}」的场景标记预设。</source>
+        <target>未找到名稱包含「{0}」的場景標記預設。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Promoted" xml:space="preserve">
+        <source>已收藏「{0}」至预设库</source>
+        <target>已收藏「{0}」至預設庫</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.SeenCaptured" xml:space="preserve">
+        <source>已自动捕获「{0}」的场地标点至最近见过</source>
+        <target>已自動捕獲「{0}」的場地標點至最近見過</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.SelectNativeSlot" xml:space="preserve">
+        <source>请选择目标原生槽位并点击“写入此格”。</source>
+        <target>請選擇目標原生槽位并點擊“寫入此格”。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.SkippedExisting" xml:space="preserve">
+        <source>场上已有标点，已跳过自动应用「{0}」</source>
+        <target>場上已有標點，已跳過自動應用「{0}」</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Swapped" xml:space="preserve">
+        <source>已互换点位 {0} 与 {1}</source>
+        <target>已互換點位 {0} 與 {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.WriteNativeFailed" xml:space="preserve">
+        <source>写入原生槽位失败，请确认预设已绑定有效副本。</source>
+        <target>寫入原生槽位失敗，請確認預設已綁定有效副本。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.WrittenNative" xml:space="preserve">
+        <source>已将「{0}」写入原生槽位 {1}</source>
+        <target>已將「{0}」寫入原生槽位 {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SwapHint" xml:space="preserve">
+        <source>点徽标可互换点位</source>
+        <target>點徽標可互換點位</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SwapSelected" xml:space="preserve">
+        <source>已选 {0}，再点另一点互换</source>
+        <target>已選 {0}，再點另一點互換</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.All" xml:space="preserve">
+        <source>全部预设</source>
+        <target>全部預設</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.Current" xml:space="preserve">
+        <source>当前副本</source>
+        <target>當前副本</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.Native" xml:space="preserve">
+        <source>原生 30 格</source>
+        <target>原生 30 格</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.Rules" xml:space="preserve">
+        <source>自动规则</source>
+        <target>自動規則</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.Seen" xml:space="preserve">
+        <source>最近见过</source>
+        <target>最近見過</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.TagsHint" xml:space="preserve">
+        <source>打法标签（逗号分隔，如：莫古力, 门神）</source>
+        <target>打法標簽（逗號分隔，如：莫古力, 門神）</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Toolbar.Help" xml:space="preserve">
+        <source>支持导入导出 Omni JSON 与自动标点 XML；按住 Ctrl + Shift 可启用“清空场地”。非预设区默认仅本地预览。</source>
+        <target>支持導入導出 Omni JSON 與自動標點 XML；按住 Ctrl + Shift 可啟用“清空場地”。非預設區默認僅本地預覽。</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.TriggerKind.ChatRegex" xml:space="preserve">
+        <source>聊天消息正则</source>
+        <target>聊天消息正則</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.TriggerKind.DutyStart" xml:space="preserve">
+        <source>进本开场</source>
+        <target>進本開場</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.UnknownZone" xml:space="preserve">
+        <source>未知区域</source>
+        <target>未知區域</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.UnnamedPreset" xml:space="preserve">
+        <source>未命名预设</source>
+        <target>未命名預設</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ZoneMode.LocalOnly" xml:space="preserve">
+        <source>非预设区 · 仅本地预览</source>
+        <target>非預設區 · 僅本地預覽</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ZoneMode.Synced" xml:space="preserve">
+        <source>支持同步放点</source>
+        <target>支持同步放點</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ZoneSearchHint" xml:space="preserve">
+        <source>筛选副本名称或 ID...</source>
+        <target>篩選副本名稱或 ID...</target>
+      </trans-unit>
       <trans-unit id="FloatingInfoOverlayDescription" xml:space="preserve">
         <source>在游戏对象附近显示 ID、坐标、角度、状态和咏唱等信息。</source>
         <target>在游戲對象附近顯示 ID、坐標、角度、狀態和詠唱等信息。</target>
@@ -30989,6 +31761,14 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="VoidPurchaseTitle" xml:space="preserve">
         <source>虚空市场板</source>
         <target>虛空市場板</target>
+      </trans-unit>
+      <trans-unit id="WaymarkManagerDescription" xml:space="preserve">
+        <source>管理无限场景标记预设，支持进本与消息自动标点、采集当前标点、自动记录本场见过的标点及原生 30 格互通。</source>
+        <target>管理無限場景標記預設，支持進本與消息自動標點、采集當前標點、自動記錄本場見過的標點及原生 30 格互通。</target>
+      </trans-unit>
+      <trans-unit id="WaymarkManagerTitle" xml:space="preserve">
+        <source>场景标记管理</source>
+        <target>場景標記管理</target>
       </trans-unit>
       <trans-unit id="WidescreenCutsceneDescription" xml:space="preserve">
         <source>播放过场动画时移除超宽屏黑边。</source>

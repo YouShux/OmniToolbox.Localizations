@@ -28857,6 +28857,214 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>仅技能就绪时提示</source>
         <target>기술 사용 가능 시에만 알림</target>
       </trans-unit>
+      <trans-unit id="DotReminderTitle" xml:space="preserve">
+        <source>续毒提醒</source>
+        <target>도트 갱신 알림</target>
+      </trans-unit>
+      <trans-unit id="DotReminderDescription" xml:space="preserve">
+        <source>在目标身上的己方持续伤害状态临近结束或断档时，通过热键栏原生虚线高亮、目标栏图标脉冲、居中闪现与提示音提醒补毒。</source>
+        <target>대상에 부여한 자신의 도트가 만료 직전이거나 끊어졌을 때 단축바 점선 강조, 대상 정보 아이콘 강조, 중앙 알림 및 효과음으로 갱신을 알립니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.DefaultThreshold" xml:space="preserve">
+        <source>默认提醒阈值</source>
+        <target>기본 알림 기준</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.DefaultThreshold.Help" xml:space="preserve">
+        <source>持续伤害状态剩余时间小于等于该秒数时触发提醒。龙骑士等三段连击持续伤害会自动额外提前 5 秒（未手动覆写时）。</source>
+        <target>도트 남은 시간이 이 초 이하가 되면 알립니다. 용기사 등 3단 콤보 도트는 개별 설정이 없으면 자동으로 5초 앞당겨 알립니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.MinTargetHP" xml:space="preserve">
+        <source>停报血量阈值</source>
+        <target>알림 중단 HP 비율</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.MinTargetHP.Help" xml:space="preserve">
+        <source>目标当前体力百分比低于此值时停止续毒提醒，设为 0% 则始终提醒。</source>
+        <target>대상의 HP 비율이 이 값 미만이면 알림을 중단합니다. 0%로 설정하면 항상 알립니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.KeepHighlightAfterExpire" xml:space="preserve">
+        <source>断毒后保持提醒</source>
+        <target>만료 후에도 알림 유지</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.KeepHighlightAfterExpire.Help" xml:space="preserve">
+        <source>对本场战斗中已上过毒的目标，持续伤害归零后仍保持高亮与提醒，直至重新补上或脱离战斗。</source>
+        <target>이번 전투에서 도트를 부여했던 대상의 도트가 끝난 뒤에도 다시 부여하거나 전투가 끝날 때까지 강조를 유지합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.RemindWhenMissing" xml:space="preserve">
+        <source>未上毒也直接提醒</source>
+        <target>미부여 대상도 알림</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.RemindWhenMissing.Help" xml:space="preserve">
+        <source>进入战斗并选中存活敌对目标时，即便此前未对其上过毒也立即触发提醒。</source>
+        <target>전투 중 살아 있는 적대 대상을 선택했을 때 아직 도트를 부여하지 않았어도 즉시 알립니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.TrackFocusTarget" xml:space="preserve">
+        <source>同时监控焦点目标</source>
+        <target>주시 대상도 감시</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.TrackFocusTarget.Help" xml:space="preserve">
+        <source>双目标战斗中同步监控焦点目标上的持续伤害，在焦点目标栏与居中浮层标示 [焦点]（不触发主热键栏高亮以免打错目标）。</source>
+        <target>주시 대상의 도트도 감시하여 주시 대상 창과 중앙 알림에 [주시] 표시를 띄웁니다(오조작 방지를 위해 단축바 강조는 주 대상만 적용).</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.HighlightHotbarAction" xml:space="preserve">
+        <source>热键栏原生虚线高亮</source>
+        <target>단축바 기본 점선 강조</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.HighlightHotbarAction.Help" xml:space="preserve">
+        <source>使用游戏原生虚线边框高亮需要补毒的技能，支持原生技能槽与 /ac 宏槽，自动适配贤者均衡两段变身、诗人伶牙俐齿与龙骑士连击链。</source>
+        <target>게임 기본 점선 테두리로 갱신 기술을 강조합니다. 일반 기술 슬롯과 /ac 매크로 슬롯을 모두 지원하며 현자 에우크라시아 변환, 음유시인 철의 턱, 용기사 콤보에 자동 대응합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.HighlightTargetStatus" xml:space="preserve">
+        <source>目标栏己方 DoT 图标高亮</source>
+        <target>대상 창 내 도트 아이콘 강조</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.HighlightTargetStatus.Help" xml:space="preserve">
+        <source>自动识别合并目标栏、拆分目标状态栏与焦点目标栏中由自己施加的持续伤害图标，在临期时叠加脉冲高亮框。</source>
+        <target>통합 대상 정보, 분리 상태 효과 창, 주시 대상 창에서 자신이 부여한 도트 아이콘을 찾아 만료 직전에 깜빡이는 테두리를 표시합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.AlwaysMarkOwnDot" xml:space="preserve">
+        <source>常驻标记己方 DoT</source>
+        <target>내 도트 상시 표시</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.AlwaysMarkOwnDot.Help" xml:space="preserve">
+        <source>未进入临期阈值时，也为目标栏里由自己施加的持续伤害图标显示细边框，便于在众多减益中一眼识别。</source>
+        <target>남은 시간이 충분할 때도 대상 창의 내 도트 아이콘에 얇은 테두리를 상시 표시해 쉽게 구분합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ShowFloatingAlert" xml:space="preserve">
+        <source>居中闪现图标提醒</source>
+        <target>중앙 플로팅 아이콘 알림</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ShowFloatingAlert.Help" xml:space="preserve">
+        <source>仅在持续伤害临期或断档时在指定位置弹出带倒计时的技能图标，补完后自动隐藏；可补足黑魔云砧等原生常亮技能的视觉盲区。</source>
+        <target>도트가 만료 직전이거나 끊어졌을 때만 지정 위치에 남은 시간과 함께 기술 아이콘을 표시하고 갱신 후 자동으로 숨깁니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.LockFloatingAlert" xml:space="preserve">
+        <source>锁定浮层位置</source>
+        <target>위치 잠금</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.LockFloatingAlert.Help" xml:space="preserve">
+        <source>取消勾选后立即显示可拖拽的预览浮层，拖放到合适位置后重新勾选锁定即可保存。</source>
+        <target>체크를 해제하면 드래그 가능한 미리보기가 표시됩니다. 원하는 위치로 옮긴 뒤 다시 잠그면 저장됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.FloatingAlertScale" xml:space="preserve">
+        <source>浮层缩放</source>
+        <target>알림 크기</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ResetPosition" xml:space="preserve">
+        <source>重置位置</source>
+        <target>위치 초기화</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.PlaySoundAlert" xml:space="preserve">
+        <source>原生音效提醒</source>
+        <target>효과음 알림</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.TestSound" xml:space="preserve">
+        <source>试听</source>
+        <target>미리 듣기</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ShowGimmickBanner" xml:space="preserve">
+        <source>副本细条提示</source>
+        <target>던전 상단 띠 알림</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ShowGimmickBanner.Help" xml:space="preserve">
+        <source>进入临期或断档时触发一次游戏原生副本顶部细条提示（每轮仅触发一次，避免刷屏）。</source>
+        <target>만료 직전 또는 끊어짐 시 주기당 한 번 게임 기본 던전 상단 띠 알림을 표시합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.PresetsHeader" xml:space="preserve">
+        <source>内置职业预设（已启用 {0}/{1}）</source>
+        <target>기본 직업 프리셋 (활성 {0}/{1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.CustomHeader" xml:space="preserve">
+        <source>自定义状态规则（{0}）</source>
+        <target>사용자 지정 상태 규칙 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Enable" xml:space="preserve">
+        <source>启用</source>
+        <target>사용</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Job" xml:space="preserve">
+        <source>职业</source>
+        <target>직업</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Status" xml:space="preserve">
+        <source>监控状态</source>
+        <target>감시 상태</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Action" xml:space="preserve">
+        <source>提醒技能</source>
+        <target>알림 기술</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Threshold" xml:space="preserve">
+        <source>阈值</source>
+        <target>기준 시간</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Operation" xml:space="preserve">
+        <source>操作</source>
+        <target>작업</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.FollowGlobal" xml:space="preserve">
+        <source>恢复跟随全局阈值</source>
+        <target>전역 기준 따르기</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.AllJobs" xml:space="preserve">
+        <source>全部职业</source>
+        <target>모든 직업</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.CustomStatusID" xml:space="preserve">
+        <source>状态 ID</source>
+        <target>상태 ID</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.CustomActionID" xml:space="preserve">
+        <source>技能 ID</source>
+        <target>기술 ID</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.CustomJob" xml:space="preserve">
+        <source>限定职业</source>
+        <target>직업 제한</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.AddRule" xml:space="preserve">
+        <source>添加规则</source>
+        <target>규칙 추가</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.InvalidCustomRule" xml:space="preserve">
+        <source>请输入有效的状态 ID 与技能 ID。</source>
+        <target>유효한 상태 ID와 기술 ID를 입력해 주세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.DuplicateCustomRule" xml:space="preserve">
+        <source>已存在相同的自定义规则。</source>
+        <target>동일한 사용자 지정 규칙이 이미 존재합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Status.Expired" xml:space="preserve">
+        <source>已断</source>
+        <target>만료</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Status.Missing" xml:space="preserve">
+        <source>未上</source>
+        <target>미부여</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Badge.Focus" xml:space="preserve">
+        <source>焦点</source>
+        <target>주시</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Preview.DragHint" xml:space="preserve">
+        <source>拖动此浮层调整位置，完成后勾选「锁定浮层位置」</source>
+        <target>드래그해 위치를 조정한 뒤 '위치 잠금'을 다시 체크하세요</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Banner.Expiring" xml:space="preserve">
+        <source>请补 {0}（剩余 {1}）</source>
+        <target>{0} 갱신 필요 (남은 시간 {1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Banner.Expired" xml:space="preserve">
+        <source>{0} 已断，请立即补上</source>
+        <target>{0}이(가) 만료되었습니다. 즉시 갱신하세요</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Banner.Missing" xml:space="preserve">
+        <source>目标尚未附加 {0}</source>
+        <target>대상에 {0}이(가) 부여되지 않았습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Banner.FocusPrefix" xml:space="preserve">
+        <source>[焦点] </source>
+        <target>[주시] </target>
+      </trans-unit>
       <trans-unit id="TreeHouse.Category.System" xml:space="preserve">
         <source>系统</source>
         <target>시스템</target>
@@ -31026,6 +31234,578 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.AutoUseLostAction.Help.FontOfSkill" xml:space="preserve">
         <source>战斗中目标血量不低于此阈值时冷却结束即释放，重置职业与职能技能冷却。</source>
         <target>전투 중 대상 HP가 이 값 이상이면 쿨다운 완료 시 사용하여 직업 및 역할 기술 쿨다운을 초기화합니다.</target>
+      </trans-unit>
+      <trans-unit id="Command.waymark.Description" xml:space="preserve">
+        <source>打开场景标记管理窗口，或执行应用、收集、清空与自动标点开关</source>
+        <target>필드 징표 관리 창을 열거나 배치·수집·삭제·자동 배치 전환</target>
+      </trans-unit>
+      <trans-unit id="Command.waymark.Name" xml:space="preserve">
+        <source>标点</source>
+        <target>징표</target>
+      </trans-unit>
+      <trans-unit id="Command.waymark.Usage" xml:space="preserve">
+        <source>/omni waymark [place|collect|clear|auto]</source>
+        <target>/omni waymark [place|collect|clear|auto]</target>
+      </trans-unit>
+      <trans-unit id="WaymarkManagerTitle" xml:space="preserve">
+        <source>场景标记管理</source>
+        <target>필드 징표 관리</target>
+      </trans-unit>
+      <trans-unit id="WaymarkManagerDescription" xml:space="preserve">
+        <source>管理无限场景标记预设，支持进本与消息自动标点、采集当前标点、自动记录本场见过的标点及原生 30 格互通。</source>
+        <target>무제한 필드 징표 프리셋을 관리하며 입장·채팅 자동 배치, 현재 징표 수집, 최근 본 징표 기록, 기본 30슬롯 연동을 지원합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Open" xml:space="preserve">
+        <source>打开场景标记管理窗口</source>
+        <target>필드 징표 관리 창 열기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Place" xml:space="preserve">
+        <source>应用指定名称的场景标记预设</source>
+        <target>지정한 이름의 징표 프리셋 배치</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Collect" xml:space="preserve">
+        <source>收集当前场地标点并保存为预设</source>
+        <target>현재 필드 징표를 프리셋으로 저장</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Clear" xml:space="preserve">
+        <source>清空当前场地标点</source>
+        <target>현재 필드 징표 모두 삭제</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Auto" xml:space="preserve">
+        <source>开启、关闭或切换自动标点总开关</source>
+        <target>자동 징표 배치 켜기/끄기/전환</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.OpenWindow" xml:space="preserve">
+        <source>打开场景标记管理</source>
+        <target>필드 징표 관리 열기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.AutoPlace" xml:space="preserve">
+        <source>启用自动标点</source>
+        <target>자동 징표 사용</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.AutoPlace.Help" xml:space="preserve">
+        <source>关闭后所有自动标点规则暂停生效，仍可手动应用预设。</source>
+        <target>끄면 모든 자동 배치 규칙이 중단되며 수동 배치는 계속 사용할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.SkipExisting" xml:space="preserve">
+        <source>场上已有标点时跳过</source>
+        <target>기존 징표가 있으면 건너뛰기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.SkipExisting.Help" xml:space="preserve">
+        <source>自动标点触发时若场上已有任意标点，则跳过放置以避免覆盖队友标点。</source>
+        <target>이미 필드에 징표가 놓여 있으면 덮어쓰지 않도록 자동 배치를 건너뜁니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.AutoCapture" xml:space="preserve">
+        <source>自动记录最近见过</source>
+        <target>최근 본 징표 자동 기록</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.AutoCapture.Help" xml:space="preserve">
+        <source>副本内场上有 2 个及以上标点稳定出现 2 秒后，自动记入“最近见过”供一键收藏。</source>
+        <target>임무 중 2개 이상의 징표가 2초 이상 유지되면 최근 본 목록에 자동 저장합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.SafetyChecks" xml:space="preserve">
+        <source>安全校验与冷却保护</source>
+        <target>안전 검사 및 쿨다운</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.SafetyChecks.Help" xml:space="preserve">
+        <source>同步放点前检查坐标在角色 200 米内并启用 3 秒冷却；非预设区自动仅本地预览。</source>
+        <target>200m 초과 좌표를 차단하고 3초 쿨다운을 적용하며, 비지원 구역에서는 로컬 미리보기만 실행합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.Hotkey" xml:space="preserve">
+        <source>窗口快捷键</source>
+        <target>창 단축키</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.Hotkey.Unbound" xml:space="preserve">
+        <source>未绑定</source>
+        <target>미지정</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.Hotkey.Capturing" xml:space="preserve">
+        <source>请按键...</source>
+        <target>키 입력...</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.Hotkey.Help" xml:space="preserve">
+        <source>左键点击后按下目标快捷键即可绑定（支持 Ctrl/Shift/Alt 组合），右键点击清除绑定。</source>
+        <target>좌클릭 후 키를 눌러 지정(Ctrl/Shift/Alt 조합 지원), 우클릭으로 해제합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.All" xml:space="preserve">
+        <source>全部预设</source>
+        <target>전체 프리셋</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.Current" xml:space="preserve">
+        <source>当前副本</source>
+        <target>현재 임무</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.Seen" xml:space="preserve">
+        <source>最近见过</source>
+        <target>최근 기록</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.Native" xml:space="preserve">
+        <source>原生 30 格</source>
+        <target>기본 30슬롯</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.Rules" xml:space="preserve">
+        <source>自动规则</source>
+        <target>자동 규칙</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.CollectCurrent" xml:space="preserve">
+        <source>收集当前标点</source>
+        <target>현재 징표 수집</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Import" xml:space="preserve">
+        <source>导入</source>
+        <target>가져오기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Export" xml:space="preserve">
+        <source>导出</source>
+        <target>내보내기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.ClearField" xml:space="preserve">
+        <source>清空场地</source>
+        <target>징표 비우기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Apply" xml:space="preserve">
+        <source>一键应用</source>
+        <target>배치</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.LocalPreview" xml:space="preserve">
+        <source>本地预览</source>
+        <target>로컬 미리보기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.CopyJSON" xml:space="preserve">
+        <source>复制 JSON</source>
+        <target>JSON 복사</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.WriteNative" xml:space="preserve">
+        <source>写原生格</source>
+        <target>슬롯 저장</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Delete" xml:space="preserve">
+        <source>删除</source>
+        <target>삭제</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.ConfirmDelete" xml:space="preserve">
+        <source>确认删除</source>
+        <target>삭제 확인</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Promote" xml:space="preserve">
+        <source>收藏</source>
+        <target>저장</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Edit" xml:space="preserve">
+        <source>编辑</source>
+        <target>편집</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.PickPlayerPosition" xml:space="preserve">
+        <source>拾取当前角色位置</source>
+        <target>현재 캐릭터 위치 사용</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Toolbar.Help" xml:space="preserve">
+        <source>支持导入导出 Omni JSON 与自动标点 XML；按住 Ctrl + Shift 可启用“清空场地”。非预设区默认仅本地预览。</source>
+        <target>Omni JSON 및 Triggernometry XML을 지원합니다. Ctrl+Shift를 누르면 징표 비우기가 활성화됩니다. 비지원 구역에서는 로컬 미리보기만 실행합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SearchHint" xml:space="preserve">
+        <source>搜索副本名、预设名、标签或 ID...</source>
+        <target>임무명, 프리셋명, 태그 또는 ID 검색...</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ZoneSearchHint" xml:space="preserve">
+        <source>筛选副本名称或 ID...</source>
+        <target>임무명 또는 ID 필터...</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.PresetNameHint" xml:space="preserve">
+        <source>预设名称</source>
+        <target>프리셋 이름</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.TagsHint" xml:space="preserve">
+        <source>打法标签（逗号分隔，如：莫古力, 门神）</source>
+        <target>공략 태그(쉼표 구분, 예: 공팟, 전반)</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Filter.OnlyCurrent" xml:space="preserve">
+        <source>仅看当前副本</source>
+        <target>현재 임무만 보기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.AutoStatus.On" xml:space="preserve">
+        <source>自动标点：开</source>
+        <target>자동: 켜짐</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.AutoStatus.Off" xml:space="preserve">
+        <source>自动标点：关</source>
+        <target>자동: 꺼짐</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SeenHint" xml:space="preserve">
+        <source>进本见过的标点会自动暂存，点击收藏即可永久入库</source>
+        <target>임무 중 본 징표가 임시 저장되며 저장 버튼으로 보관할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.EmptyList" xml:space="preserve">
+        <source>暂无匹配预设，可点击上方“收集当前标点”或“导入”。</source>
+        <target>일치하는 프리셋이 없습니다. 상단의 수집 또는 가져오기를 사용하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.EmptySeen" xml:space="preserve">
+        <source>暂无自动捕获的标点记录。</source>
+        <target>자동 기록된 징표가 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SelectPrompt" xml:space="preserve">
+        <source>请在左侧选择一个预设以查看和编辑坐标</source>
+        <target>왼쪽에서 프리셋을 선택해 좌표를 확인하고 편집하세요</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.CurrentBadge" xml:space="preserve">
+        <source>当前</source>
+        <target>현재</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.UnknownZone" xml:space="preserve">
+        <source>未知区域</source>
+        <target>알 수 없는 지역</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.NonPresetZone" xml:space="preserve">
+        <source>非预设区 / 通用</source>
+        <target>비지원 구역 / 범용</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.UnnamedPreset" xml:space="preserve">
+        <source>未命名预设</source>
+        <target>이름 없는 프리셋</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Badge.Start" xml:space="preserve">
+        <source>[开场]</source>
+        <target>[시작]</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Badge.Chat" xml:space="preserve">
+        <source>[消息]</source>
+        <target>[채팅]</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Card.Coordinates" xml:space="preserve">
+        <source>8 点位坐标</source>
+        <target>징표 좌표</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Card.Arena" xml:space="preserve">
+        <source>2D 俯视示意</source>
+        <target>2D 평면 미리보기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SwapHint" xml:space="preserve">
+        <source>点徽标可互换点位</source>
+        <target>배지 클릭으로 맞바꾸기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SwapSelected" xml:space="preserve">
+        <source>已选 {0}，再点另一点互换</source>
+        <target>{0} 선택됨, 바꿀 징표 클릭</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Coordinates.Help" xml:space="preserve">
+        <source>依次点击两个点位徽标可快速互换坐标；点击行尾按钮可将当前角色位置填入该点。数值编辑结束失焦后自动保存。</source>
+        <target>두 징표 배지를 차례로 클릭해 좌표를 맞바꾸거나, 끝 버튼으로 현재 캐릭터 좌표를 채웁니다. 포커스 해제 시 자동 저장됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ArenaHoverHint" xml:space="preserve">
+        <source>悬停点位或坐标行联动高亮</source>
+        <target>징표나 행에 마우스를 올리면 강조 표시</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ActiveCount" xml:space="preserve">
+        <source>已启用 {0}/{1}</source>
+        <target>활성 {0}/{1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Active" xml:space="preserve">
+        <source>启</source>
+        <target>활성</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Slot" xml:space="preserve">
+        <source>点</source>
+        <target>징표</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Pick" xml:space="preserve">
+        <source>位</source>
+        <target>위치</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Zone" xml:space="preserve">
+        <source>副本</source>
+        <target>임무</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Preset" xml:space="preserve">
+        <source>预设名称</source>
+        <target>프리셋</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.TriggerKind" xml:space="preserve">
+        <source>触发时机</source>
+        <target>트리거</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Condition" xml:space="preserve">
+        <source>匹配条件</source>
+        <target>조건</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Delay" xml:space="preserve">
+        <source>延迟</source>
+        <target>지연</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Operation" xml:space="preserve">
+        <source>操作</source>
+        <target>작업</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.Enable" xml:space="preserve">
+        <source>启用自动标点</source>
+        <target>자동 배치</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.Delay" xml:space="preserve">
+        <source>延迟</source>
+        <target>지연</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.SkipExisting" xml:space="preserve">
+        <source>已有标点跳过</source>
+        <target>기존 시 건너뛰기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.Help" xml:space="preserve">
+        <source>支持进本开场自动放点，或通过聊天消息正则在异闻多 Boss / 门神转本体时自动切换标点。</source>
+        <target>임무 시작 또는 채팅 정규식 일치 시 자동으로 징표를 전환합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.ChatPattern" xml:space="preserve">
+        <source>匹配消息</source>
+        <target>채팅 패턴</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.ChatPatternHint" xml:space="preserve">
+        <source>输入聊天关键字或正则（如：第一试炼的封锁解除了……）</source>
+        <target>채팅 키워드 또는 정규식 입력...</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.DutyStartCondition" xml:space="preserve">
+        <source>副本开始</source>
+        <target>임무 시작</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rules.Title" xml:space="preserve">
+        <source>已配置的自动标点规则</source>
+        <target>설정된 자동 징표 규칙</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rules.Empty" xml:space="preserve">
+        <source>尚未配置自动标点规则，请在预设详情底部勾选“启用自动标点”。</source>
+        <target>설정된 자동 규칙이 없습니다. 프리셋 하단에서 자동 배치를 활성화하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.Title" xml:space="preserve">
+        <source>游戏原生场景标记存档（共 30 格）</source>
+        <target>기본 필드 징표 슬롯 (총 30칸)</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.Help" xml:space="preserve">
+        <source>直接读取游戏内 6 页 × 5 格存档，支持导入至 Omni 预设库或将当前选中预设写回对应槽位。</source>
+        <target>게임 내 6페이지 × 5슬롯을 직접 읽고 씁니다. 라이브러리 가져오기 또는 슬롯 덮어쓰기를 지원합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.EmptySlot" xml:space="preserve">
+        <source>（空槽位）</source>
+        <target>(빈 슬롯)</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.ImportToLibrary" xml:space="preserve">
+        <source>导入到库</source>
+        <target>가져오기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.WriteSelected" xml:space="preserve">
+        <source>写入此格</source>
+        <target>여기에 저장</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.ConfirmWrite" xml:space="preserve">
+        <source>确认覆盖</source>
+        <target>덮어쓰기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.PageSummary" xml:space="preserve">
+        <source>第 {0} / {1} 页（槽位 {2} - {3}）</source>
+        <target>{0} / {1} 페이지 (슬롯 {2} - {3})</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.Prompt" xml:space="preserve">
+        <source>粘贴 Omni JSON 或 Triggernometry 自动标点 XML，或从本地文件导入：</source>
+        <target>Omni JSON 또는 Triggernometry XML을 붙여넣거나 파일에서 가져오세요:</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.EnableTriggers" xml:space="preserve">
+        <source>导入后立即启用其中的自动标点规则</source>
+        <target>가져온 자동 징표 규칙을 즉시 활성화</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.EnableTriggers.Help" xml:space="preserve">
+        <source>默认不自动开启批量导入的触发规则，可在导入后按需逐个开启。</source>
+        <target>일괄 가져오기 시 원치 않는 발동을 막기 위해 기본적으로 비활성 상태로 가져옵니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.FromFile" xml:space="preserve">
+        <source>从文件导入...</source>
+        <target>파일에서 가져오기...</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.FileDialogTitle" xml:space="preserve">
+        <source>选择标点预设文件（.xml / .json）</source>
+        <target>징표 프리셋 파일 선택 (.xml / .json)</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.Confirm" xml:space="preserve">
+        <source>解析并导入</source>
+        <target>파싱 및 가져오기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.Empty" xml:space="preserve">
+        <source>导入内容为空。</source>
+        <target>가져올 내용이 비어 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.NoValidEntries" xml:space="preserve">
+        <source>未解析出有效标点预设。</source>
+        <target>유효한 징표 프리셋을 찾지 못했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.FileNotFound" xml:space="preserve">
+        <source>指定文件不存在。</source>
+        <target>지정한 파일을 찾을 수 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.FileTooLarge" xml:space="preserve">
+        <source>导入文件体积超出上限。</source>
+        <target>파일 크기가 제한을 초과했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.All" xml:space="preserve">
+        <source>全部分类</source>
+        <target>전체 분류</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Ultimate" xml:space="preserve">
+        <source>绝境战</source>
+        <target>절</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Savage" xml:space="preserve">
+        <source>零式</source>
+        <target>영식</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Extreme" xml:space="preserve">
+        <source>讨伐歼殛战</source>
+        <target>극 토벌전</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Criterion" xml:space="preserve">
+        <source>异闻迷宫</source>
+        <target>이문 던전</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Raid" xml:space="preserve">
+        <source>大型副本</source>
+        <target>레이드</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Other" xml:space="preserve">
+        <source>其他</source>
+        <target>기타</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.TriggerKind.DutyStart" xml:space="preserve">
+        <source>进本开场</source>
+        <target>임무 시작</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.TriggerKind.ChatRegex" xml:space="preserve">
+        <source>聊天消息正则</source>
+        <target>채팅 정규식</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Source.Manual" xml:space="preserve">
+        <source>采集</source>
+        <target>수집</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Source.AutoCaptured" xml:space="preserve">
+        <source>自动捕获</source>
+        <target>자동 기록</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ZoneMode.Synced" xml:space="preserve">
+        <source>支持同步放点</source>
+        <target>동기화 배치 지원</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ZoneMode.LocalOnly" xml:space="preserve">
+        <source>非预设区 · 仅本地预览</source>
+        <target>비지원 구역 · 로컬 미리보기</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Collected" xml:space="preserve">
+        <source>已收集当前标点为「{0}」</source>
+        <target>현재 징표를 "{0}"(으)로 수집했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.NoMarkersToCollect" xml:space="preserve">
+        <source>当前场上没有可收集的场景标记。</source>
+        <target>수집할 활성 징표가 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.PresetNotFound" xml:space="preserve">
+        <source>未找到名称包含「{0}」的场景标记预设。</source>
+        <target>"{0}"에 해당하는 프리셋을 찾을 수 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.SeenCaptured" xml:space="preserve">
+        <source>已自动捕获「{0}」的场地标点至最近见过</source>
+        <target>"{0}"의 징표를 최근 기록에 자동 저장했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Promoted" xml:space="preserve">
+        <source>已收藏「{0}」至预设库</source>
+        <target>"{0}"을(를) 프리셋 라이브러리에 저장했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.CopiedJSON" xml:space="preserve">
+        <source>已复制「{0}」的 JSON 至剪贴板</source>
+        <target>"{0}" JSON을 클립보드에 복사했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Exported" xml:space="preserve">
+        <source>已导出预设库至：{0}</source>
+        <target>라이브러리 내보내기 완료: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Deleted" xml:space="preserve">
+        <source>已删除预设「{0}」</source>
+        <target>프리셋 "{0}"을(를) 삭제했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Swapped" xml:space="preserve">
+        <source>已互换点位 {0} 与 {1}</source>
+        <target>징표 {0}과(와) {1}을(를) 맞바꾸었습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.PickedPos" xml:space="preserve">
+        <source>已将当前角色位置填入点位 {0}</source>
+        <target>현재 캐릭터 위치를 징표 {0}에 채웠습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Imported" xml:space="preserve">
+        <source>导入完成：新增 {0} 条，跳过重复/无效 {1} 条</source>
+        <target>가져오기 완료: 추가 {0}개, 건너뜀 {1}개</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.ImportFailed" xml:space="preserve">
+        <source>导入失败：{0}</source>
+        <target>가져오기 실패: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.ImportedNative" xml:space="preserve">
+        <source>已从原生槽位 {0} 导入「{1}」</source>
+        <target>기본 슬롯 {0}에서 "{1}"을(를) 가져왔습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.WrittenNative" xml:space="preserve">
+        <source>已将「{0}」写入原生槽位 {1}</source>
+        <target>"{0}"을(를) 기본 슬롯 {1}에 저장했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.WriteNativeFailed" xml:space="preserve">
+        <source>写入原生槽位失败，请确认预设已绑定有效副本。</source>
+        <target>기본 슬롯 저장 실패. 유효한 임무가 연결되어 있는지 확인하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.SelectNativeSlot" xml:space="preserve">
+        <source>请选择目标原生槽位并点击“写入此格”。</source>
+        <target>대상 기본 슬롯을 선택하고 "여기에 저장"을 클릭하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.AutoEnabled" xml:space="preserve">
+        <source>自动标点已开启</source>
+        <target>자동 징표가 켜졌습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.AutoDisabled" xml:space="preserve">
+        <source>自动标点已关闭</source>
+        <target>자동 징표가 꺼졌습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.PlacedSynced" xml:space="preserve">
+        <source>已同步应用「{0}」</source>
+        <target>"{0}" 징표를 배치했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.PlacedLocal" xml:space="preserve">
+        <source>已仅在本地预览「{0}」（不同步队友）</source>
+        <target>"{0}" 로컬 미리보기 적용 (본인에게만 표시)</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.SkippedExisting" xml:space="preserve">
+        <source>场上已有标点，已跳过自动应用「{0}」</source>
+        <target>기존 징표가 있어 "{0}" 자동 배치를 건너뛰었습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedInCombat" xml:space="preserve">
+        <source>战斗中无法同步修改场景标记</source>
+        <target>전투 중에는 필드 징표를 변경할 수 없습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedCooldown" xml:space="preserve">
+        <source>标点操作冷却中，请稍后再试</source>
+        <target>징표 배치 쿨다운 중입니다. 잠시 후 다시 시도하세요</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedOutOfRange" xml:space="preserve">
+        <source>预设包含超过 200 米的坐标，已被安全校验拦截</source>
+        <target>200m를 초과하는 좌표가 포함되어 안전 검사로 차단되었습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedInvalid" xml:space="preserve">
+        <source>预设包含无效坐标，已取消放置</source>
+        <target>잘못된 좌표가 포함되어 배치를 취소했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedEmpty" xml:space="preserve">
+        <source>该预设没有启用的点位</source>
+        <target>활성화된 징표가 없는 프리셋입니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedOccupied" xml:space="preserve">
+        <source>当前角色状态不可放置场景标记</source>
+        <target>현재 캐릭터 상태에서는 징표를 배치할 수 없습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.NotLoggedIn" xml:space="preserve">
+        <source>当前未登录角色</source>
+        <target>캐릭터에 로그인되어 있지 않습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.NativeError" xml:space="preserve">
+        <source>放置场景标记失败（原生错误码：{0}）</source>
+        <target>징표 배치 실패 (오류 코드: {0})</target>
       </trans-unit>
     </body>
   </file>

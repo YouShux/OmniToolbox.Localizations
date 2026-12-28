@@ -28857,6 +28857,214 @@ If the list is empty or the current character owns none of the listed mounts, th
         <source>仅技能就绪时提示</source>
         <target>Only Alert When Ready</target>
       </trans-unit>
+      <trans-unit id="DotReminderTitle" xml:space="preserve">
+        <source>续毒提醒</source>
+        <target>DoT Refresh Reminder</target>
+      </trans-unit>
+      <trans-unit id="DotReminderDescription" xml:space="preserve">
+        <source>在目标身上的己方持续伤害状态临近结束或断档时，通过热键栏原生虚线高亮、目标栏图标脉冲、居中闪现与提示音提醒补毒。</source>
+        <target>Highlights hotbar actions with native marching ants, pulses your DoT icons on target bars, and optionally shows floating alerts or plays sound effects when your DoTs are expiring or missing.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.DefaultThreshold" xml:space="preserve">
+        <source>默认提醒阈值</source>
+        <target>Default Threshold</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.DefaultThreshold.Help" xml:space="preserve">
+        <source>持续伤害状态剩余时间小于等于该秒数时触发提醒。龙骑士等三段连击持续伤害会自动额外提前 5 秒（未手动覆写时）。</source>
+        <target>Triggers reminders when a tracked DoT has this many seconds or less remaining. Multi-step combo DoTs such as Dragoon automatically add 5s of lead time unless overridden.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.MinTargetHP" xml:space="preserve">
+        <source>停报血量阈值</source>
+        <target>Stop Below HP</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.MinTargetHP.Help" xml:space="preserve">
+        <source>目标当前体力百分比低于此值时停止续毒提醒，设为 0% 则始终提醒。</source>
+        <target>Stops DoT refresh reminders when the target's HP percentage drops below this value. Set to 0% to always remind.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.KeepHighlightAfterExpire" xml:space="preserve">
+        <source>断毒后保持提醒</source>
+        <target>Keep Reminding After Expiry</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.KeepHighlightAfterExpire.Help" xml:space="preserve">
+        <source>对本场战斗中已上过毒的目标，持续伤害归零后仍保持高亮与提醒，直至重新补上或脱离战斗。</source>
+        <target>Continues highlighting and alerting after your DoT expires on a target you previously applied it to during this combat.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.RemindWhenMissing" xml:space="preserve">
+        <source>未上毒也直接提醒</source>
+        <target>Remind When Never Applied</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.RemindWhenMissing.Help" xml:space="preserve">
+        <source>进入战斗并选中存活敌对目标时，即便此前未对其上过毒也立即触发提醒。</source>
+        <target>Immediately reminds you in combat whenever a living hostile target does not yet have your DoT applied.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.TrackFocusTarget" xml:space="preserve">
+        <source>同时监控焦点目标</source>
+        <target>Track Focus Target</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.TrackFocusTarget.Help" xml:space="preserve">
+        <source>双目标战斗中同步监控焦点目标上的持续伤害，在焦点目标栏与居中浮层标示 [焦点]（不触发主热键栏高亮以免打错目标）。</source>
+        <target>Also tracks your DoTs on the Focus Target, highlighting its status icon and marking floating alerts with [Focus] without hijacking primary hotbar highlights.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.HighlightHotbarAction" xml:space="preserve">
+        <source>热键栏原生虚线高亮</source>
+        <target>Native Hotbar Ants Highlight</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.HighlightHotbarAction.Help" xml:space="preserve">
+        <source>使用游戏原生虚线边框高亮需要补毒的技能，支持原生技能槽与 /ac 宏槽，自动适配贤者均衡两段变身、诗人伶牙俐齿与龙骑士连击链。</source>
+        <target>Uses the game's native dashed marching-ants border on the DoT action to press, supporting both native action slots and /ac macro slots, with automatic handling for Sage Eukrasia, Bard Iron Jaws, and Dragoon combo chains.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.HighlightTargetStatus" xml:space="preserve">
+        <source>目标栏己方 DoT 图标高亮</source>
+        <target>Highlight Own DoT on Target Bar</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.HighlightTargetStatus.Help" xml:space="preserve">
+        <source>自动识别合并目标栏、拆分目标状态栏与焦点目标栏中由自己施加的持续伤害图标，在临期时叠加脉冲高亮框。</source>
+        <target>Highlights your own DoT status icons on merged target bars, split target status bars, and focus target bars with a pulsing border when expiring.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.AlwaysMarkOwnDot" xml:space="preserve">
+        <source>常驻标记己方 DoT</source>
+        <target>Always Mark Own DoTs</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.AlwaysMarkOwnDot.Help" xml:space="preserve">
+        <source>未进入临期阈值时，也为目标栏里由自己施加的持续伤害图标显示细边框，便于在众多减益中一眼识别。</source>
+        <target>Draws a subtle steady border around your own active DoT icons on the target bar even before they reach the refresh threshold.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ShowFloatingAlert" xml:space="preserve">
+        <source>居中闪现图标提醒</source>
+        <target>Floating Alert Icon</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ShowFloatingAlert.Help" xml:space="preserve">
+        <source>仅在持续伤害临期或断档时在指定位置弹出带倒计时的技能图标，补完后自动隐藏；可补足黑魔云砧等原生常亮技能的视觉盲区。</source>
+        <target>Displays a pulsing skill icon with countdown only while a DoT is expiring or missing, hiding automatically once refreshed.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.LockFloatingAlert" xml:space="preserve">
+        <source>锁定浮层位置</source>
+        <target>Lock Position</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.LockFloatingAlert.Help" xml:space="preserve">
+        <source>取消勾选后立即显示可拖拽的预览浮层，拖放到合适位置后重新勾选锁定即可保存。</source>
+        <target>Uncheck to display a draggable preview overlay; drag it to your preferred position, then lock it again to save.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.FloatingAlertScale" xml:space="preserve">
+        <source>浮层缩放</source>
+        <target>Alert Scale</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ResetPosition" xml:space="preserve">
+        <source>重置位置</source>
+        <target>Reset Pos</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.PlaySoundAlert" xml:space="preserve">
+        <source>原生音效提醒</source>
+        <target>Play Sound Effect</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.TestSound" xml:space="preserve">
+        <source>试听</source>
+        <target>Test</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ShowGimmickBanner" xml:space="preserve">
+        <source>副本细条提示</source>
+        <target>Duty Hint Banner</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ShowGimmickBanner.Help" xml:space="preserve">
+        <source>进入临期或断档时触发一次游戏原生副本顶部细条提示（每轮仅触发一次，避免刷屏）。</source>
+        <target>Shows the native duty gimmick hint bar once per expiry cycle.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.PresetsHeader" xml:space="preserve">
+        <source>内置职业预设（已启用 {0}/{1}）</source>
+        <target>Built-in Job Presets ({0}/{1} Enabled)</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.CustomHeader" xml:space="preserve">
+        <source>自定义状态规则（{0}）</source>
+        <target>Custom Status Rules ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Enable" xml:space="preserve">
+        <source>启用</source>
+        <target>Enable</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Job" xml:space="preserve">
+        <source>职业</source>
+        <target>Job</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Status" xml:space="preserve">
+        <source>监控状态</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Action" xml:space="preserve">
+        <source>提醒技能</source>
+        <target>Action</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Threshold" xml:space="preserve">
+        <source>阈值</source>
+        <target>Threshold</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Column.Operation" xml:space="preserve">
+        <source>操作</source>
+        <target>Action</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.FollowGlobal" xml:space="preserve">
+        <source>恢复跟随全局阈值</source>
+        <target>Follow Global Threshold</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.AllJobs" xml:space="preserve">
+        <source>全部职业</source>
+        <target>All Jobs</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.CustomStatusID" xml:space="preserve">
+        <source>状态 ID</source>
+        <target>Status ID</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.CustomActionID" xml:space="preserve">
+        <source>技能 ID</source>
+        <target>Action ID</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.CustomJob" xml:space="preserve">
+        <source>限定职业</source>
+        <target>Job</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.AddRule" xml:space="preserve">
+        <source>添加规则</source>
+        <target>Add Rule</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.InvalidCustomRule" xml:space="preserve">
+        <source>请输入有效的状态 ID 与技能 ID。</source>
+        <target>Enter a valid Status ID and Action ID.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.DuplicateCustomRule" xml:space="preserve">
+        <source>已存在相同的自定义规则。</source>
+        <target>An identical custom rule already exists.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Status.Expired" xml:space="preserve">
+        <source>已断</source>
+        <target>Expired</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Status.Missing" xml:space="preserve">
+        <source>未上</source>
+        <target>Missing</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Badge.Focus" xml:space="preserve">
+        <source>焦点</source>
+        <target>Focus</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Preview.DragHint" xml:space="preserve">
+        <source>拖动此浮层调整位置，完成后勾选「锁定浮层位置」</source>
+        <target>Drag to reposition, then re-enable "Lock Position"</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Banner.Expiring" xml:space="preserve">
+        <source>请补 {0}（剩余 {1}）</source>
+        <target>Refresh {0} ({1} left)</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Banner.Expired" xml:space="preserve">
+        <source>{0} 已断，请立即补上</source>
+        <target>{0} expired - refresh now</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Banner.Missing" xml:space="preserve">
+        <source>目标尚未附加 {0}</source>
+        <target>Target is missing {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Banner.FocusPrefix" xml:space="preserve">
+        <source>[焦点] </source>
+        <target>[Focus] </target>
+      </trans-unit>
       <trans-unit id="TreeHouse.Category.System" xml:space="preserve">
         <source>系统</source>
         <target>System</target>
@@ -31026,6 +31234,578 @@ Left-click view, right-click refresh</target>
       <trans-unit id="Feature.AutoUseLostAction.Help.FontOfSkill" xml:space="preserve">
         <source>战斗中目标血量不低于此阈值时冷却结束即释放，重置职业与职能技能冷却。</source>
         <target>Uses on cooldown in combat when target HP is at or above this value to reset job and role action cooldowns.</target>
+      </trans-unit>
+      <trans-unit id="Command.waymark.Description" xml:space="preserve">
+        <source>打开场景标记管理窗口，或执行应用、收集、清空与自动标点开关</source>
+        <target>Open Waymark Manager or place, collect, clear, or toggle auto-waymarks</target>
+      </trans-unit>
+      <trans-unit id="Command.waymark.Name" xml:space="preserve">
+        <source>标点</source>
+        <target>Waymark</target>
+      </trans-unit>
+      <trans-unit id="Command.waymark.Usage" xml:space="preserve">
+        <source>/omni waymark [place|collect|clear|auto]</source>
+        <target>/omni waymark [place|collect|clear|auto]</target>
+      </trans-unit>
+      <trans-unit id="WaymarkManagerTitle" xml:space="preserve">
+        <source>场景标记管理</source>
+        <target>Waymark Manager</target>
+      </trans-unit>
+      <trans-unit id="WaymarkManagerDescription" xml:space="preserve">
+        <source>管理无限场景标记预设，支持进本与消息自动标点、采集当前标点、自动记录本场见过的标点及原生 30 格互通。</source>
+        <target>Manage unlimited waymark presets with duty-start and chat-triggered auto-placement, current marker capture, passive seen history, and native 30-slot sync.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Open" xml:space="preserve">
+        <source>打开场景标记管理窗口</source>
+        <target>Open the Waymark Manager window</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Place" xml:space="preserve">
+        <source>应用指定名称的场景标记预设</source>
+        <target>Place a saved waymark preset by name</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Collect" xml:space="preserve">
+        <source>收集当前场地标点并保存为预设</source>
+        <target>Capture active field markers into a preset</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Clear" xml:space="preserve">
+        <source>清空当前场地标点</source>
+        <target>Clear active field markers</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Command.Auto" xml:space="preserve">
+        <source>开启、关闭或切换自动标点总开关</source>
+        <target>Enable, disable, or toggle automatic waymark placement</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.OpenWindow" xml:space="preserve">
+        <source>打开场景标记管理</source>
+        <target>Open Waymark Manager</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.AutoPlace" xml:space="preserve">
+        <source>启用自动标点</source>
+        <target>Auto-place waymarks</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.AutoPlace.Help" xml:space="preserve">
+        <source>关闭后所有自动标点规则暂停生效，仍可手动应用预设。</source>
+        <target>Disables all automatic placement triggers while keeping manual placement available.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.SkipExisting" xml:space="preserve">
+        <source>场上已有标点时跳过</source>
+        <target>Skip if markers exist</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.SkipExisting.Help" xml:space="preserve">
+        <source>自动标点触发时若场上已有任意标点，则跳过放置以避免覆盖队友标点。</source>
+        <target>Skips automatic placement when any waymark is already active so party markers are not overwritten.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.AutoCapture" xml:space="preserve">
+        <source>自动记录最近见过</source>
+        <target>Auto-capture seen</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.AutoCapture.Help" xml:space="preserve">
+        <source>副本内场上有 2 个及以上标点稳定出现 2 秒后，自动记入“最近见过”供一键收藏。</source>
+        <target>Records sets of 2+ stable waymarks observed for 2 seconds in a duty into Recently Seen for one-click saving.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.SafetyChecks" xml:space="preserve">
+        <source>安全校验与冷却保护</source>
+        <target>Safety checks &amp; cooldown</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.SafetyChecks.Help" xml:space="preserve">
+        <source>同步放点前检查坐标在角色 200 米内并启用 3 秒冷却；非预设区自动仅本地预览。</source>
+        <target>Blocks synced markers over 200 yalms away and enforces a 3-second cooldown; non-preset zones default to local preview.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.Hotkey" xml:space="preserve">
+        <source>窗口快捷键</source>
+        <target>Window Hotkey</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.Hotkey.Unbound" xml:space="preserve">
+        <source>未绑定</source>
+        <target>Unbound</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.Hotkey.Capturing" xml:space="preserve">
+        <source>请按键...</source>
+        <target>Press a key...</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Setting.Hotkey.Help" xml:space="preserve">
+        <source>左键点击后按下目标快捷键即可绑定（支持 Ctrl/Shift/Alt 组合），右键点击清除绑定。</source>
+        <target>Left-click then press a key (supports Ctrl/Shift/Alt) to bind. Right-click to clear.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.All" xml:space="preserve">
+        <source>全部预设</source>
+        <target>All Presets</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.Current" xml:space="preserve">
+        <source>当前副本</source>
+        <target>Current Duty</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.Seen" xml:space="preserve">
+        <source>最近见过</source>
+        <target>Recently Seen</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.Native" xml:space="preserve">
+        <source>原生 30 格</source>
+        <target>Native 30 Slots</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Tab.Rules" xml:space="preserve">
+        <source>自动规则</source>
+        <target>Auto Rules</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.CollectCurrent" xml:space="preserve">
+        <source>收集当前标点</source>
+        <target>Collect Current</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Import" xml:space="preserve">
+        <source>导入</source>
+        <target>Import</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Export" xml:space="preserve">
+        <source>导出</source>
+        <target>Export</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.ClearField" xml:space="preserve">
+        <source>清空场地</source>
+        <target>Clear Field</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Apply" xml:space="preserve">
+        <source>一键应用</source>
+        <target>Place</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.LocalPreview" xml:space="preserve">
+        <source>本地预览</source>
+        <target>Local Preview</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.CopyJSON" xml:space="preserve">
+        <source>复制 JSON</source>
+        <target>Copy JSON</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.WriteNative" xml:space="preserve">
+        <source>写原生格</source>
+        <target>Write Slot</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Delete" xml:space="preserve">
+        <source>删除</source>
+        <target>Delete</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.ConfirmDelete" xml:space="preserve">
+        <source>确认删除</source>
+        <target>Confirm</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Promote" xml:space="preserve">
+        <source>收藏</source>
+        <target>Save</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.Edit" xml:space="preserve">
+        <source>编辑</source>
+        <target>Edit</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Action.PickPlayerPosition" xml:space="preserve">
+        <source>拾取当前角色位置</source>
+        <target>Use current player position</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Toolbar.Help" xml:space="preserve">
+        <source>支持导入导出 Omni JSON 与自动标点 XML；按住 Ctrl + Shift 可启用“清空场地”。非预设区默认仅本地预览。</source>
+        <target>Imports/exports Omni JSON and Triggernometry XML. Hold Ctrl + Shift to enable Clear Field. Non-preset zones default to local preview.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SearchHint" xml:space="preserve">
+        <source>搜索副本名、预设名、标签或 ID...</source>
+        <target>Search duty, preset, tag, or ID...</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ZoneSearchHint" xml:space="preserve">
+        <source>筛选副本名称或 ID...</source>
+        <target>Filter duty name or ID...</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.PresetNameHint" xml:space="preserve">
+        <source>预设名称</source>
+        <target>Preset Name</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.TagsHint" xml:space="preserve">
+        <source>打法标签（逗号分隔，如：莫古力, 门神）</source>
+        <target>Tags (comma-separated, e.g. Strat, Phase 1)</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Filter.OnlyCurrent" xml:space="preserve">
+        <source>仅看当前副本</source>
+        <target>Current duty only</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.AutoStatus.On" xml:space="preserve">
+        <source>自动标点：开</source>
+        <target>Auto: ON</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.AutoStatus.Off" xml:space="preserve">
+        <source>自动标点：关</source>
+        <target>Auto: OFF</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SeenHint" xml:space="preserve">
+        <source>进本见过的标点会自动暂存，点击收藏即可永久入库</source>
+        <target>Markers observed in duties appear here; click Save to keep permanently.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.EmptyList" xml:space="preserve">
+        <source>暂无匹配预设，可点击上方“收集当前标点”或“导入”。</source>
+        <target>No matching presets. Click Collect Current or Import above.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.EmptySeen" xml:space="preserve">
+        <source>暂无自动捕获的标点记录。</source>
+        <target>No automatically captured waymarks yet.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SelectPrompt" xml:space="preserve">
+        <source>请在左侧选择一个预设以查看和编辑坐标</source>
+        <target>Select a preset on the left to inspect and edit coordinates</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.CurrentBadge" xml:space="preserve">
+        <source>当前</source>
+        <target>Current</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.UnknownZone" xml:space="preserve">
+        <source>未知区域</source>
+        <target>Unknown Zone</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.NonPresetZone" xml:space="preserve">
+        <source>非预设区 / 通用</source>
+        <target>Non-preset / General</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.UnnamedPreset" xml:space="preserve">
+        <source>未命名预设</source>
+        <target>Unnamed Preset</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Badge.Start" xml:space="preserve">
+        <source>[开场]</source>
+        <target>[Start]</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Badge.Chat" xml:space="preserve">
+        <source>[消息]</source>
+        <target>[Chat]</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Card.Coordinates" xml:space="preserve">
+        <source>8 点位坐标</source>
+        <target>Waymark Coordinates</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Card.Arena" xml:space="preserve">
+        <source>2D 俯视示意</source>
+        <target>2D Arena View</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SwapHint" xml:space="preserve">
+        <source>点徽标可互换点位</source>
+        <target>Click badges to swap</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.SwapSelected" xml:space="preserve">
+        <source>已选 {0}，再点另一点互换</source>
+        <target>Selected {0}; click another to swap</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Coordinates.Help" xml:space="preserve">
+        <source>依次点击两个点位徽标可快速互换坐标；点击行尾按钮可将当前角色位置填入该点。数值编辑结束失焦后自动保存。</source>
+        <target>Click two marker badges to swap them, or use the crosshair button to fill your current position. Edits save on blur.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ArenaHoverHint" xml:space="preserve">
+        <source>悬停点位或坐标行联动高亮</source>
+        <target>Hover a marker or row to highlight</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ActiveCount" xml:space="preserve">
+        <source>已启用 {0}/{1}</source>
+        <target>Active {0}/{1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Active" xml:space="preserve">
+        <source>启</source>
+        <target>On</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Slot" xml:space="preserve">
+        <source>点</source>
+        <target>ID</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Pick" xml:space="preserve">
+        <source>位</source>
+        <target>Pos</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Zone" xml:space="preserve">
+        <source>副本</source>
+        <target>Duty</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Preset" xml:space="preserve">
+        <source>预设名称</source>
+        <target>Preset</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.TriggerKind" xml:space="preserve">
+        <source>触发时机</source>
+        <target>Trigger</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Condition" xml:space="preserve">
+        <source>匹配条件</source>
+        <target>Condition</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Delay" xml:space="preserve">
+        <source>延迟</source>
+        <target>Delay</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Column.Operation" xml:space="preserve">
+        <source>操作</source>
+        <target>Action</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.Enable" xml:space="preserve">
+        <source>启用自动标点</source>
+        <target>Auto-place</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.Delay" xml:space="preserve">
+        <source>延迟</source>
+        <target>Delay</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.SkipExisting" xml:space="preserve">
+        <source>已有标点跳过</source>
+        <target>Skip if active</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.Help" xml:space="preserve">
+        <source>支持进本开场自动放点，或通过聊天消息正则在异闻多 Boss / 门神转本体时自动切换标点。</source>
+        <target>Automatically places on duty start or when a matching chat regex arrives (e.g. criterion boss unlocks or phase transitions).</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.ChatPattern" xml:space="preserve">
+        <source>匹配消息</source>
+        <target>Chat Match</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.ChatPatternHint" xml:space="preserve">
+        <source>输入聊天关键字或正则（如：第一试炼的封锁解除了……）</source>
+        <target>Enter chat text or regex pattern...</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rule.DutyStartCondition" xml:space="preserve">
+        <source>副本开始</source>
+        <target>Duty Start</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rules.Title" xml:space="preserve">
+        <source>已配置的自动标点规则</source>
+        <target>Configured Auto-Waymark Rules</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Rules.Empty" xml:space="preserve">
+        <source>尚未配置自动标点规则，请在预设详情底部勾选“启用自动标点”。</source>
+        <target>No auto-waymark rules configured yet. Enable Auto-place at the bottom of any preset.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.Title" xml:space="preserve">
+        <source>游戏原生场景标记存档（共 30 格）</source>
+        <target>Native Field Marker Slots (30 Total)</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.Help" xml:space="preserve">
+        <source>直接读取游戏内 6 页 × 5 格存档，支持导入至 Omni 预设库或将当前选中预设写回对应槽位。</source>
+        <target>Reads the game's 6 pages × 5 slots directly. Import into Omni or write the selected preset back into a slot.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.EmptySlot" xml:space="preserve">
+        <source>（空槽位）</source>
+        <target>(Empty Slot)</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.ImportToLibrary" xml:space="preserve">
+        <source>导入到库</source>
+        <target>Import</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.WriteSelected" xml:space="preserve">
+        <source>写入此格</source>
+        <target>Write Here</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.ConfirmWrite" xml:space="preserve">
+        <source>确认覆盖</source>
+        <target>Overwrite</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Native.PageSummary" xml:space="preserve">
+        <source>第 {0} / {1} 页（槽位 {2} - {3}）</source>
+        <target>Page {0} / {1} (Slots {2} - {3})</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.Prompt" xml:space="preserve">
+        <source>粘贴 Omni JSON 或 Triggernometry 自动标点 XML，或从本地文件导入：</source>
+        <target>Paste Omni JSON or Triggernometry XML below, or import from a local file:</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.EnableTriggers" xml:space="preserve">
+        <source>导入后立即启用其中的自动标点规则</source>
+        <target>Enable imported auto-placement triggers immediately</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.EnableTriggers.Help" xml:space="preserve">
+        <source>默认不自动开启批量导入的触发规则，可在导入后按需逐个开启。</source>
+        <target>Imported trigger rules stay disabled by default so you can enable only the fights you want.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.FromFile" xml:space="preserve">
+        <source>从文件导入...</source>
+        <target>Import File...</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.FileDialogTitle" xml:space="preserve">
+        <source>选择标点预设文件（.xml / .json）</source>
+        <target>Select Waymark Preset File (.xml / .json)</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.Confirm" xml:space="preserve">
+        <source>解析并导入</source>
+        <target>Parse &amp; Import</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.Empty" xml:space="preserve">
+        <source>导入内容为空。</source>
+        <target>Import input is empty.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.NoValidEntries" xml:space="preserve">
+        <source>未解析出有效标点预设。</source>
+        <target>No valid waymark presets were found.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.FileNotFound" xml:space="preserve">
+        <source>指定文件不存在。</source>
+        <target>Selected file was not found.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.FileTooLarge" xml:space="preserve">
+        <source>导入文件体积超出上限。</source>
+        <target>Import file exceeds the size limit.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.All" xml:space="preserve">
+        <source>全部分类</source>
+        <target>All Categories</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Ultimate" xml:space="preserve">
+        <source>绝境战</source>
+        <target>Ultimate</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Savage" xml:space="preserve">
+        <source>零式</source>
+        <target>Savage</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Extreme" xml:space="preserve">
+        <source>讨伐歼殛战</source>
+        <target>Extreme</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Criterion" xml:space="preserve">
+        <source>异闻迷宫</source>
+        <target>Criterion</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Raid" xml:space="preserve">
+        <source>大型副本</source>
+        <target>Raid</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Category.Other" xml:space="preserve">
+        <source>其他</source>
+        <target>Other</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.TriggerKind.DutyStart" xml:space="preserve">
+        <source>进本开场</source>
+        <target>Duty Start</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.TriggerKind.ChatRegex" xml:space="preserve">
+        <source>聊天消息正则</source>
+        <target>Chat Regex</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Source.Manual" xml:space="preserve">
+        <source>采集</source>
+        <target>Captured</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Source.AutoCaptured" xml:space="preserve">
+        <source>自动捕获</source>
+        <target>Seen</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ZoneMode.Synced" xml:space="preserve">
+        <source>支持同步放点</source>
+        <target>Synced Placement</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.ZoneMode.LocalOnly" xml:space="preserve">
+        <source>非预设区 · 仅本地预览</source>
+        <target>Non-preset · Local Preview</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Collected" xml:space="preserve">
+        <source>已收集当前标点为「{0}」</source>
+        <target>Collected current waymarks as "{0}"</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.NoMarkersToCollect" xml:space="preserve">
+        <source>当前场上没有可收集的场景标记。</source>
+        <target>There are no active waymarks to collect.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.PresetNotFound" xml:space="preserve">
+        <source>未找到名称包含「{0}」的场景标记预设。</source>
+        <target>No waymark preset matching "{0}" was found.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.SeenCaptured" xml:space="preserve">
+        <source>已自动捕获「{0}」的场地标点至最近见过</source>
+        <target>Captured waymarks in "{0}" into Recently Seen</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Promoted" xml:space="preserve">
+        <source>已收藏「{0}」至预设库</source>
+        <target>Saved "{0}" to library</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.CopiedJSON" xml:space="preserve">
+        <source>已复制「{0}」的 JSON 至剪贴板</source>
+        <target>Copied "{0}" JSON to clipboard</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Exported" xml:space="preserve">
+        <source>已导出预设库至：{0}</source>
+        <target>Exported library to: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Deleted" xml:space="preserve">
+        <source>已删除预设「{0}」</source>
+        <target>Deleted preset "{0}"</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Swapped" xml:space="preserve">
+        <source>已互换点位 {0} 与 {1}</source>
+        <target>Swapped waymarks {0} and {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.PickedPos" xml:space="preserve">
+        <source>已将当前角色位置填入点位 {0}</source>
+        <target>Filled waymark {0} with current player position</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.Imported" xml:space="preserve">
+        <source>导入完成：新增 {0} 条，跳过重复/无效 {1} 条</source>
+        <target>Imported {0} presets ({1} duplicates or invalid skipped)</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.ImportFailed" xml:space="preserve">
+        <source>导入失败：{0}</source>
+        <target>Import failed: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.ImportedNative" xml:space="preserve">
+        <source>已从原生槽位 {0} 导入「{1}」</source>
+        <target>Imported "{1}" from native slot {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.WrittenNative" xml:space="preserve">
+        <source>已将「{0}」写入原生槽位 {1}</source>
+        <target>Wrote "{0}" to native slot {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.WriteNativeFailed" xml:space="preserve">
+        <source>写入原生槽位失败，请确认预设已绑定有效副本。</source>
+        <target>Failed to write native slot. Ensure the preset is bound to a valid duty.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.SelectNativeSlot" xml:space="preserve">
+        <source>请选择目标原生槽位并点击“写入此格”。</source>
+        <target>Select a native slot and click Write Here.</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.AutoEnabled" xml:space="preserve">
+        <source>自动标点已开启</source>
+        <target>Auto-waymarks enabled</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.AutoDisabled" xml:space="preserve">
+        <source>自动标点已关闭</source>
+        <target>Auto-waymarks disabled</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.PlacedSynced" xml:space="preserve">
+        <source>已同步应用「{0}」</source>
+        <target>Placed "{0}"</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.PlacedLocal" xml:space="preserve">
+        <source>已仅在本地预览「{0}」（不同步队友）</source>
+        <target>Locally previewed "{0}" (visible to you only)</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.SkippedExisting" xml:space="preserve">
+        <source>场上已有标点，已跳过自动应用「{0}」</source>
+        <target>Skipped auto-placing "{0}" because markers are already active</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedInCombat" xml:space="preserve">
+        <source>战斗中无法同步修改场景标记</source>
+        <target>Cannot modify synced waymarks while in combat</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedCooldown" xml:space="preserve">
+        <source>标点操作冷却中，请稍后再试</source>
+        <target>Waymark placement is on cooldown; try again shortly</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedOutOfRange" xml:space="preserve">
+        <source>预设包含超过 200 米的坐标，已被安全校验拦截</source>
+        <target>Blocked by safety check: marker exceeds 200 yalms from player</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedInvalid" xml:space="preserve">
+        <source>预设包含无效坐标，已取消放置</source>
+        <target>Preset contains invalid coordinates</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedEmpty" xml:space="preserve">
+        <source>该预设没有启用的点位</source>
+        <target>Preset has no active markers</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.BlockedOccupied" xml:space="preserve">
+        <source>当前角色状态不可放置场景标记</source>
+        <target>Cannot place waymarks in the current player state</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.NotLoggedIn" xml:space="preserve">
+        <source>当前未登录角色</source>
+        <target>Not logged in</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Status.NativeError" xml:space="preserve">
+        <source>放置场景标记失败（原生错误码：{0}）</source>
+        <target>Failed to place waymarks (native code: {0})</target>
       </trans-unit>
     </body>
   </file>
