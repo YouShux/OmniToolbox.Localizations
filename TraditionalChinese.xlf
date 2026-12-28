@@ -322,9 +322,13 @@
         <source>自动使用未收录物品</source>
         <target>自動使用未收錄物品</target>
       </trans-unit>
+      <trans-unit id="Automation.InterruptTitle" xml:space="preserve">
+        <source>自动化操作</source>
+        <target>自動化操作</target>
+      </trans-unit>
       <trans-unit id="Automation.Interrupted" xml:space="preserve">
-        <source>已打断当前操作</source>
-        <target>已打斷當前操作</target>
+        <source>已打断当前自动操作、寻路或传送任务。</source>
+        <target>已打斷當前自動操作、尋路或傳送任務。</target>
       </trans-unit>
       <trans-unit id="BackgroundChatReminderDescription" xml:space="preserve">
         <source>FFXIV 窗口在后台时，收到指定频道消息让任务栏闪烁。</source>
@@ -2003,8 +2007,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>模塊 {0} 的命令執行失敗，請查看插件日志。</target>
       </trans-unit>
       <trans-unit id="Command.Module.Disabled" xml:space="preserve">
-        <source>模块 {0} 尚未开启，请先使用 /omni on &lt;模块名称&gt; 开启。</source>
-        <target>模塊 {0} 尚未開啟，請先使用 /omni on &lt;模塊名稱&gt; 開啟。</target>
+        <source>模块「{0}」尚未开启，请先使用 /omni on {0} 开启。</source>
+        <target>模塊「{0}」尚未開啟，請先使用 /omni on {0} 開啟。</target>
       </trans-unit>
       <trans-unit id="Command.Module.NameParameter" xml:space="preserve">
         <source>&lt;模块名称&gt;</source>
@@ -2235,8 +2239,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>/omni cleartryon</target>
       </trans-unit>
       <trans-unit id="Command.deepdungeon.Applied" xml:space="preserve">
-        <source>已设置临时高度偏移，切换区域时清除。</source>
-        <target>已設置臨時高度偏移，切換區域時清除。</target>
+        <source>已设置临时高度偏移为 {0}，切换区域时清除。</source>
+        <target>已設置臨時高度偏移為 {0}，切換區域時清除。</target>
       </trans-unit>
       <trans-unit id="Command.deepdungeon.Cleared" xml:space="preserve">
         <source>已清除临时高度偏移。</source>
@@ -2807,8 +2811,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>/omni specialscenario [區域ID/名稱]</target>
       </trans-unit>
       <trans-unit id="Command.speed.Applied" xml:space="preserve">
-        <source>已设置临时移速倍率，切换区域时清除。</source>
-        <target>已設置臨時移速倍率，切換區域時清除。</target>
+        <source>已设置临时移速倍率为 {0}x，切换区域时清除。</source>
+        <target>已設置臨時移速倍率為 {0}x，切換區域時清除。</target>
       </trans-unit>
       <trans-unit id="Command.speed.Cleared" xml:space="preserve">
         <source>已清除临时移速倍率。</source>
@@ -6060,9 +6064,17 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>正在准备自动狩猎。</source>
         <target>正在準備自動狩獵。</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoHunt.PresetExportSuccess" xml:space="preserve">
+        <source>自动狩猎自定义列表已导出到剪贴板。</source>
+        <target>自動狩獵自定義列表已導出到剪貼板。</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoHunt.PresetImportFailed" xml:space="preserve">
         <source>剪贴板中没有有效的自动狩猎配置</source>
         <target>剪貼板中沒有有效的自動狩獵配置</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.PresetImportSuccess" xml:space="preserve">
+        <source>已从剪贴板导入自动狩猎自定义列表。</source>
+        <target>已從剪貼板導入自動狩獵自定義列表。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ProgressColumn" xml:space="preserve">
         <source>进度</source>
@@ -6193,20 +6205,20 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>勾選掃描資料片；點擊資料片名稱查看記錄。每個服務器、地圖與分線中的同一種狩獵怪分別計數；全部資料片只匯總已勾選版本。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanExportFailed" xml:space="preserve">
-        <source>导出失败，狩猎怪信息未写入剪切板。</source>
-        <target>導出失敗，狩獵怪信息未寫入剪切板。</target>
+        <source>导出失败，狩猎怪信息未写入剪贴板。</source>
+        <target>導出失敗，狩獵怪信息未寫入剪貼板。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanExportSuccess" xml:space="preserve">
-        <source>狩猎怪信息已复制到剪切板。</source>
-        <target>狩獵怪信息已復制到剪切板。</target>
+        <source>狩猎怪信息已复制到剪贴板。</source>
+        <target>狩獵怪信息已復制到剪貼板。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanHPHelp" xml:space="preserve">
         <source>血量为最近目击值，状态、坐标非实时，-- 表示未知。</source>
         <target>血量為最近目擊值，狀態、坐標非實時，-- 表示未知。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanImportFailed" xml:space="preserve">
-        <source>导入失败，未导入任何信息；请检查剪切板内容与配置保存权限。</source>
-        <target>導入失敗，未導入任何信息；請檢查剪切板內容與配置保存權限。</target>
+        <source>导入失败，未导入任何信息；请检查剪贴板内容与配置保存权限。</source>
+        <target>導入失敗，未導入任何信息；請檢查剪貼板內容與配置保存權限。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanImportSuccess" xml:space="preserve">
         <source>狩猎怪信息已导入。</source>
@@ -7147,8 +7159,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>位置</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.PositionUnavailable" xml:space="preserve">
-        <source>无法确定高度，请靠近目标区域后重试。</source>
-        <target>無法確定高度，請靠近目標區域后重試。</target>
+        <source>无法获取目标位置坐标，请靠近目标区域后重试。</source>
+        <target>無法獲取目標位置坐標，請靠近目標區域后重試。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.RareMaterial" xml:space="preserve">
         <source>稀有素材</source>
@@ -7159,8 +7171,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>提醒</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.ReminderMessage" xml:space="preserve">
-        <source>无人岛 {0} 已出现 持续{1}</source>
-        <target>無人島 {0} 已出現 持續{1}</target>
+        <source>无人岛动物「{0}」已出现，持续 {1}。</source>
+        <target>無人島動物「{0}」已出現，持續 {1}。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.ScheduleUnavailable" xml:space="preserve">
         <source>暂无法预测</source>
@@ -7355,8 +7367,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>托管飼料</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Husbandry.InsufficientStock" xml:space="preserve">
-        <source>饲料或种子不足。</source>
-        <target>飼料或種子不足。</target>
+        <source>可用种子不足，无法继续播种。</source>
+        <target>可用種子不足，無法繼續播種。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Husbandry.Interrupted" xml:space="preserve">
         <source>操作已停止。</source>
@@ -9219,16 +9231,16 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>物品 ID</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.PriceProtectionKept" xml:space="preserve">
-        <source>已触发价格保护，物品保留在背包中。</source>
-        <target>已觸發價格保護，物品保留在背包中。</target>
+        <source>「{0}」触发价格保护，已保留在背包中，未上架。</source>
+        <target>「{0}」觸發價格保護，已保留在背包中，未上架。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.PriceProtectionReturned" xml:space="preserve">
-        <source>已触发自动回收，物品已收回背包。</source>
-        <target>已觸發自動回收，物品已收回背包。</target>
+        <source>「{0}」触发价格保护，已下架并收回背包。</source>
+        <target>「{0}」觸發價格保護，已下架并收回背包。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.PriceProtectionStopped" xml:space="preserve">
-        <source>物品回收未完成，请检查背包空间和游戏提示，物品未自动压价。</source>
-        <target>物品回收未完成，請檢查背包空間和游戲提示，物品未自動壓價。</target>
+        <source>「{0}」自动收回未完成，请检查背包空间和游戏提示；本次未自动压价。</source>
+        <target>「{0}」自動收回未完成，請檢查背包空間和游戲提示；本次未自動壓價。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.PrintPriceChanges" xml:space="preserve">
         <source>聊天框输出改价过程</source>
@@ -11713,8 +11725,8 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>方案包含當前角色尚未捕獲的魔獸。</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.ProgressSyncRequired" xml:space="preserve">
-        <source>首次使用，前往斗兽奇奕NPC所在位置进行一次数据同步</source>
-        <target>首次使用，前往斗獸奇奕NPC所在位置進行一次數據同步</target>
+        <source>首次使用请先前往「斗兽奇弈」NPC 附近完成一次数据同步。</source>
+        <target>首次使用請先前往「斗獸奇弈」NPC 附近完成一次數據同步。</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.RandomMirage" xml:space="preserve">
         <source>随机变种</source>
@@ -12991,8 +13003,8 @@ DOT/HOT 效果平均每 {0:F1} 點提高 0.1%。</target>
         <target>導入失敗：{0}</target>
       </trans-unit>
       <trans-unit id="Feature.BetterGlamourManagement.Imported" xml:space="preserve">
-        <source>已导入新条目：{0}</source>
-        <target>已導入新條目：{0}</target>
+        <source>已导入幻化方案：{0}</source>
+        <target>已導入幻化方案：{0}</target>
       </trans-unit>
       <trans-unit id="Feature.BetterGlamourManagement.ItemClickHint" xml:space="preserve">
         <source>左键选择装备，右键清除装备，Ctrl + 右键撤回此栏位的上一次装备改动。</source>
@@ -13123,8 +13135,8 @@ DOT/HOT 效果平均每 {0:F1} 點提高 0.1%。</target>
         <target>投影臺方案 {0}</target>
       </trans-unit>
       <trans-unit id="Feature.BetterGlamourManagement.PlateExport.Empty" xml:space="preserve">
-        <source>当前投影模板没有可导出的已保存外观。</source>
-        <target>當前投影模板沒有可導出的已保存外觀。</target>
+        <source>当前投影模板没有可导入的已保存外观。</source>
+        <target>當前投影模板沒有可導入的已保存外觀。</target>
       </trans-unit>
       <trans-unit id="Feature.BetterGlamourManagement.PlateExport.Failed" xml:space="preserve">
         <source>投影台方案导入失败：{0}</source>
@@ -14663,8 +14675,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>彈窗提醒</target>
       </trans-unit>
       <trans-unit id="Feature.DuplicateStatusPrevention.Prevented" xml:space="preserve">
-        <source>{0} 存在相同Buff</source>
-        <target>{0} 存在相同Buff</target>
+        <source>已存在相同状态，已阻止施放「{0}」。</source>
+        <target>已存在相同狀態，已阻止施放「{0}」。</target>
       </trans-unit>
       <trans-unit id="Feature.DuplicateStatusPrevention.StatusTooltip" xml:space="preserve">
         <source>{0}
@@ -14785,8 +14797,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>停止</target>
       </trans-unit>
       <trans-unit id="Feature.Equipment.Unavailable" xml:space="preserve">
-        <source>当前无法执行，请检查角色状态及模块可用性。</source>
-        <target>當前無法執行，請檢查角色狀態及模塊可用性。</target>
+        <source>当前无法执行「{0}」，请确认已脱战、未在施法或过图中且模块已开启。</source>
+        <target>當前無法執行「{0}」，請確認已脫戰、未在施法或過圖中且模塊已開啟。</target>
       </trans-unit>
       <trans-unit id="Feature.EquipmentRepairNoAnimation.DisableWhenPlayersAround" xml:space="preserve">
         <source>周围有玩家时禁用</source>
@@ -15221,6 +15233,10 @@ Mount（坐騎）、Retainer（雇員）等。</target>
       <trans-unit id="Feature.FoodReminder.DefaultPartyMessage" xml:space="preserve">
         <source>吃一下食物！</source>
         <target>吃一下食物！</target>
+      </trans-unit>
+      <trans-unit id="Feature.FoodReminder.ExpiringFood" xml:space="preserve">
+        <source>食物即将到期（剩余 {0}）</source>
+        <target>食物即將到期（剩余 {0}）</target>
       </trans-unit>
       <trans-unit id="Feature.FoodReminder.MissingFood" xml:space="preserve">
         <source>未使用食物</source>
@@ -16497,8 +16513,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
 預計剩余：{1}</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.RemainingMessage" xml:space="preserve">
-        <source>{0} 预计 {1} 后和你说拜拜！</source>
-        <target>{0} 預計 {1} 后和你說拜拜！</target>
+        <source>{0}预计将在 {1} 后自动拆除，请及时进入房屋刷新计时。</source>
+        <target>{0}預計將在 {1} 后自動拆除，請及時進入房屋刷新計時。</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.Title" xml:space="preserve">
         <source>房屋到期提醒</source>
@@ -16715,8 +16731,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>購買限制</target>
       </trans-unit>
       <trans-unit id="Feature.HousingSales.SaleNotification" xml:space="preserve">
-        <source>{0}售卖中！！</source>
-        <target>{0}售賣中！！</target>
+        <source>{0} 正在出售中，可前往门牌查看。</source>
+        <target>{0} 正在出售中，可前往門牌查看。</target>
       </trans-unit>
       <trans-unit id="Feature.HousingSales.SaleNotificationTitle" xml:space="preserve">
         <source>售房查询</source>
@@ -20837,16 +20853,16 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>無法啟動 OBS 錄制，請確認 OBS 已啟動、WebSocket 地址正確，且身份驗證配置有效。</target>
       </trans-unit>
       <trans-unit id="Feature.ObsAutoRecording.Started" xml:space="preserve">
-        <source>开启录制</source>
-        <target>開啟錄制</target>
+        <source>已开始 OBS 录制。</source>
+        <target>已開始 OBS 錄制。</target>
       </trans-unit>
       <trans-unit id="Feature.ObsAutoRecording.StopFailed" xml:space="preserve">
         <source>团灭后无法停止 OBS 录制，请在 OBS 中手动停止并保存。</source>
         <target>團滅后無法停止 OBS 錄制，請在 OBS 中手動停止并保存。</target>
       </trans-unit>
       <trans-unit id="Feature.ObsAutoRecording.Stopped" xml:space="preserve">
-        <source>关闭录制</source>
-        <target>關閉錄制</target>
+        <source>已停止 OBS 录制。</source>
+        <target>已停止 OBS 錄制。</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.APIToken.Create" xml:space="preserve">
         <source>生成令牌</source>
@@ -27461,12 +27477,12 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>[確認]</target>
       </trans-unit>
       <trans-unit id="Monitor.Ledger.Alert.Expense" xml:space="preserve">
-        <source>物品预警 {0} 支出 {1}</source>
-        <target>物品預警 {0} 支出 {1}</target>
+        <source>收支提醒 {0} 支出 {1}</source>
+        <target>收支提醒 {0} 支出 {1}</target>
       </trans-unit>
       <trans-unit id="Monitor.Ledger.Alert.Income" xml:space="preserve">
-        <source>物品预警 {0} 收入 {1}</source>
-        <target>物品預警 {0} 收入 {1}</target>
+        <source>收支提醒 {0} 收入 {1}</source>
+        <target>收支提醒 {0} 收入 {1}</target>
       </trans-unit>
       <trans-unit id="Monitor.Ledger.Alerts.Confirmed" xml:space="preserve">
         <source>已确认</source>
@@ -28447,8 +28463,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>[已延期]</target>
       </trans-unit>
       <trans-unit id="Monitor.Warning.SnoozedMessage" xml:space="preserve">
-        <source>已延期，将在 {0} 后恢复提醒。</source>
-        <target>已延期，將在 {0} 后恢復提醒。</target>
+        <source>「{0}」预警已延迟，将在 {1} 后恢复提醒。</source>
+        <target>「{0}」預警已延遲，將在 {1} 后恢復提醒。</target>
       </trans-unit>
       <trans-unit id="Monitor.WarningSnoozeSeconds" xml:space="preserve">
         <source>延迟提醒</source>
@@ -30215,8 +30231,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>可獲得</target>
       </trans-unit>
       <trans-unit id="Status.PrivateProviderUnavailable" xml:space="preserve">
-        <source>云模块未下发</source>
-        <target>云模塊未下發</target>
+        <source>云端模块尚未加载，请检查验证状态后重试。</source>
+        <target>云端模塊尚未加載，請檢查驗證狀態后重試。</target>
       </trans-unit>
       <trans-unit id="Status.Purchasable" xml:space="preserve">
         <source>可购买</source>
@@ -30325,8 +30341,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>導入將超出記錄保留上限，已取消導入。</target>
       </trans-unit>
       <trans-unit id="Transfer.OpenLinkFailed" xml:space="preserve">
-        <source>信息已复制到剪切板，但未能打开链接，请手动打开。</source>
-        <target>信息已復制到剪切板，但未能打開鏈接，請手動打開。</target>
+        <source>信息已复制到剪贴板，但未能打开链接，请手动打开。</source>
+        <target>信息已復制到剪貼板，但未能打開鏈接，請手動打開。</target>
       </trans-unit>
       <trans-unit id="TreasureMapDescription" xml:space="preserve">
         <source>自动购买、收纳并解读藏宝图，部分藏宝图已支持全自动挖宝。</source>

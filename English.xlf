@@ -194,9 +194,13 @@
         <source>自动使用未收录物品</source>
         <target>Auto Use Unregistered Items</target>
       </trans-unit>
+      <trans-unit id="Automation.InterruptTitle" xml:space="preserve">
+        <source>自动化操作</source>
+        <target>Automation</target>
+      </trans-unit>
       <trans-unit id="Automation.Interrupted" xml:space="preserve">
-        <source>已打断当前操作</source>
-        <target>Current operation interrupted</target>
+        <source>已打断当前自动操作、寻路或传送任务。</source>
+        <target>Interrupted active automation, navigation, or teleport tasks.</target>
       </trans-unit>
       <trans-unit id="BackgroundChatReminderDescription" xml:space="preserve">
         <source>FFXIV 窗口在后台时，收到指定频道消息让任务栏闪烁。</source>
@@ -1723,8 +1727,8 @@ Stages marked "(One-time)": the quantity required once for the entire series, ra
         <target>Command for module {0} failed. Check the plugin log.</target>
       </trans-unit>
       <trans-unit id="Command.Module.Disabled" xml:space="preserve">
-        <source>模块 {0} 尚未开启，请先使用 /omni on &lt;模块名称&gt; 开启。</source>
-        <target>Module {0} is disabled. Enable it with /omni on &lt;module name&gt; first.</target>
+        <source>模块「{0}」尚未开启，请先使用 /omni on {0} 开启。</source>
+        <target>Module "{0}" is disabled. Enable it with /omni on {0} first.</target>
       </trans-unit>
       <trans-unit id="Command.Module.NameParameter" xml:space="preserve">
         <source>&lt;模块名称&gt;</source>
@@ -2135,8 +2139,8 @@ Stages marked "(One-time)": the quantity required once for the entire series, ra
         <target>/omni speed &lt;speed multiplier&gt;</target>
       </trans-unit>
       <trans-unit id="Command.speed.Applied" xml:space="preserve">
-        <source>已设置临时移速倍率，切换区域时清除。</source>
-        <target>Temporary movement speed multiplier set. It will clear when changing areas.</target>
+        <source>已设置临时移速倍率为 {0}x，切换区域时清除。</source>
+        <target>Temporary movement speed multiplier set to {0}x. It will clear when changing areas.</target>
       </trans-unit>
       <trans-unit id="Command.speed.UsageHint" xml:space="preserve">
         <source>用法：{0}，例如：/omni speed 1.5；输入 0 清除临时移速。</source>
@@ -2163,8 +2167,8 @@ Stages marked "(One-time)": the quantity required once for the entire series, ra
         <target>/omni deepdungeon &lt;height offset&gt;</target>
       </trans-unit>
       <trans-unit id="Command.deepdungeon.Applied" xml:space="preserve">
-        <source>已设置临时高度偏移，切换区域时清除。</source>
-        <target>Temporary height offset set. It will clear when changing areas.</target>
+        <source>已设置临时高度偏移为 {0}，切换区域时清除。</source>
+        <target>Temporary height offset set to {0}. It will clear when changing areas.</target>
       </trans-unit>
       <trans-unit id="Command.deepdungeon.Cleared" xml:space="preserve">
         <source>已清除临时高度偏移。</source>
@@ -4111,8 +4115,8 @@ Mutually exclusive with Auto Purchase.</target>
         <target>Location</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.PositionUnavailable" xml:space="preserve">
-        <source>无法确定高度，请靠近目标区域后重试。</source>
-        <target>Unable to determine elevation. Move closer to the target area and try again.</target>
+        <source>无法获取目标位置坐标，请靠近目标区域后重试。</source>
+        <target>Unable to determine target coordinates. Move closer to the target area and try again.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.RareMaterial" xml:space="preserve">
         <source>稀有素材</source>
@@ -4123,8 +4127,8 @@ Mutually exclusive with Auto Purchase.</target>
         <target>Reminder</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.ReminderMessage" xml:space="preserve">
-        <source>无人岛 {0} 已出现 持续{1}</source>
-        <target>{0} has appeared on your island. Time left: {1}.</target>
+        <source>无人岛动物「{0}」已出现，持续 {1}。</source>
+        <target>Island animal "{0}" has appeared. Remaining duration: {1}.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Capture.ScheduleUnavailable" xml:space="preserve">
         <source>暂无法预测</source>
@@ -4319,8 +4323,8 @@ Mutually exclusive with Auto Purchase.</target>
         <target>Caretaker Feed</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Husbandry.InsufficientStock" xml:space="preserve">
-        <source>饲料或种子不足。</source>
-        <target>Insufficient feed or seeds.</target>
+        <source>可用种子不足，无法继续播种。</source>
+        <target>Not enough seeds available to continue planting.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIslandSanctuary.Husbandry.Interrupted" xml:space="preserve">
         <source>操作已停止。</source>
@@ -4847,16 +4851,16 @@ When automatic crystal listing is disabled, crystals on the market board partici
         <target>Item ID</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.PriceProtectionKept" xml:space="preserve">
-        <source>已触发价格保护，物品保留在背包中。</source>
-        <target>Price protection triggered. The item remains in inventory.</target>
+        <source>「{0}」触发价格保护，已保留在背包中，未上架。</source>
+        <target>Price protection triggered for "{0}". Kept in inventory and not listed.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.PriceProtectionReturned" xml:space="preserve">
-        <source>已触发自动回收，物品已收回背包。</source>
-        <target>Automatic retrieval triggered. The item was returned to inventory.</target>
+        <source>「{0}」触发价格保护，已下架并收回背包。</source>
+        <target>Price protection triggered for "{0}". Removed from sale and returned to inventory.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.PriceProtectionStopped" xml:space="preserve">
-        <source>物品回收未完成，请检查背包空间和游戏提示，物品未自动压价。</source>
-        <target>Item retrieval is incomplete. Check inventory space and the in-game message. The item was not automatically undercut.</target>
+        <source>「{0}」自动收回未完成，请检查背包空间和游戏提示；本次未自动压价。</source>
+        <target>Automatic retrieval for "{0}" did not finish. Check inventory space and the in-game message; automatic undercutting was skipped.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.PrintPriceChanges" xml:space="preserve">
         <source>聊天框输出改价过程</source>
@@ -5685,7 +5689,7 @@ Allowlist: show battle dialogue only on selected maps and hide it elsewhere.</ta
         <target>The preset contains familiars this character has not captured.</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.ProgressSyncRequired" xml:space="preserve">
-        <source>首次使用，前往斗兽奇奕NPC所在位置进行一次数据同步</source>
+        <source>首次使用请先前往「斗兽奇弈」NPC 附近完成一次数据同步。</source>
         <target>On first use, visit the Crucible of the Unbroken NPC to synchronize data once.</target>
       </trans-unit>
       <trans-unit id="Feature.Battlehorn.RandomMirage" xml:space="preserve">
@@ -6963,8 +6967,8 @@ On average, each {0:F1} points increases damage reduction by 0.1%.</target>
         <target>Import failed: {0}</target>
       </trans-unit>
       <trans-unit id="Feature.BetterGlamourManagement.Imported" xml:space="preserve">
-        <source>已导入新条目：{0}</source>
-        <target>Imported new entry: {0}</target>
+        <source>已导入幻化方案：{0}</source>
+        <target>Imported glamour preset: {0}</target>
       </trans-unit>
       <trans-unit id="Feature.BetterGlamourManagement.ItemClickHint" xml:space="preserve">
         <source>左键选择装备，右键清除装备，Ctrl + 右键撤回此栏位的上一次装备改动。</source>
@@ -7095,8 +7099,8 @@ On average, each {0:F1} points increases damage reduction by 0.1%.</target>
         <target>Glamour Plate {0}</target>
       </trans-unit>
       <trans-unit id="Feature.BetterGlamourManagement.PlateExport.Empty" xml:space="preserve">
-        <source>当前投影模板没有可导出的已保存外观。</source>
-        <target>The current glamour plate has no saved appearance to export.</target>
+        <source>当前投影模板没有可导入的已保存外观。</source>
+        <target>The current glamour plate has no saved appearance to import.</target>
       </trans-unit>
       <trans-unit id="Feature.BetterGlamourManagement.PlateExport.Failed" xml:space="preserve">
         <source>投影台方案导入失败：{0}</source>
@@ -8405,8 +8409,8 @@ Mount (mounts), Retainer (retainers), and others.</target>
         <target>Popup Alert</target>
       </trans-unit>
       <trans-unit id="Feature.DuplicateStatusPrevention.Prevented" xml:space="preserve">
-        <source>{0} 存在相同Buff</source>
-        <target>{0} already has an equivalent buff</target>
+        <source>已存在相同状态，已阻止施放「{0}」。</source>
+        <target>Equivalent status already active. Blocked "{0}".</target>
       </trans-unit>
       <trans-unit id="Feature.DuplicateStatusPrevention.StatusTooltip" xml:space="preserve">
         <source>{0}
@@ -8904,6 +8908,10 @@ Right-click: return to your Home World.</target>
         <source>吃一下食物！</source>
         <target>Please eat some food!</target>
       </trans-unit>
+      <trans-unit id="Feature.FoodReminder.ExpiringFood" xml:space="preserve">
+        <source>食物即将到期（剩余 {0}）</source>
+        <target>Food expiring soon ({0} remaining)</target>
+      </trans-unit>
       <trans-unit id="Feature.FoodReminder.MissingFood" xml:space="preserve">
         <source>未使用食物</source>
         <target>No food active</target>
@@ -9236,8 +9244,8 @@ Allowlist: enable food reminders only on selected maps.</target>
 Estimated remaining: {1}</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.RemainingMessage" xml:space="preserve">
-        <source>{0} 预计 {1} 后和你说拜拜！</source>
-        <target>{0} may be demolished in approximately {1}!</target>
+        <source>{0}预计将在 {1} 后自动拆除，请及时进入房屋刷新计时。</source>
+        <target>{0} is scheduled for automatic demolition in approximately {1}. Enter the estate to reset the timer.</target>
       </trans-unit>
       <trans-unit id="Feature.HouseExpirationReminder.Title" xml:space="preserve">
         <source>房屋到期提醒</source>
@@ -9454,8 +9462,8 @@ Reported winning number: {3}</target>
         <target>Purchase Restrictions</target>
       </trans-unit>
       <trans-unit id="Feature.HousingSales.SaleNotification" xml:space="preserve">
-        <source>{0}售卖中！！</source>
-        <target>{0} is available!</target>
+        <source>{0} 正在出售中，可前往门牌查看。</source>
+        <target>{0} is now on sale. Visit the placard to check details.</target>
       </trans-unit>
       <trans-unit id="Feature.HousingSales.SaleNotificationTitle" xml:space="preserve">
         <source>售房查询</source>
@@ -13134,16 +13142,16 @@ Gil shops, special exchanges, and company seal shops purchase automatically. Com
         <target>Unable to start OBS recording. Check that OBS is running, the WebSocket URL is correct, and authentication is configured properly.</target>
       </trans-unit>
       <trans-unit id="Feature.ObsAutoRecording.Started" xml:space="preserve">
-        <source>开启录制</source>
-        <target>Start Recording</target>
+        <source>已开始 OBS 录制。</source>
+        <target>OBS recording started.</target>
       </trans-unit>
       <trans-unit id="Feature.ObsAutoRecording.StopFailed" xml:space="preserve">
         <source>团灭后无法停止 OBS 录制，请在 OBS 中手动停止并保存。</source>
         <target>Unable to stop OBS recording after the wipe. Stop and save it manually in OBS.</target>
       </trans-unit>
       <trans-unit id="Feature.ObsAutoRecording.Stopped" xml:space="preserve">
-        <source>关闭录制</source>
-        <target>Stop Recording</target>
+        <source>已停止 OBS 录制。</source>
+        <target>OBS recording stopped.</target>
       </trans-unit>
       <trans-unit id="Feature.OmniWorldChat.APIToken.Create" xml:space="preserve">
         <source>生成令牌</source>
@@ -17442,12 +17450,12 @@ Delete: remove the item's monitoring reminder. Reset restores all presets.</targ
         <target>[Confirm]</target>
       </trans-unit>
       <trans-unit id="Monitor.Ledger.Alert.Expense" xml:space="preserve">
-        <source>物品预警 {0} 支出 {1}</source>
-        <target>Item alert: {0}, spent {1}</target>
+        <source>收支提醒 {0} 支出 {1}</source>
+        <target>Ledger alert: {0}, spent {1}</target>
       </trans-unit>
       <trans-unit id="Monitor.Ledger.Alert.Income" xml:space="preserve">
-        <source>物品预警 {0} 收入 {1}</source>
-        <target>Item alert: {0}, gained {1}</target>
+        <source>收支提醒 {0} 收入 {1}</source>
+        <target>Ledger alert: {0}, gained {1}</target>
       </trans-unit>
       <trans-unit id="Monitor.Ledger.Alerts.Confirmed" xml:space="preserve">
         <source>已确认</source>
@@ -18204,8 +18212,8 @@ Click Confirm to prevent repeated reminders.</target>
         <target>[Postponed]</target>
       </trans-unit>
       <trans-unit id="Monitor.Warning.SnoozedMessage" xml:space="preserve">
-        <source>已延期，将在 {0} 后恢复提醒。</source>
-        <target>Postponed. Reminders will resume in {0}.</target>
+        <source>「{0}」预警已延迟，将在 {1} 后恢复提醒。</source>
+        <target>Alerts for "{0}" snoozed. Reminders will resume in {1}.</target>
       </trans-unit>
       <trans-unit id="Monitor.Warning.SnoozeRemaining" xml:space="preserve">
         <source>延迟提醒剩余时间：{0}</source>
@@ -20138,8 +20146,8 @@ use the configured movement speed on floor 200 of the Palace of the Dead and flo
         <target>Obtainable</target>
       </trans-unit>
       <trans-unit id="Status.PrivateProviderUnavailable" xml:space="preserve">
-        <source>云模块未下发</source>
-        <target>Cloud module not delivered</target>
+        <source>云端模块尚未加载，请检查验证状态后重试。</source>
+        <target>Cloud modules are not loaded yet. Check your verification status and try again.</target>
       </trans-unit>
       <trans-unit id="Status.Purchasable" xml:space="preserve">
         <source>可购买</source>
@@ -23690,15 +23698,15 @@ Temporary movement speed is best used for solo unrestricted runs and is adjusted
         <target>Actions</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanExportFailed" xml:space="preserve">
-        <source>导出失败，狩猎怪信息未写入剪切板。</source>
+        <source>导出失败，狩猎怪信息未写入剪贴板。</source>
         <target>Export failed. Hunt mark information was not written to the clipboard.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanImportFailed" xml:space="preserve">
-        <source>导入失败，未导入任何信息；请检查剪切板内容与配置保存权限。</source>
+        <source>导入失败，未导入任何信息；请检查剪贴板内容与配置保存权限。</source>
         <target>Import failed. Nothing was imported. Check the clipboard contents and configuration save permissions.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanExportSuccess" xml:space="preserve">
-        <source>狩猎怪信息已复制到剪切板。</source>
+        <source>狩猎怪信息已复制到剪贴板。</source>
         <target>Hunt mark information was copied to the clipboard.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoHunt.ScanImportSuccess" xml:space="preserve">
@@ -24139,6 +24147,14 @@ Unknown instances use the known minimum count until more are discovered.</target
         <source>数量填0表示无限</source>
         <target>A quantity of 0 means unlimited</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoHunt.PresetExportSuccess" xml:space="preserve">
+        <source>自动狩猎自定义列表已导出到剪贴板。</source>
+        <target>Auto Hunt custom list exported to clipboard.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoHunt.PresetImportSuccess" xml:space="preserve">
+        <source>已从剪贴板导入自动狩猎自定义列表。</source>
+        <target>Auto Hunt custom list imported from clipboard.</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoHunt.PresetImportFailed" xml:space="preserve">
         <source>剪贴板中没有有效的自动狩猎配置</source>
         <target>The clipboard does not contain a valid Auto Hunt configuration</target>
@@ -24508,7 +24524,7 @@ Allowlist: Commend only in selected duties.</target>
         <target>Import would exceed the history limit. Import canceled.</target>
       </trans-unit>
       <trans-unit id="Transfer.OpenLinkFailed" xml:space="preserve">
-        <source>信息已复制到剪切板，但未能打开链接，请手动打开。</source>
+        <source>信息已复制到剪贴板，但未能打开链接，请手动打开。</source>
         <target>Information was copied to the clipboard, but the link could not be opened. Open it manually.</target>
       </trans-unit>
       <trans-unit id="Collection.Relic.Export.Succeeded" xml:space="preserve">
@@ -24646,8 +24662,8 @@ Prefer self-repair: try self-repair first; if unavailable (e.g. insufficient dar
         <target>Pending</target>
       </trans-unit>
       <trans-unit id="Feature.Equipment.Unavailable" xml:space="preserve">
-        <source>当前无法执行，请检查角色状态及模块可用性。</source>
-        <target>Cannot run right now. Check the character state and module availability.</target>
+        <source>当前无法执行「{0}」，请确认已脱战、未在施法或过图中且模块已开启。</source>
+        <target>Cannot run "{0}" right now. Make sure you are out of combat, not casting or changing areas, and the module is enabled.</target>
       </trans-unit>
       <trans-unit id="Feature.Equipment.State.Running" xml:space="preserve">
         <source>运行中</source>
