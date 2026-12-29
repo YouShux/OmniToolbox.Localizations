@@ -28862,152 +28862,84 @@ If the list is empty or the current character owns none of the listed mounts, th
         <target>DoT Refresh Reminder</target>
       </trans-unit>
       <trans-unit id="DotReminderDescription" xml:space="preserve">
-        <source>持续伤害临近结束或断档时，通过热键栏原生虚线高亮、时间轴图标浮层与提示音提醒补毒，并支持非当前目标监控与队友续毒监控。</source>
-        <target>Highlights hotbar actions with native marching ants, displays a priority-sorted native-icon timeline overlay, and plays sound alerts when DoTs are expiring or missing, including off-target enemies and optional party DoT monitoring.</target>
+        <source>持续伤害临近结束或断档时，通过热键栏高亮与时间轴浮层提醒补毒。</source>
+        <target>Alerts you via hotbar highlight and a timeline icon overlay when DoTs are expiring or missing.</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.MinTargetHP" xml:space="preserve">
-        <source>停报血量阈值</source>
+        <source>停报血量</source>
         <target>Stop Below HP</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.MinTargetHP.Help" xml:space="preserve">
-        <source>目标当前体力百分比低于此值时停止续毒提醒，设为 0% 则始终提醒。</source>
-        <target>Stops DoT refresh reminders when the target's HP percentage drops below this value. Set to 0% to always remind.</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.TrackOffTarget" xml:space="preserve">
-        <source>监控非当前目标</source>
-        <target>Track Off-Target Enemies</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.TrackOffTarget.Help" xml:space="preserve">
-        <source>同步追踪焦点目标、仇恨列表及本场已上毒的敌方目标；治疗选中队友或切换目标时仍会提醒首领续毒（不触发主热键栏高亮以免打错目标）。</source>
-        <target>Also tracks Focus Target, Enemy List targets, and enemies you applied DoTs to in this fight, keeping boss reminders active while targeting allies or swapping targets without hijacking primary hotbar highlights.</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.KeepHighlightAfterExpire" xml:space="preserve">
-        <source>断毒后保持提醒</source>
-        <target>Keep Reminding After Expiry</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.KeepHighlightAfterExpire.Help" xml:space="preserve">
-        <source>对本场战斗中已上过毒的目标，持续伤害归零后仍保持高亮与提醒，直至重新补上或脱离战斗。</source>
-        <target>Continues highlighting and alerting after your DoT expires on a target you previously applied it to during this combat.</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.RemindWhenMissing" xml:space="preserve">
-        <source>未上毒也直接提醒</source>
-        <target>Remind When Never Applied</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.RemindWhenMissing.Help" xml:space="preserve">
-        <source>进入战斗并面对存活敌对目标时，即便此前未对其上过毒也立即触发提醒。</source>
-        <target>Immediately reminds you in combat whenever a living hostile target does not yet have your DoT applied.</target>
+        <source>目标体力低于此百分比时停止提醒，设为 0% 则始终提醒。</source>
+        <target>Stops reminders when the target's HP drops below this percentage. Set to 0% to always remind.</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.HighlightHotbarAction" xml:space="preserve">
-        <source>热键栏原生虚线高亮</source>
-        <target>Native Hotbar Ants Highlight</target>
+        <source>热键栏虚线高亮</source>
+        <target>Hotbar Ants Highlight</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.HighlightHotbarAction.Help" xml:space="preserve">
-        <source>使用游戏原生虚线边框高亮需要补毒的技能，支持原生技能槽与 /ac 宏槽，自动适配贤者均衡两段变身、诗人伶牙俐齿与龙骑士连击链。</source>
-        <target>Uses the game's native dashed marching-ants border on the DoT action to press, supporting both native action slots and /ac macro slots, with automatic handling for Sage Eukrasia, Bard Iron Jaws, and Dragoon combo chains.</target>
+        <source>用游戏原生虚线框高亮待补毒技能（含 /ac 宏槽），自动适配贤者均衡、诗人伶牙俐齿与龙骑士连击。</source>
+        <target>Uses the native dashed border on DoT actions (including /ac macros), handling Sage Eukrasia, Bard Iron Jaws, and Dragoon combos.</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.ShowFloatingAlert" xml:space="preserve">
-        <source>时间轴图标提醒</source>
-        <target>Timeline Icon Overlay</target>
+      <trans-unit id="Feature.DotReminder.RemindWhenMissing" xml:space="preserve">
+        <source>未上毒也提醒</source>
+        <target>Remind When Missing</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.ShowFloatingAlert.Help" xml:space="preserve">
-        <source>使用游戏原生技能图标按剩余时间由急到缓排序显示，支持「详细」与「简洁」两种布局及补毒确认动画；可补足黑魔云砧等原生常亮技能的视觉盲区。</source>
-        <target>Displays native skill icons sorted from most urgent to longest remaining in Detailed or Compact layouts with refresh confirmation animations, covering actions whose native proc border stays permanently lit.</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.LayoutStyle" xml:space="preserve">
-        <source>布局样式</source>
-        <target>Layout</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.Layout.Detailed" xml:space="preserve">
-        <source>详细</source>
-        <target>Detailed</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.Layout.Compact" xml:space="preserve">
-        <source>简洁</source>
-        <target>Compact</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.CompactDirection" xml:space="preserve">
-        <source>简洁排列方向</source>
-        <target>Compact Direction</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.Direction.Horizontal" xml:space="preserve">
-        <source>横向</source>
-        <target>Horizontal</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.Direction.Vertical" xml:space="preserve">
-        <source>纵向</source>
-        <target>Vertical</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.DisplayMode" xml:space="preserve">
-        <source>显示时机</source>
-        <target>Visibility</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.DisplayMode.Always" xml:space="preserve">
-        <source>战斗中常驻排序</source>
-        <target>Always in Combat</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.DisplayMode.UrgentOnly" xml:space="preserve">
-        <source>仅临期/断毒显示</source>
-        <target>Expiring / Expired Only</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.PlayPreview" xml:space="preserve">
-        <source>播放预览</source>
-        <target>Play Preview</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.StopPreview" xml:space="preserve">
-        <source>停止预览</source>
-        <target>Stop Preview</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.LockFloatingAlert" xml:space="preserve">
-        <source>锁定浮层位置</source>
-        <target>Lock Position</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.LockFloatingAlert.Help" xml:space="preserve">
-        <source>取消勾选后直接显示可拖拽的动态预览，拖放到合适位置后重新勾选锁定即可保存。</source>
-        <target>Uncheck to display a draggable live preview overlay; drag it to your preferred position, then lock it again to save.</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.FloatingAlertScale" xml:space="preserve">
-        <source>浮层缩放</source>
-        <target>Overlay Scale</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.ResetPosition" xml:space="preserve">
-        <source>重置位置</source>
-        <target>Reset Pos</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.PlaySoundAlert" xml:space="preserve">
-        <source>原生音效提醒</source>
-        <target>Play Sound Effect</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.TestSound" xml:space="preserve">
-        <source>试听</source>
-        <target>Test</target>
+      <trans-unit id="Feature.DotReminder.RemindWhenMissing.Help" xml:space="preserve">
+        <source>进战面对存活敌方目标时，即便尚未上过毒也立即触发提醒。</source>
+        <target>Immediately reminds you in combat whenever a living hostile target does not yet have your DoT applied.</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.MonitorPartyDots" xml:space="preserve">
         <source>监控队友续毒</source>
         <target>Monitor Party DoTs</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.MonitorPartyDots.Help" xml:space="preserve">
-        <source>8 人及以下小队战斗中，在浮层下方以紧凑标签监控队友在主目标上的持续伤害状态（目标状态数接近上限、队友阵亡复活保护期或转火其他目标时自动避让，不触发热键栏高亮与音效）。</source>
-        <target>In parties of up to 8 players, shows compact status chips below the overlay for teammates' DoTs on the primary target. Automatically backs off near the 60-status cap, during post-revive grace, or when targeting adds, without triggering hotbar highlights or sound.</target>
+        <source>8 人及以下小队中，在浮层下方显示队友在主目标上临期或已断的持续伤害（自动避让状态上限、复活保护期与转火）。</source>
+        <target>In parties of up to 8, shows expiring or expired teammate DoTs on the primary target below the overlay, backing off near status cap, after revives, or on adds.</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.PartyMode.UrgentOnly" xml:space="preserve">
-        <source>仅临期/断毒</source>
+      <trans-unit id="Feature.DotReminder.OverlayStyle" xml:space="preserve">
+        <source>浮层</source>
+        <target>Overlay</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.OverlayStyle.Help" xml:space="preserve">
+        <source>按剩余时间由急到缓排序显示原生技能图标；自动兼顾焦点目标、仇恨列表与已上毒的非当前目标。</source>
+        <target>Displays native skill icons sorted by urgency, automatically tracking Focus Target, Enemy List, and off-target dotted enemies.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Style.Detailed" xml:space="preserve">
+        <source>详细</source>
+        <target>Detailed</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Style.CompactHorizontal" xml:space="preserve">
+        <source>简洁（横向）</source>
+        <target>Compact (Horiz)</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Style.CompactVertical" xml:space="preserve">
+        <source>简洁（纵向）</source>
+        <target>Compact (Vert)</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Style.Disabled" xml:space="preserve">
+        <source>关闭</source>
+        <target>Disabled</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.OnlyShowUrgent" xml:space="preserve">
+        <source>仅临期显示</source>
         <target>Urgent Only</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.PartyMode.Always" xml:space="preserve">
-        <source>常驻显示队友</source>
-        <target>Always Show Party</target>
+      <trans-unit id="Feature.DotReminder.OnlyShowUrgent.Help" xml:space="preserve">
+        <source>勾选后仅在临期或断毒时显示浮层；取消勾选则在战斗中按剩余时间常驻排序。</source>
+        <target>When checked, shows the overlay only when expiring or expired; otherwise stays sorted throughout combat.</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.PresetsHeader" xml:space="preserve">
-        <source>内置职业预设（已启用 {0}/{1}）</source>
-        <target>Built-in Job Presets ({0}/{1} Enabled)</target>
+      <trans-unit id="Feature.DotReminder.EditPreview" xml:space="preserve">
+        <source>预览与调整</source>
+        <target>Preview / Edit</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.CustomHeader" xml:space="preserve">
-        <source>自定义状态规则（{0}）</source>
-        <target>Custom Status Rules ({0})</target>
+      <trans-unit id="Feature.DotReminder.FinishPreview" xml:space="preserve">
+        <source>完成调整</source>
+        <target>Done Editing</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.Column.Enable" xml:space="preserve">
-        <source>启用</source>
-        <target>Enable</target>
+      <trans-unit id="Feature.DotReminder.ResetOverlay" xml:space="preserve">
+        <source>重置浮层</source>
+        <target>Reset Overlay</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.Column.Job" xml:space="preserve">
         <source>职业</source>
@@ -29046,7 +28978,7 @@ If the list is empty or the current character owns none of the listed mounts, th
         <target>Action ID</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.CustomJob" xml:space="preserve">
-        <source>限定职业</source>
+        <source>职业</source>
         <target>Job</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.AddRule" xml:space="preserve">
@@ -29073,17 +29005,13 @@ If the list is empty or the current character owns none of the listed mounts, th
         <source>已续</source>
         <target>Refreshed</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.Status.OffTarget" xml:space="preserve">
-        <source>转火</source>
-        <target>Off-Target</target>
-      </trans-unit>
       <trans-unit id="Feature.DotReminder.Badge.Focus" xml:space="preserve">
         <source>焦点</source>
         <target>Focus</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.Preview.DragShort" xml:space="preserve">
-        <source>拖动调整位置</source>
-        <target>Drag to move</target>
+        <source>拖动移动 · 右下角调尺寸</source>
+        <target>Drag to move · Corner to resize</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Category.System" xml:space="preserve">
         <source>系统</source>
@@ -31280,8 +31208,8 @@ Left-click view, right-click refresh</target>
         <target>Open the Waymark Manager window</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.OpenWindow" xml:space="preserve">
-        <source>打开场景标记管理</source>
-        <target>Open Waymark Manager</target>
+        <source>场景标记管理</source>
+        <target>Waymark Manager</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Setting.AutoPlace" xml:space="preserve">
         <source>启用自动标点</source>
@@ -31367,10 +31295,6 @@ Left-click view, right-click refresh</target>
         <source>全部预设</source>
         <target>All Presets</target>
       </trans-unit>
-      <trans-unit id="Feature.WaymarkManager.Tab.Current" xml:space="preserve">
-        <source>当前副本</source>
-        <target>Current Duty</target>
-      </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Tab.Seen" xml:space="preserve">
         <source>最近见过</source>
         <target>Recently Seen</target>
@@ -31432,8 +31356,8 @@ Left-click view, right-click refresh</target>
         <target>Save</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Action.PickPlayerPosition" xml:space="preserve">
-        <source>拾取当前角色位置</source>
-        <target>Use current player position</target>
+        <source>标记当前角色位置</source>
+        <target>Mark current player position</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Toolbar.Help" xml:space="preserve">
         <source>支持导入导出 Omni JSON 与自动标点 XML；按住 Ctrl + Shift 可启用“清空场地”。非预设区默认仅本地预览。</source>
@@ -31464,8 +31388,8 @@ Left-click view, right-click refresh</target>
         <target>No matching presets. Click New, Collect, or Import above.</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.EmptyCurrentZone" xml:space="preserve">
-        <source>当前副本暂无标点预设，可点击下方“新建预设”自行编写或点上方“导入”；队友放点后也会自动收录到“最近见过”。</source>
-        <target>No presets for this duty yet. Click New below to author one, Import above, or let party markers auto-capture into Recently Seen.</target>
+        <source>当前副本暂无标点预设，可点击右上角“新建预设”自行编写或点击“导入”；队友放点后也会自动收录至“最近见过”。</source>
+        <target>No presets for this duty yet. Click New or Import at the top right; party waymarks also auto-capture into Recently Seen.</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.EmptySeen" xml:space="preserve">
         <source>暂无自动捕获的标点记录。</source>
@@ -31490,14 +31414,6 @@ Left-click view, right-click refresh</target>
       <trans-unit id="Feature.WaymarkManager.UnnamedPreset" xml:space="preserve">
         <source>未命名预设</source>
         <target>Unnamed Preset</target>
-      </trans-unit>
-      <trans-unit id="Feature.WaymarkManager.AutoScheme.Label" xml:space="preserve">
-        <source>自动方案</source>
-        <target>Auto Scheme</target>
-      </trans-unit>
-      <trans-unit id="Feature.WaymarkManager.AutoScheme.None" xml:space="preserve">
-        <source>本副本不自动标点</source>
-        <target>Do not auto-place</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.AutoScheme.CurrentActive" xml:space="preserve">
         <source>当前自动标点方案</source>
@@ -31539,25 +31455,17 @@ Left-click view, right-click refresh</target>
         <source>依次点击两个点位徽标可快速互换坐标；点击行尾按钮可将当前角色位置填入该点。数值编辑结束失焦后自动保存。</source>
         <target>Click two marker badges to swap them, or use the crosshair button to fill your current position. Edits save on blur.</target>
       </trans-unit>
-      <trans-unit id="Feature.WaymarkManager.ArenaHoverHint" xml:space="preserve">
-        <source>悬停点位或坐标行联动高亮</source>
-        <target>Hover a marker or row to highlight</target>
-      </trans-unit>
-      <trans-unit id="Feature.WaymarkManager.ActiveCount" xml:space="preserve">
-        <source>已启用 {0}/{1}</source>
-        <target>Active {0}/{1}</target>
-      </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Column.Active" xml:space="preserve">
-        <source>启</source>
-        <target>On</target>
+        <source>启用</source>
+        <target>Enable</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Column.Slot" xml:space="preserve">
-        <source>点</source>
-        <target>ID</target>
+        <source>标点</source>
+        <target>Marker</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Column.Pick" xml:space="preserve">
-        <source>位</source>
-        <target>Pos</target>
+        <source>标记</source>
+        <target>Mark</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Rule.Enable" xml:space="preserve">
         <source>启用消息触发</source>
@@ -31619,9 +31527,17 @@ Left-click view, right-click refresh</target>
         <source>该原生槽位为空，可点击左侧其他存档预览点位，或点击“写入此格”保存当前选中的预设。</source>
         <target>This native slot is empty. Select another slot on the left to preview, or click Write Here to store the active preset.</target>
       </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.Title" xml:space="preserve">
+        <source>导入场景标记预设</source>
+        <target>Import Waymark Presets</target>
+      </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Import.Prompt" xml:space="preserve">
-        <source>粘贴 Omni JSON 或 Triggernometry 自动标点 XML，或从本地文件导入：</source>
-        <target>Paste Omni JSON or Triggernometry XML below, or import from a local file:</target>
+        <source>粘贴标点内容，或从本地文件直接导入：</source>
+        <target>Paste waymark data below or import from a local file:</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.Formats" xml:space="preserve">
+        <source>支持格式：① 场景标记 JSON（本模块导出文件 / 单条预设 / A~Four 标点 JSON）；② ACT / Triggernometry 自动标点 XML。</source>
+        <target>Supported formats: 1) Waymark JSON (Omni export pack, single preset, or standard A–Four JSON); 2) ACT / Triggernometry auto-waymark XML.</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Import.EnableTriggers" xml:space="preserve">
         <source>导入后立即启用其中的消息触发规则</source>
@@ -31660,28 +31576,24 @@ Left-click view, right-click refresh</target>
         <target>Import file exceeds the size limit.</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Category.All" xml:space="preserve">
-        <source>全部分类</source>
-        <target>All Categories</target>
+        <source>全部</source>
+        <target>All</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Category.Ultimate" xml:space="preserve">
         <source>绝境战</source>
         <target>Ultimate</target>
       </trans-unit>
-      <trans-unit id="Feature.WaymarkManager.Category.Savage" xml:space="preserve">
-        <source>零式</source>
-        <target>Savage</target>
+      <trans-unit id="Feature.WaymarkManager.Category.Raid" xml:space="preserve">
+        <source>大型</source>
+        <target>Raid</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Category.Extreme" xml:space="preserve">
-        <source>讨伐歼殛战</source>
-        <target>Extreme</target>
+        <source>讨伐</source>
+        <target>Trial</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Category.Criterion" xml:space="preserve">
-        <source>异闻迷宫</source>
+        <source>异闻</source>
         <target>Criterion</target>
-      </trans-unit>
-      <trans-unit id="Feature.WaymarkManager.Category.Raid" xml:space="preserve">
-        <source>大型副本</source>
-        <target>Raid</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Category.Other" xml:space="preserve">
         <source>其他</source>

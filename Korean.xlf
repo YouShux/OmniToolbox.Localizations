@@ -28862,152 +28862,84 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>도트 갱신 알림</target>
       </trans-unit>
       <trans-unit id="DotReminderDescription" xml:space="preserve">
-        <source>持续伤害临近结束或断档时，通过热键栏原生虚线高亮、时间轴图标浮层与提示音提醒补毒，并支持非当前目标监控与队友续毒监控。</source>
-        <target>도트가 만료 직전이거나 끊어졌을 때 단축바 점선 강조, 타임라인 순 아이콘 오버레이 및 효과음으로 갱신을 알리며 비대상 적과 파티원 도트 감시도 지원합니다.</target>
+        <source>持续伤害临近结束或断档时，通过热键栏高亮与时间轴浮层提醒补毒。</source>
+        <target>도트 만료 임박 또는 끊김 시 단축바 강조와 타임라인 오버레이로 갱신을 알립니다.</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.MinTargetHP" xml:space="preserve">
-        <source>停报血量阈值</source>
-        <target>알림 중단 HP 비율</target>
+        <source>停报血量</source>
+        <target>중단 HP 비율</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.MinTargetHP.Help" xml:space="preserve">
-        <source>目标当前体力百分比低于此值时停止续毒提醒，设为 0% 则始终提醒。</source>
+        <source>目标体力低于此百分比时停止提醒，设为 0% 则始终提醒。</source>
         <target>대상의 HP 비율이 이 값 미만이면 알림을 중단합니다. 0%로 설정하면 항상 알립니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.TrackOffTarget" xml:space="preserve">
-        <source>监控非当前目标</source>
-        <target>비대상 적도 감시</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.TrackOffTarget.Help" xml:space="preserve">
-        <source>同步追踪焦点目标、仇恨列表及本场已上毒的敌方目标；治疗选中队友或切换目标时仍会提醒首领续毒（不触发主热键栏高亮以免打错目标）。</source>
-        <target>주시 대상, 적 목록 및 이번 전투에서 도트를 부여한 적을 함께 추적합니다. 아군 회복 중이나 대상 전환 중에도 보스 갱신을 알립니다(오조작 방지를 위해 단축바 강조는 주 대상만 적용).</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.KeepHighlightAfterExpire" xml:space="preserve">
-        <source>断毒后保持提醒</source>
-        <target>만료 후에도 알림 유지</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.KeepHighlightAfterExpire.Help" xml:space="preserve">
-        <source>对本场战斗中已上过毒的目标，持续伤害归零后仍保持高亮与提醒，直至重新补上或脱离战斗。</source>
-        <target>이번 전투에서 도트를 부여했던 대상의 도트가 끝난 뒤에도 다시 부여하거나 전투가 끝날 때까지 강조를 유지합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.RemindWhenMissing" xml:space="preserve">
-        <source>未上毒也直接提醒</source>
-        <target>미부여 대상도 알림</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.RemindWhenMissing.Help" xml:space="preserve">
-        <source>进入战斗并面对存活敌对目标时，即便此前未对其上过毒也立即触发提醒。</source>
-        <target>전투 중 살아 있는 적대 대상과 교전할 때 아직 도트를 부여하지 않았어도 즉시 알립니다.</target>
-      </trans-unit>
       <trans-unit id="Feature.DotReminder.HighlightHotbarAction" xml:space="preserve">
-        <source>热键栏原生虚线高亮</source>
-        <target>단축바 기본 점선 강조</target>
+        <source>热键栏虚线高亮</source>
+        <target>단축바 점선 강조</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.HighlightHotbarAction.Help" xml:space="preserve">
-        <source>使用游戏原生虚线边框高亮需要补毒的技能，支持原生技能槽与 /ac 宏槽，自动适配贤者均衡两段变身、诗人伶牙俐齿与龙骑士连击链。</source>
-        <target>게임 기본 점선 테두리로 갱신 기술을 강조합니다. 일반 기술 슬롯과 /ac 매크로 슬롯을 모두 지원하며 현자 에우크라시아 변환, 음유시인 철의 턱, 용기사 콤보에 자동 대응합니다.</target>
+        <source>用游戏原生虚线框高亮待补毒技能（含 /ac 宏槽），自动适配贤者均衡、诗人伶牙俐齿与龙骑士连击。</source>
+        <target>게임 기본 점선 테두리로 갱신 기술(/ac 매크로 포함)을 강조하며 현자 에우크라시아, 음유시인 철의 턱, 용기사 콤보에 자동 대응합니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.ShowFloatingAlert" xml:space="preserve">
-        <source>时间轴图标提醒</source>
-        <target>타임라인 아이콘 알림</target>
+      <trans-unit id="Feature.DotReminder.RemindWhenMissing" xml:space="preserve">
+        <source>未上毒也提醒</source>
+        <target>미부여도 알림</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.ShowFloatingAlert.Help" xml:space="preserve">
-        <source>使用游戏原生技能图标按剩余时间由急到缓排序显示，支持「详细」与「简洁」两种布局及补毒确认动画；可补足黑魔云砧等原生常亮技能的视觉盲区。</source>
-        <target>게임 기본 기술 아이콘을 남은 시간 순으로 정렬해 '상세' 및 '간결' 레이아웃과 갱신 확인 애니메이션으로 표시합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.LayoutStyle" xml:space="preserve">
-        <source>布局样式</source>
-        <target>레이아웃</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.Layout.Detailed" xml:space="preserve">
-        <source>详细</source>
-        <target>상세</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.Layout.Compact" xml:space="preserve">
-        <source>简洁</source>
-        <target>간결</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.CompactDirection" xml:space="preserve">
-        <source>简洁排列方向</source>
-        <target>간결 정렬 방향</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.Direction.Horizontal" xml:space="preserve">
-        <source>横向</source>
-        <target>가로</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.Direction.Vertical" xml:space="preserve">
-        <source>纵向</source>
-        <target>세로</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.DisplayMode" xml:space="preserve">
-        <source>显示时机</source>
-        <target>표시 조건</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.DisplayMode.Always" xml:space="preserve">
-        <source>战斗中常驻排序</source>
-        <target>전투 중 상시 정렬</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.DisplayMode.UrgentOnly" xml:space="preserve">
-        <source>仅临期/断毒显示</source>
-        <target>만료 임박/끊김만 표시</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.PlayPreview" xml:space="preserve">
-        <source>播放预览</source>
-        <target>미리보기 재생</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.StopPreview" xml:space="preserve">
-        <source>停止预览</source>
-        <target>미리보기 중지</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.LockFloatingAlert" xml:space="preserve">
-        <source>锁定浮层位置</source>
-        <target>위치 잠금</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.LockFloatingAlert.Help" xml:space="preserve">
-        <source>取消勾选后直接显示可拖拽的动态预览，拖放到合适位置后重新勾选锁定即可保存。</source>
-        <target>체크를 해제하면 드래그 가능한 동적 미리보기가 표시됩니다. 원하는 위치로 옮긴 뒤 다시 잠그면 저장됩니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.FloatingAlertScale" xml:space="preserve">
-        <source>浮层缩放</source>
-        <target>알림 크기</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.ResetPosition" xml:space="preserve">
-        <source>重置位置</source>
-        <target>위치 초기화</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.PlaySoundAlert" xml:space="preserve">
-        <source>原生音效提醒</source>
-        <target>효과음 알림</target>
-      </trans-unit>
-      <trans-unit id="Feature.DotReminder.TestSound" xml:space="preserve">
-        <source>试听</source>
-        <target>미리 듣기</target>
+      <trans-unit id="Feature.DotReminder.RemindWhenMissing.Help" xml:space="preserve">
+        <source>进战面对存活敌方目标时，即便尚未上过毒也立即触发提醒。</source>
+        <target>전투 중 살아 있는 적대 대상과 교전할 때 아직 도트를 부여하지 않았어도 즉시 알립니다.</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.MonitorPartyDots" xml:space="preserve">
         <source>监控队友续毒</source>
         <target>파티원 도트 감시</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.MonitorPartyDots.Help" xml:space="preserve">
-        <source>8 人及以下小队战斗中，在浮层下方以紧凑标签监控队友在主目标上的持续伤害状态（目标状态数接近上限、队友阵亡复活保护期或转火其他目标时自动避让，不触发热键栏高亮与音效）。</source>
-        <target>8인 이하 파티 전투에서 주 대상에 걸린 파티원의 도트를 하단에 간략히 표시합니다. 상태 수 한계 근접, 부활 보호 중 또는 다른 적 공격 시 자동으로 숨기며 단축바 강조와 효과음은 울리지 않습니다.</target>
+        <source>8 人及以下小队中，在浮层下方显示队友在主目标上临期或已断的持续伤害（自动避让状态上限、复活保护期与转火）。</source>
+        <target>8인 이하 파티에서 주 대상의 파티원 임박·만료 도트를 하단에 표시합니다(상태 한계, 부활 보호, 다른 대상 공격 시 자동 숨김).</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.PartyMode.UrgentOnly" xml:space="preserve">
-        <source>仅临期/断毒</source>
-        <target>만료 임박/끊김만</target>
+      <trans-unit id="Feature.DotReminder.OverlayStyle" xml:space="preserve">
+        <source>浮层</source>
+        <target>오버레이</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.PartyMode.Always" xml:space="preserve">
-        <source>常驻显示队友</source>
-        <target>파티원 상시 표시</target>
+      <trans-unit id="Feature.DotReminder.OverlayStyle.Help" xml:space="preserve">
+        <source>按剩余时间由急到缓排序显示原生技能图标；自动兼顾焦点目标、仇恨列表与已上毒的非当前目标。</source>
+        <target>남은 시간 순으로 기본 기술 아이콘을 표시하며 주시 대상, 적 목록 및 비대상 적의 도트도 자동 추적합니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.PresetsHeader" xml:space="preserve">
-        <source>内置职业预设（已启用 {0}/{1}）</source>
-        <target>기본 직업 프리셋 (활성 {0}/{1})</target>
+      <trans-unit id="Feature.DotReminder.Style.Detailed" xml:space="preserve">
+        <source>详细</source>
+        <target>상세</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.CustomHeader" xml:space="preserve">
-        <source>自定义状态规则（{0}）</source>
-        <target>사용자 지정 상태 규칙 ({0})</target>
+      <trans-unit id="Feature.DotReminder.Style.CompactHorizontal" xml:space="preserve">
+        <source>简洁（横向）</source>
+        <target>간결 (가로)</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.Column.Enable" xml:space="preserve">
-        <source>启用</source>
-        <target>사용</target>
+      <trans-unit id="Feature.DotReminder.Style.CompactVertical" xml:space="preserve">
+        <source>简洁（纵向）</source>
+        <target>간결 (세로)</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.Style.Disabled" xml:space="preserve">
+        <source>关闭</source>
+        <target>끄기</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.OnlyShowUrgent" xml:space="preserve">
+        <source>仅临期显示</source>
+        <target>임박 시만 표시</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.OnlyShowUrgent.Help" xml:space="preserve">
+        <source>勾选后仅在临期或断毒时显示浮层；取消勾选则在战斗中按剩余时间常驻排序。</source>
+        <target>체크 시 만료 임박 또는 끊김일 때만 표시하며, 해제 시 전투 중 남은 시간 순으로 상시 표시합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.EditPreview" xml:space="preserve">
+        <source>预览与调整</source>
+        <target>미리보기·조정</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.FinishPreview" xml:space="preserve">
+        <source>完成调整</source>
+        <target>조정 완료</target>
+      </trans-unit>
+      <trans-unit id="Feature.DotReminder.ResetOverlay" xml:space="preserve">
+        <source>重置浮层</source>
+        <target>오버레이 초기화</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.Column.Job" xml:space="preserve">
         <source>职业</source>
@@ -29046,8 +28978,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>기술 ID</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.CustomJob" xml:space="preserve">
-        <source>限定职业</source>
-        <target>직업 제한</target>
+        <source>职业</source>
+        <target>직업</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.AddRule" xml:space="preserve">
         <source>添加规则</source>
@@ -29073,17 +29005,13 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>已续</source>
         <target>갱신됨</target>
       </trans-unit>
-      <trans-unit id="Feature.DotReminder.Status.OffTarget" xml:space="preserve">
-        <source>转火</source>
-        <target>다른 대상</target>
-      </trans-unit>
       <trans-unit id="Feature.DotReminder.Badge.Focus" xml:space="preserve">
         <source>焦点</source>
         <target>주시</target>
       </trans-unit>
       <trans-unit id="Feature.DotReminder.Preview.DragShort" xml:space="preserve">
-        <source>拖动调整位置</source>
-        <target>드래그하여 이동</target>
+        <source>拖动移动 · 右下角调尺寸</source>
+        <target>드래그 이동 · 우측 하단 크기 조절</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Category.System" xml:space="preserve">
         <source>系统</source>
@@ -31280,8 +31208,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>필드 징표 관리 창 열기</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.OpenWindow" xml:space="preserve">
-        <source>打开场景标记管理</source>
-        <target>필드 징표 관리 열기</target>
+        <source>场景标记管理</source>
+        <target>필드 징표 관리</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Setting.AutoPlace" xml:space="preserve">
         <source>启用自动标点</source>
@@ -31367,10 +31295,6 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>全部预设</source>
         <target>전체 프리셋</target>
       </trans-unit>
-      <trans-unit id="Feature.WaymarkManager.Tab.Current" xml:space="preserve">
-        <source>当前副本</source>
-        <target>현재 임무</target>
-      </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Tab.Seen" xml:space="preserve">
         <source>最近见过</source>
         <target>최근 기록</target>
@@ -31432,8 +31356,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>저장</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Action.PickPlayerPosition" xml:space="preserve">
-        <source>拾取当前角色位置</source>
-        <target>현재 캐릭터 위치 사용</target>
+        <source>标记当前角色位置</source>
+        <target>현재 캐릭터 위치 표시</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Toolbar.Help" xml:space="preserve">
         <source>支持导入导出 Omni JSON 与自动标点 XML；按住 Ctrl + Shift 可启用“清空场地”。非预设区默认仅本地预览。</source>
@@ -31464,8 +31388,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>일치하는 프리셋이 없습니다. 상단의 새로 만들기, 수집 또는 가져오기를 사용하세요.</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.EmptyCurrentZone" xml:space="preserve">
-        <source>当前副本暂无标点预设，可点击下方“新建预设”自行编写或点上方“导入”；队友放点后也会自动收录到“最近见过”。</source>
-        <target>현재 임무에 저장된 프리셋이 없습니다. 아래 새로 만들기 또는 상단 가져오기를 이용하세요. 파티원 징표도 최근 기록에 자동 수집됩니다.</target>
+        <source>当前副本暂无标点预设，可点击右上角“新建预设”自行编写或点击“导入”；队友放点后也会自动收录至“最近见过”。</source>
+        <target>현재 임무에 저장된 프리셋이 없습니다. 우측 상단의 새로 만들기 또는 가져오기를 이용하세요. 파티원 징표도 최근 기록에 자동 수집됩니다.</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.EmptySeen" xml:space="preserve">
         <source>暂无自动捕获的标点记录。</source>
@@ -31490,14 +31414,6 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.WaymarkManager.UnnamedPreset" xml:space="preserve">
         <source>未命名预设</source>
         <target>이름 없는 프리셋</target>
-      </trans-unit>
-      <trans-unit id="Feature.WaymarkManager.AutoScheme.Label" xml:space="preserve">
-        <source>自动方案</source>
-        <target>자동 프리셋</target>
-      </trans-unit>
-      <trans-unit id="Feature.WaymarkManager.AutoScheme.None" xml:space="preserve">
-        <source>本副本不自动标点</source>
-        <target>자동 배치 안 함</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.AutoScheme.CurrentActive" xml:space="preserve">
         <source>当前自动标点方案</source>
@@ -31539,25 +31455,17 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>依次点击两个点位徽标可快速互换坐标；点击行尾按钮可将当前角色位置填入该点。数值编辑结束失焦后自动保存。</source>
         <target>두 징표 배지를 차례로 클릭해 좌표를 맞바꾸거나, 끝 버튼으로 현재 캐릭터 좌표를 채웁니다. 포커스 해제 시 자동 저장됩니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.WaymarkManager.ArenaHoverHint" xml:space="preserve">
-        <source>悬停点位或坐标行联动高亮</source>
-        <target>징표나 행에 마우스를 올리면 강조 표시</target>
-      </trans-unit>
-      <trans-unit id="Feature.WaymarkManager.ActiveCount" xml:space="preserve">
-        <source>已启用 {0}/{1}</source>
-        <target>활성 {0}/{1}</target>
-      </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Column.Active" xml:space="preserve">
-        <source>启</source>
-        <target>활성</target>
+        <source>启用</source>
+        <target>사용</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Column.Slot" xml:space="preserve">
-        <source>点</source>
+        <source>标点</source>
         <target>징표</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Column.Pick" xml:space="preserve">
-        <source>位</source>
-        <target>위치</target>
+        <source>标记</source>
+        <target>표시</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Rule.Enable" xml:space="preserve">
         <source>启用消息触发</source>
@@ -31619,9 +31527,17 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>该原生槽位为空，可点击左侧其他存档预览点位，或点击“写入此格”保存当前选中的预设。</source>
         <target>이 슬롯은 비어 있습니다. 왼쪽에서 다른 슬롯을 선택해 미리 보거나 "여기에 저장"으로 프리셋을 저장하세요.</target>
       </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.Title" xml:space="preserve">
+        <source>导入场景标记预设</source>
+        <target>필드 징표 프리셋 가져오기</target>
+      </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Import.Prompt" xml:space="preserve">
-        <source>粘贴 Omni JSON 或 Triggernometry 自动标点 XML，或从本地文件导入：</source>
-        <target>Omni JSON 또는 Triggernometry XML을 붙여넣거나 파일에서 가져오세요:</target>
+        <source>粘贴标点内容，或从本地文件直接导入：</source>
+        <target>징표 데이터를 붙여넣거나 로컬 파일에서 가져오세요:</target>
+      </trans-unit>
+      <trans-unit id="Feature.WaymarkManager.Import.Formats" xml:space="preserve">
+        <source>支持格式：① 场景标记 JSON（本模块导出文件 / 单条预设 / A~Four 标点 JSON）；② ACT / Triggernometry 自动标点 XML。</source>
+        <target>지원 형식: ① 징표 JSON (Omni 내보내기 파일 / 단일 프리셋 / A~Four 일반 JSON), ② ACT / Triggernometry 자동 징표 XML.</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Import.EnableTriggers" xml:space="preserve">
         <source>导入后立即启用其中的消息触发规则</source>
@@ -31660,28 +31576,24 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>파일 크기가 제한을 초과했습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Category.All" xml:space="preserve">
-        <source>全部分类</source>
-        <target>전체 분류</target>
+        <source>全部</source>
+        <target>전체</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Category.Ultimate" xml:space="preserve">
         <source>绝境战</source>
         <target>절</target>
       </trans-unit>
-      <trans-unit id="Feature.WaymarkManager.Category.Savage" xml:space="preserve">
-        <source>零式</source>
-        <target>영식</target>
+      <trans-unit id="Feature.WaymarkManager.Category.Raid" xml:space="preserve">
+        <source>大型</source>
+        <target>레이드</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Category.Extreme" xml:space="preserve">
-        <source>讨伐歼殛战</source>
-        <target>극 토벌전</target>
+        <source>讨伐</source>
+        <target>토벌전</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Category.Criterion" xml:space="preserve">
-        <source>异闻迷宫</source>
-        <target>이문 던전</target>
-      </trans-unit>
-      <trans-unit id="Feature.WaymarkManager.Category.Raid" xml:space="preserve">
-        <source>大型副本</source>
-        <target>레이드</target>
+        <source>异闻</source>
+        <target>이문</target>
       </trans-unit>
       <trans-unit id="Feature.WaymarkManager.Category.Other" xml:space="preserve">
         <source>其他</source>
