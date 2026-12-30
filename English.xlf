@@ -163,8 +163,8 @@
         <target>Auto Item Transfers</target>
       </trans-unit>
       <trans-unit id="AutoSwitchConfigurationDescription" xml:space="preserve">
-        <source>进入指定区域后切换职业，并按顺序启用或停用卫月合集、执行聊天指令。</source>
-        <target>Switch jobs on entering specified areas, then enable or disable Dalamud collections and execute chat commands in order.</target>
+        <source>进入指定区域后切换职业，并按顺序启用或停用卫月文件夹、执行聊天指令。</source>
+        <target>Switch jobs on entering specified areas, then enable or disable Dalamud folders and execute chat commands in order.</target>
       </trans-unit>
       <trans-unit id="AutoSwitchConfigurationTitle" xml:space="preserve">
         <source>自动切换配置</source>
@@ -5511,8 +5511,8 @@ When automatic crystal listing is disabled, crystals on the market board partici
         <target>Chocobo Saddlebag</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.ActionContent" xml:space="preserve">
-        <source>合集 / 指令</source>
-        <target>Collection / Command</target>
+        <source>文件夹 / 指令</source>
+        <target>Folder / Command</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.ActionType" xml:space="preserve">
         <source>类型</source>
@@ -5543,8 +5543,8 @@ When automatic crystal listing is disabled, crystals on the market board partici
         <target>Cancel Editing</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.CollectionUnavailable" xml:space="preserve">
-        <source>合集不可用</source>
-        <target>Collection Unavailable</target>
+        <source>文件夹不可用</source>
+        <target>Folder Unavailable</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.CommandsHelp" xml:space="preserve">
         <source>按表格顺序执行，指令间隔0.5秒。</source>
@@ -5555,8 +5555,8 @@ When automatic crystal listing is disabled, crystals on the market board partici
         <target>Delete</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.DisableCollection" xml:space="preserve">
-        <source>停用合集</source>
-        <target>Disable Collection</target>
+        <source>停用文件夹</source>
+        <target>Disable Folder</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.Edit" xml:space="preserve">
         <source>编辑</source>
@@ -5567,8 +5567,8 @@ When automatic crystal listing is disabled, crystals on the market board partici
         <target>Enable or disable all configurations</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.EnableCollection" xml:space="preserve">
-        <source>启用合集</source>
-        <target>Enable Collection</target>
+        <source>启用文件夹</source>
+        <target>Enable Folder</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.Enabled" xml:space="preserve">
         <source>启用</source>
@@ -5599,8 +5599,8 @@ When automatic crystal listing is disabled, crystals on the market board partici
         <target>Any Class/Job</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.NoCollections" xml:space="preserve">
-        <source>没有可用的卫月合集。</source>
-        <target>No Dalamud collections available.</target>
+        <source>没有可用的卫月文件夹。</source>
+        <target>No Dalamud folders available.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.NoMatches" xml:space="preserve">
         <source>没有匹配的选项。</source>
@@ -5627,8 +5627,8 @@ When automatic crystal listing is disabled, crystals on the market board partici
         <target>Search name / ID / pinyin...</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.SelectCollection" xml:space="preserve">
-        <source>选择卫月合集</source>
-        <target>Select Dalamud Collection</target>
+        <source>选择卫月文件夹</source>
+        <target>Select Dalamud Folder</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.SelectJob" xml:space="preserve">
         <source>选择职业</source>
@@ -11416,8 +11416,8 @@ Right-drag to move it</target>
         <target>Add Auxiliary Bar</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AddCollection" xml:space="preserve">
-        <source>添加一个合集</source>
-        <target>Add a Collection</target>
+        <source>添加一个文件夹</source>
+        <target>Add a Folder</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AddCommand" xml:space="preserve">
         <source>添加指令</source>
@@ -11640,24 +11640,24 @@ Right-drag to move it</target>
         <target>Select the times to display and use the up/down arrows to reorder them. Keep at least one selected.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CollectionCopyFailed" xml:space="preserve">
-        <source>复制合集失败，请查看日志。</source>
-        <target>Failed to copy the collection. Check the log.</target>
+        <source>复制文件夹失败，请查看日志。</source>
+        <target>Failed to copy the folder. Check the log.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CollectionCopyName" xml:space="preserve">
         <source>{0}（副本）</source>
         <target>{0} (Copy)</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CollectionName" xml:space="preserve">
-        <source>合集名称</source>
-        <target>Collection Name</target>
+        <source>文件夹名称</source>
+        <target>Folder Name</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.Collections" xml:space="preserve">
-        <source>合集</source>
-        <target>Collections</target>
+        <source>文件夹</source>
+        <target>Folders</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.Collections.Help" xml:space="preserve">
-        <source>同步卫月的合集，更快速的启动所有合集插件。</source>
-        <target>Sync Dalamud collections for faster startup of all included plugins.</target>
+        <source>同步卫月的文件夹，快速启停文件夹内的所有插件。</source>
+        <target>Sync Dalamud folders for quick toggling of all included plugins.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CommandBody" xml:space="preserve">
         <source>指令</source>
@@ -12354,8 +12354,8 @@ Ctrl+right-click: play favorite music.</target>
         <target>New Command</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.NoCollections" xml:space="preserve">
-        <source>暂无合集，请先添加。</source>
-        <target>No collections. Add one first.</target>
+        <source>暂无文件夹，请先添加。</source>
+        <target>No folders. Add one first.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.NoCommands" xml:space="preserve">
         <source>暂无指令，请在设置中添加。</source>
@@ -12471,9 +12471,9 @@ Ctrl+left-click: reload the plugin. Ctrl+right-click: enable or disable the plug
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PluginList.Help" xml:space="preserve">
         <source>左键：打开插件收纳窗口；
-右键：打开合集窗口。</source>
+右键：打开文件夹窗口。</source>
         <target>Left-click: open the plugin container.
-Right-click: open collections.</target>
+Right-click: open folders.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PluginStorageInteractionHelp" xml:space="preserve">
         <source>左键：折叠/展开收纳栏、右键：按住拖动收纳栏；
@@ -12492,8 +12492,8 @@ Ctrl+left-click: reload the plugin. Ctrl+right-click: enable or disable the plug
         <target>Game main menu data is currently unavailable.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.RemoveFromAllCollections" xml:space="preserve">
-        <source>从所有合集中移除</source>
-        <target>Remove from All Collections</target>
+        <source>从所有文件夹中移除</source>
+        <target>Remove from All Folders</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.RemoveHiddenWindow" xml:space="preserve">
         <source>恢复窗口并移出收纳</source>
@@ -12578,8 +12578,8 @@ Right-click: interact with a summoning bell immediately. Disabled when other pla
         <target>Icon Size</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SearchCollection" xml:space="preserve">
-        <source>搜索合集...</source>
-        <target>Search collections...</target>
+        <source>搜索文件夹...</source>
+        <target>Search folders...</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SearchCommand" xml:space="preserve">
         <source>搜索指令...</source>
@@ -12666,8 +12666,8 @@ Right-click: interact with a summoning bell immediately. Disabled when other pla
         <target>Huiji Wiki · Beijing Time</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SelectCollections" xml:space="preserve">
-        <source>选择要加入的合集</source>
-        <target>Select a Collection to Join</target>
+        <source>选择要加入的文件夹</source>
+        <target>Select a Folder to Join</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SelectWidgetHint" xml:space="preserve">
         <source>点击上方任意组件以编辑名称、图标或单独配色。</source>
@@ -32372,6 +32372,14 @@ Left-click view, right-click refresh</target>
       <trans-unit id="Feature.AutoCraft.Specialist.Never.Short" xml:space="preserve">
         <source>禁用</source>
         <target>Off</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.ActionDelay" xml:space="preserve">
+        <source>技能延迟</source>
+        <target>Action Delay</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.ActionDelay.Help" xml:space="preserve">
+        <source>每个制作技能动作结束并完成状态确认后，再等待指定毫秒才施放下一个技能；范围 0～1000 毫秒，默认 500 毫秒。设为 0 毫秒可最快连续施放。</source>
+        <target>Extra wait after each crafting action finishes and state settles before casting the next action (0–1000 ms, default 500 ms). Set to 0 ms for fastest casting.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.StrategySection" xml:space="preserve">
         <source>策略设置</source>

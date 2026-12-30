@@ -123,7 +123,7 @@
         <source>自动存取物品</source>
       </trans-unit>
       <trans-unit id="AutoSwitchConfigurationDescription" xml:space="preserve">
-        <source>进入指定区域后切换职业，并按顺序启用或停用卫月合集、执行聊天指令。</source>
+        <source>进入指定区域后切换职业，并按顺序启用或停用卫月文件夹、执行聊天指令。</source>
       </trans-unit>
       <trans-unit id="AutoSwitchConfigurationTitle" xml:space="preserve">
         <source>自动切换配置</source>
@@ -4125,7 +4125,7 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
         <source>陆行鸟鞍囊</source>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.ActionContent" xml:space="preserve">
-        <source>合集 / 指令</source>
+        <source>文件夹 / 指令</source>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.ActionType" xml:space="preserve">
         <source>类型</source>
@@ -4149,7 +4149,7 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
         <source>取消编辑</source>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.CollectionUnavailable" xml:space="preserve">
-        <source>合集不可用</source>
+        <source>文件夹不可用</source>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.CommandsHelp" xml:space="preserve">
         <source>按表格顺序执行，指令间隔0.5秒。</source>
@@ -4158,7 +4158,7 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
         <source>删除</source>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.DisableCollection" xml:space="preserve">
-        <source>停用合集</source>
+        <source>停用文件夹</source>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.Edit" xml:space="preserve">
         <source>编辑</source>
@@ -4167,7 +4167,7 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
         <source>开启或关闭全部配置</source>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.EnableCollection" xml:space="preserve">
-        <source>启用合集</source>
+        <source>启用文件夹</source>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.Enabled" xml:space="preserve">
         <source>启用</source>
@@ -4191,7 +4191,7 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
         <source>不限职业</source>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.NoCollections" xml:space="preserve">
-        <source>没有可用的卫月合集。</source>
+        <source>没有可用的卫月文件夹。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.NoMatches" xml:space="preserve">
         <source>没有匹配的选项。</source>
@@ -4212,7 +4212,7 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
         <source>搜索名称 / ID / 拼音...</source>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.SelectCollection" xml:space="preserve">
-        <source>选择卫月合集</source>
+        <source>选择卫月文件夹</source>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.SelectJob" xml:space="preserve">
         <source>选择职业</source>
@@ -8512,7 +8512,7 @@ Mount（坐骑）、Retainer（雇员）等。</source>
         <source>添加辅助栏</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AddCollection" xml:space="preserve">
-        <source>添加一个合集</source>
+        <source>添加一个文件夹</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AddCommand" xml:space="preserve">
         <source>添加指令</source>
@@ -8680,19 +8680,19 @@ Mount（坐骑）、Retainer（雇员）等。</source>
         <source>勾选要显示的时间，使用上下箭头调整堆叠顺序，至少保留一项。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CollectionCopyFailed" xml:space="preserve">
-        <source>复制合集失败，请查看日志。</source>
+        <source>复制文件夹失败，请查看日志。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CollectionCopyName" xml:space="preserve">
         <source>{0}（副本）</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CollectionName" xml:space="preserve">
-        <source>合集名称</source>
+        <source>文件夹名称</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.Collections" xml:space="preserve">
-        <source>合集</source>
+        <source>文件夹</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.Collections.Help" xml:space="preserve">
-        <source>同步卫月的合集，更快速的启动所有合集插件。</source>
+        <source>同步卫月的文件夹，快速启停文件夹内的所有插件。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CommandBody" xml:space="preserve">
         <source>指令</source>
@@ -9211,7 +9211,7 @@ Ctrl+右键：播放收藏的音乐。</source>
         <source>新指令</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.NoCollections" xml:space="preserve">
-        <source>暂无合集，请先添加。</source>
+        <source>暂无文件夹，请先添加。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.NoCommands" xml:space="preserve">
         <source>暂无指令，请在设置中添加。</source>
@@ -9298,7 +9298,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PluginList.Help" xml:space="preserve">
         <source>左键：打开插件收纳窗口；
-右键：打开合集窗口。</source>
+右键：打开文件夹窗口。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PluginStorageInteractionHelp" xml:space="preserve">
         <source>左键：折叠/展开收纳栏、右键：按住拖动收纳栏；
@@ -9312,7 +9312,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>当前无法读取游戏主菜单数据。</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.RemoveFromAllCollections" xml:space="preserve">
-        <source>从所有合集中移除</source>
+        <source>从所有文件夹中移除</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.RemoveHiddenWindow" xml:space="preserve">
         <source>恢复窗口并移出收纳</source>
@@ -9376,7 +9376,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>图标大小</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SearchCollection" xml:space="preserve">
-        <source>搜索合集...</source>
+        <source>搜索文件夹...</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SearchCommand" xml:space="preserve">
         <source>搜索指令...</source>
@@ -9442,7 +9442,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>灰机 Wiki·北京时间</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SelectCollections" xml:space="preserve">
-        <source>选择要加入的合集</source>
+        <source>选择要加入的文件夹</source>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SelectWidgetHint" xml:space="preserve">
         <source>点击上方任意组件以编辑名称、图标或单独配色。</source>
@@ -23984,6 +23984,12 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Specialist.Never.Short" xml:space="preserve">
         <source>禁用</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.ActionDelay" xml:space="preserve">
+        <source>技能延迟</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.ActionDelay.Help" xml:space="preserve">
+        <source>每个制作技能动作结束并完成状态确认后，再等待指定毫秒才施放下一个技能；范围 0～1000 毫秒，默认 500 毫秒。设为 0 毫秒可最快连续施放。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.StrategySection" xml:space="preserve">
         <source>策略设置</source>

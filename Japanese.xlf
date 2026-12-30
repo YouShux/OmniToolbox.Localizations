@@ -163,8 +163,8 @@
         <target>アイテムの自動預け入れ・取り出し</target>
       </trans-unit>
       <trans-unit id="AutoSwitchConfigurationDescription" xml:space="preserve">
-        <source>进入指定区域后切换职业，并按顺序启用或停用卫月合集、执行聊天指令。</source>
-        <target>指定エリアに入るとクラス・ジョブを変更し、Dalamud コレクションの有効化・無効化とチャットコマンドを順に実行します。</target>
+        <source>进入指定区域后切换职业，并按顺序启用或停用卫月文件夹、执行聊天指令。</source>
+        <target>指定エリアに入るとクラス・ジョブを変更し、Dalamud フォルダーの有効化・無効化とチャットコマンドを順に実行します。</target>
       </trans-unit>
       <trans-unit id="AutoSwitchConfigurationTitle" xml:space="preserve">
         <source>自动切换配置</source>
@@ -5511,8 +5511,8 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
         <target>チョコボかばん</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.ActionContent" xml:space="preserve">
-        <source>合集 / 指令</source>
-        <target>コレクション／コマンド</target>
+        <source>文件夹 / 指令</source>
+        <target>フォルダー／コマンド</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.ActionType" xml:space="preserve">
         <source>类型</source>
@@ -5543,8 +5543,8 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
         <target>編集をキャンセル</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.CollectionUnavailable" xml:space="preserve">
-        <source>合集不可用</source>
-        <target>コレクションは利用できません</target>
+        <source>文件夹不可用</source>
+        <target>フォルダーは利用できません</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.CommandsHelp" xml:space="preserve">
         <source>按表格顺序执行，指令间隔0.5秒。</source>
@@ -5555,8 +5555,8 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
         <target>削除</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.DisableCollection" xml:space="preserve">
-        <source>停用合集</source>
-        <target>コレクションを無効化</target>
+        <source>停用文件夹</source>
+        <target>フォルダーを無効化</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.Edit" xml:space="preserve">
         <source>编辑</source>
@@ -5567,8 +5567,8 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
         <target>すべての設定を有効化・無効化</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.EnableCollection" xml:space="preserve">
-        <source>启用合集</source>
-        <target>コレクションを有効化</target>
+        <source>启用文件夹</source>
+        <target>フォルダーを有効化</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.Enabled" xml:space="preserve">
         <source>启用</source>
@@ -5599,8 +5599,8 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
         <target>クラス・ジョブ制限なし</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.NoCollections" xml:space="preserve">
-        <source>没有可用的卫月合集。</source>
-        <target>利用可能な Dalamud コレクションはありません。</target>
+        <source>没有可用的卫月文件夹。</source>
+        <target>利用可能な Dalamud フォルダーはありません。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.NoMatches" xml:space="preserve">
         <source>没有匹配的选项。</source>
@@ -5627,8 +5627,8 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
         <target>名前 / ID / ピンインで検索...</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.SelectCollection" xml:space="preserve">
-        <source>选择卫月合集</source>
-        <target>Dalamud コレクションを選択</target>
+        <source>选择卫月文件夹</source>
+        <target>Dalamud フォルダーを選択</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.SelectJob" xml:space="preserve">
         <source>选择职业</source>
@@ -11416,8 +11416,8 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
         <target>補助バーを追加</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AddCollection" xml:space="preserve">
-        <source>添加一个合集</source>
-        <target>コレクションを追加</target>
+        <source>添加一个文件夹</source>
+        <target>フォルダーを追加</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AddCommand" xml:space="preserve">
         <source>添加指令</source>
@@ -11640,24 +11640,24 @@ Mount（マウント）、Retainer（リテイナー）などを含みます。<
         <target>表示する時刻を選択し、上下の矢印で順番を変更します。最低 1 項目を残してください。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CollectionCopyFailed" xml:space="preserve">
-        <source>复制合集失败，请查看日志。</source>
-        <target>コレクションのコピーに失敗しました。ログを確認してください。</target>
+        <source>复制文件夹失败，请查看日志。</source>
+        <target>フォルダーのコピーに失敗しました。ログを確認してください。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CollectionCopyName" xml:space="preserve">
         <source>{0}（副本）</source>
         <target>{0}（コピー）</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CollectionName" xml:space="preserve">
-        <source>合集名称</source>
-        <target>コレクション名</target>
+        <source>文件夹名称</source>
+        <target>フォルダー名</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.Collections" xml:space="preserve">
-        <source>合集</source>
-        <target>コレクション</target>
+        <source>文件夹</source>
+        <target>フォルダー</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.Collections.Help" xml:space="preserve">
-        <source>同步卫月的合集，更快速的启动所有合集插件。</source>
-        <target>Dalamud のコレクションと同期し、コレクション内のプラグインを素早く起動します。</target>
+        <source>同步卫月的文件夹，快速启停文件夹内的所有插件。</source>
+        <target>Dalamud のフォルダーと同期し、フォルダー内のプラグインを素早く切り替えます。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CommandBody" xml:space="preserve">
         <source>指令</source>
@@ -12354,8 +12354,8 @@ Ctrl+右クリック：お気に入りを再生。</target>
         <target>新しいコマンド</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.NoCollections" xml:space="preserve">
-        <source>暂无合集，请先添加。</source>
-        <target>コレクションがありません。先に追加してください。</target>
+        <source>暂无文件夹，请先添加。</source>
+        <target>フォルダーがありません。先に追加してください。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.NoCommands" xml:space="preserve">
         <source>暂无指令，请在设置中添加。</source>
@@ -12471,9 +12471,9 @@ Ctrl+左クリック：一度起動・停止。Ctrl+右クリック：有効・�
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PluginList.Help" xml:space="preserve">
         <source>左键：打开插件收纳窗口；
-右键：打开合集窗口。</source>
+右键：打开文件夹窗口。</source>
         <target>左クリック：プラグイン収納を開く。
-右クリック：コレクションを開く。</target>
+右クリック：フォルダーを開く。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PluginStorageInteractionHelp" xml:space="preserve">
         <source>左键：折叠/展开收纳栏、右键：按住拖动收纳栏；
@@ -12492,8 +12492,8 @@ Ctrl+左クリック：一度起動・停止。Ctrl+右クリック：有効・�
         <target>現在はゲームのメインメニューデータを取得できません。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.RemoveFromAllCollections" xml:space="preserve">
-        <source>从所有合集中移除</source>
-        <target>すべてのコレクションから除外</target>
+        <source>从所有文件夹中移除</source>
+        <target>すべてのフォルダーから除外</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.RemoveHiddenWindow" xml:space="preserve">
         <source>恢复窗口并移出收纳</source>
@@ -12578,8 +12578,8 @@ Ctrl+左クリック：一度起動・停止。Ctrl+右クリック：有効・�
         <target>アイコンの大きさ</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SearchCollection" xml:space="preserve">
-        <source>搜索合集...</source>
-        <target>コレクションを検索...</target>
+        <source>搜索文件夹...</source>
+        <target>フォルダーを検索...</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SearchCommand" xml:space="preserve">
         <source>搜索指令...</source>
@@ -12666,8 +12666,8 @@ Ctrl+左クリック：一度起動・停止。Ctrl+右クリック：有効・�
         <target>Huiji Wiki・北京時間</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SelectCollections" xml:space="preserve">
-        <source>选择要加入的合集</source>
-        <target>追加先のコレクションを選択</target>
+        <source>选择要加入的文件夹</source>
+        <target>追加先のフォルダーを選択</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SelectWidgetHint" xml:space="preserve">
         <source>点击上方任意组件以编辑名称、图标或单独配色。</source>
@@ -32372,6 +32372,14 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       <trans-unit id="Feature.AutoCraft.Specialist.Never.Short" xml:space="preserve">
         <source>禁用</source>
         <target>無効</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.ActionDelay" xml:space="preserve">
+        <source>技能延迟</source>
+        <target>アクション遅延</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.ActionDelay.Help" xml:space="preserve">
+        <source>每个制作技能动作结束并完成状态确认后，再等待指定毫秒才施放下一个技能；范围 0～1000 毫秒，默认 500 毫秒。设为 0 毫秒可最快连续施放。</source>
+        <target>各製作アクション終了および状態確定後、次のアクションを実行するまでの追加待機時間（0～1000 ms、既定 500 ms）。0 ms で最速実行します。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.StrategySection" xml:space="preserve">
         <source>策略设置</source>

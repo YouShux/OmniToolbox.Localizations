@@ -299,8 +299,8 @@
         <target>自動存取物品</target>
       </trans-unit>
       <trans-unit id="AutoSwitchConfigurationDescription" xml:space="preserve">
-        <source>进入指定区域后切换职业，并按顺序启用或停用卫月合集、执行聊天指令。</source>
-        <target>進入指定區域后切換職業，并按順序啟用或停用衛月合集、執行聊天指令。</target>
+        <source>进入指定区域后切换职业，并按顺序启用或停用卫月文件夹、执行聊天指令。</source>
+        <target>進入指定區域后切換職業，并按順序啟用或停用衛月文件夾、執行聊天指令。</target>
       </trans-unit>
       <trans-unit id="AutoSwitchConfigurationTitle" xml:space="preserve">
         <source>自动切换配置</source>
@@ -4985,6 +4985,14 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoConfirmAreaTravel.Title" xml:space="preserve">
         <source>自动确认区域传送</source>
         <target>自動確認區域傳送</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.ActionDelay" xml:space="preserve">
+        <source>技能延迟</source>
+        <target>技能延遲</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.ActionDelay.Help" xml:space="preserve">
+        <source>每个制作技能动作结束并完成状态确认后，再等待指定毫秒才施放下一个技能；范围 0～1000 毫秒，默认 500 毫秒。设为 0 毫秒可最快连续施放。</source>
+        <target>每個制作技能動作結束并完成狀態確認后，再等待指定毫秒才施放下一個技能；范圍 0～1000 毫秒，默認 500 毫秒。設為 0 毫秒可最快連續施放。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.AutoTakeover" xml:space="preserve">
         <source>自动接管</source>
@@ -10273,8 +10281,8 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>自動召喚陸行鳥</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.ActionContent" xml:space="preserve">
-        <source>合集 / 指令</source>
-        <target>合集 / 指令</target>
+        <source>文件夹 / 指令</source>
+        <target>文件夾 / 指令</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.ActionType" xml:space="preserve">
         <source>类型</source>
@@ -10305,8 +10313,8 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>取消編輯</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.CollectionUnavailable" xml:space="preserve">
-        <source>合集不可用</source>
-        <target>合集不可用</target>
+        <source>文件夹不可用</source>
+        <target>文件夾不可用</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.CommandsHelp" xml:space="preserve">
         <source>按表格顺序执行，指令间隔0.5秒。</source>
@@ -10317,8 +10325,8 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>刪除</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.DisableCollection" xml:space="preserve">
-        <source>停用合集</source>
-        <target>停用合集</target>
+        <source>停用文件夹</source>
+        <target>停用文件夾</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.Edit" xml:space="preserve">
         <source>编辑</source>
@@ -10329,8 +10337,8 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>開啟或關閉全部配置</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.EnableCollection" xml:space="preserve">
-        <source>启用合集</source>
-        <target>啟用合集</target>
+        <source>启用文件夹</source>
+        <target>啟用文件夾</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.Enabled" xml:space="preserve">
         <source>启用</source>
@@ -10361,8 +10369,8 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>不限職業</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.NoCollections" xml:space="preserve">
-        <source>没有可用的卫月合集。</source>
-        <target>沒有可用的衛月合集。</target>
+        <source>没有可用的卫月文件夹。</source>
+        <target>沒有可用的衛月文件夾。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.NoMatches" xml:space="preserve">
         <source>没有匹配的选项。</source>
@@ -10389,8 +10397,8 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>搜索名稱 / ID / 拼音...</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.SelectCollection" xml:space="preserve">
-        <source>选择卫月合集</source>
-        <target>選擇衛月合集</target>
+        <source>选择卫月文件夹</source>
+        <target>選擇衛月文件夾</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchConfiguration.SelectJob" xml:space="preserve">
         <source>选择职业</source>
@@ -19483,8 +19491,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>添加輔助欄</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AddCollection" xml:space="preserve">
-        <source>添加一个合集</source>
-        <target>添加一個合集</target>
+        <source>添加一个文件夹</source>
+        <target>添加一個文件夾</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.AddCommand" xml:space="preserve">
         <source>添加指令</source>
@@ -19719,24 +19727,24 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>勾選要顯示的時間，使用上下箭頭調整堆疊順序，至少保留一項。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CollectionCopyFailed" xml:space="preserve">
-        <source>复制合集失败，请查看日志。</source>
-        <target>復制合集失敗，請查看日志。</target>
+        <source>复制文件夹失败，请查看日志。</source>
+        <target>復制文件夾失敗，請查看日志。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CollectionCopyName" xml:space="preserve">
         <source>{0}（副本）</source>
         <target>{0}（副本）</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CollectionName" xml:space="preserve">
-        <source>合集名称</source>
-        <target>合集名稱</target>
+        <source>文件夹名称</source>
+        <target>文件夾名稱</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.Collections" xml:space="preserve">
-        <source>合集</source>
-        <target>合集</target>
+        <source>文件夹</source>
+        <target>文件夾</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.Collections.Help" xml:space="preserve">
-        <source>同步卫月的合集，更快速的启动所有合集插件。</source>
-        <target>同步衛月的合集，更快速的啟動所有合集插件。</target>
+        <source>同步卫月的文件夹，快速启停文件夹内的所有插件。</source>
+        <target>同步衛月的文件夾，快速啟停文件夾內的所有插件。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CommandBody" xml:space="preserve">
         <source>指令</source>
@@ -20429,8 +20437,8 @@ Ctrl+右鍵：播放收藏的音樂。</target>
         <target>新指令</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.NoCollections" xml:space="preserve">
-        <source>暂无合集，请先添加。</source>
-        <target>暫無合集，請先添加。</target>
+        <source>暂无文件夹，请先添加。</source>
+        <target>暫無文件夾，請先添加。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.NoCommands" xml:space="preserve">
         <source>暂无指令，请在设置中添加。</source>
@@ -20538,9 +20546,9 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PluginList.Help" xml:space="preserve">
         <source>左键：打开插件收纳窗口；
-右键：打开合集窗口。</source>
+右键：打开文件夹窗口。</source>
         <target>左鍵：打開插件收納窗口；
-右鍵：打開合集窗口。</target>
+右鍵：打開文件夾窗口。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PluginListCrossBarNote" xml:space="preserve">
         <source>仅复制组件外观与存储设置，目标栏需单独配置插件列表</source>
@@ -20563,8 +20571,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>當前無法讀取游戲主菜單數據。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.RemoveFromAllCollections" xml:space="preserve">
-        <source>从所有合集中移除</source>
-        <target>從所有合集中移除</target>
+        <source>从所有文件夹中移除</source>
+        <target>從所有文件夾中移除</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.RemoveHiddenWindow" xml:space="preserve">
         <source>恢复窗口并移出收纳</source>
@@ -20649,8 +20657,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>圖標大小</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SearchCollection" xml:space="preserve">
-        <source>搜索合集...</source>
-        <target>搜索合集...</target>
+        <source>搜索文件夹...</source>
+        <target>搜索文件夾...</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SearchCommand" xml:space="preserve">
         <source>搜索指令...</source>
@@ -20737,8 +20745,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>灰機 Wiki·北京時間</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SelectCollections" xml:space="preserve">
-        <source>选择要加入的合集</source>
-        <target>選擇要加入的合集</target>
+        <source>选择要加入的文件夹</source>
+        <target>選擇要加入的文件夾</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.SelectWidgetHint" xml:space="preserve">
         <source>点击上方任意组件以编辑名称、图标或单独配色。</source>
