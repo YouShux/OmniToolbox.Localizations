@@ -5119,8 +5119,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>僅高難配方</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Specialist.ExpertOnly.Short" xml:space="preserve">
-        <source>仅高难</source>
-        <target>僅高難</target>
+        <source>高难</source>
+        <target>高難</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Specialist.Help" xml:space="preserve">
         <source>控制求解器是否消耗背包中的「能工巧匠图纸」施放专家技能（设计变动、专心致志、快速改革），仅在当前职业已装备专家之证时生效；不会切换角色或自动制作专家之证。</source>

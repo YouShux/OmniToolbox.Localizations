@@ -32354,7 +32354,7 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <target>使用しない</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Specialist.ExpertOnly.Short" xml:space="preserve">
-        <source>仅高难</source>
+        <source>高难</source>
         <target>高難度</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Specialist.Always.Short" xml:space="preserve">

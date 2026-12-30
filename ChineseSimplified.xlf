@@ -23971,7 +23971,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>禁用</source>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Specialist.ExpertOnly.Short" xml:space="preserve">
-        <source>仅高难</source>
+        <source>高难</source>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Specialist.Always.Short" xml:space="preserve">
         <source>总是</source>

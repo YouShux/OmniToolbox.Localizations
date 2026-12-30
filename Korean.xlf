@@ -32354,7 +32354,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>사용 안 함</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Specialist.ExpertOnly.Short" xml:space="preserve">
-        <source>仅高难</source>
+        <source>高难</source>
         <target>고난도</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Specialist.Always.Short" xml:space="preserve">

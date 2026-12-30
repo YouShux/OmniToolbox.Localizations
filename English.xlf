@@ -32354,7 +32354,7 @@ Left-click view, right-click refresh</target>
         <target>Disabled</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Specialist.ExpertOnly.Short" xml:space="preserve">
-        <source>仅高难</source>
+        <source>高难</source>
         <target>Expert</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Specialist.Always.Short" xml:space="preserve">
