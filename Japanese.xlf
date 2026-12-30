@@ -4967,8 +4967,16 @@ Ctrl + 左クリック：すべて選択を切り替え。Ctrl + 右クリック
         <target>リテイナーの価格調整</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.RetainerBellDisableWhenPlayersAroundHelp" xml:space="preserve">
-        <source>仅用于“/omni 一键交互雇员铃”指令，不影响自动收取雇员。</source>
-        <target>「/omni retainerbell」コマンド専用の設定で、リテイナーの自動回収には影響しません。</target>
+        <source>仅在“/omni 一键交互雇员铃”需要远程交互时生效，不影响直接交互、寻路前往及自动收取雇员。</source>
+        <target>「/omni retainerbell」で遠隔操作を行う場合のみ適用され、直接操作・経路移動および自動回収には影響しません。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.RetainerBellBlockedByPlayers" xml:space="preserve">
+        <source>周围存在其他玩家，且当前无法直接寻路交互雇员铃。</source>
+        <target>周囲に他のプレイヤーがおり、呼び鈴や対象への経路移動も利用できません。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.RetainerBellUnavailable" xml:space="preserve">
+        <source>当前位置没有可用的传唤铃或可交互对象。</source>
+        <target>現在地に利用可能な呼び鈴または対象がありません。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.CollectCommandDescription" xml:space="preserve">
         <source>自动收取并续派全部到期雇员</source>
@@ -30662,8 +30670,8 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <target>キューは空です。アイテム図鑑または詳細から追加してください。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.QueueDragHint" xml:space="preserve">
-        <source>上下拖动可调整执行顺序，左键点击查看详情</source>
-        <target>上下にドラッグして実行順を変更、クリックで詳細表示</target>
+        <source>上下拖动可调整执行顺序</source>
+        <target>上下にドラッグして実行順を変更</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.QualityToggleHQHelp" xml:space="preserve">
         <source>当前目标：高品质 (HQ)。点击切换为普通品质 (NQ)。</source>

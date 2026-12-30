@@ -4967,8 +4967,16 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <target>집사 판매가 조정</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.RetainerBellDisableWhenPlayersAroundHelp" xml:space="preserve">
-        <source>仅用于“/omni 一键交互雇员铃”指令，不影响自动收取雇员。</source>
-        <target>"/omni retainerbell" 명령어 전용 설정이며, 집사 자동 회수에는 영향을 주지 않습니다.</target>
+        <source>仅在“/omni 一键交互雇员铃”需要远程交互时生效，不影响直接交互、寻路前往及自动收取雇员。</source>
+        <target>"/omni retainerbell"에서 원격 상호작용을 사용할 때만 적용되며, 직접 상호작용·경로 이동 및 자동 회수에는 영향을 주지 않습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.RetainerBellBlockedByPlayers" xml:space="preserve">
+        <source>周围存在其他玩家，且当前无法直接寻路交互雇员铃。</source>
+        <target>주변에 다른 플레이어가 있으며 초인종이나 대상으로 경로 이동할 수 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.RetainerBellUnavailable" xml:space="preserve">
+        <source>当前位置没有可用的传唤铃或可交互对象。</source>
+        <target>현재 위치에 사용할 수 있는 초인종이나 상호작용 대상이 없습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.CollectCommandDescription" xml:space="preserve">
         <source>自动收取并续派全部到期雇员</source>
@@ -30662,8 +30670,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>대기열이 비어 있습니다. 아이템 도감이나 상세 창에서 추가하세요.</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.QueueDragHint" xml:space="preserve">
-        <source>上下拖动可调整执行顺序，左键点击查看详情</source>
-        <target>위아래로 드래그하여 실행 순서를 변경하고, 클릭하여 상세 정보를 봅니다</target>
+        <source>上下拖动可调整执行顺序</source>
+        <target>위아래로 드래그하여 실행 순서를 변경합니다</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.QualityToggleHQHelp" xml:space="preserve">
         <source>当前目标：高品质 (HQ)。点击切换为普通品质 (NQ)。</source>

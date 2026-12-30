@@ -9614,9 +9614,17 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <source>雇员改价</source>
         <target>雇員改價</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.RetainerBellBlockedByPlayers" xml:space="preserve">
+        <source>周围存在其他玩家，且当前无法直接寻路交互雇员铃。</source>
+        <target>周圍存在其他玩家，且當前無法直接尋路交互雇員鈴。</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoRetainer.RetainerBellDisableWhenPlayersAroundHelp" xml:space="preserve">
-        <source>仅用于“/omni 一键交互雇员铃”指令，不影响自动收取雇员。</source>
-        <target>僅用于“/omni 一鍵交互雇員鈴”指令，不影響自動收取雇員。</target>
+        <source>仅在“/omni 一键交互雇员铃”需要远程交互时生效，不影响直接交互、寻路前往及自动收取雇员。</source>
+        <target>僅在“/omni 一鍵交互雇員鈴”需要遠程交互時生效，不影響直接交互、尋路前往及自動收取雇員。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.RetainerBellUnavailable" xml:space="preserve">
+        <source>当前位置没有可用的传唤铃或可交互对象。</source>
+        <target>當前位置沒有可用的傳喚鈴或可交互對象。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.WithdrawInventoryAll" xml:space="preserve">
         <source>取出所有物品</source>
@@ -26135,8 +26143,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>當前目標：普通品質 (NQ)，優先快速完工。點擊切換為高品質 (HQ)。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.QueueDragHint" xml:space="preserve">
-        <source>上下拖动可调整执行顺序，左键点击查看详情</source>
-        <target>上下拖動可調整執行順序，左鍵點擊查看詳情</target>
+        <source>上下拖动可调整执行顺序</source>
+        <target>上下拖動可調整執行順序</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.QueueEmpty" xml:space="preserve">
         <source>当前队列为空，请先从物品图鉴或物品信息页添加。</source>

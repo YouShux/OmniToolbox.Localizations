@@ -3717,7 +3717,13 @@ Ctrl + 左键：切换全选；Ctrl + 右键：切换全选其他。</source>
         <source>雇员改价</source>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.RetainerBellDisableWhenPlayersAroundHelp" xml:space="preserve">
-        <source>仅用于“/omni 一键交互雇员铃”指令，不影响自动收取雇员。</source>
+        <source>仅在“/omni 一键交互雇员铃”需要远程交互时生效，不影响直接交互、寻路前往及自动收取雇员。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.RetainerBellBlockedByPlayers" xml:space="preserve">
+        <source>周围存在其他玩家，且当前无法直接寻路交互雇员铃。</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.RetainerBellUnavailable" xml:space="preserve">
+        <source>当前位置没有可用的传唤铃或可交互对象。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.CollectCommandDescription" xml:space="preserve">
         <source>自动收取并续派全部到期雇员</source>
@@ -22570,7 +22576,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <target>当前队列为空，请先从物品图鉴或物品信息页添加。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.QueueDragHint" xml:space="preserve">
-        <source>上下拖动可调整执行顺序，左键点击查看详情</source>
+        <source>上下拖动可调整执行顺序</source>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.QualityToggleHQHelp" xml:space="preserve">
         <source>当前目标：高品质 (HQ)。点击切换为普通品质 (NQ)。</source>

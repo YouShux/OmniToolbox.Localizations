@@ -4967,8 +4967,16 @@ When automatic crystal listing is disabled, crystals on the market board partici
         <target>Retainer Repricing</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.RetainerBellDisableWhenPlayersAroundHelp" xml:space="preserve">
-        <source>仅用于“/omni 一键交互雇员铃”指令，不影响自动收取雇员。</source>
-        <target>Applies only to the "/omni retainerbell" command and does not affect automatic retainer collection.</target>
+        <source>仅在“/omni 一键交互雇员铃”需要远程交互时生效，不影响直接交互、寻路前往及自动收取雇员。</source>
+        <target>Applies only when "/omni retainerbell" uses remote interaction. Direct interaction, pathing, and automatic retainer collection are unaffected.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.RetainerBellBlockedByPlayers" xml:space="preserve">
+        <source>周围存在其他玩家，且当前无法直接寻路交互雇员铃。</source>
+        <target>Other players are nearby and pathing to a summoning bell or interactable target is currently unavailable.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.RetainerBellUnavailable" xml:space="preserve">
+        <source>当前位置没有可用的传唤铃或可交互对象。</source>
+        <target>No usable summoning bell or interactable target is available at the current location.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.CollectCommandDescription" xml:space="preserve">
         <source>自动收取并续派全部到期雇员</source>
@@ -30662,8 +30670,8 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
         <target>Queue is empty. Add items from Item Atlas or Item Info.</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.QueueDragHint" xml:space="preserve">
-        <source>上下拖动可调整执行顺序，左键点击查看详情</source>
-        <target>Drag vertically to reorder execution; click to view details</target>
+        <source>上下拖动可调整执行顺序</source>
+        <target>Drag vertically to reorder execution</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.QualityToggleHQHelp" xml:space="preserve">
         <source>当前目标：高品质 (HQ)。点击切换为普通品质 (NQ)。</source>
