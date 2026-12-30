@@ -91,8 +91,8 @@
         <target>Auto Hide Models/Effects</target>
       </trans-unit>
       <trans-unit id="AutoIshgardRestorationDescription" xml:space="preserve">
-        <source>准备好生产材料后，将通过 Artisan 插件进行自动生产，随后进行自动提交与库啵好运道。</source>
-        <target>After preparing materials, use Artisan to craft automatically, then submit the items and play Kupo of Fortune.</target>
+        <source>准备好生产材料后，将使用内置自动制作引擎进行生产，随后自动提交并参与库啵好运道。</source>
+        <target>After preparing materials, automatically crafts with the built-in crafting engine, then submits turn-ins and plays Kupo of Fortune.</target>
       </trans-unit>
       <trans-unit id="AutoIshgardRestorationTitle" xml:space="preserve">
         <source>自动重建伊修加德</source>
@@ -139,8 +139,8 @@
         <target>Auto Party Invitations</target>
       </trans-unit>
       <trans-unit id="AutoRetainerDescription" xml:space="preserve">
-        <source>自动收取/派遣雇员探险，支持切号处理、市场板改价、水晶自动上架、物品合并及一键存取金币等功能。</source>
-        <target>Automatically collect and dispatch retainer ventures, with support for character switching, market board repricing, automatic crystal listing, item stacking, one-click gil management, and more.</target>
+        <source>自动收取/派遣雇员探险，支持 100 m 内一键交互雇员铃、切号处理、市场板改价、水晶自动上架、物品合并及一键存取金币等功能。</source>
+        <target>Automatically collect and dispatch retainer ventures, with support for quick summoning bell interaction within 100 m, character switching, market board repricing, automatic crystal listing, item stacking, one-click gil management, and more.</target>
       </trans-unit>
       <trans-unit id="AutoRetainerTitle" xml:space="preserve">
         <source>自动雇员</source>
@@ -2366,6 +2366,18 @@ Stages marked "(One-time)": the quantity required once for the entire series, ra
         <source>/omni retainerbell</source>
         <target>/omni retainerbell</target>
       </trans-unit>
+      <trans-unit id="Command.retainercollect.Description" xml:space="preserve">
+        <source>静默收取并派遣到期雇员</source>
+        <target>Silently collect and reassign completed retainers</target>
+      </trans-unit>
+      <trans-unit id="Command.retainercollect.Name" xml:space="preserve">
+        <source>收取雇员</source>
+        <target>Collect Retainers</target>
+      </trans-unit>
+      <trans-unit id="Command.retainercollect.Usage" xml:space="preserve">
+        <source>/omni retainercollect</source>
+        <target>/omni retainercollect</target>
+      </trans-unit>
       <trans-unit id="Command.retrieve.Description" xml:space="preserve">
         <source>取出指定物品</source>
         <target>Retrieve the specified item</target>
@@ -3427,28 +3439,28 @@ including Ultimate, Exquisite, Occult Crescent, and custom items.</target>
         <target>Submission NPC</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.ArtisanBusy" xml:space="preserve">
-        <source>Artisan 正在执行其他任务。</source>
-        <target>Artisan is running another task.</target>
+        <source>内置自动制作正在执行其他任务。</source>
+        <target>The built-in crafting engine is running another task.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.ArtisanCrafting" xml:space="preserve">
-        <source>Artisan 生产中：{0}</source>
-        <target>Artisan crafting: {0}</target>
+        <source>自动生产中：{0}</source>
+        <target>Crafting: {0}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.ArtisanCycleCompleted" xml:space="preserve">
-        <source>Artisan 已完成本轮生产</source>
-        <target>Artisan completed this crafting round.</target>
+        <source>已完成本轮自动生产</source>
+        <target>Completed this crafting round.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.ArtisanCycleEnded" xml:space="preserve">
-        <source>Artisan 已结束本轮生产</source>
-        <target>Artisan ended this crafting round.</target>
+        <source>已结束本轮自动生产</source>
+        <target>Ended this crafting round.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.ArtisanStopTimedOut" xml:space="preserve">
-        <source>等待 Artisan 停止超时。</source>
-        <target>Timed out waiting for Artisan to stop.</target>
+        <source>等待自动制作停止超时。</source>
+        <target>Timed out waiting for automatic crafting to stop.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.ArtisanStopped" xml:space="preserve">
-        <source>Artisan 已停止</source>
-        <target>Artisan stopped.</target>
+        <source>自动生产已停止</source>
+        <target>Automatic crafting stopped.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.AutomationStopped" xml:space="preserve">
         <source>自动流程已停止</source>
@@ -3675,16 +3687,16 @@ including Ultimate, Exquisite, Occult Crescent, and custom items.</target>
         <target>Item quantity did not decrease after submission.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.ArtisanBusy" xml:space="preserve">
-        <source>Artisan 正在执行其他任务，无法开始下一轮生产。</source>
-        <target>Artisan is running another task. Cannot start the next crafting round.</target>
+        <source>内置自动制作正在执行其他任务，无法开始下一轮生产。</source>
+        <target>The built-in crafting engine is running another task. Cannot start the next crafting round.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.ArtisanStarting" xml:space="preserve">
-        <source>{0}；正在启动 Artisan 制作 {1}</source>
-        <target>{0}; starting Artisan to craft {1}</target>
+        <source>{0}；正在启动自动制作 {1}</source>
+        <target>{0}; starting automatic crafting for {1}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.ArtisanUnavailable" xml:space="preserve">
-        <source>Artisan 插件接口不可用。</source>
-        <target>Artisan plugin interface unavailable.</target>
+        <source>内置自动制作当前不可用。</source>
+        <target>The built-in crafting engine is currently unavailable.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.AutoBuyScrips" xml:space="preserve">
         <source>自动购买</source>
@@ -3963,8 +3975,8 @@ Mutually exclusive with Auto Purchase.</target>
         <target>Unrecognized</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.WaitingForArtisanStop" xml:space="preserve">
-        <source>{0}；等待 Artisan 停止</source>
-        <target>{0}; waiting for Artisan to stop</target>
+        <source>{0}；等待自动制作停止</source>
+        <target>{0}; waiting for automatic crafting to stop</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.WaitingForContinuousMovability" xml:space="preserve">
         <source>玩家已可动，等待状态持续 1 秒</source>
@@ -4757,8 +4769,8 @@ Allowlist: invite automatically only on selected maps.</target>
         <target>Auto Collect Retainers</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.AutoCollectRetainerHelp" xml:space="preserve">
-        <source>玩家持续静止 10 秒后，自动交互附近 20 米内的雇员铃。</source>
-        <target>After remaining stationary for 10 seconds, automatically interact with a summoning bell within 20 m.</target>
+        <source>开启后，打开雇员列表或在传唤铃附近挂机时自动收发到期雇员；关闭后停止全部自动收取。在设置中开启“无铃挂机收取”后，无需前往传唤铃旁，可在主城等区域任意位置自动收取雇员。</source>
+        <target>Automatically collects and reassigns due retainers when you open the retainer list or idle near a summoning bell; turning this off stops all automatic collection. Enable "Idle Collect Without Bell" in Settings to auto-collect from anywhere in supported areas without going to a summoning bell.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.AutoListCrystals" xml:space="preserve">
         <source>自动上架水晶</source>
@@ -4885,6 +4897,82 @@ When automatic crystal listing is disabled, crystals on the market board partici
       <trans-unit id="Feature.AutoRetainer.RepriceSettingsTitle" xml:space="preserve">
         <source>雇员改价</source>
         <target>Retainer Repricing</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.RetainerBellDisableWhenPlayersAroundHelp" xml:space="preserve">
+        <source>仅用于“/omni 一键交互雇员铃”指令，不影响自动收取雇员。</source>
+        <target>Applies only to the "/omni retainerbell" command and does not affect automatic retainer collection.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.CollectCommandDescription" xml:space="preserve">
+        <source>自动收取并续派全部到期雇员</source>
+        <target>Collect and reassign all due retainers</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.CollectResultSummary" xml:space="preserve">
+        <source>雇员收发完成：收取 {0} 名、派遣 {1} 名。</source>
+        <target>Retainer ventures completed: collected {0}, assigned {1}.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.CollectResultSummaryNext" xml:space="preserve">
+        <source>雇员收发完成：收取 {0} 名、派遣 {1} 名（下次最早到期：约 {2} 分钟后）。</source>
+        <target>Retainer ventures completed: collected {0}, assigned {1} (next due in ~{2} min).</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.CollectSectionHelp" xml:space="preserve">
+        <source>配置挂机自动收取雇员的相关条件。</source>
+        <target>Configure idle auto-collection options.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.CollectSectionTitle" xml:space="preserve">
+        <source>收取雇员</source>
+        <target>Collect Retainers</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.IdleCollect" xml:space="preserve">
+        <source>无铃挂机收取</source>
+        <target>Idle Collect Without Bell</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.IdleCollectDelay" xml:space="preserve">
+        <source>静止等待秒数</source>
+        <target>Idle Wait (s)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.IdleCollectHelp" xml:space="preserve">
+        <source>在主城、旅馆、住宅区或苍天街挂机时，即使身边没有传唤铃也能原地自动收发（需开启“自动收取雇员”）。</source>
+        <target>Allows idle auto-collection in towns, inns, housing, or the Firmament even without a nearby summoning bell (requires "Auto Collect Retainers").</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.IdleCollectPauseWhenBusy" xml:space="preserve">
+        <source>制作/板子/交易时暂停</source>
+        <target>Pause When Crafting/Market/Trade</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.IdleCollectTreeHelp" xml:space="preserve">
+        <source>在主城、旅馆、住宅区或苍天街无传唤铃时也能原地自动收发（需开启面板“自动收取雇员”）。</source>
+        <target>Allows idle auto-collection in towns, inns, housing, or the Firmament without a nearby bell (requires "Auto Collect Retainers").</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.IdleCollectTreeLabel" xml:space="preserve">
+        <source>无铃挂机收取</source>
+        <target>Idle Collect Without Bell</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.LowInventorySpaceWarning" xml:space="preserve">
+        <source>背包空位不足，已暂停自动收取雇员。</source>
+        <target>Not enough free inventory slots; automatic retainer collection paused.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.LowVentureCoinsWarning" xml:space="preserve">
+        <source>探险币不足，已暂停派遣雇员探险。</source>
+        <target>Not enough Ventures; retainer venture assignment paused.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.ManualCollectNoTarget" xml:space="preserve">
+        <source>当前位置无法自动收取雇员，请靠近传唤铃后重试。</source>
+        <target>Cannot collect retainers from the current location. Move closer to a summoning bell and try again.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.ManualCollectNoWork" xml:space="preserve">
+        <source>当前没有待收取或待派遣的雇员。</source>
+        <target>No retainers are currently ready to collect or assign.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.ManualCollectUnavailable" xml:space="preserve">
+        <source>当前区域或状态无法收取雇员，请在主城、旅馆、住宅区或苍天街非战斗状态下使用。</source>
+        <target>Cannot collect retainers in the current area or state. Use out of combat in towns, inns, housing, or the Firmament.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.PrintCollectSummary" xml:space="preserve">
+        <source>收发结果聊天摘要</source>
+        <target>Chat Summary for Collect</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoRetainer.PrintCollectSummaryHelp" xml:space="preserve">
+        <source>雇员收发完成，或因背包空位、探险币不足暂停时，在聊天框输出提示。</source>
+        <target>Prints a chat notice when retainer collection finishes or pauses due to low inventory slots or Ventures.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoRetainer.WithdrawInventoryAll" xml:space="preserve">
         <source>取出所有物品</source>
@@ -10375,15 +10463,109 @@ Not rolled:
         <source>单价</source>
         <target>Unit Price</target>
       </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.CrossWorldToggle" xml:space="preserve">
+        <source>跨区最低价</source>
+        <target>Cross-World Cheapest</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.CrossWorldBuy" xml:space="preserve">
+        <source>跨区批量买</source>
+        <target>Cross-World Buy</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.QuantityShort" xml:space="preserve">
+        <source>数量</source>
+        <target>Qty</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.MaxPriceShort" xml:space="preserve">
+        <source>限价</source>
+        <target>Cap</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.CrossWorld.Traveling" xml:space="preserve">
+        <source>正在跨服前往 {0}（已购 {1}/{2}）...</source>
+        <target>Traveling to {0} (bought {1}/{2})...</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.CrossWorld.Checking" xml:space="preserve">
+        <source>正在 {0} 核查实时报价...</source>
+        <target>Checking live listings on {0}...</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.CrossWorld.Buying" xml:space="preserve">
+        <source>正在 {0} 逐档购买（已购 {1}/{2}）...</source>
+        <target>Buying on {0} (bought {1}/{2})...</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.CrossWorld.Completed" xml:space="preserve">
+        <source>跨区购买完成：已购 {0}/{1}</source>
+        <target>Cross-world purchase complete: bought {0}/{1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.CrossWorld.PartialCompleted" xml:space="preserve">
+        <source>跨区部分成交：已购 {0}/{1}，其余区服已无符合条件挂单</source>
+        <target>Partially filled: bought {0}/{1}, no more eligible listings</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.CrossWorld.PlanSummary" xml:space="preserve">
+        <source>跨区预演（{0} 服）：{1} · 预估 {2}（均价 {3}）</source>
+        <target>Route ({0} worlds): {1} · Est. {2} (avg {3})</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.CrossWorld.PlanShortfall" xml:space="preserve">
+        <source>全区库存不足（{0}/{1}）：{2} · 预估 {3}</source>
+        <target>Short stock ({0}/{1}): {2} · Est. {3}</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.CrossWorld.PlanSingleWorld" xml:space="preserve">
+        <source>本服最优：{0} ×{1} · 预估 {2}（均价 {3}）</source>
+        <target>Best local: {0} ×{1} · Est. {2} (avg {3})</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.CrossWorld.PlanNoMatch" xml:space="preserve">
+        <source>全区暂无符合当前品质与限价的在售挂单</source>
+        <target>No eligible listings found across region</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.CrossWorld.PlanLoading" xml:space="preserve">
+        <source>正在获取全区挂单深度...</source>
+        <target>Loading regional market depth...</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.CrossWorld.PillPackTotal" xml:space="preserve">
+        <source>整组共 {0} 个</source>
+        <target>Stacks: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.CrossWorld.PillShortfall" xml:space="preserve">
+        <source>将尽购符合限价挂单</source>
+        <target>Buys all within cap</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.WorldPrices.TopTitle" xml:space="preserve">
+        <source>全区低价榜 (Top {0})</source>
+        <target>Cheapest Worlds (Top {0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.WorldPrices.AllTitle" xml:space="preserve">
+        <source>全区价格 ({0} 服)</source>
+        <target>All Worlds ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.WorldPrices.ExpandAll" xml:space="preserve">
+        <source>展开全区 ({0} 服)</source>
+        <target>Show All ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.WorldPrices.CollapseTop" xml:space="preserve">
+        <source>收起至低价榜</source>
+        <target>Top Only</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.WorldPrices.TravelTo" xml:space="preserve">
+        <source>前往 {0}</source>
+        <target>Travel to {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.WorldPrices.BackToCurrent" xml:space="preserve">
+        <source>回本服</source>
+        <target>Current World</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.WorldPrices.LocalFallbackNotice" xml:space="preserve">
+        <source>{0}，以下为缓存快照</source>
+        <target>{0}; showing cached snapshot</target>
+      </trans-unit>
       <trans-unit id="Feature.MarketPurchase.Help" xml:space="preserve">
-        <source>自动确认购买：点击清单直接购买，不需要勾选和点击购买选中按钮；
-价格限制：只影响批量购买的计算，不影响清单显示，也不影响自动确认购买/购买选中；
-批量购买：计算当前品质及价格限制内，最划算的购买方式，比如我只需要购买2个物品（填写目标数量和确认右上角品质按钮），单价最便宜的物品卖了99个，第二便宜的卖了5个，这时优先买花钱最少的（交易5个）；
-购买选中：只购买勾选的物品，不受价格限制影响；</source>
-        <target>Auto Confirm Purchases: click a listing to buy directly, without selecting it or pressing Buy Selected.
-Price Limit: affects only Bulk Purchase calculations, not displayed listings, Auto Confirm Purchases, or Buy Selected.
-Bulk Purchase: finds the lowest total cost for the current quality and price limit. For example, if you need 2 items (set the target quantity and verify the quality button at the top right), and the cheapest unit price is a stack of 99 while the next cheapest is a stack of 5, buy the stack of 5 if its total cost is lower.
-Buy Selected: buys only checked listings, regardless of the price limit.</target>
+        <source>跨区最低价：勾选后按目标数量自动跨大区逐档购买最便宜的挂单，直到买满或购尽符合限价的库存；
+自动确认购买：点击清单直接购买，不需要勾选和点击购买选中按钮；
+限价：只影响批量购买计算与报价高亮，不影响自动确认购买/购买选中；
+批量购买：在品质及限价内按总价最划算的方式选单（例如只需 2 个时，会优先买总价更低的 5 个小堆叠，避免误买单价略低但总价高昂的 99 个整组）；
+购买选中：只购买勾选的物品，不受限价影响；</source>
+        <target>Cross-World Cheapest: automatically travels across worlds to buy the cheapest eligible tiers until the target quantity is filled or stock is exhausted.
+Auto Confirm Purchases: click a listing to buy directly, without selecting it or pressing Buy Selected.
+Cap: affects only Bulk Purchase calculations and listing dimming, not Auto Confirm Purchases or Buy Selected.
+Bulk Purchase: picks the lowest total cost within the quality and price cap (e.g., if you need 2 items, prefers a cheaper total stack of 5 over a full stack of 99).
+Buy Selected: buys only checked listings, regardless of the price cap.</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.History.Empty" xml:space="preserve">
         <source>暂无成交历史</source>
@@ -18263,14 +18445,6 @@ Click Confirm to prevent repeated reminders.</target>
         <source>一键降低品质</source>
         <target>Lower All to Normal Quality</target>
       </trans-unit>
-      <trans-unit id="OneClickRetainerBellDescription" xml:space="preserve">
-        <source>在100米范围内一键交互雇员铃。</source>
-        <target>Interact with a summoning bell within 100 m.</target>
-      </trans-unit>
-      <trans-unit id="OneClickRetainerBellTitle" xml:space="preserve">
-        <source>一键交互雇员铃</source>
-        <target>Quick Summoning Bell</target>
-      </trans-unit>
       <trans-unit id="OnlineModules.Add" xml:space="preserve">
         <source>添加仓库</source>
         <target>Add Repository</target>
@@ -18714,6 +18888,10 @@ The token is saved in Windows Credential Manager, not plugin configuration. If s
       <trans-unit id="Requirements.Acknowledgements.HuijiWiki" xml:space="preserve">
         <source>灰机Wiki</source>
         <target>Huiji Wiki</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Acknowledgements.Siren" xml:space="preserve">
+        <source>Siren</source>
+        <target>Siren</target>
       </trans-unit>
       <trans-unit id="Requirements.Acknowledgements.Title" xml:space="preserve">
         <source>特别鸣谢</source>
@@ -22882,8 +23060,8 @@ Temporary movement speed is best used for solo unrestricted runs and is adjusted
         <target>This content requires player input and was skipped.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoQuest.Error.artisan_unavailable" xml:space="preserve">
-        <source>需要安装并启用 Artisan。</source>
-        <target>Artisan must be installed and enabled.</target>
+        <source>内置自动制作当前不可用。</source>
+        <target>The built-in crafting engine is currently unavailable.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoQuest.Error.autohook_incompatible" xml:space="preserve">
         <source>AutoHook 缺少保存并恢复原设置的接口。</source>
@@ -23298,8 +23476,8 @@ Temporary movement speed is best used for solo unrestricted runs and is adjusted
         <target>The current quest dialogue cannot be advanced right now.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoQuest.Error.craft_start_unconfirmed" xml:space="preserve">
-        <source>尚未确认 Artisan 开始本次制作。</source>
-        <target>Artisan has not been confirmed to have started this craft.</target>
+        <source>尚未确认内置自动制作开始本次制作。</source>
+        <target>Could not confirm that the built-in crafting engine started this craft.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoQuest.Error.craft_result_incomplete" xml:space="preserve">
         <source>制作已停止，物品数量或品质尚未满足任务要求。</source>
@@ -23310,8 +23488,8 @@ Temporary movement speed is best used for solo unrestricted runs and is adjusted
         <target>Crafting timed out without obtaining the required items.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoQuest.Error.artisan_ipc_failed" xml:space="preserve">
-        <source>Artisan 调用失败，请检查插件状态。</source>
-        <target>The Artisan call failed. Check the plugin state.</target>
+        <source>内置自动制作启动失败，请检查角色状态与材料。</source>
+        <target>Failed to start built-in automatic crafting. Check character state and materials.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoQuest.Error.player_dead" xml:space="preserve">
         <source>角色已倒下，请处理后重新开始。</source>
@@ -26823,6 +27001,10 @@ Right-click: Open the Item Monitor tab.</target>
         <source>请先启用前置功能“更好的传送管理”。</source>
         <target>Enable the prerequisite feature "Better Teleport Management" first.</target>
       </trans-unit>
+      <trans-unit id="Requirements.Failure.autorepair_required" xml:space="preserve">
+        <source>请先启用前置功能“自动修理”。</source>
+        <target>Enable the prerequisite feature "Auto Repair" first.</target>
+      </trans-unit>
       <trans-unit id="Command.switchvnav.Usage" xml:space="preserve">
         <source>/omni switchvnav [navex|original]</source>
         <target>/omni switchvnav [navex|original]</target>
@@ -27144,6 +27326,14 @@ Right-click: Open the Item Monitor tab.</target>
       <trans-unit id="Feature.BackgroundPowerSaver.PauseDuringLoading.Help" xml:space="preserve">
         <source>过图加载期间临时放宽后台限帧，避免拖慢加载速度。</source>
         <target>Temporarily relaxes background FPS capping during loading screens so zone transitions stay fast.</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ClearExpiredEffectsOnResume" xml:space="preserve">
+        <source>切回时清理堆积效果</source>
+        <target>Clear Queued Effects on Resume</target>
+      </trans-unit>
+      <trans-unit id="Feature.BackgroundPowerSaver.ClearExpiredEffectsOnResume.Help" xml:space="preserve">
+        <source>极速省电模式下，从后台切回前台时自动清除理应播放完成的技能特效与目标连线，避免恢复渲染瞬间同时爆发大量堆积效果。常驻与循环特效不受影响。</source>
+        <target>In Extreme Power Save mode, automatically clears expired skill VFX and target lines when returning to the foreground so accumulated effects do not burst all at once. Persistent and looping effects are preserved.</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ShowBlackScreenNotice" xml:space="preserve">
         <source>黑屏时显示省电提示条</source>
@@ -29402,12 +29592,12 @@ If the list is empty or the current character owns none of the listed mounts, th
         <target>Completed: {0}</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Queue.ArtisanUnavailable" xml:space="preserve">
-        <source>未检测到 Artisan 或当前不可调用</source>
-        <target>Artisan is unavailable or not ready</target>
+        <source>内置自动制作当前不可用或条件未满足</source>
+        <target>Built-in crafting engine is unavailable or requirements are not met</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Queue.WaitingArtisan" xml:space="preserve">
-        <source>等待 Artisan 空闲...</source>
-        <target>Waiting for Artisan...</target>
+        <source>等待自动制作空闲...</source>
+        <target>Waiting for crafting engine...</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Queue.NoRecipe" xml:space="preserve">
         <source>未找到可用制作配方</source>
@@ -29422,12 +29612,12 @@ If the list is empty or the current character owns none of the listed mounts, th
         <target>Switching job to craft {0}...</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Queue.Crafting" xml:space="preserve">
-        <source>Artisan 正在制作 {0} ×{1}...</source>
-        <target>Artisan crafting {0} ×{1}...</target>
+        <source>正在自动制作 {0} ×{1}...</source>
+        <target>Crafting {0} ×{1}...</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Queue.CraftTimeout" xml:space="preserve">
-        <source>Artisan 制作超时，已停止队列</source>
-        <target>Artisan craft timed out; queue stopped</target>
+        <source>自动制作超时，已停止队列</source>
+        <target>Automatic craft timed out; queue stopped</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Queue.NoLocation" xml:space="preserve">
         <source>{0} 暂无可用坐标，已跳过</source>
@@ -29936,8 +30126,8 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
         <target>Item Encyclopedia Dependency Setup</target>
       </trans-unit>
       <trans-unit id="Feature.ItemAtlasPluginSetup.Description">
-        <source>为“物品百科”自动队列配置 Navex、Artisan 与 AutoHook，清理冲突旧版并更新至最新可用版本。</source>
-        <target>Configures Navex, Artisan, and AutoHook for the Item Encyclopedia automated queue, removing conflicting versions and updating to the latest available release.</target>
+        <source>为“物品百科”自动队列配置 Navex 与 AutoHook，清理冲突旧版并更新至最新可用版本。</source>
+        <target>Configures Navex and AutoHook for the Item Encyclopedia automated queue, removing conflicting versions and updating to the latest available release.</target>
       </trans-unit>
       <trans-unit id="Feature.ItemAtlasPluginSetup.CommandHelp">
         <source>自动卸载冲突旧版、安装或更新至最新版并启用“物品百科”依赖插件</source>
@@ -30000,8 +30190,8 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
         <target>Plugin setup is already running.</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Workshop.CraftAutoHint">
-        <source>入队后自动补齐材料并调用 Artisan 制作。</source>
-        <target>Auto-preps missing materials and crafts via Artisan.</target>
+        <source>入队后自动补齐材料并使用内置引擎制作。</source>
+        <target>Auto-preps missing materials and crafts with the built-in engine.</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Workshop.GatherAutoHint">
         <source>自动切职、传送并完成采集、钓鱼或刺鱼。</source>
@@ -30770,10 +30960,6 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       <trans-unit id="ItemAtlas.Market.WorldHint" xml:space="preserve">
         <source>左键查详 · 右键跨区</source>
         <target>L-Click inspect · R-Click travel</target>
-      </trans-unit>
-      <trans-unit id="ItemAtlas.Market.WorldLegend" xml:space="preserve">
-        <source>绿=最低 · 橙=原始服</source>
-        <target>Green=Lowest · Orange=Home</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Market.TravelingBanner" xml:space="preserve">
         <source>正在前往 {0}，抵达后自动刷新...</source>
@@ -31762,6 +31948,250 @@ Left-click view, right-click refresh</target>
       <trans-unit id="Feature.WaymarkManager.Status.NativeError" xml:space="preserve">
         <source>放置场景标记失败（原生错误码：{0}）</source>
         <target>Failed to place waymarks (native code: {0})</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowItemBoxContents" xml:space="preserve">
+        <source>物品箱内容</source>
+        <target>Item Box Contents</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowItemBoxContents.Help" xml:space="preserve">
+        <source>在装备箱、武器箱等物品箱的悬浮窗底部显示箱内物品及持有状态；按当前职业开启的箱子会将当前职业对应物品置顶，最多显示 5 项，完整列表可在物品信息窗口查看。</source>
+        <target>Shows the items inside gear, weapon, and other coffers at the bottom of the tooltip along with ownership status. Coffers opened by current job list matching items first, showing up to 5 items; view the full list in Item Information.</target>
+      </trans-unit>
+      <trans-unit id="Settings.CollectionTracking.ItemSets.Help" xml:space="preserve">
+        <source>在套装部件与套装物品的悬浮窗显示所属套装的持有与幻化柜收录状态；整套收入幻化柜后，悬浮窗与背包图标也会标上收录角标。</source>
+        <target>Shows outfit set ownership and glamour dresser storage status in tooltips for outfit pieces and sets. Once the complete outfit is stored in the glamour dresser, its tooltip and inventory icons also display a collection badge.</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Tab.ContainerContents" xml:space="preserve">
+        <source>箱内物品</source>
+        <target>Contents</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Container.Status.Owned" xml:space="preserve">
+        <source>已持有</source>
+        <target>Owned</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Container.Status.NotOwned" xml:space="preserve">
+        <source>未持有</source>
+        <target>Not Owned</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.ItemBox.Header" xml:space="preserve">
+        <source>[箱内物品]</source>
+        <target>[Box Contents]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.ItemBox.Status.Tag" xml:space="preserve">
+        <source>（{0}）</source>
+        <target> ({0})</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.ItemBox.MoreFooter" xml:space="preserve">
+        <source>另有 {0} 个物品</source>
+        <target>{0} more items</target>
+      </trans-unit>
+      <trans-unit id="AutoCraftTitle" xml:space="preserve">
+        <source>自动生产</source>
+        <target>Auto Craft</target>
+      </trans-unit>
+      <trans-unit id="AutoCraftDescription" xml:space="preserve">
+        <source>内置实时求解与自动制作执行器，支持制作笔记伴生面板、手动开炉自动接管、批量连搓、自动换装与炉间维护，并统一接管物品百科生产与外部 IPC 调用。</source>
+        <target>Built-in real-time solver and crafting runner with a Crafting Log side panel, manual synthesis takeover, batch crafting, gear switching, between-craft maintenance, Item Atlas integration, and external IPC.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.PanelTitle" xml:space="preserve">
+        <source>Omni 自动生产</source>
+        <target>Omni Auto Craft</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.ShowPanel" xml:space="preserve">
+        <source>显示制作笔记伴生面板</source>
+        <target>Show Crafting Log Side Panel</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.ShowPanel.Help" xml:space="preserve">
+        <source>打开游戏制作笔记或制作窗口时，在侧边显示自动生产快捷控制面板。</source>
+        <target>Display the quick Auto Craft control panel beside the Crafting Log or Synthesis window.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.AutoTakeover" xml:space="preserve">
+        <source>自动技能执行模式</source>
+        <target>Auto-Execute Synthesis Skills</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.AutoTakeover.Help" xml:space="preserve">
+        <source>手动点击开始制作进入制作窗口后，自动使用实时求解器打完当前这一炉；随时点击停止即可交还手动操作。</source>
+        <target>Automatically finish manually started crafts with the real-time solver. Click Stop at any time to resume manual control.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Goal" xml:space="preserve">
+        <source>品质目标</source>
+        <target>Quality Goal</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Goal.Best" xml:space="preserve">
+        <source>最佳品质（推荐）</source>
+        <target>Best Quality (Recommended)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Goal.Top" xml:space="preserve">
+        <source>冲刺满品质</source>
+        <target>Push Max Quality</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Goal.Finish" xml:space="preserve">
+        <source>快速完工（不求品质）</source>
+        <target>Fast Finish (Ignore Quality)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.HQPolicy" xml:space="preserve">
+        <source>HQ 垫料策略</source>
+        <target>HQ Materials</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.HQPolicy.AutoMinimal" xml:space="preserve">
+        <source>智能最小（推荐）</source>
+        <target>Smart Minimal (Recommended)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.HQPolicy.PreferNQ" xml:space="preserve">
+        <source>优先使用 NQ</source>
+        <target>Prefer NQ</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.HQPolicy.MaximizeHQ" xml:space="preserve">
+        <source>尽量使用 HQ</source>
+        <target>Maximize HQ</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Specialist" xml:space="preserve">
+        <source>专家之证</source>
+        <target>Delineations</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Specialist.ExpertOnly" xml:space="preserve">
+        <source>仅高难配方</source>
+        <target>Expert Recipes Only</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Specialist.Always" xml:space="preserve">
+        <source>总是允许</source>
+        <target>Always Allow</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Specialist.Never" xml:space="preserve">
+        <source>禁用</source>
+        <target>Disabled</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Food" xml:space="preserve">
+        <source>食物使用</source>
+        <target>Food</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Potion" xml:space="preserve">
+        <source>药品使用</source>
+        <target>Potion</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.ConsumableNone" xml:space="preserve">
+        <source>不指定（沿用当前）</source>
+        <target>Auto (Keep Active)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.MissingMaterials" xml:space="preserve">
+        <source>缺少材料：</source>
+        <target>Missing materials:</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.CraftableCount" xml:space="preserve">
+        <source>可制作 {0} 次</source>
+        <target>Craftable: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.PreviewChance" xml:space="preserve">
+        <source>实时求解评估：目标把握 {0}%</source>
+        <target>Live Solver Estimate: {0}% chance</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.PreviewStatsLow" xml:space="preserve">
+        <source>当前属性或专家状态未达到配方要求</source>
+        <target>Stats or Specialist requirement not met</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.WillSwitchJob" xml:space="preserve">
+        <source>开炉时自动切职</source>
+        <target>Auto-switch job</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.CraftStart" xml:space="preserve">
+        <source>开始制作</source>
+        <target>Craft</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.CraftAll" xml:space="preserve">
+        <source>全部 ({0})</source>
+        <target>All ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.CraftStop" xml:space="preserve">
+        <source>本炉结束后停止</source>
+        <target>Stop After Current Craft</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.NoRecipeSelected" xml:space="preserve">
+        <source>请在制作笔记中选择一个配方。</source>
+        <target>Select a recipe in the Crafting Log.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.StatusRunning" xml:space="preserve">
+        <source>制作中：{0}（{1}/{2} · 把握 {3}%）</source>
+        <target>Crafting: {0} ({1}/{2} · {3}%)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.StatusManualTakeover" xml:space="preserve">
+        <source>自动托管：{0}（第 {1} 步 · 把握 {2}%）</source>
+        <target>Auto-pilot: {0} (Step {1} · {2}%)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.StatusStopping" xml:space="preserve">
+        <source>正在等待当前制作完成后安全收炉…</source>
+        <target>Waiting for current craft to finish cleanly...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.ResultSummary" xml:space="preserve">
+        <source>{0} 完成，用时 {1:F1} 秒，产出 {2}（HQ {3} / NQ {4}）</source>
+        <target>{0} done in {1:F1}s, yielded {2} (HQ {3} / NQ {4})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.ResultFailed" xml:space="preserve">
+        <source>{0} 中止，用时 {1:F1} 秒：{2}</source>
+        <target>{0} stopped after {1:F1}s: {2}</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.ResultsTab" xml:space="preserve">
+        <source>实绩 ({0})</source>
+        <target>Results ({0})</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.SummaryInline" xml:space="preserve">
+        <source>本轮已搓 {0} 炉 · 产出 {1}（HQ {2}/NQ {3}）· {4:F1}秒</source>
+        <target>Session: {0} crafts · {1} items (HQ {2}/NQ {3}) · {4:F1}s</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.HeaderSummary" xml:space="preserve">
+        <source>本轮生产实绩：完成 {0} 炉 · 产出 {1}（HQ {2} / NQ {3}）· 耗时 {4:F1} 秒 · 失败 {5}</source>
+        <target>Session Craft Results: {0} crafts · {1} items (HQ {2} / NQ {3}) · {4:F1}s · {5} failed</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.Empty" xml:space="preserve">
+        <source>本轮尚无自动生产记录。</source>
+        <target>No crafting results in the current session.</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.Clear" xml:space="preserve">
+        <source>清空记录</source>
+        <target>Clear</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.ColItem" xml:space="preserve">
+        <source>产出物与配方</source>
+        <target>Item &amp; Recipe</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.ColMode" xml:space="preserve">
+        <source>执行方式</source>
+        <target>Mode</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.ColOutput" xml:space="preserve">
+        <source>产出（HQ/NQ）</source>
+        <target>Output (HQ/NQ)</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.ColElapsed" xml:space="preserve">
+        <source>耗时</source>
+        <target>Elapsed</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.ColOutcome" xml:space="preserve">
+        <source>结果摘要</source>
+        <target>Outcome</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.ModeQuick" xml:space="preserve">
+        <source>简易制作</source>
+        <target>Quick Synth</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.ModeSolver" xml:space="preserve">
+        <source>实时求解</source>
+        <target>Live Solver</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.OutcomeSucceeded" xml:space="preserve">
+        <source>已完成</source>
+        <target>Succeeded</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.OutcomePartial" xml:space="preserve">
+        <source>部分完成</source>
+        <target>Partial</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.OutcomeStopped" xml:space="preserve">
+        <source>已停止</source>
+        <target>Stopped</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Results.OutcomeFailed" xml:space="preserve">
+        <source>失败</source>
+        <target>Failed</target>
       </trans-unit>
     </body>
   </file>
