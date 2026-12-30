@@ -314,6 +314,38 @@
         <source>进入首页</source>
         <target>홈으로 이동</target>
       </trans-unit>
+      <trans-unit id="Changelog.Digest.AutoWithNew" xml:space="preserve">
+        <source>本版新增 {0}（共 {1} 项），包含 {2} 项模块更新与 {3} 项本体修改。</source>
+        <target>신규 기능 {0}(총 {1}건), 모듈 변경 {2}건, 본체 변경 {3}건을 포함합니다.</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Digest.AutoWithoutNew" xml:space="preserve">
+        <source>本版包含 {0} 项模块更新与 {1} 项本体修改。</source>
+        <target>모듈 변경 {0}건과 본체 변경 {1}건을 포함합니다.</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Digest.CardHint" xml:space="preserve">
+        <source>点击卡片可展开设置与命令</source>
+        <target>카드를 클릭해 설정과 명령어를 펼칠 수 있습니다</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Digest.CoreCount" xml:space="preserve">
+        <source>{0} 本体修改</source>
+        <target>본체 {0}</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Digest.ModifiedCount" xml:space="preserve">
+        <source>{0} 模块更新</source>
+        <target>변경 {0}</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Digest.ModifiedEnabledCount" xml:space="preserve">
+        <source>{0} 模块更新（已启用 {1}）</source>
+        <target>변경 {0}(활성 {1})</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Digest.NewCount" xml:space="preserve">
+        <source>+{0} 新增功能</source>
+        <target>+{0} 신규</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Digest.QuickEnable" xml:space="preserve">
+        <source>本版新功能速启：</source>
+        <target>신규 기능 빠른 켜기:</target>
+      </trans-unit>
       <trans-unit id="Changelog.Empty" xml:space="preserve">
         <source>当前版本尚未发布更新日志。</source>
         <target>현재 버전의 변경 내역이 아직 게시되지 않았습니다.</target>
@@ -338,17 +370,93 @@
         <source>正在加载更新日志……</source>
         <target>변경 내역 불러오는 중…</target>
       </trans-unit>
+      <trans-unit id="Changelog.Media.ImageHint" xml:space="preserve">
+        <source>点击查看大图</source>
+        <target>클릭하여 크게 보기</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Modified.EnabledHint" xml:space="preserve">
+        <source>绿边表示当前已启用</source>
+        <target>초록 테두리는 활성화된 모듈입니다</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Module.Disabled" xml:space="preserve">
+        <source>未启用</source>
+        <target>꺼짐</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Module.Enabled" xml:space="preserve">
+        <source>已启用</source>
+        <target>켜짐</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Module.OpenSettings" xml:space="preserve">
+        <source>去妙妙屋</source>
+        <target>열기</target>
+      </trans-unit>
+      <trans-unit id="Changelog.NewFeatures.SyncHint" xml:space="preserve">
+        <source>卡片实时同步妙妙屋开关与收藏</source>
+        <target>카드는 트리하우스 활성화 상태와 즐겨찾기를 즉시 동기화합니다</target>
+      </trans-unit>
       <trans-unit id="Changelog.OmniInfo" xml:space="preserve">
         <source>Omni Info</source>
         <target>Omni Info</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Outline" xml:space="preserve">
+        <source>本版目录导航</source>
+        <target>목차</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Progress" xml:space="preserve">
+        <source>阅读进度</source>
+        <target>읽기 진행도</target>
       </trans-unit>
       <trans-unit id="Changelog.Retry" xml:space="preserve">
         <source>重试</source>
         <target>다시 시도</target>
       </trans-unit>
+      <trans-unit id="Changelog.Section.Core" xml:space="preserve">
+        <source>本体修改</source>
+        <target>본체 변경</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Section.Digest" xml:space="preserve">
+        <source>版本速览</source>
+        <target>요약</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Section.Misc" xml:space="preserve">
+        <source>杂项汇总</source>
+        <target>기타</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Section.ModifiedFeatures" xml:space="preserve">
+        <source>树树妙妙屋 · 功能修改</source>
+        <target>트리하우스 · 기능 변경</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Section.ModifiedShort" xml:space="preserve">
+        <source>功能修改</source>
+        <target>기능 변경</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Section.NewFeatures" xml:space="preserve">
+        <source>树树妙妙屋 · 新增功能</source>
+        <target>트리하우스 · 신규 기능</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Section.NewShort" xml:space="preserve">
+        <source>新增功能</source>
+        <target>신규 기능</target>
+      </trans-unit>
       <trans-unit id="Changelog.Subtitle" xml:space="preserve">
         <source>请查阅下方的版本更新日志。</source>
         <target>아래 버전별 변경 내역을 확인하세요.</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Tag.Change" xml:space="preserve">
+        <source>调整</source>
+        <target>변경</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Tag.Fix" xml:space="preserve">
+        <source>修复</source>
+        <target>수정</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Tag.New" xml:space="preserve">
+        <source>新增</source>
+        <target>추가</target>
+      </trans-unit>
+      <trans-unit id="Changelog.Tag.Optimize" xml:space="preserve">
+        <source>优化</source>
+        <target>최적화</target>
       </trans-unit>
       <trans-unit id="Changelog.Video.ExitFullscreen" xml:space="preserve">
         <source>退出全屏（ESC）</source>
@@ -31990,7 +32098,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>자동 제작</target>
       </trans-unit>
       <trans-unit id="AutoCraftDescription" xml:space="preserve">
-        <source>内置实时求解与自动制作执行器，支持制作笔记伴生面板、手动开炉自动接管、批量连搓、自动换装与炉间维护，并统一接管物品百科生产与外部 IPC 调用。</source>
+        <source>内置实时求解与自动制作执行器，支持制作笔记伴生面板、手动制作自动接管、批量制作、自动换装与制作间隙维护，并统一接管物品百科生产与外部 IPC 调用。</source>
         <target>실시간 솔버가 내장된 자동 제작 모듈입니다. 제작 수첩 보조 패널, 수동 제작 자동 인계, 연속 제작, 자동 장비 교체/정비, 아이템 도감 연동 및 외부 IPC를 통합 제공합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.PanelTitle" xml:space="preserve">
@@ -32010,12 +32118,16 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>자동 기술 실행 모드</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.AutoTakeover.Help" xml:space="preserve">
-        <source>手动点击开始制作进入制作窗口后，自动使用实时求解器打完当前这一炉；随时点击停止即可交还手动操作。</source>
+        <source>手动开始制作进入制作窗口后，自动使用实时求解器完成当前制作；随时点击停止即可交还手动操作。</source>
         <target>수동으로 제작을 시작하면 실시간 솔버가 자동으로 완료하며, 중지 버튼으로 언제든 수동 조작으로 전환할 수 있습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Goal" xml:space="preserve">
         <source>品质目标</source>
         <target>품질 목표</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Goal.Help" xml:space="preserve">
+        <source>最佳品质：兼顾成品率与品质档位；冲刺满品质：全力冲刺最高品质或收藏价值；快速完工：不堆品质，满足条件时批量自动走简易制作。</source>
+        <target>최적 품질: 성공률과 품질 균형. 최대 품질 우선: 최고 품질·수집 가치 목표. 빠른 완성: 품질을 무시하고 조건 충족 시 자동으로 간이 제작합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Goal.Best" xml:space="preserve">
         <source>最佳品质（推荐）</source>
@@ -32029,25 +32141,25 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>快速完工（不求品质）</source>
         <target>빠른 완성 (품질 무관)</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoCraft.HQPolicy" xml:space="preserve">
-        <source>HQ 垫料策略</source>
-        <target>HQ 재료 정책</target>
+      <trans-unit id="Feature.AutoCraft.Goal.Best.Short" xml:space="preserve">
+        <source>最佳</source>
+        <target>최적</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoCraft.HQPolicy.AutoMinimal" xml:space="preserve">
-        <source>智能最小（推荐）</source>
-        <target>스마트 최소 (권장)</target>
+      <trans-unit id="Feature.AutoCraft.Goal.Top.Short" xml:space="preserve">
+        <source>满品</source>
+        <target>최대</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoCraft.HQPolicy.PreferNQ" xml:space="preserve">
-        <source>优先使用 NQ</source>
-        <target>NQ 우선</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoCraft.HQPolicy.MaximizeHQ" xml:space="preserve">
-        <source>尽量使用 HQ</source>
-        <target>HQ 최대 사용</target>
+      <trans-unit id="Feature.AutoCraft.Goal.Finish.Short" xml:space="preserve">
+        <source>完工</source>
+        <target>빠른</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Specialist" xml:space="preserve">
-        <source>专家之证</source>
+        <source>能工巧匠图纸</source>
         <target>제작자의 제도용지</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Specialist.Help" xml:space="preserve">
+        <source>控制求解器是否消耗背包中的「能工巧匠图纸」施放专家技能（设计变动、专心致志、快速改革），仅在当前职业已装备专家之证时生效；不会切换角色或自动制作专家之证。</source>
+        <target>현재 직업에 전문 장인의 증표가 장착된 상태에서 소지 중인 '제작자의 제도용지'를 소모해 전문 장인 전용 기술을 사용할지 설정합니다. 캐릭터를 전환하거나 증표를 제작하지 않습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Specialist.ExpertOnly" xml:space="preserve">
         <source>仅高难配方</source>
@@ -32061,25 +32173,45 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>禁用</source>
         <target>사용 안 함</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Specialist.ExpertOnly.Short" xml:space="preserve">
+        <source>仅高难</source>
+        <target>고난도</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Specialist.Always.Short" xml:space="preserve">
+        <source>总是</source>
+        <target>항상</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Specialist.Never.Short" xml:space="preserve">
+        <source>禁用</source>
+        <target>끔</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.StrategySection" xml:space="preserve">
+        <source>策略设置</source>
+        <target>제작 설정</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoCraft.Food" xml:space="preserve">
         <source>食物使用</source>
         <target>음식</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Food.Help" xml:space="preserve">
+        <source>指定开始制作前及剩余不足 60 秒时自动补吃的生产食物；选「不指定（沿用当前）」时，若当前已有生产食物效果则自动续用同款。</source>
+        <target>제작 시작 전이나 남은 시간이 60초 미만일 때 자동으로 섭취할 제작 음식입니다. '미지정' 시 현재 적용 중인 제작 음식을 자동으로 갱신합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.Potion" xml:space="preserve">
         <source>药品使用</source>
         <target>약물</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoCraft.Potion.Help" xml:space="preserve">
+        <source>指定开始制作前及剩余不足 60 秒时自动补用的生产药品（如魔匠药液）；选「不指定（沿用当前）」时，若当前已有生产药品效果则自动续用同款。</source>
+        <target>제작 시작 전이나 남은 시간이 60초 미만일 때 자동으로 사용할 제작 약품입니다. '미지정' 시 현재 적용 중인 제작 약품을 자동으로 갱신합니다.</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoCraft.ConsumableNone" xml:space="preserve">
         <source>不指定（沿用当前）</source>
         <target>미지정 (현재 유지)</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoCraft.MissingMaterials" xml:space="preserve">
-        <source>缺少材料：</source>
-        <target>부족한 재료:</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoCraft.CraftableCount" xml:space="preserve">
-        <source>可制作 {0} 次</source>
-        <target>제작 가능 {0}회</target>
+        <source>可制作 {0} 个</source>
+        <target>제작 가능 {0}개</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.PreviewChance" xml:space="preserve">
         <source>实时求解评估：目标把握 {0}%</source>
@@ -32090,7 +32222,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>능력치 또는 전문 장인 조건이 부족합니다</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.WillSwitchJob" xml:space="preserve">
-        <source>开炉时自动切职</source>
+        <source>开始时自动切职</source>
         <target>시작 시 자동 전환</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.CraftStart" xml:space="preserve">
@@ -32102,7 +32234,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>전체 ({0})</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.CraftStop" xml:space="preserve">
-        <source>本炉结束后停止</source>
+        <source>当前制作完成后停止</source>
         <target>현재 제작 후 중지</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.NoRecipeSelected" xml:space="preserve">
@@ -32118,12 +32250,12 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>자동 실행: {0} ({1}단계 · {2}%)</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.StatusStopping" xml:space="preserve">
-        <source>正在等待当前制作完成后安全收炉…</source>
+        <source>正在等待当前制作完成后安全停止…</source>
         <target>현재 제작 완료 후 안전하게 중지하는 중...</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.ResultSummary" xml:space="preserve">
-        <source>{0} 完成，用时 {1:F1} 秒，产出 {2}（HQ {3} / NQ {4}）</source>
-        <target>{0} 완료 ({1:F1}초), 획득 {2} (HQ {3} / NQ {4})</target>
+        <source>{0} 完成，用时 {1:F1} 秒，产出 {2} 个（HQ {3} / NQ {4}）</source>
+        <target>{0} 완료 ({1:F1}초), 획득 {2}개 (HQ {3} / NQ {4})</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.ResultFailed" xml:space="preserve">
         <source>{0} 中止，用时 {1:F1} 秒：{2}</source>
@@ -32134,12 +32266,12 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>실적 ({0})</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.Results.SummaryInline" xml:space="preserve">
-        <source>本轮已搓 {0} 炉 · 产出 {1}（HQ {2}/NQ {3}）· {4:F1}秒</source>
-        <target>세션 {0}회 · 획득 {1} (HQ {2}/NQ {3}) · {4:F1}초</target>
+        <source>本轮制作 {0} 次 · 产出 {1} 个（HQ {2}/NQ {3}）· {4:F1}秒</source>
+        <target>세션 {0}회 · 획득 {1}개 (HQ {2}/NQ {3}) · {4:F1}초</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.Results.HeaderSummary" xml:space="preserve">
-        <source>本轮生产实绩：完成 {0} 炉 · 产出 {1}（HQ {2} / NQ {3}）· 耗时 {4:F1} 秒 · 失败 {5}</source>
-        <target>세션 제작 실적: 완료 {0}회 · 획득 {1} (HQ {2} / NQ {3}) · 소요 {4:F1}초 · 실패 {5}</target>
+        <source>本轮生产实绩：完成 {0} 次 · 产出 {1} 个（HQ {2} / NQ {3}）· 耗时 {4:F1} 秒 · 失败 {5}</source>
+        <target>세션 제작 실적: 완료 {0}회 · 획득 {1}개 (HQ {2} / NQ {3}) · 소요 {4:F1}초 · 실패 {5}</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.Results.Empty" xml:space="preserve">
         <source>本轮尚无自动生产记录。</source>
