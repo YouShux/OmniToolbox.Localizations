@@ -236,30 +236,6 @@
       <trans-unit id="Changelog.Confirm" xml:space="preserve">
         <source>进入首页</source>
       </trans-unit>
-      <trans-unit id="Changelog.Digest.AutoWithNew" xml:space="preserve">
-        <source>本版新增 {0}（共 {1} 项），包含 {2} 项模块更新与 {3} 项本体修改。</source>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.AutoWithoutNew" xml:space="preserve">
-        <source>本版包含 {0} 项模块更新与 {1} 项本体修改。</source>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.CardHint" xml:space="preserve">
-        <source>点击卡片可展开设置与命令</source>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.CoreCount" xml:space="preserve">
-        <source>{0} 本体修改</source>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.ModifiedCount" xml:space="preserve">
-        <source>{0} 模块更新</source>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.ModifiedEnabledCount" xml:space="preserve">
-        <source>{0} 模块更新（已启用 {1}）</source>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.NewCount" xml:space="preserve">
-        <source>+{0} 新增功能</source>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.QuickEnable" xml:space="preserve">
-        <source>本版新功能速启：</source>
-      </trans-unit>
       <trans-unit id="Changelog.Empty" xml:space="preserve">
         <source>当前版本尚未发布更新日志。</source>
       </trans-unit>
@@ -277,9 +253,6 @@
       </trans-unit>
       <trans-unit id="Changelog.Loading" xml:space="preserve">
         <source>正在加载更新日志……</source>
-      </trans-unit>
-      <trans-unit id="Changelog.Media.ImageHint" xml:space="preserve">
-        <source>点击查看大图</source>
       </trans-unit>
       <trans-unit id="Changelog.Modified.EnabledHint" xml:space="preserve">
         <source>绿边表示当前已启用</source>
@@ -310,9 +283,6 @@
       </trans-unit>
       <trans-unit id="Changelog.Section.Core" xml:space="preserve">
         <source>本体修改</source>
-      </trans-unit>
-      <trans-unit id="Changelog.Section.Digest" xml:space="preserve">
-        <source>版本速览</source>
       </trans-unit>
       <trans-unit id="Changelog.Section.Misc" xml:space="preserve">
         <source>杂项汇总</source>
@@ -14846,6 +14816,8 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
       <trans-unit id="Feature.AutoSpeedMultiplier.Description" xml:space="preserve"><source>按照“战斗中>周围有玩家>常态”的优先级设置，自动调整不同区域的移动速度。</source></trans-unit>
       <trans-unit id="Feature.AutoSpeedMultiplier.MaxAcceleration" xml:space="preserve"><source>最大加速度</source></trans-unit>
       <trans-unit id="Feature.AutoSpeedMultiplier.MaxAcceleration.Help" xml:space="preserve"><source>移动时直接使用当前倍率对应的步速，减少起步加速过程。</source></trans-unit>
+      <trans-unit id="Feature.AutoSpeedMultiplier.FullSpeedBackpedal" xml:space="preserve"><source>全速后退</source></trans-unit>
+      <trans-unit id="Feature.AutoSpeedMultiplier.FullSpeedBackpedal.Help" xml:space="preserve"><source>倒退移动时使用正常奔跑速度（含坐骑），仅在战斗中或周围无其他玩家时生效。</source></trans-unit>
       <trans-unit id="Feature.AutoSpeedMultiplier.Row.Profile" xml:space="preserve"><source>移速配置：</source></trans-unit>
       <trans-unit id="Feature.AutoSpeedMultiplier.Row.Region" xml:space="preserve"><source>区域移速：</source></trans-unit>
       <trans-unit id="Feature.AutoSpeedMultiplier.Row.Other" xml:space="preserve"><source>其他功能：</source></trans-unit>
@@ -21885,6 +21857,18 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       <trans-unit id="ItemAtlas.Queue.MaterialFallbackExhausted" xml:space="preserve">
         <source>自动补料后仍缺少制作材料，已停止：{0}</source>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.CraftFailedReplenish" xml:space="preserve">
+        <source>制作未达目标，正在自动补充材料：{0}</source>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.CraftRetryRemaining" xml:space="preserve">
+        <source>背包材料充足，正在补做剩余 {0} ×{1}...</source>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.CraftRetryExhausted" xml:space="preserve">
+        <source>多次自动补料重试后仍未达成 {0}（剩余 {1} 个），已停止：{2}</source>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.CraftRetryExhaustedReason" xml:space="preserve">
+        <source>连续产出未达要求品质或数量</source>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Queue.WaitingArtisan" xml:space="preserve">
         <source>等待自动制作空闲...</source>
       </trans-unit>
@@ -22534,6 +22518,9 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>执行中</source>
         <target>执行中</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.State.Replenishing" xml:space="preserve">
+        <source>补料中</source>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Planner.State.ReconnectGrace">
         <source>断线保护</source>
         <target>断线保护</target>
@@ -22581,6 +22568,18 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       <trans-unit id="ItemAtlas.Planner.QueueEmpty">
         <source>当前队列为空，请先从物品图鉴或物品信息页添加。</source>
         <target>当前队列为空，请先从物品图鉴或物品信息页添加。</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.QueueDragHint" xml:space="preserve">
+        <source>上下拖动可调整执行顺序，左键点击查看详情</source>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.QualityToggleHQHelp" xml:space="preserve">
+        <source>当前目标：高品质 (HQ)。点击切换为普通品质 (NQ)。</source>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.QualityToggleNQHelp" xml:space="preserve">
+        <source>当前目标：普通品质 (NQ)，优先快速完工。点击切换为高品质 (HQ)。</source>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.QualityNotSupported" xml:space="preserve">
+        <source>该物品无法制作高品质 (HQ)。</source>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.PrereqHeader">
         <source>推荐功能与依赖插件</source>
@@ -22719,6 +22718,9 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       <trans-unit id="ItemAtlas.Planner.Loop.StepCraft">
         <source>3. 半成品与成品交付</source>
         <target>3. 半成品与成品交付</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Loop.StepSubCraft" xml:space="preserve">
+        <source>3. 半成品</source>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.TagCrossRound">
         <source>跨服 {0}/{1}</source>
@@ -23924,7 +23926,7 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>打开游戏制作笔记或制作窗口时，在侧边显示自动生产快捷控制面板。</source>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.AutoTakeover" xml:space="preserve">
-        <source>自动技能执行模式</source>
+        <source>自动接管</source>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.AutoTakeover.Help" xml:space="preserve">
         <source>手动开始制作进入制作窗口后，自动使用实时求解器完成当前制作；随时点击停止即可交还手动操作。</source>
@@ -24023,7 +24025,13 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>制作中：{0}（{1}/{2} · 把握 {3}%）</source>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.StatusManualTakeover" xml:space="preserve">
-        <source>自动托管：{0}（第 {1} 步 · 把握 {2}%）</source>
+        <source>自动接管：{0}（第 {1} 步 · 把握 {2}%）</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.PanelStatusRunning" xml:space="preserve">
+        <source>制作中 · {0}/{1} · 把握 {2}%</source>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.PanelStatusManualTakeover" xml:space="preserve">
+        <source>自动接管 · 第 {0} 步 · 把握 {1}%</source>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.StatusStopping" xml:space="preserve">
         <source>正在等待当前制作完成后安全停止…</source>

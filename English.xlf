@@ -314,38 +314,6 @@
         <source>进入首页</source>
         <target>Go to Home</target>
       </trans-unit>
-      <trans-unit id="Changelog.Digest.AutoWithNew" xml:space="preserve">
-        <source>本版新增 {0}（共 {1} 项），包含 {2} 项模块更新与 {3} 项本体修改。</source>
-        <target>Added {0} ({1} new), plus {2} module updates and {3} core changes.</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.AutoWithoutNew" xml:space="preserve">
-        <source>本版包含 {0} 项模块更新与 {1} 项本体修改。</source>
-        <target>Includes {0} module updates and {1} core changes.</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.CardHint" xml:space="preserve">
-        <source>点击卡片可展开设置与命令</source>
-        <target>Click a card to expand settings and commands</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.CoreCount" xml:space="preserve">
-        <source>{0} 本体修改</source>
-        <target>{0} Core</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.ModifiedCount" xml:space="preserve">
-        <source>{0} 模块更新</source>
-        <target>{0} Updated</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.ModifiedEnabledCount" xml:space="preserve">
-        <source>{0} 模块更新（已启用 {1}）</source>
-        <target>{0} Updated ({1} Enabled)</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.NewCount" xml:space="preserve">
-        <source>+{0} 新增功能</source>
-        <target>+{0} New</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.QuickEnable" xml:space="preserve">
-        <source>本版新功能速启：</source>
-        <target>Quick Enable:</target>
-      </trans-unit>
       <trans-unit id="Changelog.Empty" xml:space="preserve">
         <source>当前版本尚未发布更新日志。</source>
         <target>No changelog has been published for this version.</target>
@@ -369,10 +337,6 @@
       <trans-unit id="Changelog.Loading" xml:space="preserve">
         <source>正在加载更新日志……</source>
         <target>Loading changelog...</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Media.ImageHint" xml:space="preserve">
-        <source>点击查看大图</source>
-        <target>Click to view full image</target>
       </trans-unit>
       <trans-unit id="Changelog.Modified.EnabledHint" xml:space="preserve">
         <source>绿边表示当前已启用</source>
@@ -413,10 +377,6 @@
       <trans-unit id="Changelog.Section.Core" xml:space="preserve">
         <source>本体修改</source>
         <target>Core Changes</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Section.Digest" xml:space="preserve">
-        <source>版本速览</source>
-        <target>Overview</target>
       </trans-unit>
       <trans-unit id="Changelog.Section.Misc" xml:space="preserve">
         <source>杂项汇总</source>
@@ -19937,6 +19897,14 @@ Always use normal interaction within 3 m and never teleport.</target>
         <source>移动时直接使用当前倍率对应的步速，减少起步加速过程。</source>
         <target>Immediately use the movement speed for the current multiplier, reducing startup acceleration.</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoSpeedMultiplier.FullSpeedBackpedal" xml:space="preserve">
+        <source>全速后退</source>
+        <target>Full-Speed Backpedal</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSpeedMultiplier.FullSpeedBackpedal.Help" xml:space="preserve">
+        <source>倒退移动时使用正常奔跑速度（含坐骑），仅在战斗中或周围无其他玩家时生效。</source>
+        <target>Move backward at normal running speed (including mounts). Only active in combat or when no other players are nearby.</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoSpeedMultiplier.Row.Profile" xml:space="preserve">
         <source>移速配置：</source>
         <target>Movement Speed Profiles:</target>
@@ -29859,6 +29827,22 @@ If the list is empty or the current character owns none of the listed mounts, th
         <source>自动补料后仍缺少制作材料，已停止：{0}</source>
         <target>Still missing materials after auto-replenishment; stopped: {0}</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.CraftFailedReplenish" xml:space="preserve">
+        <source>制作未达目标，正在自动补充材料：{0}</source>
+        <target>Craft target not met; auto-replenishing materials: {0}</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.CraftRetryRemaining" xml:space="preserve">
+        <source>背包材料充足，正在补做剩余 {0} ×{1}...</source>
+        <target>Materials available; retrying remaining {0} ×{1}...</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.CraftRetryExhausted" xml:space="preserve">
+        <source>多次自动补料重试后仍未达成 {0}（剩余 {1} 个），已停止：{2}</source>
+        <target>Failed to reach target for {0} ({1} remaining) after retries; stopped: {2}</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.CraftRetryExhaustedReason" xml:space="preserve">
+        <source>连续产出未达要求品质或数量</source>
+        <target>Consecutive crafts did not produce qualifying items</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Queue.WaitingArtisan" xml:space="preserve">
         <source>等待自动制作空闲...</source>
         <target>Waiting for crafting engine...</target>
@@ -30625,6 +30609,10 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
         <source>执行中</source>
         <target>Running</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.State.Replenishing" xml:space="preserve">
+        <source>补料中</source>
+        <target>Replenishing</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Planner.State.ReconnectGrace">
         <source>断线保护</source>
         <target>Reconnect Grace</target>
@@ -30672,6 +30660,22 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       <trans-unit id="ItemAtlas.Planner.QueueEmpty">
         <source>当前队列为空，请先从物品图鉴或物品信息页添加。</source>
         <target>Queue is empty. Add items from Item Atlas or Item Info.</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.QueueDragHint" xml:space="preserve">
+        <source>上下拖动可调整执行顺序，左键点击查看详情</source>
+        <target>Drag vertically to reorder execution; click to view details</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.QualityToggleHQHelp" xml:space="preserve">
+        <source>当前目标：高品质 (HQ)。点击切换为普通品质 (NQ)。</source>
+        <target>Target: High Quality (HQ). Click to switch to Normal Quality (NQ).</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.QualityToggleNQHelp" xml:space="preserve">
+        <source>当前目标：普通品质 (NQ)，优先快速完工。点击切换为高品质 (HQ)。</source>
+        <target>Target: Normal Quality (NQ), prioritizes fast completion. Click to switch to HQ.</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.QualityNotSupported" xml:space="preserve">
+        <source>该物品无法制作高品质 (HQ)。</source>
+        <target>This item cannot be crafted as HQ.</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.PrereqHeader">
         <source>推荐功能与依赖插件</source>
@@ -30812,6 +30816,10 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
       <trans-unit id="ItemAtlas.Planner.Loop.StepCraft">
         <source>3. 半成品与成品交付</source>
         <target>3. Craft &amp; Finish</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Loop.StepSubCraft" xml:space="preserve">
+        <source>3. 半成品</source>
+        <target>3. Sub-Crafts</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.TagCrossRound">
         <source>跨服 {0}/{1}</source>
@@ -32286,8 +32294,8 @@ Left-click view, right-click refresh</target>
         <target>Display the quick Auto Craft control panel beside the Crafting Log or Synthesis window.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.AutoTakeover" xml:space="preserve">
-        <source>自动技能执行模式</source>
-        <target>Auto-Execute Synthesis Skills</target>
+        <source>自动接管</source>
+        <target>Auto Takeover</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.AutoTakeover.Help" xml:space="preserve">
         <source>手动开始制作进入制作窗口后，自动使用实时求解器完成当前制作；随时点击停止即可交还手动操作。</source>
@@ -32418,8 +32426,16 @@ Left-click view, right-click refresh</target>
         <target>Crafting: {0} ({1}/{2} · {3}%)</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.StatusManualTakeover" xml:space="preserve">
-        <source>自动托管：{0}（第 {1} 步 · 把握 {2}%）</source>
-        <target>Auto-pilot: {0} (Step {1} · {2}%)</target>
+        <source>自动接管：{0}（第 {1} 步 · 把握 {2}%）</source>
+        <target>Auto Takeover: {0} (Step {1} · {2}%)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.PanelStatusRunning" xml:space="preserve">
+        <source>制作中 · {0}/{1} · 把握 {2}%</source>
+        <target>Crafting · {0}/{1} · {2}%</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.PanelStatusManualTakeover" xml:space="preserve">
+        <source>自动接管 · 第 {0} 步 · 把握 {1}%</source>
+        <target>Auto Takeover · Step {0} · {1}%</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.StatusStopping" xml:space="preserve">
         <source>正在等待当前制作完成后安全停止…</source>

@@ -314,38 +314,6 @@
         <source>进入首页</source>
         <target>ホームへ</target>
       </trans-unit>
-      <trans-unit id="Changelog.Digest.AutoWithNew" xml:space="preserve">
-        <source>本版新增 {0}（共 {1} 项），包含 {2} 项模块更新与 {3} 项本体修改。</source>
-        <target>新機能 {0}（計 {1} 件）、モジュール変更 {2} 件、本体変更 {3} 件を含みます。</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.AutoWithoutNew" xml:space="preserve">
-        <source>本版包含 {0} 项模块更新与 {1} 项本体修改。</source>
-        <target>モジュール変更 {0} 件と本体変更 {1} 件を含みます。</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.CardHint" xml:space="preserve">
-        <source>点击卡片可展开设置与命令</source>
-        <target>カードをクリックして設定とコマンドを展開</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.CoreCount" xml:space="preserve">
-        <source>{0} 本体修改</source>
-        <target>本体 {0}</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.ModifiedCount" xml:space="preserve">
-        <source>{0} 模块更新</source>
-        <target>変更 {0}</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.ModifiedEnabledCount" xml:space="preserve">
-        <source>{0} 模块更新（已启用 {1}）</source>
-        <target>変更 {0}（有効 {1}）</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.NewCount" xml:space="preserve">
-        <source>+{0} 新增功能</source>
-        <target>+{0} 新機能</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Digest.QuickEnable" xml:space="preserve">
-        <source>本版新功能速启：</source>
-        <target>新機能クイック切替：</target>
-      </trans-unit>
       <trans-unit id="Changelog.Empty" xml:space="preserve">
         <source>当前版本尚未发布更新日志。</source>
         <target>このバージョンの更新履歴はまだ公開されていません。</target>
@@ -369,10 +337,6 @@
       <trans-unit id="Changelog.Loading" xml:space="preserve">
         <source>正在加载更新日志……</source>
         <target>更新履歴を読み込み中……</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Media.ImageHint" xml:space="preserve">
-        <source>点击查看大图</source>
-        <target>クリックして拡大表示</target>
       </trans-unit>
       <trans-unit id="Changelog.Modified.EnabledHint" xml:space="preserve">
         <source>绿边表示当前已启用</source>
@@ -413,10 +377,6 @@
       <trans-unit id="Changelog.Section.Core" xml:space="preserve">
         <source>本体修改</source>
         <target>本体変更</target>
-      </trans-unit>
-      <trans-unit id="Changelog.Section.Digest" xml:space="preserve">
-        <source>版本速览</source>
-        <target>概要</target>
       </trans-unit>
       <trans-unit id="Changelog.Section.Misc" xml:space="preserve">
         <source>杂项汇总</source>
@@ -19937,6 +19897,14 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <source>移动时直接使用当前倍率对应的步速，减少起步加速过程。</source>
         <target>移動開始から現在の倍率に対応した速度を使い、加速時間を短縮します。</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoSpeedMultiplier.FullSpeedBackpedal" xml:space="preserve">
+        <source>全速后退</source>
+        <target>全速後退</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSpeedMultiplier.FullSpeedBackpedal.Help" xml:space="preserve">
+        <source>倒退移动时使用正常奔跑速度（含坐骑），仅在战斗中或周围无其他玩家时生效。</source>
+        <target>後退時に通常の走行速度を使用します（マウント騎乗中も有効）。戦闘中または周囲に他のプレイヤーがいない場合のみ有効です。</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoSpeedMultiplier.Row.Profile" xml:space="preserve">
         <source>移速配置：</source>
         <target>移動速度設定：</target>
@@ -29859,6 +29827,22 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <source>自动补料后仍缺少制作材料，已停止：{0}</source>
         <target>自動補充後も製作素材が不足しているため停止しました：{0}</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.CraftFailedReplenish" xml:space="preserve">
+        <source>制作未达目标，正在自动补充材料：{0}</source>
+        <target>目標未達成のため素材を自動補充中：{0}</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.CraftRetryRemaining" xml:space="preserve">
+        <source>背包材料充足，正在补做剩余 {0} ×{1}...</source>
+        <target>所持素材が十分なため残りの {0} ×{1} を再製作中...</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.CraftRetryExhausted" xml:space="preserve">
+        <source>多次自动补料重试后仍未达成 {0}（剩余 {1} 个），已停止：{2}</source>
+        <target>自動補充と再試行を繰り返しましたが {0}（残り {1} 個）を達成できなかったため停止しました：{2}</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.CraftRetryExhaustedReason" xml:space="preserve">
+        <source>连续产出未达要求品质或数量</source>
+        <target>連続して条件を満たす完成品を得られませんでした</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Queue.WaitingArtisan" xml:space="preserve">
         <source>等待自动制作空闲...</source>
         <target>自動製作の待機中...</target>
@@ -30625,6 +30609,10 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <source>执行中</source>
         <target>実行中</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.State.Replenishing" xml:space="preserve">
+        <source>补料中</source>
+        <target>補充中</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Planner.State.ReconnectGrace">
         <source>断线保护</source>
         <target>切断保護</target>
@@ -30672,6 +30660,22 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       <trans-unit id="ItemAtlas.Planner.QueueEmpty">
         <source>当前队列为空，请先从物品图鉴或物品信息页添加。</source>
         <target>キューは空です。アイテム図鑑または詳細から追加してください。</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.QueueDragHint" xml:space="preserve">
+        <source>上下拖动可调整执行顺序，左键点击查看详情</source>
+        <target>上下にドラッグして実行順を変更、クリックで詳細表示</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.QualityToggleHQHelp" xml:space="preserve">
+        <source>当前目标：高品质 (HQ)。点击切换为普通品质 (NQ)。</source>
+        <target>目標：HQ（高品質）。クリックして NQ に切り替えます。</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.QualityToggleNQHelp" xml:space="preserve">
+        <source>当前目标：普通品质 (NQ)，优先快速完工。点击切换为高品质 (HQ)。</source>
+        <target>目標：NQ（通常品質）、高速完成を優先します。クリックして HQ に切り替えます。</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.QualityNotSupported" xml:space="preserve">
+        <source>该物品无法制作高品质 (HQ)。</source>
+        <target>このアイテムは HQ 製作に対応していません。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.PrereqHeader">
         <source>推荐功能与依赖插件</source>
@@ -30812,6 +30816,10 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       <trans-unit id="ItemAtlas.Planner.Loop.StepCraft">
         <source>3. 半成品与成品交付</source>
         <target>3. 中間素材・完成</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Loop.StepSubCraft" xml:space="preserve">
+        <source>3. 半成品</source>
+        <target>3. 中間素材</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.TagCrossRound">
         <source>跨服 {0}/{1}</source>
@@ -32286,8 +32294,8 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <target>製作手帳または製作ウィンドウを開いた際、横に自動製作コントロールパネルを表示します。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.AutoTakeover" xml:space="preserve">
-        <source>自动技能执行模式</source>
-        <target>自動アクション実行モード</target>
+        <source>自动接管</source>
+        <target>自動引き継ぎ</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.AutoTakeover.Help" xml:space="preserve">
         <source>手动开始制作进入制作窗口后，自动使用实时求解器完成当前制作；随时点击停止即可交还手动操作。</source>
@@ -32418,8 +32426,16 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <target>製作中：{0}（{1}/{2} · 見込み {3}%）</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.StatusManualTakeover" xml:space="preserve">
-        <source>自动托管：{0}（第 {1} 步 · 把握 {2}%）</source>
-        <target>自動実行：{0}（{1}手目 · 見込み {2}%）</target>
+        <source>自动接管：{0}（第 {1} 步 · 把握 {2}%）</source>
+        <target>自動引き継ぎ：{0}（{1}手目 · 見込み {2}%）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.PanelStatusRunning" xml:space="preserve">
+        <source>制作中 · {0}/{1} · 把握 {2}%</source>
+        <target>製作中 · {0}/{1} · 見込み {2}%</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoCraft.PanelStatusManualTakeover" xml:space="preserve">
+        <source>自动接管 · 第 {0} 步 · 把握 {1}%</source>
+        <target>自動引き継ぎ · {0}手目 · 見込み {1}%</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.StatusStopping" xml:space="preserve">
         <source>正在等待当前制作完成后安全停止…</source>
