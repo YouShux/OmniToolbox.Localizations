@@ -25914,6 +25914,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>雇员库存</source>
         <target>雇員庫存</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.FromSaddlebag" xml:space="preserve">
+        <source>陆行鸟鞍囊</source>
+        <target>陸行鳥鞍囊</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Planner.Lane.Buy" xml:space="preserve">
         <source>1. 取货与采购 ({0})</source>
         <target>1. 取貨與采購 ({0})</target>
@@ -26234,6 +26238,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>正在从雇员取出 {0} ×{1}...</source>
         <target>正在從雇員取出 {0} ×{1}...</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.RetrievingSaddlebag" xml:space="preserve">
+        <source>正在从陆行鸟鞍囊取出 {0} ×{1}...</source>
+        <target>正在從陸行鳥鞍囊取出 {0} ×{1}...</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Planner.ReturningHomeWorld" xml:space="preserve">
         <source>正在返回原始服务器 {0}...</source>
         <target>正在返回原始服務器 {0}...</target>
@@ -26241,6 +26249,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemAtlas.Planner.RunBlocked" xml:space="preserve">
         <source>必需前置未启动（禁止运行）</source>
         <target>必需前置未啟動（禁止運行）</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.RunConditionBlocked" xml:space="preserve">
+        <source>当前条件不满足（暂不可运行）</source>
+        <target>當前條件不滿足（暫不可運行）</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.SearchAddHelp" xml:space="preserve">
         <source>点击添加 1 个，按住 Shift 点击添加 10 个。</source>
@@ -26534,9 +26546,13 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>已就绪。</source>
         <target>已就緒。</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Prereq.Detail.VoidMarketConditionUnmet" xml:space="preserve">
+        <source>当前区域或状态不满足虚空市场板条件。</source>
+        <target>當前區域或狀態不滿足虛空市場板條件。</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.VoidMarketOff" xml:space="preserve">
-        <source>请在妙妙屋启用「虚空市场板」并确认当前区域可用市场板。</source>
-        <target>請在妙妙屋啟用「虛空市場板」并確認當前區域可用市場板。</target>
+        <source>请在妙妙屋启用「虚空市场板」。</source>
+        <target>請在妙妙屋啟用「虛空市場板」。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.DisconnectProtect" xml:space="preserve">
         <source>10 分钟断线验证保护</source>
@@ -26645,6 +26661,38 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemAtlas.Queue.ItemDone" xml:space="preserve">
         <source>已完成：{0}</source>
         <target>已完成：{0}</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialAutoReplenish" xml:space="preserve">
+        <source>制作材料不足，正在自动补充：{0}</source>
+        <target>制作材料不足，正在自動補充：{0}</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialBlockedDetail" xml:space="preserve">
+        <source>{0} ×{1}（{2}）</source>
+        <target>{0} ×{1}（{2}）</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialFallbackExhausted" xml:space="preserve">
+        <source>自动补料后仍缺少制作材料，已停止：{0}</source>
+        <target>自動補料后仍缺少制作材料，已停止：{0}</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialManualOnly" xml:space="preserve">
+        <source>{0} ×{1}（无法自动采集或金币购买）</source>
+        <target>{0} ×{1}（無法自動采集或金幣購買）</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialNeedCurrency" xml:space="preserve">
+        <source>{0} ×{1}（需特殊货币兑换）</source>
+        <target>{0} ×{1}（需特殊貨幣兌換）</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialNeedCurrencyNamed" xml:space="preserve">
+        <source>{0} ×{1}（需使用{2}兑换）</source>
+        <target>{0} ×{1}（需使用{2}兌換）</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialNeedMarket" xml:space="preserve">
+        <source>{0} ×{1}（需从市场板购买）</source>
+        <target>{0} ×{1}（需從市場板購買）</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialStoppedReason" xml:space="preserve">
+        <source>制作材料不足已停止：{0}</source>
+        <target>制作材料不足已停止：{0}</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Queue.Mounting" xml:space="preserve">
         <source>正在召唤坐骑前往：{0}</source>
@@ -30432,6 +30480,22 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>无法检查 BossMod Reborn 接口，请检查插件状态。</source>
         <target>無法檢查 BossMod Reborn 接口，請檢查插件狀態。</target>
       </trans-unit>
+      <trans-unit id="Requirements.Failure.cancelled" xml:space="preserve">
+        <source>制作已取消</source>
+        <target>制作已取消</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.character_changed_or_disconnected" xml:space="preserve">
+        <source>角色已切换或断开连接</source>
+        <target>角色已切換或斷開連接</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.character_not_ready" xml:space="preserve">
+        <source>角色状态尚未就绪</source>
+        <target>角色狀態尚未就緒</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.class_job_switch_unconfirmed" xml:space="preserve">
+        <source>未能确认职业切换完成</source>
+        <target>未能確認職業切換完成</target>
+      </trans-unit>
       <trans-unit id="Requirements.Failure.combat_start_unconfirmed" xml:space="preserve">
         <source>无法确认自动战斗已启动。</source>
         <target>無法確認自動戰斗已啟動。</target>
@@ -30443,6 +30507,98 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Requirements.Failure.combat_unavailable" xml:space="preserve">
         <source>请先启用 BossMod Reborn。</source>
         <target>請先啟用 BossMod Reborn。</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_action_no_response" xml:space="preserve">
+        <source>制作技能长时间无响应，已停止</source>
+        <target>制作技能長時間無響應，已停止</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_action_unusable" xml:space="preserve">
+        <source>求解技能当前不可用，已停止</source>
+        <target>求解技能當前不可用，已停止</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_consecutive_failures" xml:space="preserve">
+        <source>连续制作失败，已停止</source>
+        <target>連續制作失敗，已停止</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_dismount_timeout" xml:space="preserve">
+        <source>下坐骑超时，无法开始制作</source>
+        <target>下坐騎超時，無法開始制作</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_execution_exception" xml:space="preserve">
+        <source>制作执行过程发生异常</source>
+        <target>制作執行過程發生異常</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_exit_timeout" xml:space="preserve">
+        <source>退出制作状态超时</source>
+        <target>退出制作狀態超時</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_hq_failed" xml:space="preserve">
+        <source>连续未能制作出优质成品，已停止</source>
+        <target>連續未能制作出優質成品，已停止</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_job_or_recipe_unavailable" xml:space="preserve">
+        <source>缺少对应职业套装或配方不可用</source>
+        <target>缺少對應職業套裝或配方不可用</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_open_recipe_timeout" xml:space="preserve">
+        <source>打开制作笔记超时</source>
+        <target>打開制作筆記超時</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_request_invalid" xml:space="preserve">
+        <source>制作参数无效</source>
+        <target>制作參數無效</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_required_item_missing" xml:space="preserve">
+        <source>缺少配方要求的装备道具</source>
+        <target>缺少配方要求的裝備道具</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_runner_busy" xml:space="preserve">
+        <source>自动制作正在执行中</source>
+        <target>自動制作正在執行中</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_runner_unavailable" xml:space="preserve">
+        <source>自动制作服务当前不可用</source>
+        <target>自動制作服務當前不可用</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_solver_uncompletable" xml:space="preserve">
+        <source>当前属性下求解器无法完整制作该目标，已拦截</source>
+        <target>當前屬性下求解器無法完整制作該目標，已攔截</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_specialist_required" xml:space="preserve">
+        <source>配方需要装备对应职业的专家之证</source>
+        <target>配方需要裝備對應職業的專家之證</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_start_unconfirmed" xml:space="preserve">
+        <source>未能确认进入制作界面</source>
+        <target>未能確認進入制作界面</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_state_desync" xml:space="preserve">
+        <source>制作状态同步异常，已停止</source>
+        <target>制作狀態同步異常，已停止</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_stats_insufficient" xml:space="preserve">
+        <source>作业精度或加工精度未达到配方要求</source>
+        <target>作業精度或加工精度未達到配方要求</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_status_required" xml:space="preserve">
+        <source>缺少配方所需的状态效果</source>
+        <target>缺少配方所需的狀態效果</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.crafter_stats_invalid" xml:space="preserve">
+        <source>当前生产属性异常，无法求解</source>
+        <target>當前生產屬性異常，無法求解</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.disposed" xml:space="preserve">
+        <source>自动制作模块已卸载</source>
+        <target>自動制作模塊已卸載</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.invalid_arguments" xml:space="preserve">
+        <source>自动制作指令参数无效</source>
+        <target>自動制作指令參數無效</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.inventory_full" xml:space="preserve">
+        <source>背包空间不足</source>
+        <target>背包空間不足</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.ipc_read_failed" xml:space="preserve">
         <source>未能从插件接口 {0} 读取可用结果。</source>
@@ -30456,9 +30612,17 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>请先启用 LazyLoot。</source>
         <target>請先啟用 LazyLoot。</target>
       </trans-unit>
+      <trans-unit id="Requirements.Failure.materials_insufficient" xml:space="preserve">
+        <source>制作材料不足</source>
+        <target>制作材料不足</target>
+      </trans-unit>
       <trans-unit id="Requirements.Failure.navigation_ipc_unavailable" xml:space="preserve">
         <source>Navex 接口 {0} 不可用，请检查插件版本。</source>
         <target>Navex 接口 {0} 不可用，請檢查插件版本。</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.player_dead" xml:space="preserve">
+        <source>角色处于无法战斗状态，已停止</source>
+        <target>角色處于無法戰斗狀態，已停止</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.prome_acr_unavailable" xml:space="preserve">
         <source>PromeRotation 未为当前职业加载 ACR，请在插件中配置。</source>
@@ -30467,6 +30631,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Requirements.Failure.prome_unavailable" xml:space="preserve">
         <source>请先启用 PromeRotation。</source>
         <target>請先啟用 PromeRotation。</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.recipe_unavailable" xml:space="preserve">
+        <source>未找到可用的制作配方</source>
+        <target>未找到可用的制作配方</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.rotation_ipc_unavailable" xml:space="preserve">
         <source>战斗循环接口 {0} 不可用，请检查插件版本。</source>
@@ -30487,6 +30655,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Requirements.Failure.rsr_unavailable" xml:space="preserve">
         <source>请先启用 Rotation Solver Reborn。</source>
         <target>請先啟用 Rotation Solver Reborn。</target>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.solve_failed" xml:space="preserve">
+        <source>实时求解失败</source>
+        <target>實時求解失敗</target>
       </trans-unit>
       <trans-unit id="Requirements.Failure.teleport_management_required" xml:space="preserve">
         <source>请先启用前置功能“更好的传送管理”。</source>

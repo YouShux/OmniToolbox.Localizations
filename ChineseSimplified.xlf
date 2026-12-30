@@ -19824,6 +19824,99 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       <trans-unit id="Requirements.Failure.autorepair_required" xml:space="preserve">
         <source>请先启用前置功能“自动修理”。</source>
       </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_runner_unavailable" xml:space="preserve">
+        <source>自动制作服务当前不可用</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_runner_busy" xml:space="preserve">
+        <source>自动制作正在执行中</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_request_invalid" xml:space="preserve">
+        <source>制作参数无效</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.character_not_ready" xml:space="preserve">
+        <source>角色状态尚未就绪</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.recipe_unavailable" xml:space="preserve">
+        <source>未找到可用的制作配方</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_status_required" xml:space="preserve">
+        <source>缺少配方所需的状态效果</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.materials_insufficient" xml:space="preserve">
+        <source>制作材料不足</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.inventory_full" xml:space="preserve">
+        <source>背包空间不足</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_job_or_recipe_unavailable" xml:space="preserve">
+        <source>缺少对应职业套装或配方不可用</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.class_job_switch_unconfirmed" xml:space="preserve">
+        <source>未能确认职业切换完成</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_required_item_missing" xml:space="preserve">
+        <source>缺少配方要求的装备道具</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_stats_insufficient" xml:space="preserve">
+        <source>作业精度或加工精度未达到配方要求</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_specialist_required" xml:space="preserve">
+        <source>配方需要装备对应职业的专家之证</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_solver_uncompletable" xml:space="preserve">
+        <source>当前属性下求解器无法完整制作该目标，已拦截</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_dismount_timeout" xml:space="preserve">
+        <source>下坐骑超时，无法开始制作</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_exit_timeout" xml:space="preserve">
+        <source>退出制作状态超时</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_open_recipe_timeout" xml:space="preserve">
+        <source>打开制作笔记超时</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_start_unconfirmed" xml:space="preserve">
+        <source>未能确认进入制作界面</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_hq_failed" xml:space="preserve">
+        <source>连续未能制作出优质成品，已停止</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_consecutive_failures" xml:space="preserve">
+        <source>连续制作失败，已停止</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_execution_exception" xml:space="preserve">
+        <source>制作执行过程发生异常</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.character_changed_or_disconnected" xml:space="preserve">
+        <source>角色已切换或断开连接</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.player_dead" xml:space="preserve">
+        <source>角色处于无法战斗状态，已停止</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.cancelled" xml:space="preserve">
+        <source>制作已取消</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.disposed" xml:space="preserve">
+        <source>自动制作模块已卸载</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.crafter_stats_invalid" xml:space="preserve">
+        <source>当前生产属性异常，无法求解</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.solve_failed" xml:space="preserve">
+        <source>实时求解失败</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_state_desync" xml:space="preserve">
+        <source>制作状态同步异常，已停止</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_action_no_response" xml:space="preserve">
+        <source>制作技能长时间无响应，已停止</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.craft_action_unusable" xml:space="preserve">
+        <source>求解技能当前不可用，已停止</source>
+      </trans-unit>
+      <trans-unit id="Requirements.Failure.invalid_arguments" xml:space="preserve">
+        <source>自动制作指令参数无效</source>
+      </trans-unit>
       <trans-unit id="Command.switchvnav.Usage" xml:space="preserve">
         <source>/omni switchvnav [navex|original]</source>
       </trans-unit>
@@ -21768,6 +21861,30 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       <trans-unit id="ItemAtlas.Queue.ArtisanUnavailable" xml:space="preserve">
         <source>内置自动制作当前不可用或条件未满足</source>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialAutoReplenish" xml:space="preserve">
+        <source>制作材料不足，正在自动补充：{0}</source>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialStoppedReason" xml:space="preserve">
+        <source>制作材料不足已停止：{0}</source>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialNeedCurrencyNamed" xml:space="preserve">
+        <source>{0} ×{1}（需使用{2}兑换）</source>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialNeedCurrency" xml:space="preserve">
+        <source>{0} ×{1}（需特殊货币兑换）</source>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialNeedMarket" xml:space="preserve">
+        <source>{0} ×{1}（需从市场板购买）</source>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialManualOnly" xml:space="preserve">
+        <source>{0} ×{1}（无法自动采集或金币购买）</source>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialBlockedDetail" xml:space="preserve">
+        <source>{0} ×{1}（{2}）</source>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Queue.MaterialFallbackExhausted" xml:space="preserve">
+        <source>自动补料后仍缺少制作材料，已停止：{0}</source>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Queue.WaitingArtisan" xml:space="preserve">
         <source>等待自动制作空闲...</source>
       </trans-unit>
@@ -22371,8 +22488,11 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <target>已就绪。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.VoidMarketOff">
-        <source>请在妙妙屋启用「虚空市场板」并确认当前区域可用市场板。</source>
-        <target>请在妙妙屋启用「虚空市场板」并确认当前区域可用市场板。</target>
+        <source>请在妙妙屋启用「虚空市场板」。</source>
+        <target>请在妙妙屋启用「虚空市场板」。</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Prereq.Detail.VoidMarketConditionUnmet" xml:space="preserve">
+        <source>当前区域或状态不满足虚空市场板条件。</source>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.CrossWorldOk">
         <source>已共鸣三大主城大水晶，支持默认跨服比价。</source>
@@ -22534,6 +22654,9 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
         <source>必需前置未启动（禁止运行）</source>
         <target>必需前置未启动（禁止运行）</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.RunConditionBlocked" xml:space="preserve">
+        <source>当前条件不满足（暂不可运行）</source>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Planner.Order.PerItem">
         <source>逐个完成</source>
         <target>逐个完成</target>
@@ -22569,6 +22692,9 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       <trans-unit id="ItemAtlas.Planner.FromRetainer">
         <source>雇员库存</source>
         <target>雇员库存</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.FromSaddlebag" xml:space="preserve">
+        <source>陆行鸟鞍囊</source>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.NPCShopMeta">
         <source>商人购买</source>
@@ -22845,6 +22971,9 @@ NPC修理：前往距离自己最近的NPC修理，按照传送费判断；
       <trans-unit id="ItemAtlas.Planner.RetrievingRetainer">
         <source>正在从雇员取出 {0} ×{1}...</source>
         <target>正在从雇员取出 {0} ×{1}...</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.RetrievingSaddlebag" xml:space="preserve">
+        <source>正在从陆行鸟鞍囊取出 {0} ×{1}...</source>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.BuyingNpc">
         <source>正在前往商店购买 {0} ×{1}...</source>
