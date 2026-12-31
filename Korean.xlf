@@ -1662,6 +1662,38 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <source>无来源</source>
         <target>획득처 없음</target>
       </trans-unit>
+      <trans-unit id="Collection.Source.MonsterDrop" xml:space="preserve">
+        <source>怪物掉落</source>
+        <target>몬스터 드롭</target>
+      </trans-unit>
+      <trans-unit id="Collection.Source.Gathering" xml:space="preserve">
+        <source>采集</source>
+        <target>채집</target>
+      </trans-unit>
+      <trans-unit id="Collection.Source.Desynthesis" xml:space="preserve">
+        <source>道具分解</source>
+        <target>아이템 분해</target>
+      </trans-unit>
+      <trans-unit id="Collection.Source.Reduction" xml:space="preserve">
+        <source>以太精选</source>
+        <target>정선</target>
+      </trans-unit>
+      <trans-unit id="Collection.Source.RetainerVenture" xml:space="preserve">
+        <source>雇员探险</source>
+        <target>집사 수행</target>
+      </trans-unit>
+      <trans-unit id="Collection.Source.Levequest" xml:space="preserve">
+        <source>理符</source>
+        <target>길드 의뢰</target>
+      </trans-unit>
+      <trans-unit id="Collection.Source.Gardening" xml:space="preserve">
+        <source>栽培</source>
+        <target>재배</target>
+      </trans-unit>
+      <trans-unit id="Collection.Source.WondrousTails" xml:space="preserve">
+        <source>天书奇谈</source>
+        <target>쿠로의 공상 수첩</target>
+      </trans-unit>
       <trans-unit id="Collection.Source.Other" xml:space="preserve">
         <source>其他</source>
         <target>기타</target>
@@ -12005,6 +12037,162 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <target>왼쪽 클릭: 사용 가능한 텔레포 지점 없음;
 오른쪽 클릭: 지도 깃발 지우기.</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix" xml:space="preserve">
+        <source>角色文件夹表</source>
+        <target>캐릭터별 폴더 표</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.BaseBadge" xml:space="preserve">
+        <source>基准</source>
+        <target>기준</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.CurrentBadge" xml:space="preserve">
+        <source>当前</source>
+        <target>현재</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.DefaultColumn" xml:space="preserve">
+        <source>默认</source>
+        <target>기본</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.FollowDefault" xml:space="preserve">
+        <source>跟随默认</source>
+        <target>기본 따름</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.Hint" xml:space="preserve">
+        <source>灰勾表示跟随「默认」，点任意灰勾自动转为该角色独立配置；点文件夹名可整理成员。</source>
+        <target>흐린 체크는 '기본'을 따릅니다. 클릭하면 자동으로 해당 캐릭터 개별 설정으로 전환됩니다. 폴더명을 클릭하면 구성원을 정리할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.ImportEmpty" xml:space="preserve">
+        <source>未发现可导入的新卫月文件夹。</source>
+        <target>가져올 새 Dalamud 폴더가 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.ImportFromDalamud" xml:space="preserve">
+        <source>从卫月导入文件夹</source>
+        <target>Dalamud에서 폴더 가져오기</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.ImportResult" xml:space="preserve">
+        <source>已从卫月导入 {0} 个文件夹。</source>
+        <target>Dalamud에서 {0}개의 폴더를 가져왔습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.Independent" xml:space="preserve">
+        <source>独立</source>
+        <target>개별</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.RestoreDefault" xml:space="preserve">
+        <source>恢复默认</source>
+        <target>기본 복원</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.SearchHint" xml:space="preserve">
+        <source>搜索文件夹或其中插件...</source>
+        <target>폴더 또는 포함된 플러그인 검색...</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.AddCurrentCharacter" xml:space="preserve">
+        <source>为当前角色添加独立配置</source>
+        <target>현재 캐릭터 개별 설정 추가</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.AllPlugins" xml:space="preserve">
+        <source>全部插件</source>
+        <target>전체 플러그인</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.Back" xml:space="preserve">
+        <source>返回</source>
+        <target>뒤로</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.BelongsToFolders" xml:space="preserve">
+        <source>所属文件夹</source>
+        <target>소속 폴더</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.ContextMacros" xml:space="preserve">
+        <source>右键快捷宏</source>
+        <target>우클릭 매크로</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.CopyFromDefault" xml:space="preserve">
+        <source>复制自默认</source>
+        <target>기본에서 복사</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.CurrentCharacterAdded" xml:space="preserve">
+        <source>当前角色已启用独立配置</source>
+        <target>현재 캐릭터에 개별 설정이 적용됨</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.DalamudBindingWarning" xml:space="preserve">
+        <source>检测到卫月已配置角色方案绑定，切号时可能与 Omni 文件夹配置冲突。</source>
+        <target>Dalamud 캐릭터 프로필 연동이 감지되었습니다. 캐릭터 전환 시 Omni 폴더 설정과 충돌할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.DonePacking" xml:space="preserve">
+        <source>完成塞入</source>
+        <target>담기 완료</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.DragHint" xml:space="preserve">
+        <source>可拖动右侧插件到左侧文件夹快速归类</source>
+        <target>오른쪽 플러그인을 왼쪽 폴더로 드래그해 빠르게 분류할 수 있습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.EmptyFolder" xml:space="preserve">
+        <source>该文件夹暂无插件，点右上角「批量塞插件」或拖入插件。</source>
+        <target>이 폴더에 플러그인이 없습니다. 오른쪽 위의 '플러그인 일괄 담기'를 누르거나 드래그해 추가하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.EnabledFoldersCount" xml:space="preserve">
+        <source>已启 {0} 组</source>
+        <target>{0}개 활성</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.FolderCountBadge" xml:space="preserve">
+        <source>{0} 夹</source>
+        <target>{0}폴더</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.NoCharacterOverrides" xml:space="preserve">
+        <source>尚未添加角色独立配置，所有角色默认共用「默认」配置。</source>
+        <target>추가된 캐릭터 개별 설정이 없습니다. 모든 캐릭터가 '기본' 설정을 공유합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.OpenMatrix" xml:space="preserve">
+        <source>打开文件夹表</source>
+        <target>폴더 표 열기</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.PackPlugins" xml:space="preserve">
+        <source>批量塞插件</source>
+        <target>플러그인 일괄 담기</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.RemovePlugin" xml:space="preserve">
+        <source>移出文件夹</source>
+        <target>폴더에서 제거</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.RenameFolder" xml:space="preserve">
+        <source>重命名文件夹</source>
+        <target>폴더 이름 변경</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.SharedListSync" xml:space="preserve">
+        <source>窗口与悬浮栏同步</source>
+        <target>창·보관함 동기화</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.SharedListTitle" xml:space="preserve">
+        <source>共用插件清单</source>
+        <target>공용 플러그인 목록</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.SharedPluginMetaHint" xml:space="preserve">
+        <source>窗口与悬浮栏共用此外观</source>
+        <target>드롭다운 창과 보관함에서 외형 공유</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.TabCharacters" xml:space="preserve">
+        <source>角色配置</source>
+        <target>캐릭터 설정</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.TabDisplay" xml:space="preserve">
+        <source>窗口与悬浮栏</source>
+        <target>창 및 보관함</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.TabFolders" xml:space="preserve">
+        <source>文件夹</source>
+        <target>폴더</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.TabList" xml:space="preserve">
+        <source>列表与收纳设置</source>
+        <target>목록 및 보관함 설정</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.TabPlugin" xml:space="preserve">
+        <source>插件属性</source>
+        <target>플러그인 속성</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.UngroupedPlugins" xml:space="preserve">
+        <source>未分组插件</source>
+        <target>미분류 플러그인</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.Font" xml:space="preserve">
         <source>字体</source>
         <target>글꼴</target>
@@ -12188,6 +12376,10 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
       <trans-unit id="Feature.MultiToolbar.LinkGlamourPlate" xml:space="preserve">
         <source>与投影模板关联</source>
         <target>투영세트와 연결</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.LoadedSuffix" xml:space="preserve">
+        <source>（已启动）</source>
+        <target> (실행 중)</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.LocationInteractionHelp" xml:space="preserve">
         <source>左键：打开地图；
@@ -12470,10 +12662,10 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>플러그인 보관함</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PluginList.Help" xml:space="preserve">
-        <source>左键：打开插件收纳窗口；
-右键：打开文件夹窗口。</source>
-        <target>왼쪽 클릭: 플러그인 보관함 창 열기;
-오른쪽 클릭: 폴더 창 열기.</target>
+        <source>左键：打开插件列表；
+右键：打开角色文件夹表。</source>
+        <target>왼쪽 클릭: 플러그인 목록 열기;
+오른쪽 클릭: 캐릭터별 폴더 표 열기.</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PluginStorageInteractionHelp" xml:space="preserve">
         <source>左键：折叠/展开收纳栏、右键：按住拖动收纳栏；
@@ -32378,8 +32570,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>기술 지연</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.ActionDelay.Help" xml:space="preserve">
-        <source>每个制作技能动作结束并完成状态确认后，再等待指定毫秒才施放下一个技能；范围 0～1000 毫秒，默认 500 毫秒。设为 0 毫秒可最快连续施放。</source>
-        <target>각 제작 기술 동작이 끝나고 상태가 확정된 뒤 다음 기술을 사용하기까지의 추가 대기 시간입니다(0~1000 ms, 기본값 500 ms). 0 ms로 설정하면 가장 빠르게 연속 사용합니다.</target>
+        <source>上一技能结束后，额外等待该时间再施放下一技能。</source>
+        <target>이전 기술이 끝난 뒤 다음 기술을 사용하기까지의 추가 대기 시간입니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.StrategySection" xml:space="preserve">
         <source>策略设置</source>
@@ -32528,6 +32720,402 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="ItemAtlas.Planner.Results.OutcomeFailed" xml:space="preserve">
         <source>失败</source>
         <target>실패</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Availability.Unobtainable" xml:space="preserve">
+        <source>[绝版]</source>
+        <target>[획득 불가]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Availability.Purchasable" xml:space="preserve">
+        <source>[商城]</source>
+        <target>[크리스탈 샵]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Source.RetainerVenture" xml:space="preserve">
+        <source>雇员探险 Lv.{0}</source>
+        <target>집사 수행 Lv.{0}</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Source.LeveReward" xml:space="preserve">
+        <source>理符奖励</source>
+        <target>길드 의뢰 보상</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Blocker.SecretBook" xml:space="preserve">
+        <source>[缺秘籍]</source>
+        <target>[비전서 미습득]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Blocker.Folklore" xml:space="preserve">
+        <source>[缺传承录]</source>
+        <target>[전승록 미습득]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.TimedWindow.Active" xml:space="preserve">
+        <source>[进行中]</source>
+        <target>[진행 중]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.TimedWindow.StartsInMinutes" xml:space="preserve">
+        <source>[{0}分后]</source>
+        <target>[{0}분 후]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.ExchangeUsage.Prefix" xml:space="preserve">
+        <source>用于兑换：</source>
+        <target>교환 용도:</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Summary.MoreInline" xml:space="preserve">
+        <source> 等(+{0})</source>
+        <target> 외 (+{0})</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.GCSeals.Prefix" xml:space="preserve">
+        <source>军票</source>
+        <target>군표</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.ReductionOutput.Prefix" xml:space="preserve">
+        <source>精选产出：</source>
+        <target>정선 결과:</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.DesynthOutput.Prefix" xml:space="preserve">
+        <source>分解产出：</source>
+        <target>분해 결과:</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowAvailabilityTag" xml:space="preserve">
+        <source>绝版/商城标签</source>
+        <target>획득 불가/상점 표시</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowAvailabilityTag.Help" xml:space="preserve">
+        <source>在悬浮窗版本号同行显示绝版或道具商城标记，不增加悬浮窗高度。</source>
+        <target>툴팁 패치 버전과 같은 줄에 획득 불가 또는 상점 태그를 표시해 높이를 늘리지 않습니다.</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowExchangeAndOutputSummary" xml:space="preserve">
+        <source>兑换与拆解产出摘要</source>
+        <target>교환 및 분해/정선 요약</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowExchangeAndOutputSummary.Help" xml:space="preserve">
+        <source>在悬浮窗补充非收藏兑换用途及精选/分解的核心产出（自动过滤基础碎晶），按住 Alt 可展开更多。</source>
+        <target>수집품 외 교환 용도와 정선/분해 핵심 산출물(크리스탈 제외)을 표시합니다. Alt로 펼칠 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowGCSeals" xml:space="preserve">
+        <source>军票筹备值</source>
+        <target>희귀품 조달 군표</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowGCSeals.Help" xml:space="preserve">
+        <source>在可筹备的稀有装备悬浮窗中与分解行合并显示可换取的军票数量。</source>
+        <target>희귀품 조달 가능한 장비 툴팁의 분해 줄에 획득 군표 수를 함께 표시합니다.</target>
+      </trans-unit>
+      <trans-unit id="Collection.Filter.ObtainableOnly" xml:space="preserve">
+        <source>仅游戏内可得</source>
+        <target>인게임 획득 가능만</target>
+      </trans-unit>
+      <trans-unit id="Collection.Filter.Ownership.UncollectedOwned" xml:space="preserve">
+        <source>未学已持有</source>
+        <target>미수집·보유 중</target>
+      </trans-unit>
+      <trans-unit id="Collection.Filter.Ownership.CollectedOwned" xml:space="preserve">
+        <source>已学仍持有</source>
+        <target>수집됨·보유 중</target>
+      </trans-unit>
+      <trans-unit id="Collection.Filter.FishOpenNow" xml:space="preserve">
+        <source>此刻/即将开窗</source>
+        <target>현재/곧 출현</target>
+      </trans-unit>
+      <trans-unit id="Collection.Sort.LowestPrice" xml:space="preserve">
+        <source>最低价 ↑</source>
+        <target>최저가 ↑</target>
+      </trans-unit>
+      <trans-unit id="Collection.BlindBox.DirectBuySummary" xml:space="preserve">
+        <source>未收录 {0} 项 · 可交易 {1} 项板子合计约 {2} Gil（不可交易 {3} 项）</source>
+        <target>미수집 {0}개 · 거래 가능 {1}개 합계 약 {2}길 (거래 불가 {3}개)</target>
+      </trans-unit>
+      <trans-unit id="Collection.BlindBox.DirectBuyLoading" xml:space="preserve">
+        <source>未收录 {0} 项 · 可交易 {1} 项正在获取市场价格（不可交易 {2} 项）</source>
+        <target>미수집 {0}개 · 거래 가능 {1}개 시세 조회 중 (거래 불가 {2}개)</target>
+      </trans-unit>
+      <trans-unit id="Monitor.Filter.TimedWindow" xml:space="preserve">
+        <source>开窗闹钟</source>
+        <target>시간 알림</target>
+      </trans-unit>
+      <trans-unit id="Monitor.InventoryScope.Label" xml:space="preserve">
+        <source>统计范围</source>
+        <target>집계 범위</target>
+      </trans-unit>
+      <trans-unit id="Monitor.InventoryScope.InventoryOnly" xml:space="preserve">
+        <source>仅随身背包</source>
+        <target>소지품만</target>
+      </trans-unit>
+      <trans-unit id="Monitor.InventoryScope.InventoryAndSaddlebag" xml:space="preserve">
+        <source>随身 + 鞍囊</source>
+        <target>소지품 + 안장가방</target>
+      </trans-unit>
+      <trans-unit id="Monitor.InventoryScope.AllOwned" xml:space="preserve">
+        <source>全容器</source>
+        <target>모든 보관함</target>
+      </trans-unit>
+      <trans-unit id="Monitor.Currency.UsePercent" xml:space="preserve">
+        <source>按上限百分比预警</source>
+        <target>상한 비율(%)로 알림</target>
+      </trans-unit>
+      <trans-unit id="Monitor.Currency.PercentThreshold" xml:space="preserve">
+        <source>上限比例(%)</source>
+        <target>상한 비율(%)</target>
+      </trans-unit>
+      <trans-unit id="Monitor.WeeklyReset.LeadHours" xml:space="preserve">
+        <source>重置前提醒(小时)</source>
+        <target>초기화 전 알림(시간)</target>
+      </trans-unit>
+      <trans-unit id="Monitor.WeeklyReset.Details" xml:space="preserve">
+        <source>本周已获得 {0}/{1}，距周常重置不足 {2} 小时</source>
+        <target>주간 획득 {0}/{1}, 초기화까지 {2}시간 미만</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.Mode" xml:space="preserve">
+        <source>触发方式</source>
+        <target>알림 방식</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.Mode.BelowBuy" xml:space="preserve">
+        <source>≤ 低价买入</source>
+        <target>≤ 저가 구매</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.Mode.AboveSell" xml:space="preserve">
+        <source>≥ 高价卖出</source>
+        <target>≥ 고가 판매</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.Mode.RetainerUndercut" xml:space="preserve">
+        <source>雇员挂单压价</source>
+        <target>집사 출품가 하회</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.Scope" xml:space="preserve">
+        <source>查询范围</source>
+        <target>조회 범위</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.Scope.CurrentWorld" xml:space="preserve">
+        <source>当前服务器</source>
+        <target>현재 서버</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.Scope.DataCenter" xml:space="preserve">
+        <source>当前大区</source>
+        <target>데이터 센터</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.RetainerListed" xml:space="preserve">
+        <source>当前雇员最低挂牌：{0} Gil</source>
+        <target>현재 집사 최저 출품가: {0}길</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.RetainerNotFound" xml:space="preserve">
+        <source>未检测到雇员在售缓存，请先访问传唤铃。</source>
+        <target>집사 출품 캐시가 없습니다. 초인종을 먼저 확인하세요.</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketWarning.SellDetails" xml:space="preserve">
+        <source>市场单价已达 {0}（目标卖出 ≥ {1}）</source>
+        <target>시장가 {0} 도달 (판매 목표 ≥ {1})</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketWarning.UndercutDetails" xml:space="preserve">
+        <source>已被压价至 {0}（我的挂牌 {1}）</source>
+        <target>{0}에 하회됨 (내 출품가: {1})</target>
+      </trans-unit>
+      <trans-unit id="Monitor.TimedWindow.Enable" xml:space="preserve">
+        <source>限时开窗提醒</source>
+        <target>한정 시간 알림</target>
+      </trans-unit>
+      <trans-unit id="Monitor.TimedWindow.LeadMinutes" xml:space="preserve">
+        <source>提前提醒(分)</source>
+        <target>사전 알림(분)</target>
+      </trans-unit>
+      <trans-unit id="Monitor.TimedWindow.ActiveDetails" xml:space="preserve">
+        <source>采集/钓鱼窗口正在进行中</source>
+        <target>채집/낚시 시간이 현재 진행 중입니다</target>
+      </trans-unit>
+      <trans-unit id="Monitor.TimedWindow.SoonDetails" xml:space="preserve">
+        <source>采集/钓鱼窗口将在约 {0} 分钟后开启</source>
+        <target>채집/낚시 시간이 약 {0}분 후 열립니다</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.CostModeMissing" xml:space="preserve">
+        <source>仅算缺口</source>
+        <target>부족분만</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.CostModeFull" xml:space="preserve">
+        <source>全买材料</source>
+        <target>전체 재료</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.CostVsBuy" xml:space="preserve">
+        <source>材料成本：{0} Gil · 成品最低：{1} Gil</source>
+        <target>재료비: {0}길 · 완제품 최저가: {1}길</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.CostOnly" xml:space="preserve">
+        <source>材料成本：{0} Gil</source>
+        <target>재료비: {0}길</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.CraftSaves" xml:space="preserve">
+        <source>自制省 {0} Gil (+{1}%)</source>
+        <target>제작 시 {0}길 절약 (+{1}%)</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.BuySaves" xml:space="preserve">
+        <source>直购省 {0} Gil</source>
+        <target>구매 시 {0}길 절약</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup" xml:space="preserve">
+        <source>清包快筛</source>
+        <target>가방 정리 필터</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup.Help" xml:space="preserve">
+        <source>仅在「个人持有」作用域生效，帮助筛选可放心清理或变现的堆积物品。</source>
+        <target>「보유 중」 보기에서만 적용되며 정리 또는 판매할 아이템을 빠르게 선별합니다.</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup.QuickPrefix" xml:space="preserve">
+        <source>清包快筛：</source>
+        <target>정리:</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup.NoTask" xml:space="preserve">
+        <source>无任务用途</source>
+        <target>임무 용도 없음</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup.NoUncollected" xml:space="preserve">
+        <source>无未收录用途</source>
+        <target>미수집 용도 없음</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup.ExcludeUnobtainable" xml:space="preserve">
+        <source>排除绝版</source>
+        <target>획득 불가 제외</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup.DuplicateCollected" xml:space="preserve">
+        <source>已收录重复品</source>
+        <target>수집 완료 중복품</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup.GCSeals" xml:space="preserve">
+        <source>可筹备军票</source>
+        <target>군표 조달 가능</target>
+      </trans-unit>
+      <trans-unit id="ItemLink.FishMomola" xml:space="preserve">
+        <source>鱼糕 V2</source>
+        <target>어묵 V2</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ExpandTrigger" xml:space="preserve">
+        <source>更多详情展开</source>
+        <target>상세 정보 확장</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ExpandTrigger.Help" xml:space="preserve">
+        <source>当悬浮窗存在被折叠的套装、途径、任务用途或产出时，选择在主悬浮窗内展开更多信息的方式。</source>
+        <target>접힌 세트, 획득처, 임무 용도 또는 산출물이 있을 때 툴팁 내에서 확장하는 방식을 선택합니다.</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ExpandTrigger.Control" xml:space="preserve">
+        <source>按住 Ctrl</source>
+        <target>Ctrl 길게 누르기</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ExpandTrigger.Shift" xml:space="preserve">
+        <source>按住 Shift</source>
+        <target>Shift 길게 누르기</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ExpandTrigger.Alt" xml:space="preserve">
+        <source>按住 Alt</source>
+        <target>Alt 길게 누르기</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ExpandTrigger.Always" xml:space="preserve">
+        <source>始终展开</source>
+        <target>항상 확장</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ExpandTrigger.Disabled" xml:space="preserve">
+        <source>关闭（仅精简）</source>
+        <target>끄기 (간략 표시만)</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.UseTwoColumnItemSets" xml:space="preserve">
+        <source>套装双列显示</source>
+        <target>세트 2열 표시</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.UseTwoColumnItemSets.Help" xml:space="preserve">
+        <source>以双列对齐方式展示套装部件以大幅降低悬浮窗高度，名称过长时自动退回单列。</source>
+        <target>세트 구성을 2열로 정렬 표시하여 툴팁 높이를 줄입니다. 이름이 길면 자동으로 1열로 전환됩니다.</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.ControlHelp.Expand" xml:space="preserve">
+        <source>{0}键 展开详细信息</source>
+        <target>{0} 키로 상세 정보 펼치기</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Source.GroupedSummary" xml:space="preserve">
+        <source>{0}：{1} 等 (+{2})</source>
+        <target>{0}: {1} 외 (+{2})</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.ItemSet.MoreSets" xml:space="preserve">
+        <source>另有 {0} 个套装：{1}</source>
+        <target>외 {0}개 세트: {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Title" xml:space="preserve">
+        <source>自定义文本替换</source>
+        <target>텍스트 치환</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Description" xml:space="preserve">
+        <source>按规则替换游戏界面、铭牌、聊天、跳字、小队横幅及插件界面中的显示文本，不影响原始数据。</source>
+        <target>게임 UI, 이름표, 채팅, 플라이 텍스트, 파티 배너 및 플러그인 화면의 표시 텍스트를 규칙에 따라 치환합니다(원본 데이터는 변경되지 않음).</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.GameUI" xml:space="preserve">
+        <source>替换游戏界面文本</source>
+        <target>게임 UI 텍스트 치환</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.GameInterfaceNodes" xml:space="preserve">
+        <source>界面文本</source>
+        <target>인터페이스 텍스트</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.GameNamePlates" xml:space="preserve">
+        <source>玩家铭牌</source>
+        <target>이름표</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.GameChatLog" xml:space="preserve">
+        <source>聊天栏</source>
+        <target>채팅창</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.GameFlyText" xml:space="preserve">
+        <source>跳字</source>
+        <target>플라이 텍스트</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.GamePartyBanner" xml:space="preserve">
+        <source>小队横幅</source>
+        <target>파티 배너</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.PluginUI" xml:space="preserve">
+        <source>替换插件界面文本（Omni / 其他插件）</source>
+        <target>플러그인 화면 텍스트 치환 (Omni / 기타 플러그인)</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.PluginUI.Help" xml:space="preserve">
+        <source>同步替换 Omni 及其他插件绘制的界面文本；编辑本页规则或正在输入的文本框会自动跳过。</source>
+        <target>Omni 및 기타 플러그인이 그리는 화면 텍스트도 함께 치환합니다. 이 설정 화면과 입력 중인 텍스트 상자는 자동으로 제외됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.PluginUI.Unavailable" xml:space="preserve">
+        <source>未能挂钩插件文本渲染入口，插件界面文本替换暂不可用。</source>
+        <target>플러그인 텍스트 렌더링 진입점을 후킹하지 못해 플러그인 화면 텍스트 치환을 현재 사용할 수 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Rule.SourceHint" xml:space="preserve">
+        <source>查找文本</source>
+        <target>찾을 텍스트</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Rule.TargetHint" xml:space="preserve">
+        <source>替换为（留空则隐藏）</source>
+        <target>바꿀 텍스트 (비우면 숨김)</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Rule.Add" xml:space="preserve">
+        <source>添加</source>
+        <target>추가</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Rule.Empty" xml:space="preserve">
+        <source>尚未添加替换规则，可在上方输入后点击添加。</source>
+        <target>등록된 치환 규칙이 없습니다. 위에서 입력한 뒤 추가를 누르세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Rule.InvalidRegex" xml:space="preserve">
+        <source>正则表达式无效，该规则已自动跳过。</source>
+        <target>정규식이 올바르지 않아 이 규칙은 건너뜁니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Column.Source" xml:space="preserve">
+        <source>查找文本</source>
+        <target>찾기</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Column.Target" xml:space="preserve">
+        <source>替换为</source>
+        <target>치환</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Column.Mode" xml:space="preserve">
+        <source>匹配</source>
+        <target>일치</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Mode.Contains" xml:space="preserve">
+        <source>包含</source>
+        <target>포함</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Mode.Exact" xml:space="preserve">
+        <source>精确</source>
+        <target>정확히</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Mode.Regex" xml:space="preserve">
+        <source>正则</source>
+        <target>정규식</target>
       </trans-unit>
     </body>
   </file>

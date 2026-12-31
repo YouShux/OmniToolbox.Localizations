@@ -666,6 +666,14 @@
         <source>捕获状态待同步</source>
         <target>捕獲狀態待同步</target>
       </trans-unit>
+      <trans-unit id="Collection.BlindBox.DirectBuyLoading" xml:space="preserve">
+        <source>未收录 {0} 项 · 可交易 {1} 项正在获取市场价格（不可交易 {2} 项）</source>
+        <target>未收錄 {0} 項 · 可交易 {1} 項正在獲取市場價格（不可交易 {2} 項）</target>
+      </trans-unit>
+      <trans-unit id="Collection.BlindBox.DirectBuySummary" xml:space="preserve">
+        <source>未收录 {0} 项 · 可交易 {1} 项板子合计约 {2} Gil（不可交易 {3} 项）</source>
+        <target>未收錄 {0} 項 · 可交易 {1} 項板子合計約 {2} Gil（不可交易 {3} 項）</target>
+      </trans-unit>
       <trans-unit id="Collection.Category.Barding" xml:space="preserve">
         <source>陆行鸟装甲</source>
         <target>陸行鳥裝甲</target>
@@ -810,6 +818,10 @@
         <source>仅收藏</source>
         <target>僅收藏</target>
       </trans-unit>
+      <trans-unit id="Collection.Filter.FishOpenNow" xml:space="preserve">
+        <source>此刻/即将开窗</source>
+        <target>此刻/即將開窗</target>
+      </trans-unit>
       <trans-unit id="Collection.Filter.GlamourDresser" xml:space="preserve">
         <source>投影台</source>
         <target>投影臺</target>
@@ -817,6 +829,18 @@
       <trans-unit id="Collection.Filter.Locked" xml:space="preserve">
         <source>仅未收录</source>
         <target>僅未收錄</target>
+      </trans-unit>
+      <trans-unit id="Collection.Filter.ObtainableOnly" xml:space="preserve">
+        <source>仅游戏内可得</source>
+        <target>僅游戲內可得</target>
+      </trans-unit>
+      <trans-unit id="Collection.Filter.Ownership.CollectedOwned" xml:space="preserve">
+        <source>已学仍持有</source>
+        <target>已學仍持有</target>
+      </trans-unit>
+      <trans-unit id="Collection.Filter.Ownership.UncollectedOwned" xml:space="preserve">
+        <source>未学已持有</source>
+        <target>未學已持有</target>
       </trans-unit>
       <trans-unit id="Collection.Filter.Patch" xml:space="preserve">
         <source>版本号</source>
@@ -1726,6 +1750,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>搜索物品名称或 ID...</source>
         <target>搜索物品名稱或 ID...</target>
       </trans-unit>
+      <trans-unit id="Collection.Sort.LowestPrice" xml:space="preserve">
+        <source>最低价 ↑</source>
+        <target>最低價 ↑</target>
+      </trans-unit>
       <trans-unit id="Collection.Source.Achievement" xml:space="preserve">
         <source>成就</source>
         <target>成就</target>
@@ -1794,6 +1822,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>{0}({1})</source>
         <target>{0}({1})</target>
       </trans-unit>
+      <trans-unit id="Collection.Source.Desynthesis" xml:space="preserve">
+        <source>道具分解</source>
+        <target>道具分解</target>
+      </trans-unit>
       <trans-unit id="Collection.Source.Duty" xml:space="preserve">
         <source>副本</source>
         <target>副本</target>
@@ -1858,6 +1890,14 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>{0}→{1}</source>
         <target>{0}→{1}</target>
       </trans-unit>
+      <trans-unit id="Collection.Source.Gardening" xml:space="preserve">
+        <source>栽培</source>
+        <target>栽培</target>
+      </trans-unit>
+      <trans-unit id="Collection.Source.Gathering" xml:space="preserve">
+        <source>采集</source>
+        <target>采集</target>
+      </trans-unit>
       <trans-unit id="Collection.Source.Gil" xml:space="preserve">
         <source>金币</source>
         <target>金幣</target>
@@ -1866,6 +1906,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>无人岛</source>
         <target>無人島</target>
       </trans-unit>
+      <trans-unit id="Collection.Source.Levequest" xml:space="preserve">
+        <source>理符</source>
+        <target>理符</target>
+      </trans-unit>
       <trans-unit id="Collection.Source.MGP" xml:space="preserve">
         <source>金碟币</source>
         <target>金碟幣</target>
@@ -1873,6 +1917,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Collection.Source.MogStation" xml:space="preserve">
         <source>道具商城</source>
         <target>道具商城</target>
+      </trans-unit>
+      <trans-unit id="Collection.Source.MonsterDrop" xml:space="preserve">
+        <source>怪物掉落</source>
+        <target>怪物掉落</target>
       </trans-unit>
       <trans-unit id="Collection.Source.More" xml:space="preserve">
         <source>{0} +{1}</source>
@@ -1922,6 +1970,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>任务</source>
         <target>任務</target>
       </trans-unit>
+      <trans-unit id="Collection.Source.Reduction" xml:space="preserve">
+        <source>以太精选</source>
+        <target>以太精選</target>
+      </trans-unit>
       <trans-unit id="Collection.Source.Relic.Animus" xml:space="preserve">
         <source>完成{1}对应的全部黄道文书后，向{0}强化。</source>
         <target>完成{1}對應的全部黃道文書后，向{0}強化。</target>
@@ -1953,6 +2005,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Collection.Source.RestorationZone" xml:space="preserve">
         <source>复兴区</source>
         <target>復興區</target>
+      </trans-unit>
+      <trans-unit id="Collection.Source.RetainerVenture" xml:space="preserve">
+        <source>雇员探险</source>
+        <target>雇員探險</target>
       </trans-unit>
       <trans-unit id="Collection.Source.Scrips" xml:space="preserve">
         <source>票据</source>
@@ -2025,6 +2081,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Collection.Source.Unlock.NotVerified" xml:space="preserve">
         <source>客户端已有数据，当前尚未查到已开放的获取途径。</source>
         <target>客戶端已有數據，當前尚未查到已開放的獲取途徑。</target>
+      </trans-unit>
+      <trans-unit id="Collection.Source.WondrousTails" xml:space="preserve">
+        <source>天书奇谈</source>
+        <target>天書奇談</target>
       </trans-unit>
       <trans-unit id="Collection.Unfavorite" xml:space="preserve">
         <source>取消收藏</source>
@@ -4991,8 +5051,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>技能延遲</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.ActionDelay.Help" xml:space="preserve">
-        <source>每个制作技能动作结束并完成状态确认后，再等待指定毫秒才施放下一个技能；范围 0～1000 毫秒，默认 500 毫秒。设为 0 毫秒可最快连续施放。</source>
-        <target>每個制作技能動作結束并完成狀態確認后，再等待指定毫秒才施放下一個技能；范圍 0～1000 毫秒，默認 500 毫秒。設為 0 毫秒可最快連續施放。</target>
+        <source>上一技能结束后，额外等待该时间再施放下一技能。</source>
+        <target>上一技能結束后，額外等待該時間再施放下一技能。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.AutoTakeover" xml:space="preserve">
         <source>自动接管</source>
@@ -15030,6 +15090,94 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>区域信息</source>
         <target>區域信息</target>
       </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Column.Mode" xml:space="preserve">
+        <source>匹配</source>
+        <target>匹配</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Column.Source" xml:space="preserve">
+        <source>查找文本</source>
+        <target>查找文本</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Column.Target" xml:space="preserve">
+        <source>替换为</source>
+        <target>替換為</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Description" xml:space="preserve">
+        <source>按规则替换游戏界面、铭牌、聊天、跳字、小队横幅及插件界面中的显示文本，不影响原始数据。</source>
+        <target>按規則替換游戲界面、銘牌、聊天、跳字、小隊橫幅及插件界面中的顯示文本，不影響原始數據。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Mode.Contains" xml:space="preserve">
+        <source>包含</source>
+        <target>包含</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Mode.Exact" xml:space="preserve">
+        <source>精确</source>
+        <target>精確</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Mode.Regex" xml:space="preserve">
+        <source>正则</source>
+        <target>正則</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Rule.Add" xml:space="preserve">
+        <source>添加</source>
+        <target>添加</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Rule.Empty" xml:space="preserve">
+        <source>尚未添加替换规则，可在上方输入后点击添加。</source>
+        <target>尚未添加替換規則，可在上方輸入后點擊添加。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Rule.InvalidRegex" xml:space="preserve">
+        <source>正则表达式无效，该规则已自动跳过。</source>
+        <target>正則表達式無效，該規則已自動跳過。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Rule.SourceHint" xml:space="preserve">
+        <source>查找文本</source>
+        <target>查找文本</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Rule.TargetHint" xml:space="preserve">
+        <source>替换为（留空则隐藏）</source>
+        <target>替換為（留空則隱藏）</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.GameChatLog" xml:space="preserve">
+        <source>聊天栏</source>
+        <target>聊天欄</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.GameFlyText" xml:space="preserve">
+        <source>跳字</source>
+        <target>跳字</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.GameInterfaceNodes" xml:space="preserve">
+        <source>界面文本</source>
+        <target>界面文本</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.GameNamePlates" xml:space="preserve">
+        <source>玩家铭牌</source>
+        <target>玩家銘牌</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.GamePartyBanner" xml:space="preserve">
+        <source>小队横幅</source>
+        <target>小隊橫幅</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.GameUI" xml:space="preserve">
+        <source>替换游戏界面文本</source>
+        <target>替換游戲界面文本</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.PluginUI" xml:space="preserve">
+        <source>替换插件界面文本（Omni / 其他插件）</source>
+        <target>替換插件界面文本（Omni / 其他插件）</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.PluginUI.Help" xml:space="preserve">
+        <source>同步替换 Omni 及其他插件绘制的界面文本；编辑本页规则或正在输入的文本框会自动跳过。</source>
+        <target>同步替換 Omni 及其他插件繪制的界面文本；編輯本頁規則或正在輸入的文本框會自動跳過。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Scope.PluginUI.Unavailable" xml:space="preserve">
+        <source>未能挂钩插件文本渲染入口，插件界面文本替换暂不可用。</source>
+        <target>未能掛鉤插件文本渲染入口，插件界面文本替換暫不可用。</target>
+      </trans-unit>
+      <trans-unit id="Feature.DisplayTextReplacement.Title" xml:space="preserve">
+        <source>自定义文本替换</source>
+        <target>自定義文本替換</target>
+      </trans-unit>
       <trans-unit id="Feature.DotReminder.AddRule" xml:space="preserve">
         <source>添加规则</source>
         <target>添加規則</target>
@@ -20100,6 +20248,162 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>左鍵：暫無可用傳送點；
 右鍵：清除標點。</target>
       </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix" xml:space="preserve">
+        <source>角色文件夹表</source>
+        <target>角色文件夾表</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.BaseBadge" xml:space="preserve">
+        <source>基准</source>
+        <target>基準</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.CurrentBadge" xml:space="preserve">
+        <source>当前</source>
+        <target>當前</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.DefaultColumn" xml:space="preserve">
+        <source>默认</source>
+        <target>默認</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.FollowDefault" xml:space="preserve">
+        <source>跟随默认</source>
+        <target>跟隨默認</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.Hint" xml:space="preserve">
+        <source>灰勾表示跟随「默认」，点任意灰勾自动转为该角色独立配置；点文件夹名可整理成员。</source>
+        <target>灰勾表示跟隨「默認」，點任意灰勾自動轉為該角色獨立配置；點文件夾名可整理成員。</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.ImportEmpty" xml:space="preserve">
+        <source>未发现可导入的新卫月文件夹。</source>
+        <target>未發現可導入的新衛月文件夾。</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.ImportFromDalamud" xml:space="preserve">
+        <source>从卫月导入文件夹</source>
+        <target>從衛月導入文件夾</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.ImportResult" xml:space="preserve">
+        <source>已从卫月导入 {0} 个文件夹。</source>
+        <target>已從衛月導入 {0} 個文件夾。</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.Independent" xml:space="preserve">
+        <source>独立</source>
+        <target>獨立</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.RestoreDefault" xml:space="preserve">
+        <source>恢复默认</source>
+        <target>恢復默認</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderMatrix.SearchHint" xml:space="preserve">
+        <source>搜索文件夹或其中插件...</source>
+        <target>搜索文件夾或其中插件...</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.AddCurrentCharacter" xml:space="preserve">
+        <source>为当前角色添加独立配置</source>
+        <target>為當前角色添加獨立配置</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.AllPlugins" xml:space="preserve">
+        <source>全部插件</source>
+        <target>全部插件</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.Back" xml:space="preserve">
+        <source>返回</source>
+        <target>返回</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.BelongsToFolders" xml:space="preserve">
+        <source>所属文件夹</source>
+        <target>所屬文件夾</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.ContextMacros" xml:space="preserve">
+        <source>右键快捷宏</source>
+        <target>右鍵快捷宏</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.CopyFromDefault" xml:space="preserve">
+        <source>复制自默认</source>
+        <target>復制自默認</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.CurrentCharacterAdded" xml:space="preserve">
+        <source>当前角色已启用独立配置</source>
+        <target>當前角色已啟用獨立配置</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.DalamudBindingWarning" xml:space="preserve">
+        <source>检测到卫月已配置角色方案绑定，切号时可能与 Omni 文件夹配置冲突。</source>
+        <target>檢測到衛月已配置角色方案綁定，切號時可能與 Omni 文件夾配置沖突。</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.DonePacking" xml:space="preserve">
+        <source>完成塞入</source>
+        <target>完成塞入</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.DragHint" xml:space="preserve">
+        <source>可拖动右侧插件到左侧文件夹快速归类</source>
+        <target>可拖動右側插件到左側文件夾快速歸類</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.EmptyFolder" xml:space="preserve">
+        <source>该文件夹暂无插件，点右上角「批量塞插件」或拖入插件。</source>
+        <target>該文件夾暫無插件，點右上角「批量塞插件」或拖入插件。</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.EnabledFoldersCount" xml:space="preserve">
+        <source>已启 {0} 组</source>
+        <target>已啟 {0} 組</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.FolderCountBadge" xml:space="preserve">
+        <source>{0} 夹</source>
+        <target>{0} 夾</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.NoCharacterOverrides" xml:space="preserve">
+        <source>尚未添加角色独立配置，所有角色默认共用「默认」配置。</source>
+        <target>尚未添加角色獨立配置，所有角色默認共用「默認」配置。</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.OpenMatrix" xml:space="preserve">
+        <source>打开文件夹表</source>
+        <target>打開文件夾表</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.PackPlugins" xml:space="preserve">
+        <source>批量塞插件</source>
+        <target>批量塞插件</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.RemovePlugin" xml:space="preserve">
+        <source>移出文件夹</source>
+        <target>移出文件夾</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.RenameFolder" xml:space="preserve">
+        <source>重命名文件夹</source>
+        <target>重命名文件夾</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.SharedListSync" xml:space="preserve">
+        <source>窗口与悬浮栏同步</source>
+        <target>窗口與懸浮欄同步</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.SharedListTitle" xml:space="preserve">
+        <source>共用插件清单</source>
+        <target>共用插件清單</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.SharedPluginMetaHint" xml:space="preserve">
+        <source>窗口与悬浮栏共用此外观</source>
+        <target>窗口與懸浮欄共用此外觀</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.TabCharacters" xml:space="preserve">
+        <source>角色配置</source>
+        <target>角色配置</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.TabDisplay" xml:space="preserve">
+        <source>窗口与悬浮栏</source>
+        <target>窗口與懸浮欄</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.TabFolders" xml:space="preserve">
+        <source>文件夹</source>
+        <target>文件夾</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.TabList" xml:space="preserve">
+        <source>列表与收纳设置</source>
+        <target>列表與收納設置</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.TabPlugin" xml:space="preserve">
+        <source>插件属性</source>
+        <target>插件屬性</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.FolderSettings.UngroupedPlugins" xml:space="preserve">
+        <source>未分组插件</source>
+        <target>未分組插件</target>
+      </trans-unit>
       <trans-unit id="Feature.MultiToolbar.Font" xml:space="preserve">
         <source>字体</source>
         <target>字體</target>
@@ -20279,6 +20583,10 @@ Mount（坐騎）、Retainer（雇員）等。</target>
       <trans-unit id="Feature.MultiToolbar.LinkGlamourPlate" xml:space="preserve">
         <source>与投影模板关联</source>
         <target>與投影模板關聯</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.LoadedSuffix" xml:space="preserve">
+        <source>（已启动）</source>
+        <target>（已啟動）</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.LocationInteractionHelp" xml:space="preserve">
         <source>左键：打开地图；
@@ -20545,10 +20853,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>插件收納</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PluginList.Help" xml:space="preserve">
-        <source>左键：打开插件收纳窗口；
-右键：打开文件夹窗口。</source>
-        <target>左鍵：打開插件收納窗口；
-右鍵：打開文件夾窗口。</target>
+        <source>左键：打开插件列表；
+右键：打开角色文件夹表。</source>
+        <target>左鍵：打開插件列表；
+右鍵：打開角色文件夾表。</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.PluginListCrossBarNote" xml:space="preserve">
         <source>仅复制组件外观与存储设置，目标栏需单独配置插件列表</source>
@@ -27116,9 +27424,33 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>秘籍：{0}</source>
         <target>秘籍：{0}</target>
       </trans-unit>
+      <trans-unit id="ItemInfo.Craft.BuySaves" xml:space="preserve">
+        <source>直购省 {0} Gil</source>
+        <target>直購省 {0} Gil</target>
+      </trans-unit>
       <trans-unit id="ItemInfo.Craft.CopyMissing" xml:space="preserve">
         <source>复制缺料清单</source>
         <target>復制缺料清單</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.CostModeFull" xml:space="preserve">
+        <source>全买材料</source>
+        <target>全買材料</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.CostModeMissing" xml:space="preserve">
+        <source>仅算缺口</source>
+        <target>僅算缺口</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.CostOnly" xml:space="preserve">
+        <source>材料成本：{0} Gil</source>
+        <target>材料成本：{0} Gil</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.CostVsBuy" xml:space="preserve">
+        <source>材料成本：{0} Gil · 成品最低：{1} Gil</source>
+        <target>材料成本：{0} Gil · 成品最低：{1} Gil</target>
+      </trans-unit>
+      <trans-unit id="ItemInfo.Craft.CraftSaves" xml:space="preserve">
+        <source>自制省 {0} Gil (+{1}%)</source>
+        <target>自制省 {0} Gil (+{1}%)</target>
       </trans-unit>
       <trans-unit id="ItemInfo.Craft.Difficulty" xml:space="preserve">
         <source>难度 {0}</source>
@@ -27634,6 +27966,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>立即自动刺鱼</source>
         <target>立即自動刺魚</target>
       </trans-unit>
+      <trans-unit id="ItemLink.FishMomola" xml:space="preserve">
+        <source>鱼糕 V2</source>
+        <target>魚糕 V2</target>
+      </trans-unit>
       <trans-unit id="ItemLink.Garland" xml:space="preserve">
         <source>Garland Tools</source>
         <target>Garland Tools</target>
@@ -27873,6 +28209,38 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemSearch.Filter.Basic.Help" xml:space="preserve">
         <source>按交易属性、同模型与可收纳资格筛选。</source>
         <target>按交易屬性、同模型與可收納資格篩選。</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup" xml:space="preserve">
+        <source>清包快筛</source>
+        <target>清包快篩</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup.DuplicateCollected" xml:space="preserve">
+        <source>已收录重复品</source>
+        <target>已收錄重復品</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup.ExcludeUnobtainable" xml:space="preserve">
+        <source>排除绝版</source>
+        <target>排除絕版</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup.GCSeals" xml:space="preserve">
+        <source>可筹备军票</source>
+        <target>可籌備軍票</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup.Help" xml:space="preserve">
+        <source>仅在「个人持有」作用域生效，帮助筛选可放心清理或变现的堆积物品。</source>
+        <target>僅在「個人持有」作用域生效，幫助篩選可放心清理或變現的堆積物品。</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup.NoTask" xml:space="preserve">
+        <source>无任务用途</source>
+        <target>無任務用途</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup.NoUncollected" xml:space="preserve">
+        <source>无未收录用途</source>
+        <target>無未收錄用途</target>
+      </trans-unit>
+      <trans-unit id="ItemSearch.Filter.Cleanup.QuickPrefix" xml:space="preserve">
+        <source>清包快筛：</source>
+        <target>清包快篩：</target>
       </trans-unit>
       <trans-unit id="ItemSearch.Filter.DoubleDye" xml:space="preserve">
         <source>双染色</source>
@@ -28122,6 +28490,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>取消收藏</source>
         <target>取消收藏</target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.Availability.Purchasable" xml:space="preserve">
+        <source>[商城]</source>
+        <target>[商城]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Availability.Unobtainable" xml:space="preserve">
+        <source>[绝版]</source>
+        <target>[絕版]</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.BlindBox.MoreFooter" xml:space="preserve">
         <source>另有 {0} 个可收录物品</source>
         <target>另有 {0} 個可收錄物品</target>
@@ -28133,6 +28509,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemTooltip.BlindBoxTitle" xml:space="preserve">
         <source>[收录情况]</source>
         <target>[收錄情況]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Blocker.Folklore" xml:space="preserve">
+        <source>[缺传承录]</source>
+        <target>[缺傳承錄]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Blocker.SecretBook" xml:space="preserve">
+        <source>[缺秘籍]</source>
+        <target>[缺秘籍]</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.CollectableReward.BelowMinimum" xml:space="preserve">
         <source>未达到最低收藏价值：</source>
@@ -28166,9 +28550,17 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>另有 {0} 个可收录收藏</source>
         <target>另有 {0} 個可收錄收藏</target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.ControlHelp.Expand" xml:space="preserve">
+        <source>{0}键 展开详细信息</source>
+        <target>{0}鍵 展開詳細信息</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.CraftableCollectibleTitle" xml:space="preserve">
         <source>[可制作收藏]</source>
         <target>[可制作收藏]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.DesynthOutput.Prefix" xml:space="preserve">
+        <source>分解产出：</source>
+        <target>分解產出：</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.DutySource" xml:space="preserve">
         <source>副本获取：{0}</source>
@@ -28198,9 +28590,17 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>[可兑换收藏]</source>
         <target>[可兌換收藏]</target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.ExchangeUsage.Prefix" xml:space="preserve">
+        <source>用于兑换：</source>
+        <target>用于兌換：</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.FadedRollTitle" xml:space="preserve">
         <source>[可制作乐谱]</source>
         <target>[可制作樂譜]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.GCSeals.Prefix" xml:space="preserve">
+        <source>军票</source>
+        <target>軍票</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ItemBox.Header" xml:space="preserve">
         <source>[箱内物品]</source>
@@ -28217,6 +28617,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemTooltip.ItemSet.BelongsTo" xml:space="preserve">
         <source>属于：{0}</source>
         <target>屬于：{0}</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.ItemSet.MoreSets" xml:space="preserve">
+        <source>另有 {0} 个套装：{1}</source>
+        <target>另有 {0} 個套裝：{1}</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ItemSet.Status.InOutfit" xml:space="preserve">
         <source>（套装已存）</source>
@@ -28314,6 +28718,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>{0} 版本</source>
         <target>{0} 版本</target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.ReductionOutput.Prefix" xml:space="preserve">
+        <source>精选产出：</source>
+        <target>精選產出：</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.RetainerLocation" xml:space="preserve">
         <source>{0}：{1}</source>
         <target>{0}：{1}</target>
@@ -28330,9 +28738,17 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>商店获取：{0}</source>
         <target>商店獲取：{0}</target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.Source.GroupedSummary" xml:space="preserve">
+        <source>{0}：{1} 等 (+{2})</source>
+        <target>{0}：{1} 等 (+{2})</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.Source.Header" xml:space="preserve">
         <source>获取途径:</source>
         <target>獲取途徑:</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Source.LeveReward" xml:space="preserve">
+        <source>理符奖励</source>
+        <target>理符獎勵</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.Source.MoreFooter" xml:space="preserve">
         <source>另有 {0} 个获取途径</source>
@@ -28342,6 +28758,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>（持有 {0}）</source>
         <target>（持有 {0}）</target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.Source.RetainerVenture" xml:space="preserve">
+        <source>雇员探险 Lv.{0}</source>
+        <target>雇員探險 Lv.{0}</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Summary.MoreInline" xml:space="preserve">
+        <source> 等(+{0})</source>
+        <target> 等(+{0})</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.TaskUsage.More" xml:space="preserve">
         <source>另有 {0} 个任务用途</source>
         <target>另有 {0} 個任務用途</target>
@@ -28349,6 +28773,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemTooltip.TaskUsage.Prefix" xml:space="preserve">
         <source>任务用途:</source>
         <target>任務用途:</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.TimedWindow.Active" xml:space="preserve">
+        <source>[进行中]</source>
+        <target>[進行中]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.TimedWindow.StartsInMinutes" xml:space="preserve">
+        <source>[{0}分后]</source>
+        <target>[{0}分后]</target>
       </trans-unit>
       <trans-unit id="ItemTooltipRemarkDescription" xml:space="preserve">
         <source>给物品悬浮窗添加一行自定义备注，支持右键物品快速编辑和统一备注颜色。</source>
@@ -28734,6 +29166,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>数量及市场价格预警</source>
         <target>數量及市場價格預警</target>
       </trans-unit>
+      <trans-unit id="Monitor.Currency.PercentThreshold" xml:space="preserve">
+        <source>上限比例(%)</source>
+        <target>上限比例(%)</target>
+      </trans-unit>
+      <trans-unit id="Monitor.Currency.UsePercent" xml:space="preserve">
+        <source>按上限百分比预警</source>
+        <target>按上限百分比預警</target>
+      </trans-unit>
       <trans-unit id="Monitor.Delete" xml:space="preserve">
         <source>删除</source>
         <target>刪除</target>
@@ -28774,6 +29214,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>静音</source>
         <target>靜音</target>
       </trans-unit>
+      <trans-unit id="Monitor.Filter.TimedWindow" xml:space="preserve">
+        <source>开窗闹钟</source>
+        <target>開窗鬧鐘</target>
+      </trans-unit>
       <trans-unit id="Monitor.Filter.Triggered" xml:space="preserve">
         <source>触发</source>
         <target>觸發</target>
@@ -28805,6 +29249,22 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="Monitor.Inspector.Global" xml:space="preserve">
         <source>设置</source>
         <target>設置</target>
+      </trans-unit>
+      <trans-unit id="Monitor.InventoryScope.AllOwned" xml:space="preserve">
+        <source>全容器</source>
+        <target>全容器</target>
+      </trans-unit>
+      <trans-unit id="Monitor.InventoryScope.InventoryAndSaddlebag" xml:space="preserve">
+        <source>随身 + 鞍囊</source>
+        <target>隨身 + 鞍囊</target>
+      </trans-unit>
+      <trans-unit id="Monitor.InventoryScope.InventoryOnly" xml:space="preserve">
+        <source>仅随身背包</source>
+        <target>僅隨身背包</target>
+      </trans-unit>
+      <trans-unit id="Monitor.InventoryScope.Label" xml:space="preserve">
+        <source>统计范围</source>
+        <target>統計范圍</target>
       </trans-unit>
       <trans-unit id="Monitor.Ledger.Action.Delete" xml:space="preserve">
         <source>删除</source>
@@ -29356,6 +29816,42 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>监控本服最低市价；降到预警单价及以下时触发低价提醒。</source>
         <target>監控本服最低市價；降到預警單價及以下時觸發低價提醒。</target>
       </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.Mode" xml:space="preserve">
+        <source>触发方式</source>
+        <target>觸發方式</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.Mode.AboveSell" xml:space="preserve">
+        <source>≥ 高价卖出</source>
+        <target>≥ 高價賣出</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.Mode.BelowBuy" xml:space="preserve">
+        <source>≤ 低价买入</source>
+        <target>≤ 低價買入</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.Mode.RetainerUndercut" xml:space="preserve">
+        <source>雇员挂单压价</source>
+        <target>雇員掛單壓價</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.RetainerListed" xml:space="preserve">
+        <source>当前雇员最低挂牌：{0} Gil</source>
+        <target>當前雇員最低掛牌：{0} Gil</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.RetainerNotFound" xml:space="preserve">
+        <source>未检测到雇员在售缓存，请先访问传唤铃。</source>
+        <target>未檢測到雇員在售緩存，請先訪問傳喚鈴。</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.Scope" xml:space="preserve">
+        <source>查询范围</source>
+        <target>查詢范圍</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.Scope.CurrentWorld" xml:space="preserve">
+        <source>当前服务器</source>
+        <target>當前服務器</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketPrice.Scope.DataCenter" xml:space="preserve">
+        <source>当前大区</source>
+        <target>當前大區</target>
+      </trans-unit>
       <trans-unit id="Monitor.MarketPriceRefreshSeconds" xml:space="preserve">
         <source>询价间隔</source>
         <target>詢價間隔</target>
@@ -29363,6 +29859,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="Monitor.MarketWarning.Details" xml:space="preserve">
         <source>市场单价 {0}（阈值 {1}）</source>
         <target>市場單價 {0}（閾值 {1}）</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketWarning.SellDetails" xml:space="preserve">
+        <source>市场单价已达 {0}（目标卖出 ≥ {1}）</source>
+        <target>市場單價已達 {0}（目標賣出 ≥ {1}）</target>
+      </trans-unit>
+      <trans-unit id="Monitor.MarketWarning.UndercutDetails" xml:space="preserve">
+        <source>已被压价至 {0}（我的挂牌 {1}）</source>
+        <target>已被壓價至 {0}（我的掛牌 {1}）</target>
       </trans-unit>
       <trans-unit id="Monitor.MaxUnitPrice" xml:space="preserve">
         <source>最高单价</source>
@@ -29772,6 +30276,22 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>测试提醒</source>
         <target>測試提醒</target>
       </trans-unit>
+      <trans-unit id="Monitor.TimedWindow.ActiveDetails" xml:space="preserve">
+        <source>采集/钓鱼窗口正在进行中</source>
+        <target>采集/釣魚窗口正在進行中</target>
+      </trans-unit>
+      <trans-unit id="Monitor.TimedWindow.Enable" xml:space="preserve">
+        <source>限时开窗提醒</source>
+        <target>限時開窗提醒</target>
+      </trans-unit>
+      <trans-unit id="Monitor.TimedWindow.LeadMinutes" xml:space="preserve">
+        <source>提前提醒(分)</source>
+        <target>提前提醒(分)</target>
+      </trans-unit>
+      <trans-unit id="Monitor.TimedWindow.SoonDetails" xml:space="preserve">
+        <source>采集/钓鱼窗口将在约 {0} 分钟后开启</source>
+        <target>采集/釣魚窗口將在約 {0} 分鐘后開啟</target>
+      </trans-unit>
       <trans-unit id="Monitor.ToastWarning" xml:space="preserve">
         <source>横幅</source>
         <target>橫幅</target>
@@ -29827,6 +30347,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="Monitor.WarningSnoozeSeconds" xml:space="preserve">
         <source>延迟提醒</source>
         <target>延遲提醒</target>
+      </trans-unit>
+      <trans-unit id="Monitor.WeeklyReset.Details" xml:space="preserve">
+        <source>本周已获得 {0}/{1}，距周常重置不足 {2} 小时</source>
+        <target>本周已獲得 {0}/{1}，距周常重置不足 {2} 小時</target>
+      </trans-unit>
+      <trans-unit id="Monitor.WeeklyReset.LeadHours" xml:space="preserve">
+        <source>重置前提醒(小时)</source>
+        <target>重置前提醒(小時)</target>
       </trans-unit>
       <trans-unit id="MoreMinimapInformationDescription" xml:space="preserve">
         <source>在小地图和展开地图上显示各类信息。</source>
@@ -31248,6 +31776,34 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>显示模式</source>
         <target>顯示模式</target>
       </trans-unit>
+      <trans-unit id="Settings.Tooltip.ExpandTrigger" xml:space="preserve">
+        <source>更多详情展开</source>
+        <target>更多詳情展開</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ExpandTrigger.Alt" xml:space="preserve">
+        <source>按住 Alt</source>
+        <target>按住 Alt</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ExpandTrigger.Always" xml:space="preserve">
+        <source>始终展开</source>
+        <target>始終展開</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ExpandTrigger.Control" xml:space="preserve">
+        <source>按住 Ctrl</source>
+        <target>按住 Ctrl</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ExpandTrigger.Disabled" xml:space="preserve">
+        <source>关闭（仅精简）</source>
+        <target>關閉（僅精簡）</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ExpandTrigger.Help" xml:space="preserve">
+        <source>当悬浮窗存在被折叠的套装、途径、任务用途或产出时，选择在主悬浮窗内展开更多信息的方式。</source>
+        <target>當懸浮窗存在被折疊的套裝、途徑、任務用途或產出時，選擇在主懸浮窗內展開更多信息的方式。</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ExpandTrigger.Shift" xml:space="preserve">
+        <source>按住 Shift</source>
+        <target>按住 Shift</target>
+      </trans-unit>
       <trans-unit id="Settings.Tooltip.HideCraftRepair" xml:space="preserve">
         <source>屏蔽制作/修理信息</source>
         <target>屏蔽制作/修理信息</target>
@@ -31264,6 +31820,14 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>详细</source>
         <target>詳細</target>
       </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowAvailabilityTag" xml:space="preserve">
+        <source>绝版/商城标签</source>
+        <target>絕版/商城標簽</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowAvailabilityTag.Help" xml:space="preserve">
+        <source>在悬浮窗版本号同行显示绝版或道具商城标记，不增加悬浮窗高度。</source>
+        <target>在懸浮窗版本號同行顯示絕版或道具商城標記，不增加懸浮窗高度。</target>
+      </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowBlindBoxProgress" xml:space="preserve">
         <source>盲盒进度</source>
         <target>盲盒進度</target>
@@ -31276,9 +31840,25 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>食物/药品期望计算</source>
         <target>食物/藥品期望計算</target>
       </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowExchangeAndOutputSummary" xml:space="preserve">
+        <source>兑换与拆解产出摘要</source>
+        <target>兌換與拆解產出摘要</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowExchangeAndOutputSummary.Help" xml:space="preserve">
+        <source>在悬浮窗补充非收藏兑换用途及精选/分解的核心产出（自动过滤基础碎晶），按住 Alt 可展开更多。</source>
+        <target>在懸浮窗補充非收藏兌換用途及精選/分解的核心產出（自動過濾基礎碎晶），按住 Alt 可展開更多。</target>
+      </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowFadedOrchestrionProgress" xml:space="preserve">
         <source>可制作的陈旧乐谱</source>
         <target>可制作的陳舊樂譜</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowGCSeals" xml:space="preserve">
+        <source>军票筹备值</source>
+        <target>軍票籌備值</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowGCSeals.Help" xml:space="preserve">
+        <source>在可筹备的稀有装备悬浮窗中与分解行合并显示可换取的军票数量。</source>
+        <target>在可籌備的稀有裝備懸浮窗中與分解行合并顯示可換取的軍票數量。</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowItemBoxContents" xml:space="preserve">
         <source>物品箱内容</source>
@@ -31331,6 +31911,14 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Settings.Tooltip.Title" xml:space="preserve">
         <source>悬浮窗：</source>
         <target>懸浮窗：</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.UseTwoColumnItemSets" xml:space="preserve">
+        <source>套装双列显示</source>
+        <target>套裝雙列顯示</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.UseTwoColumnItemSets.Help" xml:space="preserve">
+        <source>以双列对齐方式展示套装部件以大幅降低悬浮窗高度，名称过长时自动退回单列。</source>
+        <target>以雙列對齊方式展示套裝部件以大幅降低懸浮窗高度，名稱過長時自動退回單列。</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.AutoPath.Help" xml:space="preserve">
         <source>自动寻路依赖 AtmoOmen 维护的 Navex 寻路插件。</source>
