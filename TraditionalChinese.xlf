@@ -2718,18 +2718,6 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>/omni itematlasplanner</source>
         <target>/omni itematlasplanner</target>
       </trans-unit>
-      <trans-unit id="Command.itematlassetup.Description" xml:space="preserve">
-        <source>自动卸载冲突旧版、安装或更新至最新版并启用“物品百科”依赖插件</source>
-        <target>自動卸載沖突舊版、安裝或更新至最新版并啟用“物品百科”依賴插件</target>
-      </trans-unit>
-      <trans-unit id="Command.itematlassetup.Name" xml:space="preserve">
-        <source>物品百科依赖一键配置</source>
-        <target>物品百科依賴一鍵配置</target>
-      </trans-unit>
-      <trans-unit id="Command.itematlassetup.Usage" xml:space="preserve">
-        <source>/omni itematlassetup</source>
-        <target>/omni itematlassetup</target>
-      </trans-unit>
       <trans-unit id="Command.iteminfo.Description" xml:space="preserve">
         <source>打开物品信息窗口，可指定物品 ID 或名称</source>
         <target>打開物品信息窗口，可指定物品 ID 或名稱</target>
@@ -5827,16 +5815,16 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>已觸發全局釣魚警戒提示，自動釣魚已停止</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.GuideAutoDiscardBigFish" xml:space="preserve">
-        <source>笔记补全自动丢弃鱼王</source>
-        <target>筆記補全自動丟棄魚王</target>
+        <source>自动丢弃鱼王</source>
+        <target>自動丟棄魚王</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.GuideAutoDiscardBigFish.Help" xml:space="preserve">
         <source>鱼类图鉴自动补全期间，一并丢弃本次新钓获的非收藏品鱼王与鱼皇（默认关闭以保留稀有鱼）。</source>
         <target>魚類圖鑒自動補全期間，一并丟棄本次新釣獲的非收藏品魚王與魚皇（默認關閉以保留稀有魚）。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.GuideAutoDiscardNormalFish" xml:space="preserve">
-        <source>笔记补全自动丢弃普通鱼</source>
-        <target>筆記補全自動丟棄普通魚</target>
+        <source>自动丢弃普通鱼</source>
+        <target>自動丟棄普通魚</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.GuideAutoDiscardNormalFish.Help" xml:space="preserve">
         <source>鱼类图鉴自动补全期间，自动丢弃本次新钓获的普通鱼以防背包已满；鱼王、收藏品、可收录物品及开钓前已有库存始终保留。</source>
@@ -5947,8 +5935,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>釣魚伴生面板</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.ShowPanel.Help" xml:space="preserve">
-        <source>钓鱼或自动钓鱼运行时显示伴生面板，查看当前钓场、目标鱼、咬钩状态并随时开关自动辅助。</source>
-        <target>釣魚或自動釣魚運行時顯示伴生面板，查看當前釣場、目標魚、咬鉤狀態并隨時開關自動輔助。</target>
+        <source>处于钓鱼状态时显示伴生面板，查看当前钓场、目标鱼、咬钩状态并随时控制自动钓鱼或手动辅助。</source>
+        <target>處于釣魚狀態時顯示伴生面板，查看當前釣場、目標魚、咬鉤狀態并隨時控制自動釣魚或手動輔助。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.StatusEatingFood" xml:space="preserve">
         <source>正在补充获得力食物：{0}</source>
@@ -8931,10 +8919,6 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoLogCompletion.PushBaitsButton" xml:space="preserve">
         <source>推送工坊</source>
         <target>推送工坊</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoLogCompletion.PushBaitsHelp" xml:space="preserve">
-        <source>「推送工坊」按钮：将当前缺少且可通过 NPC 金币商店或市场板购买的鱼饵推送至「工坊清单」统一采购；仅限票据/特殊兑换的鱼饵需自行兑换。</source>
-        <target>「推送工坊」按鈕：將當前缺少且可通過 NPC 金幣商店或市場板購買的魚餌推送至「工坊清單」統一采購；僅限票據/特殊兌換的魚餌需自行兌換。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.PushBaitsSuccess" xml:space="preserve">
         <source>已将 {0} 种缺失鱼饵推送至工坊清单。</source>
@@ -18852,74 +18836,6 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>开启后在主窗口左侧导航栏显示“物品百科”页签；关闭后隐藏该页签，不影响悬浮窗与右键菜单。</source>
         <target>開啟后在主窗口左側導航欄顯示“物品百科”頁簽；關閉后隱藏該頁簽，不影響懸浮窗與右鍵菜單。</target>
       </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Busy" xml:space="preserve">
-        <source>正在执行插件配置，请稍候。</source>
-        <target>正在執行插件配置，請稍候。</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Col.Plugin" xml:space="preserve">
-        <source>插件</source>
-        <target>插件</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Col.Required" xml:space="preserve">
-        <source>必选</source>
-        <target>必選</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Col.Source" xml:space="preserve">
-        <source>来源</source>
-        <target>來源</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Col.Status" xml:space="preserve">
-        <source>状态与校验</source>
-        <target>狀態與校驗</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.CommandHelp" xml:space="preserve">
-        <source>自动卸载冲突旧版、安装或更新至最新版并启用“物品百科”依赖插件</source>
-        <target>自動卸載沖突舊版、安裝或更新至最新版并啟用“物品百科”依賴插件</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Description" xml:space="preserve">
-        <source>为“物品百科”自动队列配置 Navex 与 AutoHook，清理冲突旧版并更新至最新可用版本。</source>
-        <target>為“物品百科”自動隊列配置 Navex 與 AutoHook，清理沖突舊版并更新至最新可用版本。</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.DoneFailed" xml:space="preserve">
-        <source>“物品百科”依赖配置失败：{0}</source>
-        <target>“物品百科”依賴配置失敗：{0}</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.DoneSuccess" xml:space="preserve">
-        <source>“物品百科”依赖插件已自动配置并启用。</source>
-        <target>“物品百科”依賴插件已自動配置并啟用。</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.PreserveInstalledHint" xml:space="preserve">
-        <source>点击「立即自动安装并配置」时，自动卸载冲突旧版并安装/更新至最新版。</source>
-        <target>點擊「立即自動安裝并配置」時，自動卸載沖突舊版并安裝/更新至最新版。</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.RunNow" xml:space="preserve">
-        <source>立即自动安装并配置</source>
-        <target>立即自動安裝并配置</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Running" xml:space="preserve">
-        <source>正在检测与配置...</source>
-        <target>正在檢測與配置...</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Status.InstalledDisabled" xml:space="preserve">
-        <source>已安装未启用 ({0}) · 可自动更新并启用</source>
-        <target>已安裝未啟用 ({0}) · 可自動更新并啟用</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Status.InstalledNoReplace" xml:space="preserve">
-        <source>已启用 ({0})</source>
-        <target>已啟用 ({0})</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Status.Missing" xml:space="preserve">
-        <source>未安装（可自动补齐）</source>
-        <target>未安裝（可自動補齊）</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Status.WrongVariant" xml:space="preserve">
-        <source>版本异常 ({0}) · 建议自动修复</source>
-        <target>版本異常 ({0}) · 建議自動修復</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Title" xml:space="preserve">
-        <source>物品百科依赖一键配置</source>
-        <target>物品百科依賴一鍵配置</target>
-      </trans-unit>
       <trans-unit id="Feature.ItemManagement.AlreadyExists" xml:space="preserve">
         <source>已存在</source>
         <target>已存在</target>
@@ -27340,6 +27256,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>点击切换必选/可选；必选未启动禁止运行</source>
         <target>點擊切換必選/可選；必選未啟動禁止運行</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.DepsSummaryPending" xml:space="preserve">
+        <source>请开启下方必需前置模块并启用 Navex 插件后开始执行。</source>
+        <target>請開啟下方必需前置模塊并啟用 Navex 插件后開始執行。</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Planner.DepsTab" xml:space="preserve">
         <source>前置与依赖 ({0}/{1})</source>
         <target>前置與依賴 ({0}/{1})</target>
@@ -28000,10 +27920,6 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>自动采集</source>
         <target>自動采集</target>
       </trans-unit>
-      <trans-unit id="ItemAtlas.Prereq.AutoHook" xml:space="preserve">
-        <source>AutoHook 自动钓鱼</source>
-        <target>AutoHook 自動釣魚</target>
-      </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.AutoLogin" xml:space="preserve">
         <source>自动登录</source>
         <target>自動登錄</target>
@@ -28036,10 +27952,6 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>验证有效：掉线后 10 分钟保护期内重连并验证通过将自动续跑队列。</source>
         <target>驗證有效：掉線后 10 分鐘保護期內重連并驗證通過將自動續跑隊列。</target>
       </trans-unit>
-      <trans-unit id="ItemAtlas.Prereq.Detail.AutoHookMissing" xml:space="preserve">
-        <source>未检测到 AutoHook 插件，钓鱼队列将受限。</source>
-        <target>未檢測到 AutoHook 插件，釣魚隊列將受限。</target>
-      </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.AutoLoginNoChar" xml:space="preserve">
         <source>自动登录已启用，但当前角色未加入自动登录列表。</source>
         <target>自動登錄已啟用，但當前角色未加入自動登錄列表。</target>
@@ -28065,20 +27977,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>對應妙妙屋模塊未開啟。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.NavexMissing" xml:space="preserve">
-        <source>请先启用 Navex 插件（可在“物品百科依赖一键配置”中一键安装）。</source>
-        <target>請先啟用 Navex 插件（可在“物品百科依賴一鍵配置”中一鍵安裝）。</target>
-      </trans-unit>
-      <trans-unit id="ItemAtlas.Prereq.Detail.NavexPreserved" xml:space="preserve">
-        <source>Navex 与“自动上下坐骑”已就绪（已正常安装，不替换）。</source>
-        <target>Navex 與“自動上下坐騎”已就緒（已正常安裝，不替換）。</target>
-      </trans-unit>
-      <trans-unit id="ItemAtlas.Prereq.Detail.PublicSetupOff" xml:space="preserve">
-        <source>请在树树妙妙屋开启「物品百科依赖一键配置」模块。</source>
-        <target>請在樹樹妙妙屋開啟「物品百科依賴一鍵配置」模塊。</target>
-      </trans-unit>
-      <trans-unit id="ItemAtlas.Prereq.Detail.PublicSetupOk" xml:space="preserve">
-        <source>物品百科依赖一键配置已启用。</source>
-        <target>物品百科依賴一鍵配置已啟用。</target>
+        <source>请先安装并启用 Navex 插件。</source>
+        <target>請先安裝并啟用 Navex 插件。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.Ready" xml:space="preserve">
         <source>已就绪。</source>
@@ -28103,10 +28003,6 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemAtlas.Prereq.NavexMount" xml:space="preserve">
         <source>Navex + 自动上下坐骑</source>
         <target>Navex + 自動上下坐騎</target>
-      </trans-unit>
-      <trans-unit id="ItemAtlas.Prereq.PublicSetup" xml:space="preserve">
-        <source>物品百科依赖一键配置</source>
-        <target>物品百科依賴一鍵配置</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.VoidMarketBoard" xml:space="preserve">
         <source>虚空市场板</source>
@@ -29793,8 +29689,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>票據：</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.CollectableReward.ScripShort" xml:space="preserve">
-        <source>票据</source>
-        <target>票據</target>
+        <source>工票报酬</source>
+        <target>工票報酬</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.Collectible.MoreFooter" xml:space="preserve">
         <source>另有 {0} 个可收录收藏</source>
@@ -29881,8 +29777,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>另有 {0} 個套裝：{1}</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ItemSet.Status.InOutfit" xml:space="preserve">
-        <source>（套装已存）</source>
-        <target>（套裝已存）</target>
+        <source>（套装内）</source>
+        <target>（套裝內）</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.Label.Desynthesis" xml:space="preserve">
         <source>分解</source>
@@ -30024,6 +29920,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source> 正在加载市场信息..</source>
         <target> 正在加載市場信息..</target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.MateriaTotal.Full" xml:space="preserve">
+        <source>满</source>
+        <target>滿</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.MateriaTotal.Granted" xml:space="preserve">
         <source>魔晶石 </source>
         <target>魔晶石 </target>
@@ -30031,6 +29931,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemTooltip.MateriaTotal.Maximum" xml:space="preserve">
         <source>上限 </source>
         <target>上限 </target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.MateriaTotal.Remaining" xml:space="preserve">
+        <source>余量</source>
+        <target>余量</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.MoreLocations" xml:space="preserve">
         <source>另有 {0} 个位置</source>

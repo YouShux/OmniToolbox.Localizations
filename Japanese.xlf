@@ -17735,6 +17735,10 @@ Universalis のデータを使用するため、プレイヤーのアップロ�
         <source> 正在加载市场信息..</source>
         <target> マーケット情報を読み込み中..</target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.MateriaTotal.Full" xml:space="preserve">
+        <source>满</source>
+        <target>満</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.MateriaTotal.Granted" xml:space="preserve">
         <source>魔晶石 </source>
         <target>マテリア </target>
@@ -17742,6 +17746,10 @@ Universalis のデータを使用するため、プレイヤーのアップロ�
       <trans-unit id="ItemTooltip.MateriaTotal.Maximum" xml:space="preserve">
         <source>上限 </source>
         <target>上限 </target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.MateriaTotal.Remaining" xml:space="preserve">
+        <source>余量</source>
+        <target>残り</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.TaskUsage.More" xml:space="preserve">
         <source>另有 {0} 个任务用途</source>
@@ -28076,8 +28084,8 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <target>他 {0} 件の交換可能なコレクション</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ItemSet.Status.InOutfit" xml:space="preserve">
-        <source>（套装已存）</source>
-        <target>（セット収納済）</target>
+        <source>（套装内）</source>
+        <target>（セット内）</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.Supplement.Title" xml:space="preserve">
         <source>悬浮窗补充：</source>
@@ -30428,8 +30436,8 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <target>釣り補助パネル</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.ShowPanel.Help" xml:space="preserve">
-        <source>钓鱼或自动钓鱼运行时显示伴生面板，查看当前钓场、目标鱼、咬钩状态并随时开关自动辅助。</source>
-        <target>釣り中や自動釣り実行中に補助パネルを表示し、釣り場・対象魚・ヒット状態の確認と自動アシストの切替を行えます。</target>
+        <source>处于钓鱼状态时显示伴生面板，查看当前钓场、目标鱼、咬钩状态并随时控制自动钓鱼或手动辅助。</source>
+        <target>釣り中に補助パネルを表示し、釣り場・対象魚・ヒット状態の確認や自動釣り・手動アシストの切替を行えます。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.UseCordials" xml:space="preserve">
         <source>自动用强心剂</source>
@@ -30448,16 +30456,16 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <target>現在の獲得力が対象魚の必要値に満たない場合、所持品から適切な獲得力食事を自動使用します。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.GuideAutoDiscardNormalFish" xml:space="preserve">
-        <source>笔记补全自动丢弃普通鱼</source>
-        <target>図鑑補完時に通常魚を自動破棄</target>
+        <source>自动丢弃普通鱼</source>
+        <target>通常魚を自動破棄</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.GuideAutoDiscardNormalFish.Help" xml:space="preserve">
         <source>鱼类图鉴自动补全期间，自动丢弃本次新钓获的普通鱼以防背包已满；鱼王、收藏品、可收录物品及开钓前已有库存始终保留。</source>
         <target>釣り手帳の自動補完中に新規入手した通常魚を自動破棄して所持品満杯を防ぎます。ヌシ・収集品・登録可能アイテム・開始前の所持品は保持されます。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.GuideAutoDiscardBigFish" xml:space="preserve">
-        <source>笔记补全自动丢弃鱼王</source>
-        <target>図鑑補完時にヌシを自動破棄</target>
+        <source>自动丢弃鱼王</source>
+        <target>ヌシを自動破棄</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.GuideAutoDiscardBigFish.Help" xml:space="preserve">
         <source>鱼类图鉴自动补全期间，一并丢弃本次新钓获的非收藏品鱼王与鱼皇（默认关闭以保留稀有鱼）。</source>
@@ -30949,86 +30957,6 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <source>在左侧搜索框输入物品名称或 ID，或在游戏内将鼠标悬停于物品上</source>
         <target>左の検索欄にアイテム名またはIDを入力するか、ゲーム内でアイテムにカーソルを合わせてください</target>
       </trans-unit>
-      <trans-unit id="Command.itematlassetup.Name">
-        <source>物品百科依赖一键配置</source>
-        <target>アイテム百科依存一括設定</target>
-      </trans-unit>
-      <trans-unit id="Command.itematlassetup.Description">
-        <source>自动卸载冲突旧版、安装或更新至最新版并启用“物品百科”依赖插件</source>
-        <target>競合する旧版を削除し、最新版を導入・更新して「アイテム百科」の依存プラグインを有効化します。</target>
-      </trans-unit>
-      <trans-unit id="Command.itematlassetup.Usage">
-        <source>/omni itematlassetup</source>
-        <target>/omni itematlassetup</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Title">
-        <source>物品百科依赖一键配置</source>
-        <target>アイテム百科依存一括設定</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Description">
-        <source>为“物品百科”自动队列配置 Navex 与 AutoHook，清理冲突旧版并更新至最新可用版本。</source>
-        <target>「アイテム百科」の自動キュー用に Navex・AutoHook を設定し、競合する旧版の削除と最新版への更新を行います。</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.CommandHelp">
-        <source>自动卸载冲突旧版、安装或更新至最新版并启用“物品百科”依赖插件</source>
-        <target>競合旧版の削除・最新版の導入または更新と「アイテム百科」依存プラグインの有効化を実行</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.RunNow">
-        <source>立即自动安装并配置</source>
-        <target>今すぐ自動導入・設定</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Running">
-        <source>正在检测与配置...</source>
-        <target>検出・設定中...</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.PreserveInstalledHint">
-        <source>点击「立即自动安装并配置」时，自动卸载冲突旧版并安装/更新至最新版。</source>
-        <target>「今すぐ自動導入・設定」を押すと、競合旧版を削除し最新版を導入・更新します。</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Status.InstalledNoReplace">
-        <source>已启用 ({0})</source>
-        <target>有効 ({0})</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Status.InstalledDisabled">
-        <source>已安装未启用 ({0}) · 可自动更新并启用</source>
-        <target>導入済み未有効 ({0})・自動更新して有効化</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Status.Missing">
-        <source>未安装（可自动补齐）</source>
-        <target>未導入（自動導入可能）</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Status.WrongVariant">
-        <source>版本异常 ({0}) · 建议自动修复</source>
-        <target>異常バージョン ({0})・修復推奨</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Col.Plugin">
-        <source>插件</source>
-        <target>プラグイン</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Col.Source">
-        <source>来源</source>
-        <target>入手元</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Col.Status">
-        <source>状态与校验</source>
-        <target>状態と検証</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Col.Required">
-        <source>必选</source>
-        <target>必須</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.DoneSuccess">
-        <source>“物品百科”依赖插件已自动配置并启用。</source>
-        <target>「アイテム百科」の依存プラグインを自動設定して有効化しました。</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.DoneFailed">
-        <source>“物品百科”依赖配置失败：{0}</source>
-        <target>「アイテム百科」の依存設定に失敗しました：{0}</target>
-      </trans-unit>
-      <trans-unit id="Feature.ItemAtlasPluginSetup.Busy">
-        <source>正在执行插件配置，请稍候。</source>
-        <target>プラグイン設定を実行中です。</target>
-      </trans-unit>
       <trans-unit id="ItemInfo.Workshop.CraftAutoHint">
         <source>入队后自动补齐材料并使用内置引擎制作。</source>
         <target>不足素材を自動準備し、内蔵エンジンで製作します。</target>
@@ -31060,10 +30988,6 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
       <trans-unit id="ItemInfo.Workshop.RunSpearfishNow">
         <source>立即自动刺鱼</source>
         <target>今すぐ自動刺突漁</target>
-      </trans-unit>
-      <trans-unit id="ItemAtlas.Prereq.PublicSetup">
-        <source>物品百科依赖一键配置</source>
-        <target>アイテム百科依存一括設定</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.AutoLogin">
         <source>自动登录</source>
@@ -31117,18 +31041,6 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <source>Artisan 自动制作</source>
         <target>Artisan 自動製作</target>
       </trans-unit>
-      <trans-unit id="ItemAtlas.Prereq.AutoHook">
-        <source>AutoHook 自动钓鱼</source>
-        <target>AutoHook 自動釣り</target>
-      </trans-unit>
-      <trans-unit id="ItemAtlas.Prereq.Detail.PublicSetupOk">
-        <source>物品百科依赖一键配置已启用。</source>
-        <target>アイテム百科依存一括設定が有効です。</target>
-      </trans-unit>
-      <trans-unit id="ItemAtlas.Prereq.Detail.PublicSetupOff">
-        <source>请在树树妙妙屋开启「物品百科依赖一键配置」模块。</source>
-        <target>ツリーハウスで「アイテム百科依存一括設定」を有効にしてください。</target>
-      </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.AutoLoginOk">
         <source>自动登录已启用且当前角色已勾选，掉线后可自动重登续跑。</source>
         <target>自動ログインが有効かつ現キャラ設定済み。切断後に自動再ログインして続行します。</target>
@@ -31174,16 +31086,12 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <target>対応するツリーハウス機能が無効です。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Prereq.Detail.NavexMissing">
-        <source>请先启用 Navex 插件（可在“物品百科依赖一键配置”中一键安装）。</source>
-        <target>先に Navex プラグインを有効にしてください（「アイテム百科依存一括設定」で一括導入可能）。</target>
+        <source>请先安装并启用 Navex 插件。</source>
+        <target>先に Navex プラグインを導入して有効にしてください。</target>
       </trans-unit>
-      <trans-unit id="ItemAtlas.Prereq.Detail.NavexPreserved">
-        <source>Navex 与“自动上下坐骑”已就绪（已正常安装，不替换）。</source>
-        <target>Navex と「マウントの自動乗降」準備完了（正常導入済みを維持）。</target>
-      </trans-unit>
-      <trans-unit id="ItemAtlas.Prereq.Detail.AutoHookMissing">
-        <source>未检测到 AutoHook 插件，钓鱼队列将受限。</source>
-        <target>AutoHookが未検出のため釣りキューは実行できません。</target>
+      <trans-unit id="ItemAtlas.Planner.DepsSummaryPending" xml:space="preserve">
+        <source>请开启下方必需前置模块并启用 Navex 插件后开始执行。</source>
+        <target>下の必須モジュールと Navex を有効にすると実行できます。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.DetailButton">
         <source>工坊清单</source>
@@ -33405,10 +33313,6 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <source>推送工坊</source>
         <target>工房へ送信</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoLogCompletion.PushBaitsHelp" xml:space="preserve">
-        <source>「推送工坊」按钮：将当前缺少且可通过 NPC 金币商店或市场板购买的鱼饵推送至「工坊清单」统一采购；仅限票据/特殊兑换的鱼饵需自行兑换。</source>
-        <target>「工房へ送信」ボタン：不足している NPC ギル店・マーケットボード購入可能な餌を工房リストへ一括追加します。スクリップ限定餌は手動で交換してください。</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.PushableCount" xml:space="preserve">
         <source>可推送 {0}</source>
         <target>送信可 {0}</target>
@@ -34518,8 +34422,8 @@ NPC修理：テレポ代を基準に最寄りの修理NPCへ移動して修理�
         <target>経験値</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.CollectableReward.ScripShort" xml:space="preserve">
-        <source>票据</source>
-        <target>スクリップ</target>
+        <source>工票报酬</source>
+        <target>報酬スクリップ</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.Label.Desynthesis" xml:space="preserve">
         <source>分解</source>
