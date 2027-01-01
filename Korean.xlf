@@ -10648,8 +10648,40 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <target>전체 펼치기 ({0})</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.WorldPrices.CollapseTop" xml:space="preserve">
-        <source>收起至低价榜</source>
-        <target>최저가만 보기</target>
+        <source>低价榜</source>
+        <target>최저가 목록</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Region.China" xml:space="preserve">
+        <source>中国区</source>
+        <target>중국</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Region.Japan" xml:space="preserve">
+        <source>日服</source>
+        <target>일본</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Region.NorthAmerica" xml:space="preserve">
+        <source>北美</source>
+        <target>북미</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Region.Europe" xml:space="preserve">
+        <source>欧服</source>
+        <target>유럽</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Region.Oceania" xml:space="preserve">
+        <source>大洋洲</source>
+        <target>오세아니아</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Region.Korea" xml:space="preserve">
+        <source>韩服</source>
+        <target>한국</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Region.Tooltip" xml:space="preserve">
+        <source>切换市场板显示区服，默认显示当前客户端所在区服。</source>
+        <target>장터 표시 지역을 전환합니다. 기본값은 현재 클라이언트 지역입니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.WorldPrices.ViewOnly" xml:space="preserve">
+        <source>左键：查看 {0} 报价。</source>
+        <target>좌클릭: {0} 매물 보기.</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.WorldPrices.TravelTo" xml:space="preserve">
         <source>前往 {0}</source>
@@ -30239,6 +30271,222 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>刺鱼完成：{0}（共 +{1}）</source>
         <target>작살질 완료: {0} (+{1})</target>
       </trans-unit>
+      <trans-unit id="AutoFishTitle" xml:space="preserve">
+        <source>自动钓鱼</source>
+        <target>자동 낚시</target>
+      </trans-unit>
+      <trans-unit id="AutoFishDescription" xml:space="preserve">
+        <source>内置实时最优钓鱼引擎，支持自动选饵、按咬钩力度提钩、专一与多重提钩循环及钓位缓存，供工坊等功能调用。</source>
+        <target>자동 미끼 선택, 입질 강도별 챔질, 동일 어종 낚기 및 다중 챔질 연계, 낚시터 위치 캐시를 지원하는 내장 자동 낚시 모듈입니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseCordials" xml:space="preserve">
+        <source>自动使用强心剂</source>
+        <target>강장제 자동 사용</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseCordials.Help" xml:space="preserve">
+        <source>采集力不足且强心剂冷却就绪时自动使用背包中的强心剂。</source>
+        <target>GP가 부족하고 재사용 대기시간이 끝났을 때 소지품의 강장제를 자동으로 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseOptimalBuffs" xml:space="preserve">
+        <source>最优技能循环</source>
+        <target>최적 스킬 사이클</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseOptimalBuffs.Help" xml:space="preserve">
+        <source>按目标鱼与采集力自动组合专一垂钓、双重/三重提钩、拍击水面、撒饵与耐心。</source>
+        <target>대상 어종과 GP에 따라 동일 어종 낚기, 이중/삼중 챔질, 수면 치기, 밑밥 뿌리기, 인내를 자동으로 조합합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseEarlyRest" xml:space="preserve">
+        <source>超时提前平息</source>
+        <target>시간 초과 시 조기 휴식</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseEarlyRest.Help" xml:space="preserve">
+        <source>超过目标鱼咬钩时间窗口时自动使用平息重抛，减少空等杂鱼的时间。</source>
+        <target>대상 어종의 입질 시간대를 지나면 자동으로 휴식을 사용해 빠르게 다시 낚싯대를 던집니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseLureSkills" xml:space="preserve">
+        <source>自动使用诱饵技能</source>
+        <target>유인 스킬 자동 사용</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseLureSkills.Help" xml:space="preserve">
+        <source>目标鱼需要雄心之诱或谦逊之诱时自动施放对应诱饵技能。</source>
+        <target>대상 어종에 대물 유인 또는 소물 유인이 권장될 때 자동으로 사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoConfirmCollectable" xml:space="preserve">
+        <source>自动确认收藏品弹窗</source>
+        <target>소장품 확인 창 자동 수락</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoConfirmCollectable.Help" xml:space="preserve">
+        <source>钓起收藏品弹出确认窗口时自动点击确认，避免中断连续垂钓。</source>
+        <target>소장품 확인 창이 표시되면 자동으로 수락하여 낚시가 끊기지 않도록 합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseSwimbait" xml:space="preserve">
+        <source>自动使用游动饵</source>
+        <target>생미끼 자동 사용</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseSwimbait.Help" xml:space="preserve">
+        <source>自动选用已存入的匹配游动饵开钓，并在直感前置阶段以熟练渔技存鱼备用。</source>
+        <target>보관된 생미끼를 자동으로 선택하고 직감 준비 단계에서 숙련된 낚시 기술로 미끼를 보관합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoResetAwareness" xml:space="preserve">
+        <source>自动消除钓场警戒</source>
+        <target>낚시터 경계 자동 해제</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoResetAwareness.Help" xml:space="preserve">
+        <source>收到鱼群警惕提示后自动沿岸换位，必要时通过幻卡对局室进退重置警戒并原地续钓。</source>
+        <target>물고기 경계 메시지가 뜨면 해안 이동 또는 트리플 트라이어드 대전실 출입으로 경계를 초기화합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.WaitForWindow" xml:space="preserve">
+        <source>自动守候鱼王窗口</source>
+        <target>날씨/ET 출현 시간 자동 대기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.WaitForWindow.Help" xml:space="preserve">
+        <source>目标鱼有天气或艾欧泽亚时间限制时自动等待开窗，临近开窗前提前完成拍水、存游动饵与前置鱼准备。</source>
+        <target>날씨나 에오르제아 시간 조건이 있는 물고기는 출현 전까지 대기하며, 직전에 수면 치기·생미끼 보관·선행 물고기 준비를 진행합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoEatFood" xml:space="preserve">
+        <source>获得力不足时自动吃食物</source>
+        <target>획득력 부족 시 자동 식사</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoEatFood.Help" xml:space="preserve">
+        <source>当前获得力低于目标鱼门槛时，自动食用背包中合适的获得力食物。</source>
+        <target>현재 획득력이 목표 물고기 요구치보다 낮으면 소지품의 적절한 획득력 음식을 자동으로 섭취합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseCollectablePrepHold" xml:space="preserve">
+        <source>直感前置收藏品卡窗</source>
+        <target>직감 선행 소장품 창 대기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseCollectablePrepHold.Help" xml:space="preserve">
+        <source>开窗前钓取最后一条直感前置鱼时开启收藏品手套并保留确认弹窗，开窗瞬间自动放行以获得完整鱼识时长。</source>
+        <target>출현 직전 마지막 선행 물고기를 낚을 때 소장품 확인 창을 유지하다가 출현 순간 해제해 직감 지속 시간을 최대로 확보합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.GuideAutoDiscardNormalFish" xml:space="preserve">
+        <source>笔记补全自动丢弃普通鱼</source>
+        <target>도감 완성 시 일반 물고기 자동 버리기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.GuideAutoDiscardNormalFish.Help" xml:space="preserve">
+        <source>鱼类图鉴自动补全期间，自动丢弃本次新钓获的普通鱼以防背包已满；鱼王、收藏品、可收录物品及开钓前已有库存始终保留。</source>
+        <target>낚시 수첩 자동 완성 중 새로 낚은 일반 물고기를 자동으로 버려 소지품 가득 참을 방지합니다. 터주, 소장품, 수집 가능 아이템 및 시작 전 보유분은 항상 보존됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.GuideAutoDiscardBigFish" xml:space="preserve">
+        <source>笔记补全自动丢弃鱼王</source>
+        <target>도감 완성 시 터주 자동 버리기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.GuideAutoDiscardBigFish.Help" xml:space="preserve">
+        <source>鱼类图鉴自动补全期间，一并丢弃本次新钓获的非收藏品鱼王与鱼皇（默认关闭以保留稀有鱼）。</source>
+        <target>낚시 수첩 자동 완성 중 새로 낚은 비소장품 터주·대물도 함께 버립니다(희귀 어종 보존을 위해 기본 꺼짐).</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusPredator" xml:space="preserve">
+        <source>直感前置：{0}（{1}/{2}）→ {3}</source>
+        <target>직감 준비: {0} ({1}/{2}) → {3}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusWaitingWindow" xml:space="preserve">
+        <source>等待 {0} 开窗（剩余 {1}）</source>
+        <target>{0} 출현 대기 중 ({1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusPreWindowPrep" xml:space="preserve">
+        <source>窗前准备：{0}（距开窗 {1}）</source>
+        <target>출현 전 준비: {0} ({1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusHoldCollectable" xml:space="preserve">
+        <source>收藏品卡窗待命：{0}（距开窗 {1}）</source>
+        <target>소장품 창 대기: {0} ({1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusEatingFood" xml:space="preserve">
+        <source>正在补充获得力食物：{0}</source>
+        <target>획득력 음식 섭취 중: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.ResettingAwareness" xml:space="preserve">
+        <source>正在消除钓场警戒并准备续钓...</source>
+        <target>낚시터 경계를 해제하는 중...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.GlobalAwareness" xml:space="preserve">
+        <source>已触发全局钓鱼警戒提示，自动钓鱼已停止</source>
+        <target>전역 낚시 경계가 발생하여 자동 낚시를 중지했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoAssistManual" xml:space="preserve">
+        <source>手动钓鱼时自动辅助</source>
+        <target>수동 낚시 자동 보조</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoAssistManual.Help" xml:space="preserve">
+        <source>手动抛竿进入钓鱼状态时自动接管提钩、补力与续抛。</source>
+        <target>수동으로 낚싯대를 던졌을 때 챔질, GP 회복 및 재투척을 자동으로 보조합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.CachedSpotsCount" xml:space="preserve">
+        <source>已缓存成功钓位：{0} 处</source>
+        <target>캐시된 성공 낚시 위치: {0}곳</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.ClearSpotCache" xml:space="preserve">
+        <source>清空钓位缓存</source>
+        <target>낚시 위치 캐시 비우기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusTraveling" xml:space="preserve">
+        <source>正在前往 {0} 钓场...</source>
+        <target>{0} 낚시터로 이동 중...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusFishing" xml:space="preserve">
+        <source>自动钓鱼：{0}（{1}/{2}）</source>
+        <target>자동 낚시: {0} ({1}/{2})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusManualAssist" xml:space="preserve">
+        <source>钓鱼辅助运行中</source>
+        <target>낚시 보조 실행 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Completed" xml:space="preserve">
+        <source>钓鱼完成：{0}（共 +{1}）</source>
+        <target>낚시 완료: {0} (+{1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.JobMissing" xml:space="preserve">
+        <source>未找到捕鱼人职业套装</source>
+        <target>어부 장비 세트를 찾을 수 없습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.NoLocation" xml:space="preserve">
+        <source>未找到该鱼类的钓场信息</source>
+        <target>해당 어종의 낚시터 정보를 찾을 수 없습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.NoBait" xml:space="preserve">
+        <source>背包缺少可用鱼饵</source>
+        <target>소지품에 사용 가능한 미끼가 없습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.TeleportFailed" xml:space="preserve">
+        <source>前往钓场地图传送失败</source>
+        <target>낚시터 지역으로 텔레포트하지 못했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.NavUnavailable" xml:space="preserve">
+        <source>Navex 未就绪，无法前往钓场</source>
+        <target>Navex가 준비되지 않았습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.MountRequired" xml:space="preserve">
+        <source>请先在树树妙妙屋启用“自动上下坐骑”</source>
+        <target>먼저 트리하우스에서 자동 탈것 승하차를 활성화하세요</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Dismounting" xml:space="preserve">
+        <source>正在降落并下坐骑...</source>
+        <target>착륙 후 탈것에서 내리는 중...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.NoValidShore" xml:space="preserve">
+        <source>钓场周边未找到可安全站立并抛竿的岸边位置</source>
+        <target>낚시터 주변에서 안전하게 낚싯대를 던질 위치를 찾지 못했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.LevelRequired" xml:space="preserve">
+        <source>{0} 等级不足，需要 {1} 级</source>
+        <target>{0} 레벨 {1} 이상 필요합니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.FolkloreMissing" xml:space="preserve">
+        <source>尚未解锁传承录：{0}</source>
+        <target>전승록이 잠겨 있습니다: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.BagFull" xml:space="preserve">
+        <source>背包空位不足（少于 2 格），自动钓鱼已停止</source>
+        <target>소지품 빈 칸이 부족합니다(2칸 미만). 자동 낚시를 중지했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Disabled" xml:space="preserve">
+        <source>自动钓鱼模块未启用</source>
+        <target>자동 낚시 모듈이 비활성화되어 있습니다</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.FishBaitScripOnly" xml:space="preserve">
+        <source>缺少专用鱼饵「{0}」（仅票据或特殊兑换且万能拟饵不可替代），请先手动准备。</source>
+        <target>전용 미끼 「{0}」이(가) 부족합니다(화폐/특수 교환 전용, 만능 루어 대체 불가). 먼저 수동으로 준비하세요.</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoSpearfish.JobMissing" xml:space="preserve">
         <source>未找到捕鱼人职业套装</source>
         <target>어부 장비 세트를 찾을 수 없습니다</target>
@@ -30361,9 +30609,9 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>另有 {0} 处获取途径</source>
         <target>외 획득처 {0}건</target>
       </trans-unit>
-      <trans-unit id="ItemAtlas.Materials.ReadyWithMax" xml:space="preserve">
-        <source>材料 {0}/{1} (可做{2})</source>
-        <target>재료 {0}/{1} (최대 {2})</target>
+      <trans-unit id="ItemAtlas.Materials.CraftableSubline" xml:space="preserve">
+        <source>(可做{0})</source>
+        <target>(최대 {0})</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Materials.ReadyShort" xml:space="preserve">
         <source>材料 {0}/{1}</source>
@@ -31462,6 +31710,10 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
 右键跨区并刷新</source>
         <target>좌클릭: {0} 매물 보기
 우클릭: 서버 이동 후 새로고침</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Market.WorldCellViewOnlyTooltip" xml:space="preserve">
+        <source>左键查看 {0} 报价</source>
+        <target>좌클릭: {0} 매물 보기</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Market.CurrentWorldCellTooltip" xml:space="preserve">
         <source>当前服：{0}
@@ -32754,24 +33006,36 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>[{0}분 후]</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ExchangeUsage.Prefix" xml:space="preserve">
-        <source>用于兑换：</source>
+        <source>用于兑换:</source>
         <target>교환 용도:</target>
       </trans-unit>
-      <trans-unit id="ItemTooltip.Summary.MoreInline" xml:space="preserve">
-        <source> 等(+{0})</source>
-        <target> 외 (+{0})</target>
+      <trans-unit id="ItemTooltip.ExchangeUsage.MoreFooter" xml:space="preserve">
+        <source>另有 {0} 个可兑换物品</source>
+        <target>그 외 교환 용도 {0}개</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.GCSeals.Prefix" xml:space="preserve">
         <source>军票</source>
         <target>군표</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ReductionOutput.Prefix" xml:space="preserve">
-        <source>精选产出：</source>
+        <source>精选产出:</source>
         <target>정선 결과:</target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.ReductionOutput.MoreFooter" xml:space="preserve">
+        <source>另有 {0} 个精选产出</source>
+        <target>그 외 정선 결과 {0}개</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.DesynthOutput.Prefix" xml:space="preserve">
-        <source>分解产出：</source>
+        <source>分解产出:</source>
         <target>분해 결과:</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.DesynthOutput.MoreFooter" xml:space="preserve">
+        <source>另有 {0} 个分解产出</source>
+        <target>그 외 분해 결과 {0}개</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Source.MonsterDrop.More" xml:space="preserve">
+        <source>（另有 {0} 个怪物）</source>
+        <target> (그 외 몬스터 {0}종)</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowAvailabilityTag" xml:space="preserve">
         <source>绝版/商城标签</source>
@@ -32813,9 +33077,313 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>此刻/即将开窗</source>
         <target>현재/곧 출현</target>
       </trans-unit>
+      <trans-unit id="Collection.Filter.FishRareOnly" xml:space="preserve">
+        <source>仅鱼王</source>
+        <target>터주만</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.AutoComplete" xml:space="preserve">
+        <source>一键补全</source>
+        <target>도감 자동 채우기</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.StopAutoComplete" xml:space="preserve">
+        <source>停止补全</source>
+        <target>자동 채우기 중지</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.AutoComplete.Help" xml:space="preserve">
+        <source>按当前筛选（如资料片、仅鱼王）自动补全未收录鱼类：多鱼抢占式跨窗调度，自动跳过已钓、未解锁传承录与缺少鱼饵的鱼，背包不足 2 格时自动停止。可在「自动笔记补全」窗口查看缺饵并推送至工坊清单统一采购。</source>
+        <target>현재 필터(확장팩, 터주만 등)의 미획득 물고기를 자동으로 낚습니다. 출현 시간 우선순위로 선점 전환하며, 이미 낚은 물고기·미해금 전승록·미끼 부족은 자동 건너뛰고 소지품 빈 칸이 2칸 미만이면 중지합니다. 부족한 미끼는 '자동 수첩 채우기' 창에서 공방 목록으로 보내 일괄 구매할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.OpenLogCompletionWindow" xml:space="preserve">
+        <source>打开自动笔记补全窗口</source>
+        <target>자동 수첩 채우기 열기</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.DirectPurchaseBadge" xml:space="preserve">
+        <source>直接采购</source>
+        <target>직접 구매</target>
+      </trans-unit>
+      <trans-unit id="Command.autologcompletion.Description" xml:space="preserve">
+        <source>打开自动笔记补全窗口</source>
+        <target>자동 수첩 채우기 창 열기</target>
+      </trans-unit>
+      <trans-unit id="Command.autologcompletion.Name" xml:space="preserve">
+        <source>自动笔记补全</source>
+        <target>자동 수첩 채우기</target>
+      </trans-unit>
+      <trans-unit id="Command.autologcompletion.Usage" xml:space="preserve">
+        <source>/omni autologcompletion</source>
+        <target>/omni autologcompletion</target>
+      </trans-unit>
+      <trans-unit id="AutoLogCompletionTitle" xml:space="preserve">
+        <source>自动笔记补全</source>
+        <target>자동 수첩 채우기</target>
+      </trans-unit>
+      <trans-unit id="AutoLogCompletionDescription" xml:space="preserve">
+        <source>提供独立窗口集中展示图鉴进度、传承录与鱼饵准备状态，按窗口优先级调度自动补全未收录鱼类，并可将缺失鱼饵一键推送至工坊清单统一采购；后续将扩展制作笔记与采集笔记补全。</source>
+        <target>도감 진행률, 전승록, 미끼 준비 상태를 한눈에 확인하고 출현 우선순위로 미획득 어류를 자동 채우기합니다. 부족한 구매 가능 미끼는 공방 목록으로 한 번에 보낼 수 있으며, 제작·채집 수첩도 순차 지원 예정입니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CommandOpen" xml:space="preserve">
+        <source>打开自动笔记补全窗口</source>
+        <target>자동 수첩 채우기 열기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.OpenWindow" xml:space="preserve">
+        <source>打开自动笔记补全窗口</source>
+        <target>자동 수첩 채우기 열기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Tab.FishGuide" xml:space="preserve">
+        <source>鱼类图鉴</source>
+        <target>어류 도감</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Tab.CraftingLog" xml:space="preserve">
+        <source>制作笔记</source>
+        <target>제작 수첩</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Tab.GatheringLog" xml:space="preserve">
+        <source>采集笔记</source>
+        <target>채집 수첩</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.ReservedTitle" xml:space="preserve">
+        <source>该笔记自动补全即将接入</source>
+        <target>해당 수첩 자동 채우기 지원 예정</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.ReservedDesc" xml:space="preserve">
+        <source>当前首期已完整支持鱼类图鉴补全；制作笔记与采集笔记已预留统一调度与进度接口，后续版本将直接在此标签页启用。</source>
+        <target>현재는 어류 도감 자동 채우기를 지원합니다. 제작 수첩과 채집 수첩은 공통 인터페이스가 예약되어 있으며 추후 업데이트에서 이 탭에 바로 활성화됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.ProgressLabel" xml:space="preserve">
+        <source>已收录 {0} / {1}（还差 {2} 项）</source>
+        <target>달성 {0} / {1} (남은 {2}개)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.ActionableCount" xml:space="preserve">
+        <source>当前可钓 {0} / 筛选未收录 {1}</source>
+        <target>낚시 가능 {0} / 필터 미획득 {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Start" xml:space="preserve">
+        <source>开始补全</source>
+        <target>채우기 시작</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Stop" xml:space="preserve">
+        <source>停止补全</source>
+        <target>채우기 중지</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Section.Queue" xml:space="preserve">
+        <source>钓鱼调度顺序 ({0})</source>
+        <target>낚시 스케줄 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Section.Folklore" xml:space="preserve">
+        <source>所需传承录 ({0})</source>
+        <target>필요한 전승록 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Section.Baits" xml:space="preserve">
+        <source>鱼饵齐备清单 ({0})</source>
+        <target>미끼 준비 목록 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.FolkloreNone" xml:space="preserve">
+        <source>当前筛选无额外传承录前置。</source>
+        <target>현재 필터에 필요한 추가 전승록이 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.FolkloreUnlocked" xml:space="preserve">
+        <source>已解锁</source>
+        <target>해금됨</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.FolkloreLocked" xml:space="preserve">
+        <source>未解锁 · {0} 条</source>
+        <target>미해금 · {0}종</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.BaitNone" xml:space="preserve">
+        <source>当前筛选暂无需要准备的鱼饵。</source>
+        <target>현재 필터에 준비할 미끼가 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.BaitOwned" xml:space="preserve">
+        <source>已齐备</source>
+        <target>준비됨</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.BaitNPCGil" xml:space="preserve">
+        <source>缺 · NPC金币</source>
+        <target>부족 · NPC 길</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.BaitMarket" xml:space="preserve">
+        <source>缺 · 市场板</source>
+        <target>부족 · 장터</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.BaitScripOnly" xml:space="preserve">
+        <source>缺 · 仅票据/特殊兑换</source>
+        <target>부족 · 화폐/특수 교환</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.PushBaitsButton" xml:space="preserve">
+        <source>推送缺失鱼饵到工坊清单 ({0})</source>
+        <target>부족한 미끼 공방 목록으로 보내기 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.PushBaitsAllReady" xml:space="preserve">
+        <source>可购鱼饵已齐备</source>
+        <target>구매 가능한 미끼 준비 완료</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.PushBaitsHelp" xml:space="preserve">
+        <source>将当前缺少且可通过 NPC 金币商店或市场板购买的鱼饵推送至「工坊清单」统一采购；仅限票据/特殊兑换的鱼饵需自行兑换。</source>
+        <target>부족한 NPC 길 상점 및 장터 구매 가능 미끼를 공방 목록에 추가해 일괄 구매합니다. 화폐 전용 미끼는 직접 교환하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.PushBaitsSuccess" xml:space="preserve">
+        <source>已将 {0} 种缺失鱼饵推送至工坊清单。</source>
+        <target>부족한 미끼 {0}종을 공방 목록으로 보냈습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.PushBaitsUnavailable" xml:space="preserve">
+        <source>当前无可推送至工坊清单的缺失鱼饵。</source>
+        <target>공방 목록으로 보낼 부족한 미끼가 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.QueueEmpty" xml:space="preserve">
+        <source>当前筛选下没有待补全的未收录鱼类。</source>
+        <target>현재 필터에 미획득 물고기가 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Col.Fish" xml:space="preserve">
+        <source>鱼类</source>
+        <target>물고기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Col.Spot" xml:space="preserve">
+        <source>钓场</source>
+        <target>낚시터</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Col.Window" xml:space="preserve">
+        <source>窗口</source>
+        <target>출현</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Col.State" xml:space="preserve">
+        <source>状态</source>
+        <target>상태</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Window.Always" xml:space="preserve">
+        <source>常驻</source>
+        <target>상시</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Window.OpenRemain" xml:space="preserve">
+        <source>开窗中 · 余 {0}</source>
+        <target>출현 중 · {0} 남음</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Window.PrepIn" xml:space="preserve">
+        <source>即将开窗 · {0}</source>
+        <target>곧 출현 · {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Window.WaitIn" xml:space="preserve">
+        <source>{0} 后开窗</source>
+        <target>{0} 후</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.Active" xml:space="preserve">
+        <source>钓鱼中</source>
+        <target>낚시 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.Ready" xml:space="preserve">
+        <source>就绪</source>
+        <target>준비됨</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.MissingBait" xml:space="preserve">
+        <source>缺鱼饵</source>
+        <target>미끼 부족</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.LockedFolklore" xml:space="preserve">
+        <source>缺传承录</source>
+        <target>전승록 없음</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.NoSpot" xml:space="preserve">
+        <source>无钓场</source>
+        <target>낚시터 없음</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.Cooldown" xml:space="preserve">
+        <source>冷却 {0}</source>
+        <target>대기 {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Error.ModuleDisabled" xml:space="preserve">
+        <source>请先在树树妙妙屋中启用「自动笔记补全」模块。</source>
+        <target>먼저 트리하우스에서 '자동 수첩 채우기' 모듈을 활성화하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Error.VerificationNeeded" xml:space="preserve">
+        <source>请先完成树树妙妙屋功能验证后再使用「自动笔记补全」。</source>
+        <target>'자동 수첩 채우기'를 사용하려면 먼저 트리하우스 인증을 완료하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Filter.AllPatches" xml:space="preserve">
+        <source>全部资料片</source>
+        <target>전체 확장팩</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Tier.BigFish" xml:space="preserve">
+        <source>鱼王</source>
+        <target>터주</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Tier.LivingLegend" xml:space="preserve">
+        <source>鱼皇</source>
+        <target>주인</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Error.AutoFishDisabled" xml:space="preserve">
+        <source>请先在树树妙妙屋启用「自动钓鱼」模块。</source>
+        <target>먼저 트리하우스에서 '자동 낚시' 모듈을 활성화하세요.</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Status.Starting" xml:space="preserve">
+        <source>图鉴补全启动中：共 {0} 条可钓未收录鱼...</source>
+        <target>어류 도감 자동 낚시 시작: 대상 {0}종...</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Status.Running" xml:space="preserve">
+        <source>图鉴补全中（已收录 {0}/{1}）· {2}</source>
+        <target>도감 자동 낚시 중 ({0}/{1} 획득) · {2}</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Status.WaitingNext" xml:space="preserve">
+        <source>图鉴补全中（已收录 {0}/{1}）· 等待下一窗口：{2}（剩余 {3}）</source>
+        <target>도감 자동 낚시 중 ({0}/{1} 획득) · 다음 출현 대기: {2} ({3})</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Status.BuyingBait" xml:space="preserve">
+        <source>图鉴补全中（已收录 {0}/{1}）· 正在购买鱼饵：{2}</source>
+        <target>도감 자동 낚시 중 ({0}/{1} 획득) · 미끼 구매 중: {2}</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Summary.Done" xml:space="preserve">
+        <source>图鉴补全结束：本轮新收录 {0}/{1} 条（跳过：传承录未解锁 {2} / 缺鱼饵 {3}）</source>
+        <target>도감 자동 낚시 완료: {0}/{1}종 신규 획득 (건너뜀: 전승록 미해금 {2} / 미끼 부족 {3})</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Summary.AllCaught" xml:space="preserve">
+        <source>当前筛选下的鱼类已全部收录。</source>
+        <target>현재 필터의 모든 물고기를 이미 획득했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Summary.NoneActionable" xml:space="preserve">
+        <source>当前筛选下暂无可自动钓取的未收录鱼（跳过：传承录未解锁 {0} / 缺鱼饵 {1} / 无公开钓场 {2}）</source>
+        <target>자동 낚시 가능한 미획득 물고기가 없습니다 (건너뜀: 전승록 미해금 {0} / 미끼 부족 {1} / 공개 낚시터 없음 {2})</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Summary.StoppedNoShore" xml:space="preserve">
+        <source>连续钓场未找到安全岸点已停止（最后目标：{0} · 钓场 #{1}），请查看卫月日志中的 [AutoFish] 采样诊断。</source>
+        <target>연속으로 안전한 해안을 찾지 못해 중지했습니다(마지막: {0} · 낚시터 #{1}). Dalamud 로그의 [AutoFish] 진단을 확인하세요.</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.DiscardSettings.Help" xml:space="preserve">
+        <source>自动丢弃设置（避免背包满中断补全）</source>
+        <target>자동 버리기 설정(소지품 가득 참 방지)</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.DiscardSettings.Note" xml:space="preserve">
+        <source>收藏品、可收录物品与开钓前已有堆叠始终保留。</source>
+        <target>소장품, 수집 가능 아이템 및 시작 전 보유 스택은 항상 보존됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Status.CleaningBag" xml:space="preserve">
+        <source>正在清理本次补全钓获的渔获...</source>
+        <target>이번 세션에서 낚은 물고기 정리 중...</target>
+      </trans-unit>
+      <trans-unit id="AutoWorkshopTitle" xml:space="preserve">
+        <source>工坊清单</source>
+        <target>공방 목록</target>
+      </trans-unit>
+      <trans-unit id="AutoWorkshopDescription" xml:space="preserve">
+        <source>独立自动化生产与采购工坊：支持递归展开配方、跨服货比三家、雇员取货、采集/刺鱼/钓鱼与半成品批量制作，并承接物品百科加入与自动笔记补全的缺饵采购推送。</source>
+        <target>레시피 재귀 전개, 타 서버 최저가 구매, 집사 꺼내기, 채집·작살질·낚시, 중간 재료 일괄 제작을 자동화하는 독립 공방 모듈입니다. 아이템 백과 추가 및 자동 수첩 채우기의 부족 미끼 전송도 지원합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoWorkshop.OpenWindow" xml:space="preserve">
+        <source>打开工坊清单窗口</source>
+        <target>공방 목록 열기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoWorkshop.Error.ModuleDisabled" xml:space="preserve">
+        <source>请先在树树妙妙屋中启用「工坊清单」模块。</source>
+        <target>먼저 트리하우스에서 '공방 목록' 모듈을 활성화하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoWorkshop.Error.Verification" xml:space="preserve">
+        <source>请先完成树树妙妙屋功能验证后再使用「工坊清单」。</source>
+        <target>'공방 목록'을 사용하려면 먼저 트리하우스 인증을 완료하세요.</target>
+      </trans-unit>
       <trans-unit id="Collection.Sort.LowestPrice" xml:space="preserve">
-        <source>最低价 ↑</source>
-        <target>최저가 ↑</target>
+        <source>最低价</source>
+        <target>최저가</target>
+      </trans-unit>
+      <trans-unit id="Collection.Sort.LowestPrice.Help" xml:space="preserve">
+        <source>「最低价」按钮：按当前市场板最低价从低到高排序可交易收藏品，并自动分批拉取未收录项报价；不可交易或暂无报价项排在末尾。</source>
+        <target>'최저가' 버튼: 거래 가능한 수집품을 현재 장터 최저가 오름차순으로 정렬하며 미수집 항목 시세를 자동으로 순차 조회합니다. 거래 불가 및 시세 없는 항목은 맨 뒤에 표시됩니다.</target>
       </trans-unit>
       <trans-unit id="Collection.BlindBox.DirectBuySummary" xml:space="preserve">
         <source>未收录 {0} 项 · 可交易 {1} 项板子合计约 {2} Gil（不可交易 {3} 项）</source>
@@ -32953,10 +33521,6 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>仅在「个人持有」作用域生效，帮助筛选可放心清理或变现的堆积物品。</source>
         <target>「보유 중」 보기에서만 적용되며 정리 또는 판매할 아이템을 빠르게 선별합니다.</target>
       </trans-unit>
-      <trans-unit id="ItemSearch.Filter.Cleanup.QuickPrefix" xml:space="preserve">
-        <source>清包快筛：</source>
-        <target>정리:</target>
-      </trans-unit>
       <trans-unit id="ItemSearch.Filter.Cleanup.NoTask" xml:space="preserve">
         <source>无任务用途</source>
         <target>임무 용도 없음</target>
@@ -33009,21 +33573,17 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>关闭（仅精简）</source>
         <target>끄기 (간략 표시만)</target>
       </trans-unit>
-      <trans-unit id="Settings.Tooltip.UseTwoColumnItemSets" xml:space="preserve">
-        <source>套装双列显示</source>
-        <target>세트 2열 표시</target>
+      <trans-unit id="Settings.Tooltip.Sources.Title" xml:space="preserve">
+        <source>获取途径：</source>
+        <target>획득 경로:</target>
       </trans-unit>
-      <trans-unit id="Settings.Tooltip.UseTwoColumnItemSets.Help" xml:space="preserve">
-        <source>以双列对齐方式展示套装部件以大幅降低悬浮窗高度，名称过长时自动退回单列。</source>
-        <target>세트 구성을 2열로 정렬 표시하여 툴팁 높이를 줄입니다. 이름이 길면 자동으로 1열로 전환됩니다.</target>
+      <trans-unit id="Settings.Tooltip.Sources.Help" xml:space="preserve">
+        <source>在物品悬浮提示中按分类显示该物品的商店、副本、制作、采集、任务及各类玩法获取途径，可逐类独立开关。</source>
+        <target>아이템 툴팁에 상점, 임무, 제작, 채집, 퀘스트 등 분류별 획득 경로를 표시합니다. 분류별로 개별 설정할 수 있습니다.</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ControlHelp.Expand" xml:space="preserve">
-        <source>{0}键 展开详细信息</source>
-        <target>{0} 키로 상세 정보 펼치기</target>
-      </trans-unit>
-      <trans-unit id="ItemTooltip.Source.GroupedSummary" xml:space="preserve">
-        <source>{0}：{1} 等 (+{2})</source>
-        <target>{0}: {1} 외 (+{2})</target>
+        <source>{0}键 显示详细信息</source>
+        <target>{0} 키로 상세 정보 표시</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ItemSet.MoreSets" xml:space="preserve">
         <source>另有 {0} 个套装：{1}</source>

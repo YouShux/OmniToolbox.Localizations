@@ -10648,8 +10648,40 @@ Not rolled:
         <target>Show All ({0})</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.WorldPrices.CollapseTop" xml:space="preserve">
-        <source>收起至低价榜</source>
-        <target>Top Only</target>
+        <source>低价榜</source>
+        <target>Lowest Prices</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Region.China" xml:space="preserve">
+        <source>中国区</source>
+        <target>China</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Region.Japan" xml:space="preserve">
+        <source>日服</source>
+        <target>Japan</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Region.NorthAmerica" xml:space="preserve">
+        <source>北美</source>
+        <target>North America</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Region.Europe" xml:space="preserve">
+        <source>欧服</source>
+        <target>Europe</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Region.Oceania" xml:space="preserve">
+        <source>大洋洲</source>
+        <target>Oceania</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Region.Korea" xml:space="preserve">
+        <source>韩服</source>
+        <target>Korea</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.Region.Tooltip" xml:space="preserve">
+        <source>切换市场板显示区服，默认显示当前客户端所在区服。</source>
+        <target>Switch the market board display region. Defaults to your current client region.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MarketPurchase.WorldPrices.ViewOnly" xml:space="preserve">
+        <source>左键：查看 {0} 报价。</source>
+        <target>Left-click: view {0} listings.</target>
       </trans-unit>
       <trans-unit id="Feature.MarketPurchase.WorldPrices.TravelTo" xml:space="preserve">
         <source>前往 {0}</source>
@@ -30239,6 +30271,222 @@ If the list is empty or the current character owns none of the listed mounts, th
         <source>刺鱼完成：{0}（共 +{1}）</source>
         <target>Spearfishing complete: {0} (+{1})</target>
       </trans-unit>
+      <trans-unit id="AutoFishTitle" xml:space="preserve">
+        <source>自动钓鱼</source>
+        <target>Auto Fish</target>
+      </trans-unit>
+      <trans-unit id="AutoFishDescription" xml:space="preserve">
+        <source>内置实时最优钓鱼引擎，支持自动选饵、按咬钩力度提钩、专一与多重提钩循环及钓位缓存，供工坊等功能调用。</source>
+        <target>Built-in optimal fishing engine with automatic bait selection, tug-matched hooksets, Identical Cast and multi-hook rotations, and spot caching for Workshop workflows.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseCordials" xml:space="preserve">
+        <source>自动使用强心剂</source>
+        <target>Auto Use Cordials</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseCordials.Help" xml:space="preserve">
+        <source>采集力不足且强心剂冷却就绪时自动使用背包中的强心剂。</source>
+        <target>Automatically uses cordials from inventory when GP is low and off cooldown.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseOptimalBuffs" xml:space="preserve">
+        <source>最优技能循环</source>
+        <target>Optimal Skill Rotation</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseOptimalBuffs.Help" xml:space="preserve">
+        <source>按目标鱼与采集力自动组合专一垂钓、双重/三重提钩、拍击水面、撒饵与耐心。</source>
+        <target>Automatically combines Identical Cast, Double/Triple Hook, Surface Slap, Chum, and Patience based on the target fish and GP.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseEarlyRest" xml:space="preserve">
+        <source>超时提前平息</source>
+        <target>Early Rest on Timeout</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseEarlyRest.Help" xml:space="preserve">
+        <source>超过目标鱼咬钩时间窗口时自动使用平息重抛，减少空等杂鱼的时间。</source>
+        <target>Uses Rest to recast early once a cast passes the target fish bite window.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseLureSkills" xml:space="preserve">
+        <source>自动使用诱饵技能</source>
+        <target>Auto Use Lure Skills</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseLureSkills.Help" xml:space="preserve">
+        <source>目标鱼需要雄心之诱或谦逊之诱时自动施放对应诱饵技能。</source>
+        <target>Uses Ambitious Lure or Modest Lure automatically when recommended for the target fish.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoConfirmCollectable" xml:space="preserve">
+        <source>自动确认收藏品弹窗</source>
+        <target>Auto Confirm Collectables</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoConfirmCollectable.Help" xml:space="preserve">
+        <source>钓起收藏品弹出确认窗口时自动点击确认，避免中断连续垂钓。</source>
+        <target>Automatically confirms the collectable prompt so fishing continues uninterrupted.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseSwimbait" xml:space="preserve">
+        <source>自动使用游动饵</source>
+        <target>Auto Use Swimbait</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseSwimbait.Help" xml:space="preserve">
+        <source>自动选用已存入的匹配游动饵开钓，并在直感前置阶段以熟练渔技存鱼备用。</source>
+        <target>Automatically selects matching swimbait slots and banks mooch fish with Spareful Hand before intuition.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoResetAwareness" xml:space="preserve">
+        <source>自动消除钓场警戒</source>
+        <target>Auto Reset Fish Awareness</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoResetAwareness.Help" xml:space="preserve">
+        <source>收到鱼群警惕提示后自动沿岸换位，必要时通过幻卡对局室进退重置警戒并原地续钓。</source>
+        <target>Automatically relocates along the shore or bounces through Battlehall when fish sense something amiss.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.WaitForWindow" xml:space="preserve">
+        <source>自动守候鱼王窗口</source>
+        <target>Wait for Weather / ET Windows</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.WaitForWindow.Help" xml:space="preserve">
+        <source>目标鱼有天气或艾欧泽亚时间限制时自动等待开窗，临近开窗前提前完成拍水、存游动饵与前置鱼准备。</source>
+        <target>Waits for weather or Eorzea time windows and runs pre-window Surface Slap, swimbait banking, and predator prep shortly before open.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoEatFood" xml:space="preserve">
+        <source>获得力不足时自动吃食物</source>
+        <target>Auto Eat Gathering Food</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoEatFood.Help" xml:space="preserve">
+        <source>当前获得力低于目标鱼门槛时，自动食用背包中合适的获得力食物。</source>
+        <target>Automatically eats suitable Gathering food from inventory when Gathering is below the target fish threshold.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseCollectablePrepHold" xml:space="preserve">
+        <source>直感前置收藏品卡窗</source>
+        <target>Hold Collectable for Intuition Window</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.UseCollectablePrepHold.Help" xml:space="preserve">
+        <source>开窗前钓取最后一条直感前置鱼时开启收藏品手套并保留确认弹窗，开窗瞬间自动放行以获得完整鱼识时长。</source>
+        <target>Holds the collectable confirmation prompt on the final pre-window predator and releases it as the window opens for full Intuition duration.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.GuideAutoDiscardNormalFish" xml:space="preserve">
+        <source>笔记补全自动丢弃普通鱼</source>
+        <target>Auto-Discard Normal Fish (Guide Mode)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.GuideAutoDiscardNormalFish.Help" xml:space="preserve">
+        <source>鱼类图鉴自动补全期间，自动丢弃本次新钓获的普通鱼以防背包已满；鱼王、收藏品、可收录物品及开钓前已有库存始终保留。</source>
+        <target>Automatically discards normal fish newly caught during Fish Guide completion to prevent bag overflow; big fish, collectables, unlockables, and pre-existing stacks are always kept.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.GuideAutoDiscardBigFish" xml:space="preserve">
+        <source>笔记补全自动丢弃鱼王</source>
+        <target>Auto-Discard Big Fish (Guide Mode)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.GuideAutoDiscardBigFish.Help" xml:space="preserve">
+        <source>鱼类图鉴自动补全期间，一并丢弃本次新钓获的非收藏品鱼王与鱼皇（默认关闭以保留稀有鱼）。</source>
+        <target>Also discards non-collectable big fish and living legends newly caught during Fish Guide completion (off by default to preserve rare catches).</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusPredator" xml:space="preserve">
+        <source>直感前置：{0}（{1}/{2}）→ {3}</source>
+        <target>Intuition prep: {0} ({1}/{2}) → {3}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusWaitingWindow" xml:space="preserve">
+        <source>等待 {0} 开窗（剩余 {1}）</source>
+        <target>Waiting for {0} window ({1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusPreWindowPrep" xml:space="preserve">
+        <source>窗前准备：{0}（距开窗 {1}）</source>
+        <target>Pre-window prep: {0} ({1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusHoldCollectable" xml:space="preserve">
+        <source>收藏品卡窗待命：{0}（距开窗 {1}）</source>
+        <target>Holding collectable for {0} window ({1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusEatingFood" xml:space="preserve">
+        <source>正在补充获得力食物：{0}</source>
+        <target>Eating Gathering food for {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.ResettingAwareness" xml:space="preserve">
+        <source>正在消除钓场警戒并准备续钓...</source>
+        <target>Resetting fishing spot awareness...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.GlobalAwareness" xml:space="preserve">
+        <source>已触发全局钓鱼警戒提示，自动钓鱼已停止</source>
+        <target>Global fishing awareness warning triggered; Auto Fish stopped</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoAssistManual" xml:space="preserve">
+        <source>手动钓鱼时自动辅助</source>
+        <target>Assist Manual Fishing</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.AutoAssistManual.Help" xml:space="preserve">
+        <source>手动抛竿进入钓鱼状态时自动接管提钩、补力与续抛。</source>
+        <target>Automatically handles hooking, GP recovery, and recasting when you cast manually.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.CachedSpotsCount" xml:space="preserve">
+        <source>已缓存成功钓位：{0} 处</source>
+        <target>Cached fishing spots: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.ClearSpotCache" xml:space="preserve">
+        <source>清空钓位缓存</source>
+        <target>Clear Spot Cache</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusTraveling" xml:space="preserve">
+        <source>正在前往 {0} 钓场...</source>
+        <target>Traveling to {0} fishing spot...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusFishing" xml:space="preserve">
+        <source>自动钓鱼：{0}（{1}/{2}）</source>
+        <target>Auto Fishing: {0} ({1}/{2})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.StatusManualAssist" xml:space="preserve">
+        <source>钓鱼辅助运行中</source>
+        <target>Fishing assist active</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Completed" xml:space="preserve">
+        <source>钓鱼完成：{0}（共 +{1}）</source>
+        <target>Fishing complete: {0} (+{1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.JobMissing" xml:space="preserve">
+        <source>未找到捕鱼人职业套装</source>
+        <target>Fisher gearset not found</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.NoLocation" xml:space="preserve">
+        <source>未找到该鱼类的钓场信息</source>
+        <target>Fishing spot not found for this fish</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.NoBait" xml:space="preserve">
+        <source>背包缺少可用鱼饵</source>
+        <target>No valid bait available in inventory</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.TeleportFailed" xml:space="preserve">
+        <source>前往钓场地图传送失败</source>
+        <target>Failed to teleport to fishing zone</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.NavUnavailable" xml:space="preserve">
+        <source>Navex 未就绪，无法前往钓场</source>
+        <target>Navex is not ready to navigate to the fishing spot</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.MountRequired" xml:space="preserve">
+        <source>请先在树树妙妙屋启用“自动上下坐骑”</source>
+        <target>Please enable Auto Mount in TreeHouse first</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Dismounting" xml:space="preserve">
+        <source>正在降落并下坐骑...</source>
+        <target>Landing and dismounting...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.NoValidShore" xml:space="preserve">
+        <source>钓场周边未找到可安全站立并抛竿的岸边位置</source>
+        <target>No valid dry shore spot found near the fishing hole</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.LevelRequired" xml:space="preserve">
+        <source>{0} 等级不足，需要 {1} 级</source>
+        <target>{0} level {1} required</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.FolkloreMissing" xml:space="preserve">
+        <source>尚未解锁传承录：{0}</source>
+        <target>Folklore tome not unlocked: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.BagFull" xml:space="preserve">
+        <source>背包空位不足（少于 2 格），自动钓鱼已停止</source>
+        <target>Inventory nearly full (fewer than 2 free slots); Auto Fish stopped</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Disabled" xml:space="preserve">
+        <source>自动钓鱼模块未启用</source>
+        <target>Auto Fish module is disabled</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.FishBaitScripOnly" xml:space="preserve">
+        <source>缺少专用鱼饵「{0}」（仅票据或特殊兑换且万能拟饵不可替代），请先手动准备。</source>
+        <target>Missing required bait "{0}" (scrip/special exchange only; Versatile Lure cannot substitute). Please obtain it manually first.</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoSpearfish.JobMissing" xml:space="preserve">
         <source>未找到捕鱼人职业套装</source>
         <target>Fisher gearset not found</target>
@@ -30361,9 +30609,9 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
         <source>另有 {0} 处获取途径</source>
         <target>+{0} more sources</target>
       </trans-unit>
-      <trans-unit id="ItemAtlas.Materials.ReadyWithMax" xml:space="preserve">
-        <source>材料 {0}/{1} (可做{2})</source>
-        <target>Mats {0}/{1} (Max {2})</target>
+      <trans-unit id="ItemAtlas.Materials.CraftableSubline" xml:space="preserve">
+        <source>(可做{0})</source>
+        <target>(Max {0})</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Materials.ReadyShort" xml:space="preserve">
         <source>材料 {0}/{1}</source>
@@ -31462,6 +31710,10 @@ L-Click: single select (click again to clear), R-Click: multi-select</target>
 右键跨区并刷新</source>
         <target>Left-click: {0} listings
 Right-click: travel &amp; refresh</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Market.WorldCellViewOnlyTooltip" xml:space="preserve">
+        <source>左键查看 {0} 报价</source>
+        <target>Left-click: {0} listings</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Market.CurrentWorldCellTooltip" xml:space="preserve">
         <source>当前服：{0}
@@ -32754,24 +33006,36 @@ Left-click view, right-click refresh</target>
         <target>[in {0}m]</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ExchangeUsage.Prefix" xml:space="preserve">
-        <source>用于兑换：</source>
+        <source>用于兑换:</source>
         <target>Exchanges for:</target>
       </trans-unit>
-      <trans-unit id="ItemTooltip.Summary.MoreInline" xml:space="preserve">
-        <source> 等(+{0})</source>
-        <target> (+{0})</target>
+      <trans-unit id="ItemTooltip.ExchangeUsage.MoreFooter" xml:space="preserve">
+        <source>另有 {0} 个可兑换物品</source>
+        <target>{0} more exchangeable items</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.GCSeals.Prefix" xml:space="preserve">
         <source>军票</source>
         <target>GC Seals</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ReductionOutput.Prefix" xml:space="preserve">
-        <source>精选产出：</source>
+        <source>精选产出:</source>
         <target>Reduces into:</target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.ReductionOutput.MoreFooter" xml:space="preserve">
+        <source>另有 {0} 个精选产出</source>
+        <target>{0} more reduction outputs</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.DesynthOutput.Prefix" xml:space="preserve">
-        <source>分解产出：</source>
+        <source>分解产出:</source>
         <target>Desynths into:</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.DesynthOutput.MoreFooter" xml:space="preserve">
+        <source>另有 {0} 个分解产出</source>
+        <target>{0} more desynthesis outputs</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Source.MonsterDrop.More" xml:space="preserve">
+        <source>（另有 {0} 个怪物）</source>
+        <target> ({0} more enemies)</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowAvailabilityTag" xml:space="preserve">
         <source>绝版/商城标签</source>
@@ -32813,9 +33077,313 @@ Left-click view, right-click refresh</target>
         <source>此刻/即将开窗</source>
         <target>Open Now / Soon</target>
       </trans-unit>
+      <trans-unit id="Collection.Filter.FishRareOnly" xml:space="preserve">
+        <source>仅鱼王</source>
+        <target>Big Fish Only</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.AutoComplete" xml:space="preserve">
+        <source>一键补全</source>
+        <target>Auto Catch All</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.StopAutoComplete" xml:space="preserve">
+        <source>停止补全</source>
+        <target>Stop Auto Catch</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.AutoComplete.Help" xml:space="preserve">
+        <source>按当前筛选（如资料片、仅鱼王）自动补全未收录鱼类：多鱼抢占式跨窗调度，自动跳过已钓、未解锁传承录与缺少鱼饵的鱼，背包不足 2 格时自动停止。可在「自动笔记补全」窗口查看缺饵并推送至工坊清单统一采购。</source>
+        <target>Automatically catches uncaught rod fish matching your current filter (expansion, Big Fish only, etc.) using preemptive window scheduling. Skips caught fish, locked folklore, and missing baits, and stops when fewer than 2 bag slots remain. Open Auto Log Completion to review missing baits and push them to the Workshop.</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.OpenLogCompletionWindow" xml:space="preserve">
+        <source>打开自动笔记补全窗口</source>
+        <target>Open Auto Log Completion</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.DirectPurchaseBadge" xml:space="preserve">
+        <source>直接采购</source>
+        <target>Direct Purchase</target>
+      </trans-unit>
+      <trans-unit id="Command.autologcompletion.Description" xml:space="preserve">
+        <source>打开自动笔记补全窗口</source>
+        <target>Open the Auto Log Completion window</target>
+      </trans-unit>
+      <trans-unit id="Command.autologcompletion.Name" xml:space="preserve">
+        <source>自动笔记补全</source>
+        <target>Auto Log Completion</target>
+      </trans-unit>
+      <trans-unit id="Command.autologcompletion.Usage" xml:space="preserve">
+        <source>/omni autologcompletion</source>
+        <target>/omni autologcompletion</target>
+      </trans-unit>
+      <trans-unit id="AutoLogCompletionTitle" xml:space="preserve">
+        <source>自动笔记补全</source>
+        <target>Auto Log Completion</target>
+      </trans-unit>
+      <trans-unit id="AutoLogCompletionDescription" xml:space="preserve">
+        <source>提供独立窗口集中展示图鉴进度、传承录与鱼饵准备状态，按窗口优先级调度自动补全未收录鱼类，并可将缺失鱼饵一键推送至工坊清单统一采购；后续将扩展制作笔记与采集笔记补全。</source>
+        <target>Standalone window showing log progress, folklore requirements, and bait readiness, scheduling uncaught fish by window priority and pushing missing purchasable baits to the Workshop. Crafting and Gathering log providers are reserved for upcoming releases.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CommandOpen" xml:space="preserve">
+        <source>打开自动笔记补全窗口</source>
+        <target>Open Auto Log Completion</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.OpenWindow" xml:space="preserve">
+        <source>打开自动笔记补全窗口</source>
+        <target>Open Auto Log Completion</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Tab.FishGuide" xml:space="preserve">
+        <source>鱼类图鉴</source>
+        <target>Fish Guide</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Tab.CraftingLog" xml:space="preserve">
+        <source>制作笔记</source>
+        <target>Crafting Log</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Tab.GatheringLog" xml:space="preserve">
+        <source>采集笔记</source>
+        <target>Gathering Log</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.ReservedTitle" xml:space="preserve">
+        <source>该笔记自动补全即将接入</source>
+        <target>Automated completion coming soon</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.ReservedDesc" xml:space="preserve">
+        <source>当前首期已完整支持鱼类图鉴补全；制作笔记与采集笔记已预留统一调度与进度接口，后续版本将直接在此标签页启用。</source>
+        <target>Fish Guide completion is live in this release. Crafting Log and Gathering Log share the same provider interface and will activate directly in this tab in a future update.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.ProgressLabel" xml:space="preserve">
+        <source>已收录 {0} / {1}（还差 {2} 项）</source>
+        <target>Completed {0} / {1} ({2} remaining)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.ActionableCount" xml:space="preserve">
+        <source>当前可钓 {0} / 筛选未收录 {1}</source>
+        <target>Ready {0} / Uncaught {1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Start" xml:space="preserve">
+        <source>开始补全</source>
+        <target>Start</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Stop" xml:space="preserve">
+        <source>停止补全</source>
+        <target>Stop</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Section.Queue" xml:space="preserve">
+        <source>钓鱼调度顺序 ({0})</source>
+        <target>Fishing Schedule ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Section.Folklore" xml:space="preserve">
+        <source>所需传承录 ({0})</source>
+        <target>Required Folklore ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Section.Baits" xml:space="preserve">
+        <source>鱼饵齐备清单 ({0})</source>
+        <target>Bait Readiness ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.FolkloreNone" xml:space="preserve">
+        <source>当前筛选无额外传承录前置。</source>
+        <target>No additional folklore tomes required for this filter.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.FolkloreUnlocked" xml:space="preserve">
+        <source>已解锁</source>
+        <target>Unlocked</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.FolkloreLocked" xml:space="preserve">
+        <source>未解锁 · {0} 条</source>
+        <target>Locked · {0} fish</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.BaitNone" xml:space="preserve">
+        <source>当前筛选暂无需要准备的鱼饵。</source>
+        <target>No baits required for this filter.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.BaitOwned" xml:space="preserve">
+        <source>已齐备</source>
+        <target>Ready</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.BaitNPCGil" xml:space="preserve">
+        <source>缺 · NPC金币</source>
+        <target>Missing · NPC Gil</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.BaitMarket" xml:space="preserve">
+        <source>缺 · 市场板</source>
+        <target>Missing · Market</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.BaitScripOnly" xml:space="preserve">
+        <source>缺 · 仅票据/特殊兑换</source>
+        <target>Missing · Scrip / Special Only</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.PushBaitsButton" xml:space="preserve">
+        <source>推送缺失鱼饵到工坊清单 ({0})</source>
+        <target>Push Missing Baits to Workshop ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.PushBaitsAllReady" xml:space="preserve">
+        <source>可购鱼饵已齐备</source>
+        <target>All Purchasable Baits Ready</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.PushBaitsHelp" xml:space="preserve">
+        <source>将当前缺少且可通过 NPC 金币商店或市场板购买的鱼饵推送至「工坊清单」统一采购；仅限票据/特殊兑换的鱼饵需自行兑换。</source>
+        <target>Pushes missing NPC Gil and Market-tradable baits into the Workshop queue for unified purchasing. Scrip-only baits must be exchanged manually.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.PushBaitsSuccess" xml:space="preserve">
+        <source>已将 {0} 种缺失鱼饵推送至工坊清单。</source>
+        <target>Pushed {0} missing bait(s) to the Workshop queue.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.PushBaitsUnavailable" xml:space="preserve">
+        <source>当前无可推送至工坊清单的缺失鱼饵。</source>
+        <target>No purchasable missing baits to push.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.QueueEmpty" xml:space="preserve">
+        <source>当前筛选下没有待补全的未收录鱼类。</source>
+        <target>No uncaught fish matching the current filter.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Col.Fish" xml:space="preserve">
+        <source>鱼类</source>
+        <target>Fish</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Col.Spot" xml:space="preserve">
+        <source>钓场</source>
+        <target>Spot</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Col.Window" xml:space="preserve">
+        <source>窗口</source>
+        <target>Window</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Col.State" xml:space="preserve">
+        <source>状态</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Window.Always" xml:space="preserve">
+        <source>常驻</source>
+        <target>Always</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Window.OpenRemain" xml:space="preserve">
+        <source>开窗中 · 余 {0}</source>
+        <target>Open · {0} left</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Window.PrepIn" xml:space="preserve">
+        <source>即将开窗 · {0}</source>
+        <target>Soon · {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Window.WaitIn" xml:space="preserve">
+        <source>{0} 后开窗</source>
+        <target>In {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.Active" xml:space="preserve">
+        <source>钓鱼中</source>
+        <target>Fishing</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.Ready" xml:space="preserve">
+        <source>就绪</source>
+        <target>Ready</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.MissingBait" xml:space="preserve">
+        <source>缺鱼饵</source>
+        <target>No Bait</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.LockedFolklore" xml:space="preserve">
+        <source>缺传承录</source>
+        <target>No Folklore</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.NoSpot" xml:space="preserve">
+        <source>无钓场</source>
+        <target>No Spot</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.Cooldown" xml:space="preserve">
+        <source>冷却 {0}</source>
+        <target>CD {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Error.ModuleDisabled" xml:space="preserve">
+        <source>请先在树树妙妙屋中启用「自动笔记补全」模块。</source>
+        <target>Enable the Auto Log Completion module in TreeHouse first.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Error.VerificationNeeded" xml:space="preserve">
+        <source>请先完成树树妙妙屋功能验证后再使用「自动笔记补全」。</source>
+        <target>Complete TreeHouse verification before using Auto Log Completion.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Filter.AllPatches" xml:space="preserve">
+        <source>全部资料片</source>
+        <target>All Patches</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Tier.BigFish" xml:space="preserve">
+        <source>鱼王</source>
+        <target>Big</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Tier.LivingLegend" xml:space="preserve">
+        <source>鱼皇</source>
+        <target>Legend</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Error.AutoFishDisabled" xml:space="preserve">
+        <source>请先在树树妙妙屋启用「自动钓鱼」模块。</source>
+        <target>Enable the Auto Fish module in TreeHouse first.</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Status.Starting" xml:space="preserve">
+        <source>图鉴补全启动中：共 {0} 条可钓未收录鱼...</source>
+        <target>Starting Fish Guide auto-catch: {0} eligible uncaught fish...</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Status.Running" xml:space="preserve">
+        <source>图鉴补全中（已收录 {0}/{1}）· {2}</source>
+        <target>Auto-catching ({0}/{1} caught) · {2}</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Status.WaitingNext" xml:space="preserve">
+        <source>图鉴补全中（已收录 {0}/{1}）· 等待下一窗口：{2}（剩余 {3}）</source>
+        <target>Auto-catching ({0}/{1} caught) · Next window: {2} ({3})</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Status.BuyingBait" xml:space="preserve">
+        <source>图鉴补全中（已收录 {0}/{1}）· 正在购买鱼饵：{2}</source>
+        <target>Auto-catching ({0}/{1} caught) · Buying bait for {2}</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Summary.Done" xml:space="preserve">
+        <source>图鉴补全结束：本轮新收录 {0}/{1} 条（跳过：传承录未解锁 {2} / 缺鱼饵 {3}）</source>
+        <target>Fish Guide auto-catch finished: {0}/{1} caught (skipped: {2} folklore locked / {3} missing bait)</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Summary.AllCaught" xml:space="preserve">
+        <source>当前筛选下的鱼类已全部收录。</source>
+        <target>All fish in the current filter are already caught.</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Summary.NoneActionable" xml:space="preserve">
+        <source>当前筛选下暂无可自动钓取的未收录鱼（跳过：传承录未解锁 {0} / 缺鱼饵 {1} / 无公开钓场 {2}）</source>
+        <target>No eligible uncaught fish in current filter (skipped: {0} folklore locked / {1} missing bait / {2} no public spot)</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Summary.StoppedNoShore" xml:space="preserve">
+        <source>连续钓场未找到安全岸点已停止（最后目标：{0} · 钓场 #{1}），请查看卫月日志中的 [AutoFish] 采样诊断。</source>
+        <target>Stopped after consecutive fishing spots found no safe shore (last: {0} · Spot #{1}); check [AutoFish] diagnostics in Dalamud log.</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.DiscardSettings.Help" xml:space="preserve">
+        <source>自动丢弃设置（避免背包满中断补全）</source>
+        <target>Auto-discard settings (prevents full bag interruptions)</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.DiscardSettings.Note" xml:space="preserve">
+        <source>收藏品、可收录物品与开钓前已有堆叠始终保留。</source>
+        <target>Collectables, unlockable items, and pre-existing stacks are always preserved.</target>
+      </trans-unit>
+      <trans-unit id="Collection.FishGuide.Status.CleaningBag" xml:space="preserve">
+        <source>正在清理本次补全钓获的渔获...</source>
+        <target>Cleaning up caught fish from this session...</target>
+      </trans-unit>
+      <trans-unit id="AutoWorkshopTitle" xml:space="preserve">
+        <source>工坊清单</source>
+        <target>Workshop Queue</target>
+      </trans-unit>
+      <trans-unit id="AutoWorkshopDescription" xml:space="preserve">
+        <source>独立自动化生产与采购工坊：支持递归展开配方、跨服货比三家、雇员取货、采集/刺鱼/钓鱼与半成品批量制作，并承接物品百科加入与自动笔记补全的缺饵采购推送。</source>
+        <target>Standalone crafting and procurement workshop supporting recursive BOM expansion, cross-world shopping, retainer retrieval, gathering/spearfishing/fishing, batch crafting, Item Atlas quick-adds, and missing bait pushes from Auto Log Completion.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoWorkshop.OpenWindow" xml:space="preserve">
+        <source>打开工坊清单窗口</source>
+        <target>Open Workshop Queue</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoWorkshop.Error.ModuleDisabled" xml:space="preserve">
+        <source>请先在树树妙妙屋中启用「工坊清单」模块。</source>
+        <target>Enable the Workshop Queue module in TreeHouse first.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoWorkshop.Error.Verification" xml:space="preserve">
+        <source>请先完成树树妙妙屋功能验证后再使用「工坊清单」。</source>
+        <target>Complete TreeHouse verification before using Workshop Queue.</target>
+      </trans-unit>
       <trans-unit id="Collection.Sort.LowestPrice" xml:space="preserve">
-        <source>最低价 ↑</source>
-        <target>Price ↑</target>
+        <source>最低价</source>
+        <target>Price</target>
+      </trans-unit>
+      <trans-unit id="Collection.Sort.LowestPrice.Help" xml:space="preserve">
+        <source>「最低价」按钮：按当前市场板最低价从低到高排序可交易收藏品，并自动分批拉取未收录项报价；不可交易或暂无报价项排在末尾。</source>
+        <target>Price button: Sorts tradable collectibles ascending by current lowest market board price and fetches unpriced uncollected items in batches; untradable or unpriced items appear at the end.</target>
       </trans-unit>
       <trans-unit id="Collection.BlindBox.DirectBuySummary" xml:space="preserve">
         <source>未收录 {0} 项 · 可交易 {1} 项板子合计约 {2} Gil（不可交易 {3} 项）</source>
@@ -32953,10 +33521,6 @@ Left-click view, right-click refresh</target>
         <source>仅在「个人持有」作用域生效，帮助筛选可放心清理或变现的堆积物品。</source>
         <target>Active in Owned mode to help identify disposable or sellable inventory clutter.</target>
       </trans-unit>
-      <trans-unit id="ItemSearch.Filter.Cleanup.QuickPrefix" xml:space="preserve">
-        <source>清包快筛：</source>
-        <target>Cleanup:</target>
-      </trans-unit>
       <trans-unit id="ItemSearch.Filter.Cleanup.NoTask" xml:space="preserve">
         <source>无任务用途</source>
         <target>No Task Use</target>
@@ -33009,21 +33573,17 @@ Left-click view, right-click refresh</target>
         <source>关闭（仅精简）</source>
         <target>Off (Compact Only)</target>
       </trans-unit>
-      <trans-unit id="Settings.Tooltip.UseTwoColumnItemSets" xml:space="preserve">
-        <source>套装双列显示</source>
-        <target>Two-Column Outfit Sets</target>
+      <trans-unit id="Settings.Tooltip.Sources.Title" xml:space="preserve">
+        <source>获取途径：</source>
+        <target>Sources:</target>
       </trans-unit>
-      <trans-unit id="Settings.Tooltip.UseTwoColumnItemSets.Help" xml:space="preserve">
-        <source>以双列对齐方式展示套装部件以大幅降低悬浮窗高度，名称过长时自动退回单列。</source>
-        <target>Display outfit set pieces in two aligned columns to reduce tooltip height, automatically falling back to one column for long names.</target>
+      <trans-unit id="Settings.Tooltip.Sources.Help" xml:space="preserve">
+        <source>在物品悬浮提示中按分类显示该物品的商店、副本、制作、采集、任务及各类玩法获取途径，可逐类独立开关。</source>
+        <target>Show item acquisition sources in tooltips by category (shops, duties, crafting, gathering, quests, and other activities). Toggle each category independently.</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ControlHelp.Expand" xml:space="preserve">
-        <source>{0}键 展开详细信息</source>
-        <target>Hold {0} to Expand Details</target>
-      </trans-unit>
-      <trans-unit id="ItemTooltip.Source.GroupedSummary" xml:space="preserve">
-        <source>{0}：{1} 等 (+{2})</source>
-        <target>{0}: {1}, +{2} more</target>
+        <source>{0}键 显示详细信息</source>
+        <target>Hold {0} to Show Details</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.ItemSet.MoreSets" xml:space="preserve">
         <source>另有 {0} 个套装：{1}</source>
