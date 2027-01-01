@@ -75,8 +75,8 @@
         <target>自動取消團輔增益</target>
       </trans-unit>
       <trans-unit id="AutoCraftDescription" xml:space="preserve">
-        <source>内置实时求解与自动制作执行器，支持制作笔记伴生面板、手动制作自动接管、批量制作、自动换装与制作间隙维护，并统一接管物品百科生产与外部 IPC 调用。</source>
-        <target>內置實時求解與自動制作執行器，支持制作筆記伴生面板、手動制作自動接管、批量制作、自動換裝與制作間隙維護，并統一接管物品百科生產與外部 IPC 調用。</target>
+        <source>实时规划最优手法自动完成单次与批量制作，支持制作笔记伴生面板、手动制作接管、自动换装及制作间隙维护。</source>
+        <target>實時規劃最優手法自動完成單次與批量制作，支持制作筆記伴生面板、手動制作接管、自動換裝及制作間隙維護。</target>
       </trans-unit>
       <trans-unit id="AutoCraftTitle" xml:space="preserve">
         <source>自动生产</source>
@@ -107,8 +107,8 @@
         <target>自動副本</target>
       </trans-unit>
       <trans-unit id="AutoFishDescription" xml:space="preserve">
-        <source>内置实时最优钓鱼引擎，支持自动选饵、按咬钩力度提钩、专一与多重提钩循环及钓位缓存，供工坊等功能调用。</source>
-        <target>內置實時最優釣魚引擎，支持自動選餌、按咬鉤力度提鉤、專一與多重提鉤循環及釣位緩存，供工坊等功能調用。</target>
+        <source>自动选饵、按咬钩力度提钩并规划专一与多重提钩循环，支持钓鱼伴生面板控制、手动钓鱼辅助及工坊联动。</source>
+        <target>自動選餌、按咬鉤力度提鉤并規劃專一與多重提鉤循環，支持釣魚伴生面板控制、手動釣魚輔助及工坊聯動。</target>
       </trans-unit>
       <trans-unit id="AutoFishTitle" xml:space="preserve">
         <source>自动钓鱼</source>
@@ -179,8 +179,8 @@
         <target>自動魔光鍵影</target>
       </trans-unit>
       <trans-unit id="AutoLogCompletionDescription" xml:space="preserve">
-        <source>提供独立窗口集中展示图鉴进度、传承录与鱼饵准备状态，按窗口优先级调度自动补全未收录鱼类，并可将缺失鱼饵一键推送至工坊清单统一采购；后续将扩展制作笔记与采集笔记补全。</source>
-        <target>提供獨立窗口集中展示圖鑒進度、傳承錄與魚餌準備狀態，按窗口優先級調度自動補全未收錄魚類，并可將缺失魚餌一鍵推送至工坊清單統一采購；后續將擴展制作筆記與采集筆記補全。</target>
+        <source>按资料片自动补全鱼类图鉴、制作笔记与采集笔记，支持采集与制作联动、材料采购规划及按空位自动分批执行。</source>
+        <target>按資料片自動補全魚類圖鑒、制作筆記與采集筆記，支持采集與制作聯動、材料采購規劃及按空位自動分批執行。</target>
       </trans-unit>
       <trans-unit id="AutoLogCompletionTitle" xml:space="preserve">
         <source>自动笔记补全</source>
@@ -347,8 +347,8 @@
         <target>自動使用未收錄物品</target>
       </trans-unit>
       <trans-unit id="AutoWorkshopDescription" xml:space="preserve">
-        <source>独立自动化生产与采购工坊：支持递归展开配方、跨服货比三家、雇员取货、采集/刺鱼/钓鱼与半成品批量制作，并承接物品百科加入与自动笔记补全的缺饵采购推送。</source>
-        <target>獨立自動化生產與采購工坊：支持遞歸展開配方、跨服貨比三家、雇員取貨、采集/刺魚/釣魚與半成品批量制作，并承接物品百科加入與自動筆記補全的缺餌采購推送。</target>
+        <source>自动拆解目标配方并规划材料采购、雇员取货、采集、钓鱼与刺鱼，一键完成半成品与成品的批量制作。</source>
+        <target>自動拆解目標配方并規劃材料采購、雇員取貨、采集、釣魚與刺魚，一鍵完成半成品與成品的批量制作。</target>
       </trans-unit>
       <trans-unit id="AutoWorkshopTitle" xml:space="preserve">
         <source>工坊清单</source>
@@ -843,8 +843,12 @@
         <target>僅收藏</target>
       </trans-unit>
       <trans-unit id="Collection.Filter.FishOpenNow" xml:space="preserve">
-        <source>此刻/即将开窗</source>
-        <target>此刻/即將開窗</target>
+        <source>开窗中</source>
+        <target>開窗中</target>
+      </trans-unit>
+      <trans-unit id="Collection.Filter.FishOpenNow.Help" xml:space="preserve">
+        <source>「开窗中」按钮：筛选当前已开窗或 30 分钟内即将开窗的鱼类。</source>
+        <target>「開窗中」按鈕：篩選當前已開窗或 30 分鐘內即將開窗的魚類。</target>
       </trans-unit>
       <trans-unit id="Collection.Filter.FishRareOnly" xml:space="preserve">
         <source>仅鱼王</source>
@@ -919,10 +923,6 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Collection.FishGuide.Error.AutoFishDisabled" xml:space="preserve">
         <source>请先在树树妙妙屋启用「自动钓鱼」模块。</source>
         <target>請先在樹樹妙妙屋啟用「自動釣魚」模塊。</target>
-      </trans-unit>
-      <trans-unit id="Collection.FishGuide.OpenLogCompletionWindow" xml:space="preserve">
-        <source>打开自动笔记补全窗口</source>
-        <target>打開自動筆記補全窗口</target>
       </trans-unit>
       <trans-unit id="Collection.FishGuide.Status.BuyingBait" xml:space="preserve">
         <source>图鉴补全中（已收录 {0}/{1}）· 正在购买鱼饵：{2}</source>
@@ -3218,6 +3218,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>取消</source>
         <target>取消</target>
       </trans-unit>
+      <trans-unit id="Common.Clear" xml:space="preserve">
+        <source>清空</source>
+        <target>清空</target>
+      </trans-unit>
       <trans-unit id="Common.Close" xml:space="preserve">
         <source>关闭</source>
         <target>關閉</target>
@@ -3277,6 +3281,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Common.Save" xml:space="preserve">
         <source>保存</source>
         <target>保存</target>
+      </trans-unit>
+      <trans-unit id="Common.SelectAll" xml:space="preserve">
+        <source>全选</source>
+        <target>全選</target>
       </trans-unit>
       <trans-unit id="Common.Status.AutoPathDisabled" xml:space="preserve">
         <source>寻路未开启</source>
@@ -5779,48 +5787,24 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>自動危命任務等級同步</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.AutoAssistManual" xml:space="preserve">
-        <source>手动钓鱼时自动辅助</source>
-        <target>手動釣魚時自動輔助</target>
+        <source>手动钓鱼辅助</source>
+        <target>手動釣魚輔助</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.AutoAssistManual.Help" xml:space="preserve">
         <source>手动抛竿进入钓鱼状态时自动接管提钩、补力与续抛。</source>
         <target>手動拋竿進入釣魚狀態時自動接管提鉤、補力與續拋。</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoFish.AutoConfirmCollectable" xml:space="preserve">
-        <source>自动确认收藏品弹窗</source>
-        <target>自動確認收藏品彈窗</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.AutoConfirmCollectable.Help" xml:space="preserve">
-        <source>钓起收藏品弹出确认窗口时自动点击确认，避免中断连续垂钓。</source>
-        <target>釣起收藏品彈出確認窗口時自動點擊確認，避免中斷連續垂釣。</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoFish.AutoEatFood" xml:space="preserve">
-        <source>获得力不足时自动吃食物</source>
-        <target>獲得力不足時自動吃食物</target>
+        <source>自动吃食物</source>
+        <target>自動吃食物</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.AutoEatFood.Help" xml:space="preserve">
         <source>当前获得力低于目标鱼门槛时，自动食用背包中合适的获得力食物。</source>
         <target>當前獲得力低于目標魚門檻時，自動食用背包中合適的獲得力食物。</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoFish.AutoResetAwareness" xml:space="preserve">
-        <source>自动消除钓场警戒</source>
-        <target>自動消除釣場警戒</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.AutoResetAwareness.Help" xml:space="preserve">
-        <source>收到鱼群警惕提示后自动沿岸换位，必要时通过幻卡对局室进退重置警戒并原地续钓。</source>
-        <target>收到魚群警惕提示后自動沿岸換位，必要時通過幻卡對局室進退重置警戒并原地續釣。</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoFish.BagFull" xml:space="preserve">
         <source>背包空位不足（少于 2 格），自动钓鱼已停止</source>
         <target>背包空位不足（少于 2 格），自動釣魚已停止</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.CachedSpotsCount" xml:space="preserve">
-        <source>已缓存成功钓位：{0} 处</source>
-        <target>已緩存成功釣位：{0} 處</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.ClearSpotCache" xml:space="preserve">
-        <source>清空钓位缓存</source>
-        <target>清空釣位緩存</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.Completed" xml:space="preserve">
         <source>钓鱼完成：{0}（共 +{1}）</source>
@@ -5886,9 +5870,85 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>钓场周边未找到可安全站立并抛竿的岸边位置</source>
         <target>釣場周邊未找到可安全站立并拋竿的岸邊位置</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.AssistPaused" xml:space="preserve">
+        <source>仅显示状态（手动操作）</source>
+        <target>僅顯示狀態（手動操作）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.Bait" xml:space="preserve">
+        <source>当前鱼饵</source>
+        <target>當前魚餌</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.GuaranteedBite" xml:space="preserve">
+        <source>必咬</source>
+        <target>必咬</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.LastCatch" xml:space="preserve">
+        <source>上次钓获</source>
+        <target>上次釣獲</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.ManualMode" xml:space="preserve">
+        <source>手动钓鱼</source>
+        <target>手動釣魚</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.State.Bite" xml:space="preserve">
+        <source>咬钩中</source>
+        <target>咬鉤中</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.State.Casting" xml:space="preserve">
+        <source>抛竿中</source>
+        <target>拋竿中</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.State.Collectable" xml:space="preserve">
+        <source>确认收藏品</source>
+        <target>確認收藏品</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.State.Hooking" xml:space="preserve">
+        <source>提钩中</source>
+        <target>提鉤中</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.State.PoleReady" xml:space="preserve">
+        <source>待抛竿</source>
+        <target>待拋竿</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.State.WaitingBite" xml:space="preserve">
+        <source>垂钓中 · {0}</source>
+        <target>垂釣中 · {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.Stop" xml:space="preserve">
+        <source>停止自动钓鱼</source>
+        <target>停止自動釣魚</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.Swimbait" xml:space="preserve">
+        <source>游动饵</source>
+        <target>游動餌</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.Tug.Legendary" xml:space="preserve">
+        <source>!!! 鱼王竿</source>
+        <target>!!! 魚王竿</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.Tug.Strong" xml:space="preserve">
+        <source>!! 中竿</source>
+        <target>!! 中竿</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.Tug.Weak" xml:space="preserve">
+        <source>! 轻竿</source>
+        <target>! 輕竿</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.PanelTitle" xml:space="preserve">
+        <source>Omni 自动钓鱼</source>
+        <target>Omni 自動釣魚</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoFish.ResettingAwareness" xml:space="preserve">
         <source>正在消除钓场警戒并准备续钓...</source>
         <target>正在消除釣場警戒并準備續釣...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.ShowPanel" xml:space="preserve">
+        <source>钓鱼伴生面板</source>
+        <target>釣魚伴生面板</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.ShowPanel.Help" xml:space="preserve">
+        <source>钓鱼或自动钓鱼运行时显示伴生面板，查看当前钓场、目标鱼、咬钩状态并随时开关自动辅助。</source>
+        <target>釣魚或自動釣魚運行時顯示伴生面板，查看當前釣場、目標魚、咬鉤狀態并隨時開關自動輔助。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.StatusEatingFood" xml:space="preserve">
         <source>正在补充获得力食物：{0}</source>
@@ -5926,61 +5986,13 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>前往钓场地图传送失败</source>
         <target>前往釣場地圖傳送失敗</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseCollectablePrepHold" xml:space="preserve">
-        <source>直感前置收藏品卡窗</source>
-        <target>直感前置收藏品卡窗</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseCollectablePrepHold.Help" xml:space="preserve">
-        <source>开窗前钓取最后一条直感前置鱼时开启收藏品手套并保留确认弹窗，开窗瞬间自动放行以获得完整鱼识时长。</source>
-        <target>開窗前釣取最后一條直感前置魚時開啟收藏品手套并保留確認彈窗，開窗瞬間自動放行以獲得完整魚識時長。</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoFish.UseCordials" xml:space="preserve">
-        <source>自动使用强心剂</source>
-        <target>自動使用強心劑</target>
+        <source>自动用强心剂</source>
+        <target>自動用強心劑</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.UseCordials.Help" xml:space="preserve">
         <source>采集力不足且强心剂冷却就绪时自动使用背包中的强心剂。</source>
         <target>采集力不足且強心劑冷卻就緒時自動使用背包中的強心劑。</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseEarlyRest" xml:space="preserve">
-        <source>超时提前平息</source>
-        <target>超時提前平息</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseEarlyRest.Help" xml:space="preserve">
-        <source>超过目标鱼咬钩时间窗口时自动使用平息重抛，减少空等杂鱼的时间。</source>
-        <target>超過目標魚咬鉤時間窗口時自動使用平息重拋，減少空等雜魚的時間。</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseLureSkills" xml:space="preserve">
-        <source>自动使用诱饵技能</source>
-        <target>自動使用誘餌技能</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseLureSkills.Help" xml:space="preserve">
-        <source>目标鱼需要雄心之诱或谦逊之诱时自动施放对应诱饵技能。</source>
-        <target>目標魚需要雄心之誘或謙遜之誘時自動施放對應誘餌技能。</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseOptimalBuffs" xml:space="preserve">
-        <source>最优技能循环</source>
-        <target>最優技能循環</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseOptimalBuffs.Help" xml:space="preserve">
-        <source>按目标鱼与采集力自动组合专一垂钓、双重/三重提钩、拍击水面、撒饵与耐心。</source>
-        <target>按目標魚與采集力自動組合專一垂釣、雙重/三重提鉤、拍擊水面、撒餌與耐心。</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseSwimbait" xml:space="preserve">
-        <source>自动使用游动饵</source>
-        <target>自動使用游動餌</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseSwimbait.Help" xml:space="preserve">
-        <source>自动选用已存入的匹配游动饵开钓，并在直感前置阶段以熟练渔技存鱼备用。</source>
-        <target>自動選用已存入的匹配游動餌開釣，并在直感前置階段以熟練漁技存魚備用。</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.WaitForWindow" xml:space="preserve">
-        <source>自动守候鱼王窗口</source>
-        <target>自動守候魚王窗口</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.WaitForWindow.Help" xml:space="preserve">
-        <source>目标鱼有天气或艾欧泽亚时间限制时自动等待开窗，临近开窗前提前完成拍水、存游动饵与前置鱼准备。</source>
-        <target>目標魚有天氣或艾歐澤亞時間限制時自動等待開窗，臨近開窗前提前完成拍水、存游動餌與前置魚準備。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoGCSeal.Add" xml:space="preserve">
         <source>添加</source>
@@ -7374,6 +7386,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>交纳后物品数量没有减少。</source>
         <target>交納后物品數量沒有減少。</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.AllJobs" xml:space="preserve">
+        <source>全部</source>
+        <target>全部</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.ArtisanBusy" xml:space="preserve">
         <source>内置自动制作正在执行其他任务，无法开始下一轮生产。</source>
         <target>內置自動制作正在執行其他任務，無法開始下一輪生產。</target>
@@ -7394,9 +7410,25 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>自动停止</source>
         <target>自動停止</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ColBatches" xml:space="preserve">
+        <source>可制作数</source>
+        <target>可制作數</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ColMaterial" xml:space="preserve">
+        <source>材料</source>
+        <target>材料</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ColStockNeed" xml:space="preserve">
+        <source>持有 / 单个</source>
+        <target>持有 / 單個</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.Collapse" xml:space="preserve">
         <source>收起</source>
         <target>收起</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.CraftableShort" xml:space="preserve">
+        <source>可做 {0}</source>
+        <target>可做 {0}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.CurrentJob" xml:space="preserve">
         <source>当前职业：{0}（{1} 级）</source>
@@ -7413,6 +7445,38 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.ExpertRecipe" xml:space="preserve">
         <source>高难度</source>
         <target>高難度</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.FallbackNone" xml:space="preserve">
+        <source>不设置回退商品</source>
+        <target>不設置回退商品</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.FallbackPurchaseItem" xml:space="preserve">
+        <source>唯一/满仓回退</source>
+        <target>唯一/滿倉回退</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.KpiBagSlots" xml:space="preserve">
+        <source>背包空位</source>
+        <target>背包空位</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.KpiCrafted" xml:space="preserve">
+        <source>本轮制作</source>
+        <target>本輪制作</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.KpiScripsEarned" xml:space="preserve">
+        <source>本轮获票</source>
+        <target>本輪獲票</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.KupoBadge" xml:space="preserve">
+        <source>好运章</source>
+        <target>好運章</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.KupoLabel" xml:space="preserve">
+        <source>库啵好运票（满 10 票与末轮自动刮奖）</source>
+        <target>庫啵好運票（滿 10 票與末輪自動刮獎）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.LevelBadge" xml:space="preserve">
+        <source>{0} 级</source>
+        <target>{0} 級</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.LotteryClosedEarly" xml:space="preserve">
         <source>抽奖界面在刮奖前关闭。</source>
@@ -7478,6 +7542,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>已完成一张票，剩余 {0} 张</source>
         <target>已完成一張票，剩余 {0} 張</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.MaterialsTitle" xml:space="preserve">
+        <source>配方材料与库存</source>
+        <target>配方材料與庫存</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.NextLotteryInitializing" xml:space="preserve">
         <source>等待下一张库啵好运票界面初始化</source>
         <target>等待下一張庫啵好運票界面初始化</target>
@@ -7489,6 +7557,14 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.NotCraftingJob" xml:space="preserve">
         <source>请切换至生产职业后选择配方。</source>
         <target>請切換至生產職業后選擇配方。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.OnlyCraftable" xml:space="preserve">
+        <source>仅看有材料</source>
+        <target>僅看有材料</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.PendingTurnIn" xml:space="preserve">
+        <source>背包待交纳 {0} 件（+{1} 票）</source>
+        <target>背包待交納 {0} 件（+{1} 票）</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.ProductPrice" xml:space="preserve">
         <source>{0}（{1} 票）</source>
@@ -7566,6 +7642,18 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>正在购买：{0} × {1}</source>
         <target>正在購買：{0} × {1}</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.PushWorkshop" xml:space="preserve">
+        <source>推送工坊</source>
+        <target>推送工坊</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.PushWorkshopDone" xml:space="preserve">
+        <source>已新建工坊预设并推送 {0} 种缺失材料</source>
+        <target>已新建工坊預設并推送 {0} 種缺失材料</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.PushWorkshopHelp" xml:space="preserve">
+        <source>将当前配方缺少的材料新建为独立工坊预设，不覆盖已有预设。</source>
+        <target>將當前配方缺少的材料新建為獨立工坊預設，不覆蓋已有預設。</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.Recipe" xml:space="preserve">
         <source>生产物品</source>
         <target>生產物品</target>
@@ -7586,6 +7674,42 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>（可以获得库啵好运章）</source>
         <target>（可以獲得庫啵好運章）</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RetrieveStorage" xml:space="preserve">
+        <source>仓库取货</source>
+        <target>倉庫取貨</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RetrieveStorageHelp" xml:space="preserve">
+        <source>按工坊设置的补货来源取出当前配方可用材料，避免重复购买。</source>
+        <target>按工坊設置的補貨來源取出當前配方可用材料，避免重復購買。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RetrieveStorageStarted" xml:space="preserve">
+        <source>已请求从仓库取出 {0} 种材料</source>
+        <target>已請求從倉庫取出 {0} 種材料</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RetrieveStorageUnavailable" xml:space="preserve">
+        <source>请先在树树妙妙屋中启用「自动存取」模块以支持直接取货。</source>
+        <target>請先在樹樹妙妙屋中啟用「自動存取」模塊以支持直接取貨。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RewardTierBase" xml:space="preserve">
+        <source>一档 {0}+</source>
+        <target>一檔 {0}+</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RewardTierHigh" xml:space="preserve">
+        <source>最高 {0}+</source>
+        <target>最高 {0}+</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RewardTierMid" xml:space="preserve">
+        <source>二档 {0}+</source>
+        <target>二檔 {0}+</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RewardTiersLabel" xml:space="preserve">
+        <source>收藏价值与振兴票回报</source>
+        <target>收藏價值與振興票回報</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.SafeCapBadge" xml:space="preserve">
+        <source>防溢出线 {0}</source>
+        <target>防溢出線 {0}</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.ScripBalance" xml:space="preserve">
         <source>天穹街振兴票：{0}/10000（提交后预计{1}/10000）</source>
         <target>天穹街振興票：{0}/10000（提交后預計{1}/10000）</target>
@@ -7593,6 +7717,26 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.ScripCatalogUnavailable" xml:space="preserve">
         <source>振兴票商品数据暂不可用，请重新打开模块后重试。</source>
         <target>振興票商品數據暫不可用，請重新打開模塊后重試。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ScripLabel" xml:space="preserve">
+        <source>天穹街振兴票</source>
+        <target>天穹街振興票</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ScripPolicyAutoHint" xml:space="preserve">
+        <source>到达安全线自动交纳并按余额买满</source>
+        <target>到達安全線自動交納并按余額買滿</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ScripPolicyTitle" xml:space="preserve">
+        <source>满票自动处理</source>
+        <target>滿票自動處理</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ScripProjected" xml:space="preserve">
+        <source>{0} / 10000（预计 {1}）</source>
+        <target>{0} / 10000（預計 {1}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ScripRewardShort" xml:space="preserve">
+        <source>+{0} 票</source>
+        <target>+{0} 票</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.ScripStopReached" xml:space="preserve">
         <source>振兴票已达到停止阈值：{0} / {1}。</source>
@@ -7612,6 +7756,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>输入物品名称搜索</source>
         <target>輸入物品名稱搜索</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.SearchRecipe" xml:space="preserve">
+        <source>搜索配方或职业</source>
+        <target>搜索配方或職業</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.SelectPurchaseItem" xml:space="preserve">
         <source>请选择购买商品</source>
         <target>請選擇購買商品</target>
@@ -7619,6 +7767,14 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.SelectRecipe" xml:space="preserve">
         <source>请选择生产物品</source>
         <target>請選擇生產物品</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.SelectRecipeHint" xml:space="preserve">
+        <source>请从左侧选择生产方案，选中后自动切换对应职业套装。</source>
+        <target>請從左側選擇生產方案，選中后自動切換對應職業套裝。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.SolverChance" xml:space="preserve">
+        <source>最高档把握 {0}%</source>
+        <target>最高檔把握 {0}%</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.Start" xml:space="preserve">
         <source>启动</source>
@@ -7646,6 +7802,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>请切换至生产职业</source>
         <target>請切換至生產職業</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.TelemetryTitle" xml:space="preserve">
+        <source>票据与本轮产出</source>
+        <target>票據與本輪產出</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.TicketThreshold" xml:space="preserve">
         <source>抽奖票数</source>
         <target>抽獎票數</target>
@@ -7661,6 +7821,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoIshgardRestoration.UI.VoucherUnknown" xml:space="preserve">
         <source>未识别</source>
         <target>未識別</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.WorkshopPresetName" xml:space="preserve">
+        <source>伊修加德 - {0}</source>
+        <target>伊修加德 - {0}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.WaitingForArtisanStop" xml:space="preserve">
         <source>{0}；等待自动制作停止</source>
@@ -8283,8 +8447,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>最小間隔</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.ActionableCount" xml:space="preserve">
-        <source>当前可钓 {0} / 筛选未收录 {1}</source>
-        <target>當前可釣 {0} / 篩選未收錄 {1}</target>
+        <source>当前可执行 {0} / 筛选未收录 {1}</source>
+        <target>當前可執行 {0} / 篩選未收錄 {1}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.BaitMarket" xml:space="preserve">
         <source>缺 · 市场板</source>
@@ -8306,6 +8470,58 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>缺 · 仅票据/特殊兑换</source>
         <target>缺 · 僅票據/特殊兌換</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.Button" xml:space="preserve">
+        <source>计算路线</source>
+        <target>計算路線</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.Cancel" xml:space="preserve">
+        <source>取消</source>
+        <target>取消</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.CancelledHint" xml:space="preserve">
+        <source>已取消路线计算，可调整条件后重新计算。</source>
+        <target>已取消路線計算，可調整條件后重新計算。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.IdleHint" xml:space="preserve">
+        <source>当前所选范围：{0}。确认版本与筛选条件后点击「计算路线」。</source>
+        <target>當前所選范圍：{0}。確認版本與篩選條件后點擊「計算路線」。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.IdleTitle" xml:space="preserve">
+        <source>尚未计算当前补全路线</source>
+        <target>尚未計算當前補全路線</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.NeedCalculate" xml:space="preserve">
+        <source>请先点击「计算路线」生成当前版本补全方案</source>
+        <target>請先點擊「計算路線」生成當前版本補全方案</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.Preparing" xml:space="preserve">
+        <source>正在采集 {0} 笔记数据...</source>
+        <target>正在采集 {0} 筆記數據...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.Recalculate" xml:space="preserve">
+        <source>重新计算</source>
+        <target>重新計算</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.Solving" xml:space="preserve">
+        <source>正在后台计算 {0} 补全路线...</source>
+        <target>正在后臺計算 {0} 補全路線...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.StaleBanner" xml:space="preserve">
+        <source>筛选或策略已变更，请点击「重新计算」更新路线</source>
+        <target>篩選或策略已變更，請點擊「重新計算」更新路線</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Capacity.Help" xml:space="preserve">
+        <source>补全启动与每步前都会核查背包与陆行鸟鞍囊空位；背包不足 2 格时会先尝试清理本次可丢弃成品，仍不足则自动中止。打开一次陆行鸟鞍囊即可同步鞍囊空位。</source>
+        <target>補全啟動與每步前都會核查背包與陸行鳥鞍囊空位；背包不足 2 格時會先嘗試清理本次可丟棄成品，仍不足則自動中止。打開一次陸行鳥鞍囊即可同步鞍囊空位。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Capacity.Pill" xml:space="preserve">
+        <source>背包余 {0}/{1} · 鞍囊余 {2}/{3}</source>
+        <target>背包余 {0}/{1} · 鞍囊余 {2}/{3}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Capacity.PillUnknown" xml:space="preserve">
+        <source>背包余 {0}/{1} · 鞍囊未读</source>
+        <target>背包余 {0}/{1} · 鞍囊未讀</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Col.Fish" xml:space="preserve">
         <source>鱼类</source>
         <target>魚類</target>
@@ -8326,6 +8542,176 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>打开自动笔记补全窗口</source>
         <target>打開自動筆記補全窗口</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.BooksNone" xml:space="preserve">
+        <source>当前筛选无额外制作秘籍前置。</source>
+        <target>當前篩選無額外制作秘籍前置。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.BooksTitle" xml:space="preserve">
+        <source>所需制作秘籍 ({0})</source>
+        <target>所需制作秘籍 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.CleaningBag" xml:space="preserve">
+        <source>正在清理本次制作的非半成品成品...</source>
+        <target>正在清理本次制作的非半成品成品...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.Col.Job" xml:space="preserve">
+        <source>职业</source>
+        <target>職業</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.Col.Materials" xml:space="preserve">
+        <source>材料</source>
+        <target>材料</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.Col.Recipe" xml:space="preserve">
+        <source>配方</source>
+        <target>配方</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.MatGatherable" xml:space="preserve">
+        <source>可联动采集</source>
+        <target>可聯動采集</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.MatMissingCount" xml:space="preserve">
+        <source>缺 {0} 种</source>
+        <target>缺 {0} 種</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.MatOwned" xml:space="preserve">
+        <source>材料齐备</source>
+        <target>材料齊備</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.MaterialsNone" xml:space="preserve">
+        <source>当前筛选下无缺少的不可采集材料。</source>
+        <target>當前篩選下無缺少的不可采集材料。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.MaterialsTitle" xml:space="preserve">
+        <source>缺少的不可采集材料 ({0})</source>
+        <target>缺少的不可采集材料 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.NoneActionable" xml:space="preserve">
+        <source>当前筛选下没有满足前置且可执行的未收录配方。</source>
+        <target>當前篩選下沒有滿足前置且可執行的未收錄配方。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.PushMaterialsButton" xml:space="preserve">
+        <source>推送工坊</source>
+        <target>推送工坊</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.PushMaterialsHelp" xml:space="preserve">
+        <source>「推送工坊」按钮：将当前筛选配方缺少、无法采集且可通过 NPC 金币或市场板购买的材料推送至「工坊清单」统一采购。</source>
+        <target>「推送工坊」按鈕：將當前篩選配方缺少、無法采集且可通過 NPC 金幣或市場板購買的材料推送至「工坊清單」統一采購。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.PushMaterialsNone" xml:space="preserve">
+        <source>当前无可推送至工坊清单的缺失材料。</source>
+        <target>當前無可推送至工坊清單的缺失材料。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.PushMaterialsSuccess" xml:space="preserve">
+        <source>已将 {0} 种缺失材料推送至工坊清单。</source>
+        <target>已將 {0} 種缺失材料推送至工坊清單。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.QueueEmpty" xml:space="preserve">
+        <source>当前筛选下没有待补全的未收录配方。</source>
+        <target>當前篩選下沒有待補全的未收錄配方。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.QueueTitle" xml:space="preserve">
+        <source>制作调度顺序 ({0})</source>
+        <target>制作調度順序 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.Starting" xml:space="preserve">
+        <source>制作笔记补全启动中...</source>
+        <target>制作筆記補全啟動中...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CraftGather.SummaryDone" xml:space="preserve">
+        <source>笔记补全结束：本轮完成采集 {0} 项、制作 {1} 项。</source>
+        <target>筆記補全結束：本輪完成采集 {0} 項、制作 {1} 項。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.CraftFuture" xml:space="preserve">
+        <source>直接制作</source>
+        <target>直接制作</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.CraftFutureDefault" xml:space="preserve">
+        <source>直接制作（默认）</source>
+        <target>直接制作（默認）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.DetailsHide" xml:space="preserve">
+        <source>收起</source>
+        <target>收起</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.DetailsToggle" xml:space="preserve">
+        <source>明细 ({0})</source>
+        <target>明細 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.Discard" xml:space="preserve">
+        <source>丢弃</source>
+        <target>丟棄</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.FutureMeta" xml:space="preserve">
+        <source>后续 {0} · 全线 {1} 配方（可执行 {2}）</source>
+        <target>后續 {0} · 全線 {1} 配方（可執行 {2}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.FutureMetaBlocked" xml:space="preserve">
+        <source>后续 {0} · 可做 {1} / 缺前置保留 {2}</source>
+        <target>后續 {0} · 可做 {1} / 缺前置保留 {2}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.FutureMetaFish" xml:space="preserve">
+        <source>后续 {0} · {1} 配方</source>
+        <target>后續 {0} · {1} 配方</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.HelpFishSummary" xml:space="preserve">
+        <source>检测到 {0} 项当前版本鱼类在后续版本配方中仍会用到，默认保留以防图鉴自动丢弃误删。</source>
+        <target>檢測到 {0} 項當前版本魚類在后續版本配方中仍會用到，默認保留以防圖鑒自動丟棄誤刪。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.HelpSummary" xml:space="preserve">
+        <source>检测到 {0} 项当前版本产物在后续版本配方链中仍会用到（已展开 {1} 项可执行后续配方，{2} 项因缺少前置自动保留）。
+默认沿完整下游链直接制作；若某后续配方缺少秘籍、传承录、等级或不可购商店前置，对应上游产物会自动保留。</source>
+        <target>檢測到 {0} 項當前版本產物在后續版本配方鏈中仍會用到（已展開 {1} 項可執行后續配方，{2} 項因缺少前置自動保留）。
+默認沿完整下游鏈直接制作；若某后續配方缺少秘籍、傳承錄、等級或不可購商店前置，對應上游產物會自動保留。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.Keep" xml:space="preserve">
+        <source>保留</source>
+        <target>保留</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.KeepDefault" xml:space="preserve">
+        <source>保留（默认）</source>
+        <target>保留（默認）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.NoActionableFuture" xml:space="preserve">
+        <source>后续整条配方链均缺少前置条件（职业、等级、秘籍、传承录或未解锁商店），暂无法直接制作，已自动保留。</source>
+        <target>后續整條配方鏈均缺少前置條件（職業、等級、秘籍、傳承錄或未解鎖商店），暫無法直接制作，已自動保留。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.PolicyLabel" xml:space="preserve">
+        <source>后续版本物品</source>
+        <target>后續版本物品</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.TagAutoKept" xml:space="preserve">
+        <source>缺前置自动保留</source>
+        <target>缺前置自動保留</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.TagFutureRecipe" xml:space="preserve">
+        <source>+{0}.0</source>
+        <target>+{0}.0</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.TagReused" xml:space="preserve">
+        <source>跨版本</source>
+        <target>跨版本</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Error.AnotherRunning" xml:space="preserve">
+        <source>另一项笔记补全正在运行，请先停止后再启动。</source>
+        <target>另一項筆記補全正在運行，請先停止后再啟動。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Error.AutoGatherDisabled" xml:space="preserve">
+        <source>请先在树树妙妙屋中启用「自动采集」模块。</source>
+        <target>請先在樹樹妙妙屋中啟用「自動采集」模塊。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Error.BagAndSaddlebagFull" xml:space="preserve">
+        <source>背包与陆行鸟鞍囊空位均不足（背包余 {0}/{1} 格，鞍囊余 {2}/{3} 格），已中止补全。</source>
+        <target>背包與陸行鳥鞍囊空位均不足（背包余 {0}/{1} 格，鞍囊余 {2}/{3} 格），已中止補全。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Error.BagFullHasSaddlebag" xml:space="preserve">
+        <source>背包空位不足（背包余 {0}/{1} 格），陆行鸟鞍囊尚余 {2}/{3} 格；请先整理背包或将物品移入鞍囊后再继续。</source>
+        <target>背包空位不足（背包余 {0}/{1} 格），陸行鳥鞍囊尚余 {2}/{3} 格；請先整理背包或將物品移入鞍囊后再繼續。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Error.BagFullSaddlebagUnknown" xml:space="preserve">
+        <source>背包空位不足（背包余 {0}/{1} 格，陆行鸟鞍囊尚未读取），已中止补全；请先整理背包。</source>
+        <target>背包空位不足（背包余 {0}/{1} 格，陸行鳥鞍囊尚未讀取），已中止補全；請先整理背包。</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Error.ModuleDisabled" xml:space="preserve">
         <source>请先在树树妙妙屋中启用「自动笔记补全」模块。</source>
         <target>請先在樹樹妙妙屋中啟用「自動筆記補全」模塊。</target>
@@ -8334,13 +8720,29 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>请先完成树树妙妙屋功能验证后再使用「自动笔记补全」。</source>
         <target>請先完成樹樹妙妙屋功能驗證后再使用「自動筆記補全」。</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Filter.AllJobs" xml:space="preserve">
+        <source>全部职业</source>
+        <target>全部職業</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Filter.AllPatches" xml:space="preserve">
         <source>全部资料片</source>
         <target>全部資料片</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Filter.CraftReadyOnly" xml:space="preserve">
+        <source>仅当前可执行</source>
+        <target>僅當前可執行</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Filter.GatherOpenNow" xml:space="preserve">
+        <source>仅此刻可采</source>
+        <target>僅此刻可采</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Filter.MultiPatches" xml:space="preserve">
+        <source>{0} 等 {1} 个版本</source>
+        <target>{0} 等 {1} 個版本</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.FolkloreLocked" xml:space="preserve">
-        <source>未解锁 · {0} 条</source>
-        <target>未解鎖 · {0} 條</target>
+        <source>未解锁 · {0} 项</source>
+        <target>未解鎖 · {0} 項</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.FolkloreNone" xml:space="preserve">
         <source>当前筛选无额外传承录前置。</source>
@@ -8350,25 +8752,189 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>已解锁</source>
         <target>已解鎖</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.Col.Item" xml:space="preserve">
+        <source>采集物</source>
+        <target>采集物</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.Col.Linked" xml:space="preserve">
+        <source>联动制作</source>
+        <target>聯動制作</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.Col.Location" xml:space="preserve">
+        <source>采集点</source>
+        <target>采集點</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.LinkedBadge" xml:space="preserve">
+        <source>联动 {0} 配方</source>
+        <target>聯動 {0} 配方</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.LinkedNone" xml:space="preserve">
+        <source>当前筛选暂无可采完即搓的未收录配方。</source>
+        <target>當前篩選暫無可采完即搓的未收錄配方。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.LinkedTitle" xml:space="preserve">
+        <source>可联动制作配方 ({0})</source>
+        <target>可聯動制作配方 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.NoneActionable" xml:space="preserve">
+        <source>当前筛选下没有满足前置且此刻可采的未收录项。</source>
+        <target>當前篩選下沒有滿足前置且此刻可采的未收錄項。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.QueueEmpty" xml:space="preserve">
+        <source>当前筛选下没有待补全的未收录采集项。</source>
+        <target>當前篩選下沒有待補全的未收錄采集項。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.QueueTitle" xml:space="preserve">
+        <source>采集调度顺序 ({0})</source>
+        <target>采集調度順序 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.Starting" xml:space="preserve">
+        <source>采集笔记补全启动中...</source>
+        <target>采集筆記補全啟動中...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.SubTab.Main" xml:space="preserve">
+        <source>传承录与联动</source>
+        <target>傳承錄與聯動</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.LockedNPC.BadgeBlocked" xml:space="preserve">
+        <source>无法补全</source>
+        <target>無法補全</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.LockedNPC.BadgeMarket" xml:space="preserve">
+        <source>已转市场板</source>
+        <target>已轉市場板</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.LockedNPC.BadgeSelf" xml:space="preserve">
+        <source>已转自产</source>
+        <target>已轉自產</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.LockedNPC.FooterWarning" xml:space="preserve">
+        <source>有 {0} 项未解锁 NPC 商店材料无法采购，相关配方已跳过</source>
+        <target>有 {0} 項未解鎖 NPC 商店材料無法采購，相關配方已跳過</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.LockedNPC.Summary" xml:space="preserve">
+        <source>未解锁 NPC 商店：{0} 项（{1} 项无法补全）</source>
+        <target>未解鎖 NPC 商店：{0} 項（{1} 項無法補全）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.LockedNPC.SummaryBooks" xml:space="preserve">
+        <source>未解锁 NPC 商店：{0} 项（{1} 项无法补全） · 缺秘籍 {2} 本</source>
+        <target>未解鎖 NPC 商店：{0} 項（{1} 項無法補全） · 缺秘籍 {2} 本</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.Header" xml:space="preserve">
+        <source>材料清单 ({0})</source>
+        <target>材料清單 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.Help" xml:space="preserve">
+        <source>参考总花费：{0} · 途径 {1} 张 NPC 商店地图 · 暂无市场价 {2} 项
+点击材料行右侧下拉框可单品调整来源并自动记忆，点击左侧材料名可查看物品百科。</source>
+        <target>參考總花費：{0} · 途徑 {1} 張 NPC 商店地圖 · 暫無市場價 {2} 項
+點擊材料行右側下拉框可單品調整來源并自動記憶，點擊左側材料名可查看物品百科。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.OptionLockedNPC" xml:space="preserve">
+        <source>{0}（未解锁 · {1}）</source>
+        <target>{0}（未解鎖 · {1}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.OptionNoQuote" xml:space="preserve">
+        <source>{0} · 暂无报价</source>
+        <target>{0} · 暫無報價</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.OptionSelfBlocked" xml:space="preserve">
+        <source>{0}（不可用 · {1}）</source>
+        <target>{0}（不可用 · {1}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.OptionUntradable" xml:space="preserve">
+        <source>{0}（不可交易）</source>
+        <target>{0}（不可交易）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.ResetMemory" xml:space="preserve">
+        <source>恢复策略默认</source>
+        <target>恢復策略默認</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.SourceBlocked" xml:space="preserve">
+        <source>无法获取</source>
+        <target>無法獲取</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.OpenWindow" xml:space="preserve">
-        <source>打开自动笔记补全窗口</source>
-        <target>打開自動筆記補全窗口</target>
+        <source>自动笔记补全</source>
+        <target>自動筆記補全</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Option.DiscardNonIntermediate" xml:space="preserve">
+        <source>丢弃非半成品成品</source>
+        <target>丟棄非半成品成品</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Option.DiscardNonIntermediate.Help" xml:space="preserve">
+        <source>自动丢弃本次新制作且不作为其他配方半成品的成品，避免背包占满；半成品、水晶、收藏品、可收录物品、保护名单与套装装备始终保留。</source>
+        <target>自動丟棄本次新制作且不作為其他配方半成品的成品，避免背包占滿；半成品、水晶、收藏品、可收錄物品、保護名單與套裝裝備始終保留。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Option.LinkCraftGather" xml:space="preserve">
+        <source>制作/采集联动</source>
+        <target>制作/采集聯動</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Option.LinkCraftGather.Help" xml:space="preserve">
+        <source>开启后：采集笔记采完材料会立即制作关联未收录配方；制作笔记缺少可采集材料时会自动前往采集并同步补全采集笔记。</source>
+        <target>開啟后：采集筆記采完材料會立即制作關聯未收錄配方；制作筆記缺少可采集材料時會自動前往采集并同步補全采集筆記。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Policy.FishDiscardHelp" xml:space="preserve">
+        <source>鱼类图鉴专属自动丢弃设置，仅丢弃本次补全期间新钓获的对应鱼类，不会误删包内原有、可收录或已标记保留的鱼。</source>
+        <target>魚類圖鑒專屬自動丟棄設置，僅丟棄本次補全期間新釣獲的對應魚類，不會誤刪包內原有、可收錄或已標記保留的魚。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Policy.StrategyHelp" xml:space="preserve">
+        <source>花费最少时间：优先本服市场板与已解锁 NPC 商店
+花费最少金额：可自采优先自采，余项全渠道比价取最低
+省心性价比：跨服省幅达阈值才跨服
+全自采自给：可自产材料全部自给
+
+执行时默认自动联动采集与制作，并自动安全丢弃非半成品成品。</source>
+        <target>花費最少時間：優先本服市場板與已解鎖 NPC 商店
+花費最少金額：可自采優先自采，余項全渠道比價取最低
+省心性價比：跨服省幅達閾值才跨服
+全自采自給：可自產材料全部自給
+
+執行時默認自動聯動采集與制作，并自動安全丟棄非半成品成品。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.AetheryteMissing" xml:space="preserve">
+        <source>尚未共鸣目标地图的传送水晶：{0}</source>
+        <target>尚未共鳴目標地圖的傳送水晶：{0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.GatheringInsufficient" xml:space="preserve">
+        <source>捕鱼人获得力不足（至少需要 {0}，含随身食物最高 {1}）</source>
+        <target>捕魚人獲得力不足（至少需要 {0}，含隨身食物最高 {1}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.GearsetMissing" xml:space="preserve">
+        <source>未找到 {0} 的套装，请先在角色界面保存套装。</source>
+        <target>未找到 {0} 的套裝，請先在角色界面保存套裝。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.JobMissing" xml:space="preserve">
+        <source>尚未解锁职业：{0}</source>
+        <target>尚未解鎖職業：{0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.LockedNPCShop" xml:space="preserve">
+        <source>NPC 商店未解锁：{0}（{1}）</source>
+        <target>NPC 商店未解鎖：{0}（{1}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.LockedNPCShopBlocked" xml:space="preserve">
+        <source>{0} 的 NPC 商店未解锁（{1}），且无法走市场板采购，已跳过</source>
+        <target>{0} 的 NPC 商店未解鎖（{1}），且無法走市場板采購，已跳過</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.SpecialistMissing" xml:space="preserve">
+        <source>需要 {0} 专家之证才能制作该配方。</source>
+        <target>需要 {0} 專家之證才能制作該配方。</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.StatusMissing" xml:space="preserve">
+        <source>需要前置状态「{0}」才能制作该配方。</source>
+        <target>需要前置狀態「{0}」才能制作該配方。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.ProgressLabel" xml:space="preserve">
         <source>已收录 {0} / {1}（还差 {2} 项）</source>
         <target>已收錄 {0} / {1}（還差 {2} 項）</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoLogCompletion.PushBaitsAllReady" xml:space="preserve">
-        <source>可购鱼饵已齐备</source>
-        <target>可購魚餌已齊備</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.PushBaitsButton" xml:space="preserve">
-        <source>推送缺失鱼饵到工坊清单 ({0})</source>
-        <target>推送缺失魚餌到工坊清單 ({0})</target>
+        <source>推送工坊</source>
+        <target>推送工坊</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.PushBaitsHelp" xml:space="preserve">
-        <source>将当前缺少且可通过 NPC 金币商店或市场板购买的鱼饵推送至「工坊清单」统一采购；仅限票据/特殊兑换的鱼饵需自行兑换。</source>
-        <target>將當前缺少且可通過 NPC 金幣商店或市場板購買的魚餌推送至「工坊清單」統一采購；僅限票據/特殊兌換的魚餌需自行兌換。</target>
+        <source>「推送工坊」按钮：将当前缺少且可通过 NPC 金币商店或市场板购买的鱼饵推送至「工坊清单」统一采购；仅限票据/特殊兑换的鱼饵需自行兑换。</source>
+        <target>「推送工坊」按鈕：將當前缺少且可通過 NPC 金幣商店或市場板購買的魚餌推送至「工坊清單」統一采購；僅限票據/特殊兌換的魚餌需自行兌換。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.PushBaitsSuccess" xml:space="preserve">
         <source>已将 {0} 种缺失鱼饵推送至工坊清单。</source>
@@ -8378,17 +8944,17 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>当前无可推送至工坊清单的缺失鱼饵。</source>
         <target>當前無可推送至工坊清單的缺失魚餌。</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.PushableCount" xml:space="preserve">
+        <source>可推送 {0}</source>
+        <target>可推送 {0}</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.QueueEmpty" xml:space="preserve">
         <source>当前筛选下没有待补全的未收录鱼类。</source>
         <target>當前篩選下沒有待補全的未收錄魚類。</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoLogCompletion.ReservedDesc" xml:space="preserve">
-        <source>当前首期已完整支持鱼类图鉴补全；制作笔记与采集笔记已预留统一调度与进度接口，后续版本将直接在此标签页启用。</source>
-        <target>當前首期已完整支持魚類圖鑒補全；制作筆記與采集筆記已預留統一調度與進度接口，后續版本將直接在此標簽頁啟用。</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoLogCompletion.ReservedTitle" xml:space="preserve">
-        <source>该笔记自动补全即将接入</source>
-        <target>該筆記自動補全即將接入</target>
+      <trans-unit id="Feature.AutoLogCompletion.ScopeLabel" xml:space="preserve">
+        <source>范围：{0}</source>
+        <target>范圍：{0}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Section.Baits" xml:space="preserve">
         <source>鱼饵齐备清单 ({0})</source>
@@ -8414,13 +8980,57 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>冷却 {0}</source>
         <target>冷卻 {0}</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.GatheringLow" xml:space="preserve">
+        <source>获得力不足</source>
+        <target>獲得力不足</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.LevelLow" xml:space="preserve">
+        <source>等级不足</source>
+        <target>等級不足</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.LinkedGather" xml:space="preserve">
+        <source>联动采集</source>
+        <target>聯動采集</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.LockedBook" xml:space="preserve">
+        <source>缺秘籍</source>
+        <target>缺秘籍</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.State.LockedFolklore" xml:space="preserve">
         <source>缺传承录</source>
         <target>缺傳承錄</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.LockedNPCShop" xml:space="preserve">
+        <source>商店未解锁</source>
+        <target>商店未解鎖</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.State.MissingBait" xml:space="preserve">
         <source>缺鱼饵</source>
         <target>缺魚餌</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.MissingJob" xml:space="preserve">
+        <source>缺职业/套装</source>
+        <target>缺職業/套裝</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.MissingMaterials" xml:space="preserve">
+        <source>缺材料</source>
+        <target>缺材料</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.MissingQuest" xml:space="preserve">
+        <source>缺前置任务</source>
+        <target>缺前置任務</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.MissingSpecialist" xml:space="preserve">
+        <source>缺专家之证</source>
+        <target>缺專家之證</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.MissingStatus" xml:space="preserve">
+        <source>缺前置状态</source>
+        <target>缺前置狀態</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.NoAetheryte" xml:space="preserve">
+        <source>未共鸣水晶</source>
+        <target>未共鳴水晶</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.State.NoSpot" xml:space="preserve">
         <source>无钓场</source>
@@ -8429,6 +9039,18 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoLogCompletion.State.Ready" xml:space="preserve">
         <source>就绪</source>
         <target>就緒</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Status.Crafting" xml:space="preserve">
+        <source>制作中：{0} ×{1}（本轮采集 {2} / 制作 {3}）</source>
+        <target>制作中：{0} ×{1}（本輪采集 {2} / 制作 {3}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Status.Gathering" xml:space="preserve">
+        <source>采集中：{0} ×{1}（本轮采集 {2} / 制作 {3}）</source>
+        <target>采集中：{0} ×{1}（本輪采集 {2} / 制作 {3}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Status.GatheringDetail" xml:space="preserve">
+        <source>采集中：{0}（本轮采集 {1} / 制作 {2}）</source>
+        <target>采集中：{0}（本輪采集 {1} / 制作 {2}）</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Stop" xml:space="preserve">
         <source>停止补全</source>
@@ -8450,6 +9072,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>鱼王</source>
         <target>魚王</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Tier.Intermediate" xml:space="preserve">
+        <source>半成品</source>
+        <target>半成品</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Tier.LivingLegend" xml:space="preserve">
         <source>鱼皇</source>
         <target>魚皇</target>
@@ -8469,6 +9095,14 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoLogCompletion.Window.WaitIn" xml:space="preserve">
         <source>{0} 后开窗</source>
         <target>{0} 后開窗</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.WorkshopPreset.CraftMaterials" xml:space="preserve">
+        <source>笔记补全 - 制作材料</source>
+        <target>筆記補全 - 制作材料</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.WorkshopPreset.FishBaits" xml:space="preserve">
+        <source>笔记补全 - 鱼饵</source>
+        <target>筆記補全 - 魚餌</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogin.Add" xml:space="preserve">
         <source>添加</source>
@@ -12311,8 +12945,8 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>請先完成樹樹妙妙屋功能驗證后再使用「工坊清單」。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoWorkshop.OpenWindow" xml:space="preserve">
-        <source>打开工坊清单窗口</source>
-        <target>打開工坊清單窗口</target>
+        <source>工坊清单</source>
+        <target>工坊清單</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundChatReminder.Party" xml:space="preserve">
         <source>小队频道</source>
@@ -12359,8 +12993,8 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>前臺幀率限制</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS.Help" xml:space="preserve">
-        <source>限制前台最高帧率；拉至最左或最右时不限帧。</source>
-        <target>限制前臺最高幀率；拉至最左或最右時不限幀。</target>
+        <source>统一限制前台最高帧率；拉至最左或最右时不限帧，开启帧生成时自动按倍率折算原生帧率。</source>
+        <target>統一限制前臺最高幀率；拉至最左或最右時不限幀，開啟幀生成時自動按倍率折算原生幀率。</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS.UnlimitedLeft" xml:space="preserve">
         <source>不限制</source>
@@ -16001,8 +16635,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>攻擊技能</target>
       </trans-unit>
       <trans-unit id="Feature.ExtendedActionRange.Attack.Help" xml:space="preserve">
-        <source>近战技能、可对敌人使用的远程攻击及非治疗类地面放置技能，受服务器校验限制最多延长 3 米。</source>
-        <target>近戰技能、可對敵人使用的遠程攻擊及非治療類地面放置技能，受服務器校驗限制最多延長 3 米。</target>
+        <source>近战技能与可对敌人使用的远程攻击技能（不含地面放置技能），受服务器校验限制最多延长 3 米。</source>
+        <target>近戰技能與可對敵人使用的遠程攻擊技能（不含地面放置技能），受服務器校驗限制最多延長 3 米。</target>
       </trans-unit>
       <trans-unit id="Feature.ExtendedActionRange.DisableInPVP" xml:space="preserve">
         <source>在 PVP 区域内禁用</source>
@@ -16013,8 +16647,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>友方技能</target>
       </trans-unit>
       <trans-unit id="Feature.ExtendedActionRange.Friendly.Help" xml:space="preserve">
-        <source>对队友或友方使用的治疗、复活、增益及治疗类地面放置技能（如庇护所、野战治疗阵），受服务器校验限制最多延长 3 米。</source>
-        <target>對隊友或友方使用的治療、復活、增益及治療類地面放置技能（如庇護所、野戰治療陣），受服務器校驗限制最多延長 3 米。</target>
+        <source>对队友或友方使用的治疗、复活与增益技能（不含地面放置技能），受服务器校验限制最多延长 3 米。</source>
+        <target>對隊友或友方使用的治療、復活與增益技能（不含地面放置技能），受服務器校驗限制最多延長 3 米。</target>
       </trans-unit>
       <trans-unit id="Feature.FastSearchResults.DefaultPage" xml:space="preserve">
         <source>默认界面</source>
@@ -16742,34 +17376,6 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>控制 FSR 内部渲染比例：低于 100% 提帧、高于 100% 超采样提画质，100% 为原生抗锯齿。</source>
         <target>控制 FSR 內部渲染比例：低于 100% 提幀、高于 100% 超采樣提畫質，100% 為原生抗鋸齒。</target>
       </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.FrameCapAuto" xml:space="preserve">
-        <source>自动最高帧率</source>
-        <target>自動最高幀率</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.FrameCapAuto.FSR.Help" xml:space="preserve">
-        <source>按显示器刷新率与 FreeSync/VRR 自动定上限，开启帧生成时自动按倍率折算。</source>
-        <target>按顯示器刷新率與 FreeSync/VRR 自動定上限，開啟幀生成時自動按倍率折算。</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.FrameCapAuto.Help" xml:space="preserve">
-        <source>按显示器刷新率与 VRR/G-Sync 自动定上限，开启帧生成时自动按倍率折算。</source>
-        <target>按顯示器刷新率與 VRR/G-Sync 自動定上限，開啟幀生成時自動按倍率折算。</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.FrameCapAuto.XeSS.Help" xml:space="preserve">
-        <source>按显示器刷新率与 VRR 状态自动定上限，开启帧生成时自动按倍率折算。</source>
-        <target>按顯示器刷新率與 VRR 狀態自動定上限，開啟幀生成時自動按倍率折算。</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.FrameCapManual" xml:space="preserve">
-        <source>最高帧率（FPS）</source>
-        <target>最高幀率（FPS）</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.FrameCapManual.Help" xml:space="preserve">
-        <source>设定目标显示帧率（20–1000，0 为不限），开启帧生成时自动按倍率分配渲染上限。</source>
-        <target>設定目標顯示幀率（20–1000，0 為不限），開啟幀生成時自動按倍率分配渲染上限。</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.FrameCapSection" xml:space="preserve">
-        <source>帧率上限</source>
-        <target>幀率上限</target>
-      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.DLSSDownloading" xml:space="preserve">
         <source>正在下载官方 NVIDIA DLSS 帧生成运行库：{0:0}%（{1}）</source>
         <target>正在下載官方 NVIDIA DLSS 幀生成運行庫：{0:0}%（{1}）</target>
@@ -16883,8 +17489,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>幀生成運行庫已就緒（{0}），啟用本功能后生效。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.StatusSlow" xml:space="preserve">
-        <source>帧生成运行中（{0} · {1}× · DX12 桥接），当前场景渲染耗时偏高，建议调低最高帧率上限、帧生成倍率或画质档位。</source>
-        <target>幀生成運行中（{0} · {1}× · DX12 橋接），當前場景渲染耗時偏高，建議調低最高幀率上限、幀生成倍率或畫質檔位。</target>
+        <source>帧生成运行中（{0} · {1}× · DX12 桥接），当前场景渲染耗时偏高，建议调低前台帧率限制、帧生成倍率或画质档位。</source>
+        <target>幀生成運行中（{0} · {1}× · DX12 橋接），當前場景渲染耗時偏高，建議調低前臺幀率限制、幀生成倍率或畫質檔位。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.WaitingUpscaler" xml:space="preserve">
         <source>帧生成等待超分辨率就绪（需开启 DLSS、FSR 或 XeSS）。</source>
@@ -17007,8 +17613,8 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <target>優化方案</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.PresetSection.Help" xml:space="preserve">
-        <source>一键平衡画质与帧率，选“自定义方案”可手动细调；启用时自动接管游戏内画质与限帧设置，关闭自动还原。</source>
-        <target>一鍵平衡畫質與幀率，選“自定義方案”可手動細調；啟用時自動接管游戲內畫質與限幀設置，關閉自動還原。</target>
+        <source>一键平衡画质与帧率，选“自定义方案”可手动细调；启用时自动接管游戏内超分辨率与相关画面设置，关闭自动还原。</source>
+        <target>一鍵平衡畫質與幀率，選“自定義方案”可手動細調；啟用時自動接管游戲內超分辨率與相關畫面設置，關閉自動還原。</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Reflex.Boost" xml:space="preserve">
         <source>开启 + 增强</source>
@@ -20010,6 +20616,10 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>隐藏按键：</source>
         <target>隱藏按鍵：</target>
       </trans-unit>
+      <trans-unit id="Feature.MoreMinimapInformation.IconScale" xml:space="preserve">
+        <source>图标缩放</source>
+        <target>圖標縮放</target>
+      </trans-unit>
       <trans-unit id="Feature.MoreMinimapInformation.Players" xml:space="preserve">
         <source>玩家</source>
         <target>玩家</target>
@@ -20017,6 +20627,10 @@ Mount（坐騎）、Retainer（雇員）等。</target>
       <trans-unit id="Feature.MoreMinimapInformation.Players.Help" xml:space="preserve">
         <source>灰色图标是玩家。</source>
         <target>灰色圖標是玩家。</target>
+      </trans-unit>
+      <trans-unit id="Feature.MoreMinimapInformation.PlayersOpacity" xml:space="preserve">
+        <source>玩家不透明度</source>
+        <target>玩家不透明度</target>
       </trans-unit>
       <trans-unit id="Feature.MoreMinimapInformation.TreasureChests" xml:space="preserve">
         <source>宝箱</source>
@@ -25889,8 +26503,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>食物提醒</target>
       </trans-unit>
       <trans-unit id="FrameOptimizationDescription" xml:space="preserve">
-        <source>根据显卡自动适配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 与 Intel XeSS 超分辨率、原生抗锯齿及超采样，支持 DLSS / FSR 帧生成、可选 DLSS 5 神经渲染、画面锐化、低延迟优化与智能帧率上限。</source>
-        <target>根據顯卡自動適配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 與 Intel XeSS 超分辨率、原生抗鋸齒及超采樣，支持 DLSS / FSR 幀生成、可選 DLSS 5 神經渲染、畫面銳化、低延遲優化與智能幀率上限。</target>
+        <source>根据显卡自动适配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 与 Intel XeSS 超分辨率、原生抗锯齿及超采样，支持 DLSS / FSR 帧生成、可选 DLSS 5 神经渲染、画面锐化与低延迟优化。</source>
+        <target>根據顯卡自動適配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 與 Intel XeSS 超分辨率、原生抗鋸齒及超采樣，支持 DLSS / FSR 幀生成、可選 DLSS 5 神經渲染、畫面銳化與低延遲優化。</target>
       </trans-unit>
       <trans-unit id="FrameOptimizationTitle" xml:space="preserve">
         <source>画面与帧率优化</source>
@@ -26766,6 +27380,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>前往补齐依赖</source>
         <target>前往補齊依賴</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.FromFreeCompanyChest" xml:space="preserve">
+        <source>部队箱库存</source>
+        <target>部隊箱庫存</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Planner.FromRetainer" xml:space="preserve">
         <source>雇员库存</source>
         <target>雇員庫存</target>
@@ -26890,9 +27508,17 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>商人购买</source>
         <target>商人購買</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.NpcFallbackRunning" xml:space="preserve">
+        <source>NPC 购买异常，已自动转本服市场板：{0}</source>
+        <target>NPC 購買異常，已自動轉本服市場板：{0}</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Planner.NpcFallbackToMarket" xml:space="preserve">
         <source>虚空NPC商店未开启，改由市场板采购</source>
         <target>虛空NPC商店未開啟，改由市場板采購</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.NpcFallbackToSelf" xml:space="preserve">
+        <source>无可用已解锁商人，已自动改为自采/自搓</source>
+        <target>無可用已解鎖商人，已自動改為自采/自搓</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.OpenSetup" xml:space="preserve">
         <source>依赖自配</source>
@@ -27110,6 +27736,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>已继续执行</source>
         <target>已繼續執行</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.RetrievingFreeCompanyChest" xml:space="preserve">
+        <source>正在从部队箱取出 {0} ×{1}...</source>
+        <target>正在從部隊箱取出 {0} ×{1}...</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Planner.RetrievingRetainer" xml:space="preserve">
         <source>正在从雇员取出 {0} ×{1}...</source>
         <target>正在從雇員取出 {0} ×{1}...</target>
@@ -27149,6 +27779,34 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemAtlas.Planner.Settings.PurchaseSection" xml:space="preserve">
         <source>采购与风控</source>
         <target>采購與風控</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Settings.RetrievalSection" xml:space="preserve">
+        <source>仓库补货来源</source>
+        <target>倉庫補貨來源</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Settings.RetrieveFreeCompanyChest" xml:space="preserve">
+        <source>部队箱</source>
+        <target>部隊箱</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Settings.RetrieveFreeCompanyChestHelp" xml:space="preserve">
+        <source>允许工坊补货与联动功能从部队箱取出已有材料；部队箱为公共仓库，默认关闭。</source>
+        <target>允許工坊補貨與聯動功能從部隊箱取出已有材料；部隊箱為公共倉庫，默認關閉。</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Settings.RetrieveRetainer" xml:space="preserve">
+        <source>雇员仓库</source>
+        <target>雇員倉庫</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Settings.RetrieveRetainerHelp" xml:space="preserve">
+        <source>允许工坊补货与联动功能优先从雇员仓库取出已有材料，减少重复购买。</source>
+        <target>允許工坊補貨與聯動功能優先從雇員倉庫取出已有材料，減少重復購買。</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Settings.RetrieveSaddlebag" xml:space="preserve">
+        <source>陆行鸟鞍囊</source>
+        <target>陸行鳥鞍囊</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Settings.RetrieveSaddlebagHelp" xml:space="preserve">
+        <source>允许工坊补货与联动功能优先从陆行鸟鞍囊取出已有材料。</source>
+        <target>允許工坊補貨與聯動功能優先從陸行鳥鞍囊取出已有材料。</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.Settings.StagingHelp" xml:space="preserve">
         <source>启用后，执行制作前先自动前往所选旅馆、房屋、公寓或标记地点；已在目标地点时直接开始制作。</source>
@@ -27458,6 +28116,26 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>虚空NPC商店</source>
         <target>虛空NPC商店</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.PresetPicker.CreateAndAdd" xml:space="preserve">
+        <source>+ 新建</source>
+        <target>+ 新建</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.PresetPicker.EntryFormat" xml:space="preserve">
+        <source>{0}（{1} 项）</source>
+        <target>{0}（{1} 項）</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.PresetPicker.Hint" xml:space="preserve">
+        <source>本次选中后，后续添加将自动写入该预设。</source>
+        <target>本次選中后，后續添加將自動寫入該預設。</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.PresetPicker.NewNameHint" xml:space="preserve">
+        <source>新预设名称（可留空）</source>
+        <target>新預設名稱（可留空）</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.PresetPicker.Title" xml:space="preserve">
+        <source>选择目标预设</source>
+        <target>選擇目標預設</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Queue.AddCraft" xml:space="preserve">
         <source>+ 制作</source>
         <target>+ 制作</target>
@@ -27743,8 +28421,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>刺魚</target>
       </trans-unit>
       <trans-unit id="ItemAtlasDescription" xml:space="preserve">
-        <source>控制“物品百科”页签（物品检索、持仓查询，以及制作、采集、钓鱼与刺鱼自动队列）、物品信息右键菜单，以及物品悬浮窗中的持有数量、存放位置、版本号与制作修理信息。</source>
-        <target>控制“物品百科”頁簽（物品檢索、持倉查詢，以及制作、采集、釣魚與刺魚自動隊列）、物品信息右鍵菜單，以及物品懸浮窗中的持有數量、存放位置、版本號與制作修理信息。</target>
+        <source>检索全物品来源、配方、持仓与收录，可一键加入工坊自动制作、采集、钓鱼与刺鱼，并提供右键详情及悬浮窗持仓、版本号显示。</source>
+        <target>檢索全物品來源、配方、持倉與收錄，可一鍵加入工坊自動制作、采集、釣魚與刺魚，并提供右鍵詳情及懸浮窗持倉、版本號顯示。</target>
       </trans-unit>
       <trans-unit id="ItemAtlasTitle" xml:space="preserve">
         <source>物品百科</source>
@@ -28571,8 +29249,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>物品監控</target>
       </trans-unit>
       <trans-unit id="ItemPreviewDescription" xml:space="preserve">
-        <source>补充物品悬浮窗信息，在物品详情窗口旁显示预览图，并在选中目标的头顶箭头旁预览外观与动作信息。</source>
-        <target>補充物品懸浮窗信息，在物品詳情窗口旁顯示預覽圖，并在選中目標的頭頂箭頭旁預覽外觀與動作信息。</target>
+        <source>在物品详情窗口旁显示预览图，提供试穿与预览功能，并在选中目标的头顶箭头旁预览外观与动作信息。</source>
+        <target>在物品詳情窗口旁顯示預覽圖，提供試穿與預覽功能，并在選中目標的頭頂箭頭旁預覽外觀與動作信息。</target>
       </trans-unit>
       <trans-unit id="ItemPreviewTitle" xml:space="preserve">
         <source>物品预览</source>
@@ -29042,6 +29720,18 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>取消收藏</source>
         <target>取消收藏</target>
       </trans-unit>
+      <trans-unit id="ItemSource.ShopName.CommendationCrystal" xml:space="preserve">
+        <source>交易荣誉水晶</source>
+        <target>交易榮譽水晶</target>
+      </trans-unit>
+      <trans-unit id="ItemSource.ShopName.SeasonalExchange" xml:space="preserve">
+        <source>交换季节活动报酬</source>
+        <target>交換季節活動報酬</target>
+      </trans-unit>
+      <trans-unit id="ItemSource.ShopName.SeasonalPurchase" xml:space="preserve">
+        <source>购买季节活动报酬</source>
+        <target>購買季節活動報酬</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.Availability.Purchasable" xml:space="preserve">
         <source>[商城]</source>
         <target>[商城]</target>
@@ -29082,6 +29772,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>经验：</source>
         <target>經驗：</target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.CollectableReward.ExperienceShort" xml:space="preserve">
+        <source>经验</source>
+        <target>經驗</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.CollectableReward.Header" xml:space="preserve">
         <source>收藏品交付奖励：</source>
         <target>收藏品交付獎勵：</target>
@@ -29097,6 +29791,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemTooltip.CollectableReward.Scrip" xml:space="preserve">
         <source>票据：</source>
         <target>票據：</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.CollectableReward.ScripShort" xml:space="preserve">
+        <source>票据</source>
+        <target>票據</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.Collectible.MoreFooter" xml:space="preserve">
         <source>另有 {0} 个可收录收藏</source>
@@ -29186,6 +29884,18 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>（套装已存）</source>
         <target>（套裝已存）</target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.Label.Desynthesis" xml:space="preserve">
+        <source>分解</source>
+        <target>分解</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Label.Exchange" xml:space="preserve">
+        <source>兑换</source>
+        <target>兌換</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Label.Source" xml:space="preserve">
+        <source>来源</source>
+        <target>來源</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.LocationOwner" xml:space="preserve">
         <source>{0}（{1}）</source>
         <target>{0}（{1}）</target>
@@ -29193,6 +29903,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemTooltip.Locations" xml:space="preserve">
         <source>位置:</source>
         <target>位置:</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Locations.TotalPrefix" xml:space="preserve">
+        <source>共 </source>
+        <target>共 </target>
       </trans-unit>
       <trans-unit id="ItemTooltip.Market.Age.Ago" xml:space="preserve">
         <source>{0}前</source>
@@ -29206,6 +29920,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>  平均售价: </source>
         <target>  平均售價: </target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.Market.AvgShort" xml:space="preserve">
+        <source>平均售价</source>
+        <target>平均售價</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.Market.DailySaleVelocity" xml:space="preserve">
         <source>  每日销量: </source>
         <target>  每日銷量: </target>
@@ -29214,6 +29932,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>  最近购买: </source>
         <target>  最近購買: </target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.Market.MinShort" xml:space="preserve">
+        <source>最低价格</source>
+        <target>最低價格</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.Market.MinimumPrefix" xml:space="preserve">
         <source>  最低价格: </source>
         <target>  最低價格: </target>
@@ -29221,6 +29943,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemTooltip.Market.PriceHeader" xml:space="preserve">
         <source>市场价格</source>
         <target>市場價格</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.RecentShort" xml:space="preserve">
+        <source>最近购买</source>
+        <target>最近購買</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.Market.Region.China" xml:space="preserve">
         <source>国服</source>
@@ -29253,6 +29979,46 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemTooltip.Market.Region.Taiwan" xml:space="preserve">
         <source>台服</source>
         <target>臺服</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.RegionAvgShort" xml:space="preserve">
+        <source>全服均价</source>
+        <target>全服均價</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.RegionMinShort" xml:space="preserve">
+        <source>全服低价</source>
+        <target>全服低價</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.RegionRecentShort" xml:space="preserve">
+        <source>全服购买</source>
+        <target>全服購買</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.RegionVelShort" xml:space="preserve">
+        <source>全服销量</source>
+        <target>全服銷量</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.VelShort" xml:space="preserve">
+        <source>每日销量</source>
+        <target>每日銷量</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.WorldAvgShort" xml:space="preserve">
+        <source>本服均价</source>
+        <target>本服均價</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.WorldMinShort" xml:space="preserve">
+        <source>本服低价</source>
+        <target>本服低價</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.WorldRecentShort" xml:space="preserve">
+        <source>本服购买</source>
+        <target>本服購買</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.WorldShort" xml:space="preserve">
+        <source>本服</source>
+        <target>本服</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.WorldVelShort" xml:space="preserve">
+        <source>本服销量</source>
+        <target>本服銷量</target>
       </trans-unit>
       <trans-unit id="ItemTooltip.MarketLoading" xml:space="preserve">
         <source> 正在加载市场信息..</source>
@@ -29290,6 +30056,82 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>{0}：{1}</source>
         <target>{0}：{1}</target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.Section.BlindBox" xml:space="preserve">
+        <source>盲盒收录</source>
+        <target>盲盒收錄</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.CollectableReward" xml:space="preserve">
+        <source>收藏品奖励</source>
+        <target>收藏品獎勵</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.CraftableCollectible" xml:space="preserve">
+        <source>可制收藏</source>
+        <target>可制收藏</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.DesynthOutput" xml:space="preserve">
+        <source>分解产出</source>
+        <target>分解產出</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.Desynthesis" xml:space="preserve">
+        <source>分解与筹备</source>
+        <target>分解與籌備</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.ExchangeCollectible" xml:space="preserve">
+        <source>可兑收藏</source>
+        <target>可兌收藏</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.ExchangeUsage" xml:space="preserve">
+        <source>用于兑换</source>
+        <target>用于兌換</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.FadedRoll" xml:space="preserve">
+        <source>可制乐谱</source>
+        <target>可制樂譜</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.GCSeals" xml:space="preserve">
+        <source>军票筹备</source>
+        <target>軍票籌備</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.ItemBox" xml:space="preserve">
+        <source>箱内物品</source>
+        <target>箱內物品</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.ItemSet" xml:space="preserve">
+        <source>套装内容</source>
+        <target>套裝內容</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.Locations" xml:space="preserve">
+        <source>持有位置</source>
+        <target>持有位置</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.Market" xml:space="preserve">
+        <source>市场行情</source>
+        <target>市場行情</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.MoreOnly" xml:space="preserve">
+        <source>+{0} 项</source>
+        <target>+{0} 項</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.MoreWithKey" xml:space="preserve">
+        <source>+{0} 项 · {1} 展开</source>
+        <target>+{0} 項 · {1} 展開</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.ReductionOutput" xml:space="preserve">
+        <source>精选产出</source>
+        <target>精選產出</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.Sources" xml:space="preserve">
+        <source>获取途径</source>
+        <target>獲取途徑</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.SourcesAndUsages" xml:space="preserve">
+        <source>来源与用途</source>
+        <target>來源與用途</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.TaskUsages" xml:space="preserve">
+        <source>任务用途</source>
+        <target>任務用途</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.ShopCost" xml:space="preserve">
         <source>商店获取：{0} x{1}</source>
         <target>商店獲取：{0} x{1}</target>
@@ -29322,6 +30164,10 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>（持有 {0}）</source>
         <target>（持有 {0}）</target>
       </trans-unit>
+      <trans-unit id="ItemTooltip.Source.OwnedInline" xml:space="preserve">
+        <source>持有 {0}</source>
+        <target>持有 {0}</target>
+      </trans-unit>
       <trans-unit id="ItemTooltip.Source.RetainerVenture" xml:space="preserve">
         <source>雇员探险 Lv.{0}</source>
         <target>雇員探險 Lv.{0}</target>
@@ -29341,6 +30187,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="ItemTooltip.TimedWindow.StartsInMinutes" xml:space="preserve">
         <source>[{0}分后]</source>
         <target>[{0}分后]</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltipEnhancementDescription" xml:space="preserve">
+        <source>补充物品悬浮窗中的期望计算、收藏品奖励、获取途径、任务用途、兑换分解、军票筹备与收录追踪，并在背包、雇员及制作笔记中显示收录角标。</source>
+        <target>補充物品懸浮窗中的期望計算、收藏品獎勵、獲取途徑、任務用途、兌換分解、軍票籌備與收錄追蹤，并在背包、雇員及制作筆記中顯示收錄角標。</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltipEnhancementTitle" xml:space="preserve">
+        <source>物品悬浮窗增强</source>
+        <target>物品懸浮窗增強</target>
       </trans-unit>
       <trans-unit id="ItemTooltipRemarkDescription" xml:space="preserve">
         <source>给物品悬浮窗添加一行自定义备注，支持右键物品快速编辑和统一备注颜色。</source>
@@ -31448,6 +32302,174 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>正在校验更新…</source>
         <target>正在校驗更新…</target>
       </trans-unit>
+      <trans-unit id="Procurement.Badge.AvoidedBeast" xml:space="preserve">
+        <source>已避蛮族</source>
+        <target>已避蠻族</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Badge.Memory" xml:space="preserve">
+        <source>记忆</source>
+        <target>記憶</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Badge.Memory.Help" xml:space="preserve">
+        <source>沿用上次手动选择的来源；点击可清除此物品记忆并恢复当前策略自动分配。</source>
+        <target>沿用上次手動選擇的來源；點擊可清除此物品記憶并恢復當前策略自動分配。</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Badge.SavedVsNpc" xml:space="preserve">
+        <source>比商店省 {0}</source>
+        <target>比商店省 {0}</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Batch.Count" xml:space="preserve">
+        <source>{0} 批</source>
+        <target>{0} 批</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Batch.Number" xml:space="preserve">
+        <source>第{0}批</source>
+        <target>第{0}批</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Batch.ReadyFooter" xml:space="preserve">
+        <source>全自动滚批就绪 · {0} 项 · 预计 {1} 批连续执行</source>
+        <target>全自動滾批就緒 · {0} 項 · 預計 {1} 批連續執行</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Batch.RunningFooter" xml:space="preserve">
+        <source>全自动滚批中 · 第 {0}/{1} 批 · 清格后自动续跑</source>
+        <target>全自動滾批中 · 第 {0}/{1} 批 · 清格后自動續跑</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Cost.LogTooltip" xml:space="preserve">
+        <source>NPC 商店估算：{0}（共合并 {2} 张地图）
+市场板估算：{1}（未询价 {3} 项）</source>
+        <target>NPC 商店估算：{0}（共合并 {2} 張地圖）
+市場板估算：{1}（未詢價 {3} 項）</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Cost.MarketSub" xml:space="preserve">
+        <source>市场板 {0}</source>
+        <target>市場板 {0}</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Cost.MarketSubUnquoted" xml:space="preserve">
+        <source>市场板 {0} (+{1}待询)</source>
+        <target>市場板 {0} (+{1}待詢)</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Cost.NpcSub" xml:space="preserve">
+        <source>商店 {0}</source>
+        <target>商店 {0}</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Cost.Tooltip" xml:space="preserve">
+        <source>NPC 商店（精确单价）：{0}
+市场板（Universalis 参考价，受整组挂单波动影响）：{1}</source>
+        <target>NPC 商店（精確單價）：{0}
+市場板（Universalis 參考價，受整組掛單波動影響）：{1}</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.Balanced" xml:space="preserve">
+        <source>省心性价比</source>
+        <target>省心性價比</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.Balanced.Help" xml:space="preserve">
+        <source>自动比价 NPC 与市场板；仅当跨服相对本服/商店省幅达到阈值时才跨服。</source>
+        <target>自動比價 NPC 與市場板；僅當跨服相對本服/商店省幅達到閾值時才跨服。</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.MinCost" xml:space="preserve">
+        <source>花费最少金额</source>
+        <target>花費最少金額</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.MinCost.Help" xml:space="preserve">
+        <source>可自采原料优先零花费自采，其余采购项在无锁 NPC、本服与跨服市场板中取最低价。</source>
+        <target>可自采原料優先零花費自采，其余采購項在無鎖 NPC、本服與跨服市場板中取最低價。</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.MinTime" xml:space="preserve">
+        <source>花费最少时间</source>
+        <target>花費最少時間</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.MinTime.Help" xml:space="preserve">
+        <source>不跨服、不慢采，在本服市场板与已解锁的无任务 NPC 商店中择优采购。</source>
+        <target>不跨服、不慢采，在本服市場板與已解鎖的無任務 NPC 商店中擇優采購。</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.SelfGather" xml:space="preserve">
+        <source>全自采自给</source>
+        <target>全自采自給</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.SelfGather.Help" xml:space="preserve">
+        <source>能自采或自搓的材料全部自给，仅无法自产的材料按最低价采购。</source>
+        <target>能自采或自搓的材料全部自給，僅無法自產的材料按最低價采購。</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Kpi.Market" xml:space="preserve">
+        <source>市场板估算</source>
+        <target>市場板估算</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Kpi.Npc" xml:space="preserve">
+        <source>商店估算</source>
+        <target>商店估算</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Kpi.RollingBatches" xml:space="preserve">
+        <source>自动滚批</source>
+        <target>自動滾批</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Memory.Count" xml:space="preserve">
+        <source>记忆 {0} 项</source>
+        <target>記憶 {0} 項</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Memory.Count.Help" xml:space="preserve">
+        <source>已记住的物品来源在工坊清单与自动笔记补全之间实时互通；切换策略时保留已有记忆。</source>
+        <target>已記住的物品來源在工坊清單與自動筆記補全之間實時互通；切換策略時保留已有記憶。</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Memory.ReapplyAll" xml:space="preserve">
+        <source>全部重算</source>
+        <target>全部重算</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Memory.ReapplyAll.Help" xml:space="preserve">
+        <source>清空全部物品来源记忆，并按当前采购策略重新分配所有材料来源。</source>
+        <target>清空全部物品來源記憶，并按當前采購策略重新分配所有材料來源。</target>
+      </trans-unit>
+      <trans-unit id="Procurement.NPC.AchievementMissing" xml:space="preserve">
+        <source>需达成成就：{0}</source>
+        <target>需達成成就：{0}</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Route.CrossSeg" xml:space="preserve">
+        <source>跨服比价({0})</source>
+        <target>跨服比價({0})</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Route.Empty" xml:space="preserve">
+        <source>无需采购跑图</source>
+        <target>無需采購跑圖</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Route.LocalSeg" xml:space="preserve">
+        <source>本服扫货({0})</source>
+        <target>本服掃貨({0})</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Route.Prefix" xml:space="preserve">
+        <source>合并采购路线</source>
+        <target>合并采購路線</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Route.Toggle" xml:space="preserve">
+        <source>路线 ({0}图)</source>
+        <target>路線 ({0}圖)</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Settings.NpcFallback" xml:space="preserve">
+        <source>NPC 购买失败自动转本服市场板</source>
+        <target>NPC 購買失敗自動轉本服市場板</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Settings.NpcFallback.Help" xml:space="preserve">
+        <source>开启后，若 NPC 商店购买超时或失败且物品可交易，自动改由本服市场板补购继续执行，避免整体中止。</source>
+        <target>開啟后，若 NPC 商店購買超時或失敗且物品可交易，自動改由本服市場板補購繼續執行，避免整體中止。</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Settings.RememberChoices" xml:space="preserve">
+        <source>记忆物品手动来源</source>
+        <target>記憶物品手動來源</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Settings.RememberChoices.Help" xml:space="preserve">
+        <source>开启后，手动为某物品切换来源（含自采/自搓）时自动记住，工坊清单与自动笔记补全下次遇到同一物品直接沿用。</source>
+        <target>開啟后，手動為某物品切換來源（含自采/自搓）時自動記住，工坊清單與自動筆記補全下次遇到同一物品直接沿用。</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Strategy.Label" xml:space="preserve">
+        <source>采购策略</source>
+        <target>采購策略</target>
+      </trans-unit>
+      <trans-unit id="Procurement.SubTab.Materials" xml:space="preserve">
+        <source>材料来源 ({0})</source>
+        <target>材料來源 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Unit.Each" xml:space="preserve">
+        <source>个</source>
+        <target>個</target>
+      </trans-unit>
       <trans-unit id="QuickPanelAdjustmentsDescription" xml:space="preserve">
         <source>自定义快捷面板的边框、背景、空槽与按钮位置，支持空白背景鼠标穿透及进入战斗自动关闭。</source>
         <target>自定義快捷面板的邊框、背景、空槽與按鈕位置，支持空白背景鼠標穿透及進入戰斗自動關閉。</target>
@@ -32380,6 +33402,18 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>详细</source>
         <target>詳細</target>
       </trans-unit>
+      <trans-unit id="Settings.Tooltip.Section.DescriptionAndCollection" xml:space="preserve">
+        <source>说明与收录追踪：</source>
+        <target>說明與收錄追蹤：</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.Section.HeaderAndNative" xml:space="preserve">
+        <source>基础：</source>
+        <target>基礎：</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.Section.SourcesAndUsages" xml:space="preserve">
+        <source>来源与用途：</source>
+        <target>來源與用途：</target>
+      </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowAvailabilityTag" xml:space="preserve">
         <source>绝版/商城标签</source>
         <target>絕版/商城標簽</target>
@@ -32401,12 +33435,20 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>食物/藥品期望計算</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowExchangeAndOutputSummary" xml:space="preserve">
-        <source>兑换与拆解产出摘要</source>
-        <target>兌換與拆解產出摘要</target>
+        <source>兑换与分解产出摘要</source>
+        <target>兌換與分解產出摘要</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowExchangeAndOutputSummary.Help" xml:space="preserve">
         <source>在悬浮窗补充非收藏兑换用途及精选/分解的核心产出（自动过滤基础碎晶），按住 Alt 可展开更多。</source>
         <target>在懸浮窗補充非收藏兌換用途及精選/分解的核心產出（自動過濾基礎碎晶），按住 Alt 可展開更多。</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowExchangeUsage" xml:space="preserve">
+        <source>用于兑换</source>
+        <target>用于兌換</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowExchangeUsage.Help" xml:space="preserve">
+        <source>在悬浮窗补充该物品可兑换的非收藏目标物品。</source>
+        <target>在懸浮窗補充該物品可兌換的非收藏目標物品。</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowFadedOrchestrionProgress" xml:space="preserve">
         <source>可制作的陈旧乐谱</source>
@@ -32436,6 +33478,14 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>魔晶石总属性</source>
         <target>魔晶石總屬性</target>
       </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowOutputSummary" xml:space="preserve">
+        <source>分解/精选产出</source>
+        <target>分解/精選產出</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowOutputSummary.Help" xml:space="preserve">
+        <source>在悬浮窗补充分解或精选的核心产出物品（自动过滤基础碎晶）。</source>
+        <target>在懸浮窗補充分解或精選的核心產出物品（自動過濾基礎碎晶）。</target>
+      </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowOwnedCount" xml:space="preserve">
         <source>持有数量</source>
         <target>持有數量</target>
@@ -32460,6 +33510,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <source>在物品悬浮提示中显示该物品是否为理符、军队筹备、职业/支线任务、老主顾、伊修加德重建、收藏品或部队合建所需的提交物品，默认自动折叠已完成的一次性任务。</source>
         <target>在物品懸浮提示中顯示該物品是否為理符、軍隊籌備、職業/支線任務、老主顧、伊修加德重建、收藏品或部隊合建所需的提交物品，默認自動折疊已完成的一次性任務。</target>
       </trans-unit>
+      <trans-unit id="Settings.Tooltip.Sources.Filter" xml:space="preserve">
+        <source>获取途径分类筛选（已选 {0}/{1}）</source>
+        <target>獲取途徑分類篩選（已選 {0}/{1}）</target>
+      </trans-unit>
       <trans-unit id="Settings.Tooltip.Sources.Help" xml:space="preserve">
         <source>在物品悬浮提示中按分类显示该物品的商店、副本、制作、采集、任务及各类玩法获取途径，可逐类独立开关。</source>
         <target>在物品懸浮提示中按分類顯示該物品的商店、副本、制作、采集、任務及各類玩法獲取途徑，可逐類獨立開關。</target>
@@ -32471,6 +33525,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="Settings.Tooltip.Supplement.Title" xml:space="preserve">
         <source>悬浮窗补充：</source>
         <target>懸浮窗補充：</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.TaskUsages.Filter" xml:space="preserve">
+        <source>任务用途分类筛选（已选 {0}/{1}）</source>
+        <target>任務用途分類篩選（已選 {0}/{1}）</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.TaskUsages.Title" xml:space="preserve">
         <source>任务用途：</source>

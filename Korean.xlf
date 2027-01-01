@@ -4074,6 +4074,158 @@ Ctrl + 왼쪽 클릭: 전체 선택 전환; Ctrl + 오른쪽 클릭: 나머지 �
         <source>未识别</source>
         <target>알 수 없음</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.AllJobs" xml:space="preserve">
+        <source>全部</source>
+        <target>전체</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.OnlyCraftable" xml:space="preserve">
+        <source>仅看有材料</source>
+        <target>제작 가능만</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.SearchRecipe" xml:space="preserve">
+        <source>搜索配方或职业</source>
+        <target>레시피 또는 직업 검색</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.SelectRecipeHint" xml:space="preserve">
+        <source>请从左侧选择生产方案，选中后自动切换对应职业套装。</source>
+        <target>왼쪽에서 레시피를 선택하면 해당 제작 직업으로 자동 전환됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.CraftableShort" xml:space="preserve">
+        <source>可做 {0}</source>
+        <target>{0}회</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.LevelBadge" xml:space="preserve">
+        <source>{0} 级</source>
+        <target>Lv.{0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.KupoBadge" xml:space="preserve">
+        <source>好运章</source>
+        <target>쿠뽀</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ScripRewardShort" xml:space="preserve">
+        <source>+{0} 票</source>
+        <target>+{0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.MaterialsTitle" xml:space="preserve">
+        <source>配方材料与库存</source>
+        <target>제작법 재료 및 재고</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.PushWorkshop" xml:space="preserve">
+        <source>推送工坊</source>
+        <target>공방 전송</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.PushWorkshopHelp" xml:space="preserve">
+        <source>将当前配方缺少的材料新建为独立工坊预设，不覆盖已有预设。</source>
+        <target>부족한 재료로 새 공방 프리셋을 생성하며 기존 프리셋을 덮어쓰지 않습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.PushWorkshopDone" xml:space="preserve">
+        <source>已新建工坊预设并推送 {0} 种缺失材料</source>
+        <target>새 공방 프리셋을 만들고 부족 재료 {0}종을 전송했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RetrieveStorage" xml:space="preserve">
+        <source>仓库取货</source>
+        <target>창고 꺼내기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RetrieveStorageHelp" xml:space="preserve">
+        <source>按工坊设置的补货来源取出当前配方可用材料，避免重复购买。</source>
+        <target>공방의 창고 보충 설정에 따라 보유 재료를 꺼내 중복 구매를 방지합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RetrieveStorageUnavailable" xml:space="preserve">
+        <source>请先在树树妙妙屋中启用「自动存取」模块以支持直接取货。</source>
+        <target>직접 꺼내려면 먼저「자동 보관」모듈을 활성화하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RetrieveStorageStarted" xml:space="preserve">
+        <source>已请求从仓库取出 {0} 种材料</source>
+        <target>창고에서 재료 {0}종 꺼내기를 요청했습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.WorkshopPresetName" xml:space="preserve">
+        <source>伊修加德 - {0}</source>
+        <target>이슈가르드 - {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ColMaterial" xml:space="preserve">
+        <source>材料</source>
+        <target>재료</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ColStockNeed" xml:space="preserve">
+        <source>持有 / 单个</source>
+        <target>보유 / 1개</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ColBatches" xml:space="preserve">
+        <source>可制作数</source>
+        <target>제작 가능</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.SolverChance" xml:space="preserve">
+        <source>最高档把握 {0}%</source>
+        <target>최고 등급 {0}%</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.TelemetryTitle" xml:space="preserve">
+        <source>票据与本轮产出</source>
+        <target>진흥권 및 실적</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.SafeCapBadge" xml:space="preserve">
+        <source>防溢出线 {0}</source>
+        <target>초과 방지선 {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ScripLabel" xml:space="preserve">
+        <source>天穹街振兴票</source>
+        <target>창천거리 진흥권</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ScripProjected" xml:space="preserve">
+        <source>{0} / 10000（预计 {1}）</source>
+        <target>{0} / 10000 (예상 {1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.KupoLabel" xml:space="preserve">
+        <source>库啵好运票（满 10 票与末轮自动刮奖）</source>
+        <target>쿠뽀 복권 교환권 (10장/마지막 회차 자동)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RewardTiersLabel" xml:space="preserve">
+        <source>收藏价值与振兴票回报</source>
+        <target>소장 가치 및 진흥권 보상</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RewardTierBase" xml:space="preserve">
+        <source>一档 {0}+</source>
+        <target>1단계 {0}+</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RewardTierMid" xml:space="preserve">
+        <source>二档 {0}+</source>
+        <target>2단계 {0}+</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.RewardTierHigh" xml:space="preserve">
+        <source>最高 {0}+</source>
+        <target>최고 {0}+</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.PendingTurnIn" xml:space="preserve">
+        <source>背包待交纳 {0} 件（+{1} 票）</source>
+        <target>납품 대기 {0}개 (+{1} 진흥권)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.KpiCrafted" xml:space="preserve">
+        <source>本轮制作</source>
+        <target>제작 수</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.KpiScripsEarned" xml:space="preserve">
+        <source>本轮获票</source>
+        <target>획득 진흥권</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.KpiBagSlots" xml:space="preserve">
+        <source>背包空位</source>
+        <target>가방 여유</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ScripPolicyTitle" xml:space="preserve">
+        <source>满票自动处理</source>
+        <target>진흥권 상한 처리</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.ScripPolicyAutoHint" xml:space="preserve">
+        <source>到达安全线自动交纳并按余额买满</source>
+        <target>상한선 도달 시 자동 납품 및 잔액 최대 교환</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.FallbackPurchaseItem" xml:space="preserve">
+        <source>唯一/满仓回退</source>
+        <target>예비 교환품</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoIshgardRestoration.UI.FallbackNone" xml:space="preserve">
+        <source>不设置回退商品</source>
+        <target>설정 안 함</target>
+      </trans-unit>
       <trans-unit id="Feature.AutoIshgardRestoration.WaitingForArtisanStop" xml:space="preserve">
         <source>{0}；等待自动制作停止</source>
         <target>{0}; 자동 제작 중지 대기 중</target>
@@ -11307,6 +11459,10 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
         <source>隐藏按键：</source>
         <target>숨기기 키:</target>
       </trans-unit>
+      <trans-unit id="Feature.MoreMinimapInformation.IconScale" xml:space="preserve">
+        <source>图标缩放</source>
+        <target>아이콘 크기</target>
+      </trans-unit>
       <trans-unit id="Feature.MoreMinimapInformation.Players" xml:space="preserve">
         <source>玩家</source>
         <target>플레이어</target>
@@ -11314,6 +11470,10 @@ Mount(탈것), Retainer(집사) 등을 포함합니다.</target>
       <trans-unit id="Feature.MoreMinimapInformation.Players.Help" xml:space="preserve">
         <source>灰色图标是玩家。</source>
         <target>회색 아이콘은 플레이어입니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.MoreMinimapInformation.PlayersOpacity" xml:space="preserve">
+        <source>玩家不透明度</source>
+        <target>플레이어 불투명도</target>
       </trans-unit>
       <trans-unit id="Feature.MoreMinimapInformation.TreasureChests" xml:space="preserve">
         <source>宝箱</source>
@@ -17012,12 +17172,20 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>아이템 관리</target>
       </trans-unit>
       <trans-unit id="ItemPreviewDescription" xml:space="preserve">
-        <source>补充物品悬浮窗信息，在物品详情窗口旁显示预览图，并在选中目标的头顶箭头旁预览外观与动作信息。</source>
-        <target>아이템 도움말 정보를 보완하고 상세 창 옆에 미리보기 이미지를 표시하며, 선택한 대상 머리 위 화살표 옆에서 외형과 동작 정보를 미리 봅니다.</target>
+        <source>在物品详情窗口旁显示预览图，提供试穿与预览功能，并在选中目标的头顶箭头旁预览外观与动作信息。</source>
+        <target>아이템 상세 창 옆에 미리보기 이미지를 표시하고 시착 및 미리보기 기능을 제공하며, 선택한 대상 머리 위 화살표 옆에서 외형과 동작 정보를 미리 봅니다.</target>
       </trans-unit>
       <trans-unit id="ItemPreviewTitle" xml:space="preserve">
         <source>物品预览</source>
         <target>아이템 미리보기</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltipEnhancementDescription" xml:space="preserve">
+        <source>补充物品悬浮窗中的期望计算、收藏品奖励、获取途径、任务用途、兑换分解、军票筹备与收录追踪，并在背包、雇员及制作笔记中显示收录角标。</source>
+        <target>아이템 툴팁에 음식 효과 계산, 소장품 보상, 획득처, 임무 용도, 교환 및 분해 결과물, 군표 조달, 수집 추적을 추가하고 소지품·집사·제작 수첩에 수집 배지를 표시합니다.</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltipEnhancementTitle" xml:space="preserve">
+        <source>物品悬浮窗增强</source>
+        <target>아이템 툴팁 강화</target>
       </trans-unit>
       <trans-unit id="ItemPriceQueryDescription" xml:space="preserve">
         <source>控制物品百科与物品悬浮窗中的市场价格显示和报价请求。</source>
@@ -17028,8 +17196,8 @@ Ctrl+왼쪽 클릭: 플러그인 재시작; Ctrl+오른쪽 클릭: 실행/종료
         <target>아이템 가격 조회</target>
       </trans-unit>
       <trans-unit id="ItemAtlasDescription" xml:space="preserve">
-        <source>控制“物品百科”页签（物品检索、持仓查询，以及制作、采集、钓鱼与刺鱼自动队列）、物品信息右键菜单，以及物品悬浮窗中的持有数量、存放位置、版本号与制作修理信息。</source>
-        <target>"아이템 백과" 탭(아이템 검색, 보유 현황 조회, 제작·채집·낚시·작살낚시 자동 대기열), 아이템 정보 우클릭 메뉴, 그리고 아이템 툴팁의 보유 수량, 보관 위치, 패치 버전과 제작 및 수리 정보를 제어합니다.</target>
+        <source>检索全物品来源、配方、持仓与收录，可一键加入工坊自动制作、采集、钓鱼与刺鱼，并提供右键详情及悬浮窗持仓、版本号显示。</source>
+        <target>모든 아이템의 획득처, 레시피, 보유 현황 및 수집 정보를 검색하고 원클릭으로 공방에 추가해 제작·채집·낚시·작살낚시를 자동화하며, 우클릭 상세 보기와 툴팁의 보유 수량·패치 버전 표시를 제공합니다.</target>
       </trans-unit>
       <trans-unit id="ItemAtlasTitle" xml:space="preserve">
         <source>物品百科</source>
@@ -26546,8 +26714,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>화질 및 프레임 최적화</target>
       </trans-unit>
       <trans-unit id="FrameOptimizationDescription" xml:space="preserve">
-        <source>根据显卡自动适配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 与 Intel XeSS 超分辨率、原生抗锯齿及超采样，支持 DLSS / FSR 帧生成、可选 DLSS 5 神经渲染、画面锐化、低延迟优化与智能帧率上限。</source>
-        <target>사용 중인 GPU에 맞춰 NVIDIA DLSS, AMD FSR 3.1 / FSR 4, Intel XeSS 초해상도·네이티브 안티앨리어싱·슈퍼샘플링을 자동 적용하며, DLSS / FSR 프레임 생성, 선택적 DLSS 5 뉴럴 렌더링, 선명화, 저지연, 스마트 프레임 제한을 제공합니다.</target>
+        <source>根据显卡自动适配 NVIDIA DLSS、AMD FSR 3.1 / FSR 4 与 Intel XeSS 超分辨率、原生抗锯齿及超采样，支持 DLSS / FSR 帧生成、可选 DLSS 5 神经渲染、画面锐化与低延迟优化。</source>
+        <target>사용 중인 GPU에 맞춰 NVIDIA DLSS, AMD FSR 3.1 / FSR 4, Intel XeSS 초해상도·네이티브 안티앨리어싱·슈퍼샘플링을 자동 적용하며, DLSS / FSR 프레임 생성, 선택적 DLSS 5 뉴럴 렌더링, 선명화 및 저지연 최적화를 제공합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusHardware" xml:space="preserve">
         <source>当前显卡：{0} · {1}</source>
@@ -26622,8 +26790,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>프리셋</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.PresetSection.Help" xml:space="preserve">
-        <source>一键平衡画质与帧率，选“自定义方案”可手动细调；启用时自动接管游戏内画质与限帧设置，关闭自动还原。</source>
-        <target>화질과 프레임 균형을 프리셋으로 선택하거나 사용자 지정으로 세부 조정합니다. 게임 내 업스케일·프레임 제한을 자동 관리하고 끄면 복원합니다.</target>
+        <source>一键平衡画质与帧率，选“自定义方案”可手动细调；启用时自动接管游戏内超分辨率与相关画面设置，关闭自动还原。</source>
+        <target>화질과 프레임 균형을 프리셋으로 선택하거나 사용자 지정으로 세부 조정합니다. 게임 내 업스케일 및 관련 그래픽 설정을 자동 관리하고 끄면 복원합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.Preset.UltraQuality" xml:space="preserve">
         <source>极致画质（DLAA）</source>
@@ -26773,26 +26941,6 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>开启 + 增强</source>
         <target>켜기 + 부스트</target>
       </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.FrameCapAuto" xml:space="preserve">
-        <source>自动最高帧率</source>
-        <target>자동 최대 프레임</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.FrameCapSection" xml:space="preserve">
-        <source>帧率上限</source>
-        <target>프레임 상한</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.FrameCapAuto.Help" xml:space="preserve">
-        <source>按显示器刷新率与 VRR/G-Sync 自动定上限，开启帧生成时自动按倍率折算。</source>
-        <target>모니터 주사율과 G-Sync/VRR에 맞춰 최대 프레임을 자동 설정하며 프레임 생성 배율도 자동 반영합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.FrameCapManual" xml:space="preserve">
-        <source>最高帧率（FPS）</source>
-        <target>최대 프레임 속도 (FPS)</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.FrameCapManual.Help" xml:space="preserve">
-        <source>设定目标显示帧率（20–1000，0 为不限），开启帧生成时自动按倍率分配渲染上限。</source>
-        <target>목표 표시 FPS(20–1000, 0은 무제한)를 설정합니다. 프레임 생성 시 배율에 맞춰 렌더링 상한을 자동 분배합니다.</target>
-      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusFSRBackend" xml:space="preserve">
         <source>FSR 3.1</source>
         <target>FSR 3.1</target>
@@ -26869,10 +27017,6 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>通用低延迟限帧</source>
         <target>저지연 프레임 제한</target>
       </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.FrameCapAuto.FSR.Help" xml:space="preserve">
-        <source>按显示器刷新率与 FreeSync/VRR 自动定上限，开启帧生成时自动按倍率折算。</source>
-        <target>모니터 주사율과 FreeSync/VRR에 맞춰 최대 프레임을 자동 설정하며 프레임 생성 배율도 자동 반영합니다.</target>
-      </trans-unit>
       <trans-unit id="Feature.FrameOptimization.StatusNonIntelArc" xml:space="preserve">
         <source>未检测到 Intel 显卡：原生 D3D11 Intel XeSS 仅支持 Intel Arc 显卡，建议切换回当前显卡方案或 AMD FSR 3.1。</source>
         <target>Intel GPU가 감지되지 않았습니다. 네이티브 D3D11 Intel XeSS는 Intel Arc 그래픽 전용이므로 현재 GPU 방식 또는 AMD FSR 3.1로 전환해 주세요.</target>
@@ -26928,10 +27072,6 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.FrameOptimization.XeSSMode.Help" xml:space="preserve">
         <source>控制 XeSS 内部渲染比例：低于 100% 提帧、高于 100% 超采样提画质，100% 为原生抗锯齿。</source>
         <target>XeSS 내부 렌더링 비율을 설정합니다. 100% 미만은 프레임 향상, 100% 초과는 고화질, 100%는 네이티브 AA입니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.FrameOptimization.FrameCapAuto.XeSS.Help" xml:space="preserve">
-        <source>按显示器刷新率与 VRR 状态自动定上限，开启帧生成时自动按倍率折算。</source>
-        <target>모니터 주사율과 Adaptive-Sync/VRR에 맞춰 최대 프레임을 자동 설정하며 프레임 생성 배율도 자동 반영합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.XeSS.Download" xml:space="preserve">
         <source>下载运行库</source>
@@ -27266,8 +27406,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>프레임 생성 작동 중: {0} ({1}× · DX12 브리지 · UI 분리)</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.StatusSlow" xml:space="preserve">
-        <source>帧生成运行中（{0} · {1}× · DX12 桥接），当前场景渲染耗时偏高，建议调低最高帧率上限、帧生成倍率或画质档位。</source>
-        <target>프레임 생성 작동 중({0} · {1}× · DX12 브리지), 현재 장면 렌더링 부하가 높습니다. 최대 프레임 제한, 배율 또는 화질 프리셋을 낮춰 보세요.</target>
+        <source>帧生成运行中（{0} · {1}× · DX12 桥接），当前场景渲染耗时偏高，建议调低前台帧率限制、帧生成倍率或画质档位。</source>
+        <target>프레임 생성 작동 중({0} · {1}× · DX12 브리지), 현재 장면 렌더링 부하가 높습니다. 포그라운드 FPS 제한, 배율 또는 화질 프리셋을 낮춰 보세요.</target>
       </trans-unit>
       <trans-unit id="Feature.FrameOptimization.FrameGen.StatusError" xml:space="preserve">
         <source>帧生成异常（关闭重开可重试）：{0}</source>
@@ -27716,8 +27856,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>포그라운드 FPS 제한</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS.Help" xml:space="preserve">
-        <source>限制前台最高帧率；拉至最左或最右时不限帧。</source>
-        <target>포그라운드 최대 FPS를 제한합니다. 맨 왼쪽이나 맨 오른쪽으로 두면 제한하지 않습니다.</target>
+        <source>统一限制前台最高帧率；拉至最左或最右时不限帧，开启帧生成时自动按倍率折算原生帧率。</source>
+        <target>포그라운드 최대 FPS를 일괄 제한합니다. 맨 왼쪽이나 맨 오른쪽으로 두면 제한하지 않으며, 프레임 생성 사용 시 배율에 맞춰 네이티브 FPS를 자동 환산합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.BackgroundPowerSaver.ForegroundTargetFPS.UnlimitedLeft" xml:space="preserve">
         <source>不限制</source>
@@ -30276,88 +30416,36 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>자동 낚시</target>
       </trans-unit>
       <trans-unit id="AutoFishDescription" xml:space="preserve">
-        <source>内置实时最优钓鱼引擎，支持自动选饵、按咬钩力度提钩、专一与多重提钩循环及钓位缓存，供工坊等功能调用。</source>
-        <target>자동 미끼 선택, 입질 강도별 챔질, 동일 어종 낚기 및 다중 챔질 연계, 낚시터 위치 캐시를 지원하는 내장 자동 낚시 모듈입니다.</target>
+        <source>自动选饵、按咬钩力度提钩并规划专一与多重提钩循环，支持钓鱼伴生面板控制、手动钓鱼辅助及工坊联动。</source>
+        <target>자동 미끼 선택, 입질 강도별 챔질과 최적 스킬 연계를 수행하며, 낚시 보조 패널·수동 낚시 지원·공방 연동을 제공합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.PanelTitle" xml:space="preserve">
+        <source>Omni 自动钓鱼</source>
+        <target>Omni 자동 낚시</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.ShowPanel" xml:space="preserve">
+        <source>钓鱼伴生面板</source>
+        <target>낚시 보조 패널</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.ShowPanel.Help" xml:space="preserve">
+        <source>钓鱼或自动钓鱼运行时显示伴生面板，查看当前钓场、目标鱼、咬钩状态并随时开关自动辅助。</source>
+        <target>낚시 또는 자동 낚시 실행 중에 보조 패널을 표시해 현재 낚시터·대상 어종·입질 상태를 확인하고 자동 보조를 켜고 끌 수 있습니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.UseCordials" xml:space="preserve">
-        <source>自动使用强心剂</source>
-        <target>강장제 자동 사용</target>
+        <source>自动用强心剂</source>
+        <target>강장제 사용</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.UseCordials.Help" xml:space="preserve">
         <source>采集力不足且强心剂冷却就绪时自动使用背包中的强心剂。</source>
         <target>GP가 부족하고 재사용 대기시간이 끝났을 때 소지품의 강장제를 자동으로 사용합니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseOptimalBuffs" xml:space="preserve">
-        <source>最优技能循环</source>
-        <target>최적 스킬 사이클</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseOptimalBuffs.Help" xml:space="preserve">
-        <source>按目标鱼与采集力自动组合专一垂钓、双重/三重提钩、拍击水面、撒饵与耐心。</source>
-        <target>대상 어종과 GP에 따라 동일 어종 낚기, 이중/삼중 챔질, 수면 치기, 밑밥 뿌리기, 인내를 자동으로 조합합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseEarlyRest" xml:space="preserve">
-        <source>超时提前平息</source>
-        <target>시간 초과 시 조기 휴식</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseEarlyRest.Help" xml:space="preserve">
-        <source>超过目标鱼咬钩时间窗口时自动使用平息重抛，减少空等杂鱼的时间。</source>
-        <target>대상 어종의 입질 시간대를 지나면 자동으로 휴식을 사용해 빠르게 다시 낚싯대를 던집니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseLureSkills" xml:space="preserve">
-        <source>自动使用诱饵技能</source>
-        <target>유인 스킬 자동 사용</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseLureSkills.Help" xml:space="preserve">
-        <source>目标鱼需要雄心之诱或谦逊之诱时自动施放对应诱饵技能。</source>
-        <target>대상 어종에 대물 유인 또는 소물 유인이 권장될 때 자동으로 사용합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.AutoConfirmCollectable" xml:space="preserve">
-        <source>自动确认收藏品弹窗</source>
-        <target>소장품 확인 창 자동 수락</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.AutoConfirmCollectable.Help" xml:space="preserve">
-        <source>钓起收藏品弹出确认窗口时自动点击确认，避免中断连续垂钓。</source>
-        <target>소장품 확인 창이 표시되면 자동으로 수락하여 낚시가 끊기지 않도록 합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseSwimbait" xml:space="preserve">
-        <source>自动使用游动饵</source>
-        <target>생미끼 자동 사용</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseSwimbait.Help" xml:space="preserve">
-        <source>自动选用已存入的匹配游动饵开钓，并在直感前置阶段以熟练渔技存鱼备用。</source>
-        <target>보관된 생미끼를 자동으로 선택하고 직감 준비 단계에서 숙련된 낚시 기술로 미끼를 보관합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.AutoResetAwareness" xml:space="preserve">
-        <source>自动消除钓场警戒</source>
-        <target>낚시터 경계 자동 해제</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.AutoResetAwareness.Help" xml:space="preserve">
-        <source>收到鱼群警惕提示后自动沿岸换位，必要时通过幻卡对局室进退重置警戒并原地续钓。</source>
-        <target>물고기 경계 메시지가 뜨면 해안 이동 또는 트리플 트라이어드 대전실 출입으로 경계를 초기화합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.WaitForWindow" xml:space="preserve">
-        <source>自动守候鱼王窗口</source>
-        <target>날씨/ET 출현 시간 자동 대기</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.WaitForWindow.Help" xml:space="preserve">
-        <source>目标鱼有天气或艾欧泽亚时间限制时自动等待开窗，临近开窗前提前完成拍水、存游动饵与前置鱼准备。</source>
-        <target>날씨나 에오르제아 시간 조건이 있는 물고기는 출현 전까지 대기하며, 직전에 수면 치기·생미끼 보관·선행 물고기 준비를 진행합니다.</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoFish.AutoEatFood" xml:space="preserve">
-        <source>获得力不足时自动吃食物</source>
-        <target>획득력 부족 시 자동 식사</target>
+        <source>自动吃食物</source>
+        <target>자동 식사</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.AutoEatFood.Help" xml:space="preserve">
         <source>当前获得力低于目标鱼门槛时，自动食用背包中合适的获得力食物。</source>
         <target>현재 획득력이 목표 물고기 요구치보다 낮으면 소지품의 적절한 획득력 음식을 자동으로 섭취합니다.</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseCollectablePrepHold" xml:space="preserve">
-        <source>直感前置收藏品卡窗</source>
-        <target>직감 선행 소장품 창 대기</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoFish.UseCollectablePrepHold.Help" xml:space="preserve">
-        <source>开窗前钓取最后一条直感前置鱼时开启收藏品手套并保留确认弹窗，开窗瞬间自动放行以获得完整鱼识时长。</source>
-        <target>출현 직전 마지막 선행 물고기를 낚을 때 소장품 확인 창을 유지하다가 출현 순간 해제해 직감 지속 시간을 최대로 확보합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.GuideAutoDiscardNormalFish" xml:space="preserve">
         <source>笔记补全自动丢弃普通鱼</source>
@@ -30404,20 +30492,76 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>전역 낚시 경계가 발생하여 자동 낚시를 중지했습니다</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.AutoAssistManual" xml:space="preserve">
-        <source>手动钓鱼时自动辅助</source>
-        <target>수동 낚시 자동 보조</target>
+        <source>手动钓鱼辅助</source>
+        <target>수동 낚시 보조</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.AutoAssistManual.Help" xml:space="preserve">
         <source>手动抛竿进入钓鱼状态时自动接管提钩、补力与续抛。</source>
         <target>수동으로 낚싯대를 던졌을 때 챔질, GP 회복 및 재투척을 자동으로 보조합니다.</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoFish.CachedSpotsCount" xml:space="preserve">
-        <source>已缓存成功钓位：{0} 处</source>
-        <target>캐시된 성공 낚시 위치: {0}곳</target>
+      <trans-unit id="Feature.AutoFish.Panel.ManualMode" xml:space="preserve">
+        <source>手动钓鱼</source>
+        <target>수동 낚시</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoFish.ClearSpotCache" xml:space="preserve">
-        <source>清空钓位缓存</source>
-        <target>낚시 위치 캐시 비우기</target>
+      <trans-unit id="Feature.AutoFish.Panel.Bait" xml:space="preserve">
+        <source>当前鱼饵</source>
+        <target>미끼</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.Swimbait" xml:space="preserve">
+        <source>游动饵</source>
+        <target>생미끼</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.LastCatch" xml:space="preserve">
+        <source>上次钓获</source>
+        <target>직전 어획</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.Stop" xml:space="preserve">
+        <source>停止自动钓鱼</source>
+        <target>자동 낚시 중지</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.AssistPaused" xml:space="preserve">
+        <source>仅显示状态（手动操作）</source>
+        <target>상태만 표시(수동)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.State.PoleReady" xml:space="preserve">
+        <source>待抛竿</source>
+        <target>투척 대기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.State.Casting" xml:space="preserve">
+        <source>抛竿中</source>
+        <target>투척 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.State.WaitingBite" xml:space="preserve">
+        <source>垂钓中 · {0}</source>
+        <target>입질 대기 · {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.State.Bite" xml:space="preserve">
+        <source>咬钩中</source>
+        <target>입질!</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.State.Hooking" xml:space="preserve">
+        <source>提钩中</source>
+        <target>챔질 중</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.State.Collectable" xml:space="preserve">
+        <source>确认收藏品</source>
+        <target>소장품 확인</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.Tug.Weak" xml:space="preserve">
+        <source>! 轻竿</source>
+        <target>! 약한 입질</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.Tug.Strong" xml:space="preserve">
+        <source>!! 中竿</source>
+        <target>!! 강한 입질</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.Tug.Legendary" xml:space="preserve">
+        <source>!!! 鱼王竿</source>
+        <target>!!! 격렬한 입질</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.Panel.GuaranteedBite" xml:space="preserve">
+        <source>必咬</source>
+        <target>확정 입질</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.StatusTraveling" xml:space="preserve">
         <source>正在前往 {0} 钓场...</source>
@@ -31241,6 +31385,10 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>陆行鸟鞍囊</source>
         <target>초코보 가방</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.FromFreeCompanyChest" xml:space="preserve">
+        <source>部队箱库存</source>
+        <target>자유부대 상자</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Planner.NPCShopMeta">
         <source>商人购买</source>
         <target>상점 구매</target>
@@ -31525,6 +31673,10 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>正在从陆行鸟鞍囊取出 {0} ×{1}...</source>
         <target>초코보 가방에서 {0} ×{1} 회수 중...</target>
       </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.RetrievingFreeCompanyChest" xml:space="preserve">
+        <source>正在从部队箱取出 {0} ×{1}...</source>
+        <target>자유부대 상자에서 {0} ×{1} 꺼내는 중...</target>
+      </trans-unit>
       <trans-unit id="ItemAtlas.Planner.BuyingNpc">
         <source>正在前往商店购买 {0} ×{1}...</source>
         <target>상점에서 {0} ×{1} 구매 중...</target>
@@ -31584,6 +31736,34 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="ItemAtlas.Planner.Settings.StagingHelp">
         <source>启用后，执行制作前先自动前往所选旅馆、房屋、公寓或标记地点；已在目标地点时直接开始制作。</source>
         <target>활성화 시 제작을 실행하기 전에 선택한 여관·하우스·아파트·지정 위치로 자동 이동합니다. 이미 목적지에 있으면 바로 제작을 시작합니다.</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Settings.RetrievalSection" xml:space="preserve">
+        <source>仓库补货来源</source>
+        <target>창고 보충 출처</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Settings.RetrieveRetainer" xml:space="preserve">
+        <source>雇员仓库</source>
+        <target>집사</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Settings.RetrieveRetainerHelp" xml:space="preserve">
+        <source>允许工坊补货与联动功能优先从雇员仓库取出已有材料，减少重复购买。</source>
+        <target>공방 보충 및 연동 기능에서 구매 전 집사가 보유한 재료를 우선 꺼냅니다.</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Settings.RetrieveSaddlebag" xml:space="preserve">
+        <source>陆行鸟鞍囊</source>
+        <target>초코보 가방</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Settings.RetrieveSaddlebagHelp" xml:space="preserve">
+        <source>允许工坊补货与联动功能优先从陆行鸟鞍囊取出已有材料。</source>
+        <target>공방 보충 및 연동 기능에서 초코보 가방의 보유 재료를 우선 꺼냅니다.</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Settings.RetrieveFreeCompanyChest" xml:space="preserve">
+        <source>部队箱</source>
+        <target>자유부대 상자</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.Settings.RetrieveFreeCompanyChestHelp" xml:space="preserve">
+        <source>允许工坊补货与联动功能从部队箱取出已有材料；部队箱为公共仓库，默认关闭。</source>
+        <target>공방 보충 및 연동 기능에서 자유부대 상자의 재료를 꺼냅니다. 공용 창고이므로 기본값은 꺼짐입니다.</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.SearchHint">
         <source>搜索物品名或 ID 添加...</source>
@@ -31668,6 +31848,26 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="ItemAtlas.Planner.Preset.Busy">
         <source>队列正在运行，请先停止后再导入预设。</source>
         <target>대기열이 실행 중입니다. 중지 후 프리셋을 가져오세요.</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.PresetPicker.Title" xml:space="preserve">
+        <source>选择目标预设</source>
+        <target>대상 프리셋 선택</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.PresetPicker.Hint" xml:space="preserve">
+        <source>本次选中后，后续添加将自动写入该预设。</source>
+        <target>한 번 선택하면 이후 추가되는 아이템도 같은 프리셋에 담깁니다.</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.PresetPicker.EntryFormat" xml:space="preserve">
+        <source>{0}（{1} 项）</source>
+        <target>{0} ({1}개)</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.PresetPicker.NewNameHint" xml:space="preserve">
+        <source>新预设名称（可留空）</source>
+        <target>새 프리셋 이름 (선택)</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.PresetPicker.CreateAndAdd" xml:space="preserve">
+        <source>+ 新建</source>
+        <target>+ 새로 만들기</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Scope.Personal" xml:space="preserve">
         <source>个人</source>
@@ -31870,16 +32070,16 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>공격 스킬</target>
       </trans-unit>
       <trans-unit id="Feature.ExtendedActionRange.Attack.Help" xml:space="preserve">
-        <source>近战技能、可对敌人使用的远程攻击及非治疗类地面放置技能，受服务器校验限制最多延长 3 米。</source>
-        <target>근접 스킬, 적을 대상으로 하는 원거리 공격 및 비회복 지면 지정 스킬입니다. 서버 검증 제한으로 최대 3m까지 늘립니다.</target>
+        <source>近战技能与可对敌人使用的远程攻击技能（不含地面放置技能），受服务器校验限制最多延长 3 米。</source>
+        <target>근접 스킬 및 적을 대상으로 하는 원거리 공격 스킬(지면 지정 스킬 제외)입니다. 서버 검증 제한으로 최대 3m까지 늘립니다.</target>
       </trans-unit>
       <trans-unit id="Feature.ExtendedActionRange.Friendly" xml:space="preserve">
         <source>友方技能</source>
         <target>아군 대상 스킬</target>
       </trans-unit>
       <trans-unit id="Feature.ExtendedActionRange.Friendly.Help" xml:space="preserve">
-        <source>对队友或友方使用的治疗、复活、增益及治疗类地面放置技能（如庇护所、野战治疗阵），受服务器校验限制最多延长 3 米。</source>
-        <target>파티원이나 아군 대상 회복, 부활, 강화 및 회복 지면 지정 스킬(성소, 야전치유진 등)입니다. 서버 검증 제한으로 최대 3m까지 늘립니다.</target>
+        <source>对队友或友方使用的治疗、复活与增益技能（不含地面放置技能），受服务器校验限制最多延长 3 米。</source>
+        <target>파티원이나 아군을 대상으로 하는 회복, 부활 및 강화 스킬(지면 지정 스킬 제외)입니다. 서버 검증 제한으로 최대 3m까지 늘립니다.</target>
       </trans-unit>
       <trans-unit id="Feature.ExtendedActionRange.DisableInPVP" xml:space="preserve">
         <source>在 PVP 区域内禁用</source>
@@ -32730,8 +32930,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>자동 제작</target>
       </trans-unit>
       <trans-unit id="AutoCraftDescription" xml:space="preserve">
-        <source>内置实时求解与自动制作执行器，支持制作笔记伴生面板、手动制作自动接管、批量制作、自动换装与制作间隙维护，并统一接管物品百科生产与外部 IPC 调用。</source>
-        <target>실시간 솔버가 내장된 자동 제작 모듈입니다. 제작 수첩 보조 패널, 수동 제작 자동 인계, 연속 제작, 자동 장비 교체/정비, 아이템 도감 연동 및 외부 IPC를 통합 제공합니다.</target>
+        <source>实时规划最优手法自动完成单次与批量制作，支持制作笔记伴生面板、手动制作接管、自动换装及制作间隙维护。</source>
+        <target>실시간 최적 스킬 연계로 단건 및 연속 제작을 자동화하며, 제작 수첩 보조 패널, 수동 제작 인계, 자동 장비 교체 및 정비를 지원합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoCraft.PanelTitle" xml:space="preserve">
         <source>Omni 自动生产</source>
@@ -33046,7 +33246,7 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>툴팁 패치 버전과 같은 줄에 획득 불가 또는 상점 태그를 표시해 높이를 늘리지 않습니다.</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowExchangeAndOutputSummary" xml:space="preserve">
-        <source>兑换与拆解产出摘要</source>
+        <source>兑换与分解产出摘要</source>
         <target>교환 및 분해/정선 요약</target>
       </trans-unit>
       <trans-unit id="Settings.Tooltip.ShowExchangeAndOutputSummary.Help" xml:space="preserve">
@@ -33074,8 +33274,12 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>수집됨·보유 중</target>
       </trans-unit>
       <trans-unit id="Collection.Filter.FishOpenNow" xml:space="preserve">
-        <source>此刻/即将开窗</source>
-        <target>현재/곧 출현</target>
+        <source>开窗中</source>
+        <target>출현 중</target>
+      </trans-unit>
+      <trans-unit id="Collection.Filter.FishOpenNow.Help" xml:space="preserve">
+        <source>「开窗中」按钮：筛选当前已开窗或 30 分钟内即将开窗的鱼类。</source>
+        <target>'출현 중' 버튼: 현재 출현 중이거나 30분 이내 출현 예정인 어류를 필터링합니다.</target>
       </trans-unit>
       <trans-unit id="Collection.Filter.FishRareOnly" xml:space="preserve">
         <source>仅鱼王</source>
@@ -33092,10 +33296,6 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Collection.FishGuide.AutoComplete.Help" xml:space="preserve">
         <source>按当前筛选（如资料片、仅鱼王）自动补全未收录鱼类：多鱼抢占式跨窗调度，自动跳过已钓、未解锁传承录与缺少鱼饵的鱼，背包不足 2 格时自动停止。可在「自动笔记补全」窗口查看缺饵并推送至工坊清单统一采购。</source>
         <target>현재 필터(확장팩, 터주만 등)의 미획득 물고기를 자동으로 낚습니다. 출현 시간 우선순위로 선점 전환하며, 이미 낚은 물고기·미해금 전승록·미끼 부족은 자동 건너뛰고 소지품 빈 칸이 2칸 미만이면 중지합니다. 부족한 미끼는 '자동 수첩 채우기' 창에서 공방 목록으로 보내 일괄 구매할 수 있습니다.</target>
-      </trans-unit>
-      <trans-unit id="Collection.FishGuide.OpenLogCompletionWindow" xml:space="preserve">
-        <source>打开自动笔记补全窗口</source>
-        <target>자동 수첩 채우기 열기</target>
       </trans-unit>
       <trans-unit id="ItemAtlas.Planner.DirectPurchaseBadge" xml:space="preserve">
         <source>直接采购</source>
@@ -33118,16 +33318,16 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>자동 수첩 채우기</target>
       </trans-unit>
       <trans-unit id="AutoLogCompletionDescription" xml:space="preserve">
-        <source>提供独立窗口集中展示图鉴进度、传承录与鱼饵准备状态，按窗口优先级调度自动补全未收录鱼类，并可将缺失鱼饵一键推送至工坊清单统一采购；后续将扩展制作笔记与采集笔记补全。</source>
-        <target>도감 진행률, 전승록, 미끼 준비 상태를 한눈에 확인하고 출현 우선순위로 미획득 어류를 자동 채우기합니다. 부족한 구매 가능 미끼는 공방 목록으로 한 번에 보낼 수 있으며, 제작·채집 수첩도 순차 지원 예정입니다.</target>
+        <source>按资料片自动补全鱼类图鉴、制作笔记与采集笔记，支持采集与制作联动、材料采购规划及按空位自动分批执行。</source>
+        <target>확장팩별로 어류 도감·제작 수첩·채집 수첩을 자동 채우기하며, 채집·제작 연동, 재료 구매 계획, 가방 여유 칸 기준 자동 분할 실행을 지원합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.CommandOpen" xml:space="preserve">
         <source>打开自动笔记补全窗口</source>
         <target>자동 수첩 채우기 열기</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.OpenWindow" xml:space="preserve">
-        <source>打开自动笔记补全窗口</source>
-        <target>자동 수첩 채우기 열기</target>
+        <source>自动笔记补全</source>
+        <target>자동 수첩 채우기</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Tab.FishGuide" xml:space="preserve">
         <source>鱼类图鉴</source>
@@ -33141,21 +33341,13 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>采集笔记</source>
         <target>채집 수첩</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoLogCompletion.ReservedTitle" xml:space="preserve">
-        <source>该笔记自动补全即将接入</source>
-        <target>해당 수첩 자동 채우기 지원 예정</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoLogCompletion.ReservedDesc" xml:space="preserve">
-        <source>当前首期已完整支持鱼类图鉴补全；制作笔记与采集笔记已预留统一调度与进度接口，后续版本将直接在此标签页启用。</source>
-        <target>현재는 어류 도감 자동 채우기를 지원합니다. 제작 수첩과 채집 수첩은 공통 인터페이스가 예약되어 있으며 추후 업데이트에서 이 탭에 바로 활성화됩니다.</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.ProgressLabel" xml:space="preserve">
         <source>已收录 {0} / {1}（还差 {2} 项）</source>
         <target>달성 {0} / {1} (남은 {2}개)</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.ActionableCount" xml:space="preserve">
-        <source>当前可钓 {0} / 筛选未收录 {1}</source>
-        <target>낚시 가능 {0} / 필터 미획득 {1}</target>
+        <source>当前可执行 {0} / 筛选未收录 {1}</source>
+        <target>실행 가능 {0} / 필터 미달성 {1}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Start" xml:space="preserve">
         <source>开始补全</source>
@@ -33186,8 +33378,8 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>해금됨</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.FolkloreLocked" xml:space="preserve">
-        <source>未解锁 · {0} 条</source>
-        <target>미해금 · {0}종</target>
+        <source>未解锁 · {0} 项</source>
+        <target>미해금 · {0}건</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.BaitNone" xml:space="preserve">
         <source>当前筛选暂无需要准备的鱼饵。</source>
@@ -33210,16 +33402,16 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>부족 · 화폐/특수 교환</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.PushBaitsButton" xml:space="preserve">
-        <source>推送缺失鱼饵到工坊清单 ({0})</source>
-        <target>부족한 미끼 공방 목록으로 보내기 ({0})</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoLogCompletion.PushBaitsAllReady" xml:space="preserve">
-        <source>可购鱼饵已齐备</source>
-        <target>구매 가능한 미끼 준비 완료</target>
+        <source>推送工坊</source>
+        <target>공방 전송</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.PushBaitsHelp" xml:space="preserve">
-        <source>将当前缺少且可通过 NPC 金币商店或市场板购买的鱼饵推送至「工坊清单」统一采购；仅限票据/特殊兑换的鱼饵需自行兑换。</source>
-        <target>부족한 NPC 길 상점 및 장터 구매 가능 미끼를 공방 목록에 추가해 일괄 구매합니다. 화폐 전용 미끼는 직접 교환하세요.</target>
+        <source>「推送工坊」按钮：将当前缺少且可通过 NPC 金币商店或市场板购买的鱼饵推送至「工坊清单」统一采购；仅限票据/特殊兑换的鱼饵需自行兑换。</source>
+        <target>'공방 전송' 버튼: 부족한 NPC 길 상점 및 장터 구매 가능 미끼를 공방 목록에 추가해 일괄 구매합니다. 화폐 전용 미끼는 직접 교환하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.PushableCount" xml:space="preserve">
+        <source>可推送 {0}</source>
+        <target>전송 가능 {0}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.PushBaitsSuccess" xml:space="preserve">
         <source>已将 {0} 种缺失鱼饵推送至工坊清单。</source>
@@ -33228,6 +33420,14 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.AutoLogCompletion.PushBaitsUnavailable" xml:space="preserve">
         <source>当前无可推送至工坊清单的缺失鱼饵。</source>
         <target>공방 목록으로 보낼 부족한 미끼가 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.WorkshopPreset.FishBaits" xml:space="preserve">
+        <source>笔记补全 - 鱼饵</source>
+        <target>수첩 보완 - 미끼</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.WorkshopPreset.CraftMaterials" xml:space="preserve">
+        <source>笔记补全 - 制作材料</source>
+        <target>수첩 보완 - 제작 재료</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.QueueEmpty" xml:space="preserve">
         <source>当前筛选下没有待补全的未收录鱼类。</source>
@@ -33309,6 +33509,466 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <source>鱼皇</source>
         <target>주인</target>
       </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Tier.Intermediate" xml:space="preserve">
+        <source>半成品</source>
+        <target>중간재료</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.MissingJob" xml:space="preserve">
+        <source>缺职业/套装</source>
+        <target>직업/장비 없음</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.LevelLow" xml:space="preserve">
+        <source>等级不足</source>
+        <target>레벨 부족</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.LockedBook" xml:space="preserve">
+        <source>缺秘籍</source>
+        <target>비전서 없음</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.MissingQuest" xml:space="preserve">
+        <source>缺前置任务</source>
+        <target>선행 퀘스트 미완료</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.MissingSpecialist" xml:space="preserve">
+        <source>缺专家之证</source>
+        <target>전문화 없음</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.MissingStatus" xml:space="preserve">
+        <source>缺前置状态</source>
+        <target>필수 상태 부족</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.GatheringLow" xml:space="preserve">
+        <source>获得力不足</source>
+        <target>획득력 부족</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.NoAetheryte" xml:space="preserve">
+        <source>未共鸣水晶</source>
+        <target>에테라이트 미교감</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.MissingMaterials" xml:space="preserve">
+        <source>缺材料</source>
+        <target>재료 부족</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.LinkedGather" xml:space="preserve">
+        <source>联动采集</source>
+        <target>연동 채집</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Error.AnotherRunning" xml:space="preserve">
+        <source>另一项笔记补全正在运行，请先停止后再启动。</source>
+        <target>다른 수첩 채우기가 실행 중입니다. 먼저 중지하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Error.AutoGatherDisabled" xml:space="preserve">
+        <source>请先在树树妙妙屋中启用「自动采集」模块。</source>
+        <target>먼저 트리하우스에서 '자동 채집' 모듈을 활성화하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Error.BagFullHasSaddlebag" xml:space="preserve">
+        <source>背包空位不足（背包余 {0}/{1} 格），陆行鸟鞍囊尚余 {2}/{3} 格；请先整理背包或将物品移入鞍囊后再继续。</source>
+        <target>소지품 여유 칸이 부족합니다(소지품 {0}/{1}칸, 초코보 가방 {2}/{3}칸 남음). 소지품을 정리하거나 초코보 가방으로 옮긴 뒤 계속하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Error.BagAndSaddlebagFull" xml:space="preserve">
+        <source>背包与陆行鸟鞍囊空位均不足（背包余 {0}/{1} 格，鞍囊余 {2}/{3} 格），已中止补全。</source>
+        <target>소지품({0}/{1}칸 남음)과 초코보 가방({2}/{3}칸 남음) 모두 여유 칸이 부족해 채우기를 중지했습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Error.BagFullSaddlebagUnknown" xml:space="preserve">
+        <source>背包空位不足（背包余 {0}/{1} 格，陆行鸟鞍囊尚未读取），已中止补全；请先整理背包。</source>
+        <target>소지품 여유 칸이 부족합니다(소지품 {0}/{1}칸 남음, 초코보 가방 미확인). 소지품을 먼저 정리하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Filter.AllJobs" xml:space="preserve">
+        <source>全部职业</source>
+        <target>전체 직업</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Filter.CraftReadyOnly" xml:space="preserve">
+        <source>仅当前可执行</source>
+        <target>실행 가능만</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Filter.GatherOpenNow" xml:space="preserve">
+        <source>仅此刻可采</source>
+        <target>현재 채집 가능만</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Option.LinkCraftGather" xml:space="preserve">
+        <source>制作/采集联动</source>
+        <target>제작·채집 연동</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Option.LinkCraftGather.Help" xml:space="preserve">
+        <source>开启后：采集笔记采完材料会立即制作关联未收录配方；制作笔记缺少可采集材料时会自动前往采集并同步补全采集笔记。</source>
+        <target>켜면 채집 수첩에서 채집한 재료로 연관 미제작 레시피를 바로 제작하며, 제작 수첩에서 채집 가능한 재료가 부족할 때 자동으로 채집해 채집 수첩도 함께 채웁니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Option.DiscardNonIntermediate" xml:space="preserve">
+        <source>丢弃非半成品成品</source>
+        <target>비중간 완성품 버리기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Option.DiscardNonIntermediate.Help" xml:space="preserve">
+        <source>自动丢弃本次新制作且不作为其他配方半成品的成品，避免背包占满；半成品、水晶、收藏品、可收录物品、保护名单与套装装备始终保留。</source>
+        <target>이번에 새로 제작했고 다른 레시피의 중간재료가 아닌 완성품을 자동으로 버립니다. 중간재료, 크리스탈, 소장품, 등록 가능 아이템, 보호 목록, 장비 세트 장비는 항상 유지됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Capacity.Pill" xml:space="preserve">
+        <source>背包余 {0}/{1} · 鞍囊余 {2}/{3}</source>
+        <target>소지품 {0}/{1} · 가방 {2}/{3}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Capacity.PillUnknown" xml:space="preserve">
+        <source>背包余 {0}/{1} · 鞍囊未读</source>
+        <target>소지품 {0}/{1} · 가방 미확인</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Capacity.Help" xml:space="preserve">
+        <source>补全启动与每步前都会核查背包与陆行鸟鞍囊空位；背包不足 2 格时会先尝试清理本次可丢弃成品，仍不足则自动中止。打开一次陆行鸟鞍囊即可同步鞍囊空位。</source>
+        <target>시작 전과 각 단계마다 소지품과 초코보 가방 여유 칸을 확인합니다. 소지품 빈 칸이 2칸 미만이면 버릴 수 있는 완성품을 먼저 정리하고, 그래도 부족하면 중지합니다. 초코보 가방을 한 번 열면 여유 칸이 동기화됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.QueueTitle" xml:space="preserve">
+        <source>制作调度顺序 ({0})</source>
+        <target>제작 스케줄 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.QueueEmpty" xml:space="preserve">
+        <source>当前筛选下没有待补全的未收录配方。</source>
+        <target>현재 필터에 미제작 레시피가 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.BooksTitle" xml:space="preserve">
+        <source>所需制作秘籍 ({0})</source>
+        <target>필요한 비전서 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.BooksNone" xml:space="preserve">
+        <source>当前筛选无额外制作秘籍前置。</source>
+        <target>현재 필터에 필요한 추가 비전서가 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.MaterialsTitle" xml:space="preserve">
+        <source>缺少的不可采集材料 ({0})</source>
+        <target>부족한 채집 불가 재료 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.MaterialsNone" xml:space="preserve">
+        <source>当前筛选下无缺少的不可采集材料。</source>
+        <target>현재 필터에 부족한 채집 불가 재료가 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.PushMaterialsButton" xml:space="preserve">
+        <source>推送工坊</source>
+        <target>공방 전송</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.PushMaterialsHelp" xml:space="preserve">
+        <source>「推送工坊」按钮：将当前筛选配方缺少、无法采集且可通过 NPC 金币或市场板购买的材料推送至「工坊清单」统一采购。</source>
+        <target>'공방 전송' 버튼: 현재 필터에서 부족하고 채집 불가하며 NPC 길 상점 또는 장터에서 구매 가능한 재료를 공방 목록으로 보냅니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.PushMaterialsSuccess" xml:space="preserve">
+        <source>已将 {0} 种缺失材料推送至工坊清单。</source>
+        <target>부족한 재료 {0}종을 공방 목록으로 보냈습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.PushMaterialsNone" xml:space="preserve">
+        <source>当前无可推送至工坊清单的缺失材料。</source>
+        <target>공방 목록으로 보낼 부족한 재료가 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.Starting" xml:space="preserve">
+        <source>制作笔记补全启动中...</source>
+        <target>제작 수첩 채우기 시작 중...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.NoneActionable" xml:space="preserve">
+        <source>当前筛选下没有满足前置且可执行的未收录配方。</source>
+        <target>현재 필터에서 선행 조건을 충족해 실행 가능한 미제작 레시피가 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.CleaningBag" xml:space="preserve">
+        <source>正在清理本次制作的非半成品成品...</source>
+        <target>이번에 제작한 비중간 완성품 정리 중...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.Col.Recipe" xml:space="preserve">
+        <source>配方</source>
+        <target>레시피</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.Col.Job" xml:space="preserve">
+        <source>职业</source>
+        <target>직업</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.Col.Materials" xml:space="preserve">
+        <source>材料</source>
+        <target>재료</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.MatOwned" xml:space="preserve">
+        <source>材料齐备</source>
+        <target>재료 충분</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.MatGatherable" xml:space="preserve">
+        <source>可联动采集</source>
+        <target>연동 채집 가능</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Craft.MatMissingCount" xml:space="preserve">
+        <source>缺 {0} 种</source>
+        <target>{0}종 부족</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.QueueTitle" xml:space="preserve">
+        <source>采集调度顺序 ({0})</source>
+        <target>채집 스케줄 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.QueueEmpty" xml:space="preserve">
+        <source>当前筛选下没有待补全的未收录采集项。</source>
+        <target>현재 필터에 미채집 항목이 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.LinkedTitle" xml:space="preserve">
+        <source>可联动制作配方 ({0})</source>
+        <target>연동 제작 가능 레시피 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.LinkedNone" xml:space="preserve">
+        <source>当前筛选暂无可采完即搓的未收录配方。</source>
+        <target>현재 필터에서 채집 후 바로 제작할 수 있는 미제작 레시피가 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.LinkedBadge" xml:space="preserve">
+        <source>联动 {0} 配方</source>
+        <target>연동 {0}건</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.Starting" xml:space="preserve">
+        <source>采集笔记补全启动中...</source>
+        <target>채집 수첩 채우기 시작 중...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.NoneActionable" xml:space="preserve">
+        <source>当前筛选下没有满足前置且此刻可采的未收录项。</source>
+        <target>현재 필터에서 선행 조건을 충족해 지금 채집 가능한 미채집 항목이 없습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.Col.Item" xml:space="preserve">
+        <source>采集物</source>
+        <target>채집물</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.Col.Linked" xml:space="preserve">
+        <source>联动制作</source>
+        <target>연동 제작</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.Col.Location" xml:space="preserve">
+        <source>采集点</source>
+        <target>채집 장소</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Gather.SubTab.Main" xml:space="preserve">
+        <source>传承录与联动</source>
+        <target>전승록 및 연동</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Filter.MultiPatches" xml:space="preserve">
+        <source>{0} 等 {1} 个版本</source>
+        <target>{0} 외 {1}개</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.ScopeLabel" xml:space="preserve">
+        <source>范围：{0}</source>
+        <target>범위: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.Button" xml:space="preserve">
+        <source>计算路线</source>
+        <target>경로 계산</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.Recalculate" xml:space="preserve">
+        <source>重新计算</source>
+        <target>다시 계산</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.Cancel" xml:space="preserve">
+        <source>取消</source>
+        <target>취소</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.Preparing" xml:space="preserve">
+        <source>正在采集 {0} 笔记数据...</source>
+        <target>{0} 수첩 데이터 수집 중...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.Solving" xml:space="preserve">
+        <source>正在后台计算 {0} 补全路线...</source>
+        <target>{0} 채우기 경로 계산 중...</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.IdleTitle" xml:space="preserve">
+        <source>尚未计算当前补全路线</source>
+        <target>아직 채우기 경로를 계산하지 않았습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.IdleHint" xml:space="preserve">
+        <source>当前所选范围：{0}。确认版本与筛选条件后点击「计算路线」。</source>
+        <target>선택 범위: {0}. 확장팩과 필터를 확인한 뒤 [경로 계산]을 누르세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.StaleBanner" xml:space="preserve">
+        <source>筛选或策略已变更，请点击「重新计算」更新路线</source>
+        <target>필터 또는 전략이 변경되었습니다. [다시 계산]을 눌러 경로를 갱신하세요</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.CancelledHint" xml:space="preserve">
+        <source>已取消路线计算，可调整条件后重新计算。</source>
+        <target>경로 계산을 취소했습니다. 조건을 조정한 뒤 다시 계산할 수 있습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Calc.NeedCalculate" xml:space="preserve">
+        <source>请先点击「计算路线」生成当前版本补全方案</source>
+        <target>먼저 [경로 계산]을 눌러 현재 버전 계획을 생성하세요</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.PolicyLabel" xml:space="preserve">
+        <source>后续版本物品</source>
+        <target>후속 버전 아이템</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.DetailsToggle" xml:space="preserve">
+        <source>明细 ({0})</source>
+        <target>상세 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.DetailsHide" xml:space="preserve">
+        <source>收起</source>
+        <target>접기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.Keep" xml:space="preserve">
+        <source>保留</source>
+        <target>보관</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.Discard" xml:space="preserve">
+        <source>丢弃</source>
+        <target>버리기</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.CraftFuture" xml:space="preserve">
+        <source>直接制作</source>
+        <target>연계 제작</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.CraftFutureDefault" xml:space="preserve">
+        <source>直接制作（默认）</source>
+        <target>연계 제작 (기본)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.KeepDefault" xml:space="preserve">
+        <source>保留（默认）</source>
+        <target>보관 (기본)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.HelpSummary" xml:space="preserve">
+        <source>检测到 {0} 项当前版本产物在后续版本配方链中仍会用到（已展开 {1} 项可执行后续配方，{2} 项因缺少前置自动保留）。&#10;默认沿完整下游链直接制作；若某后续配方缺少秘籍、传承录、等级或不可购商店前置，对应上游产物会自动保留。</source>
+        <target>{0}개 아이템이 후속 확장팩 제작 라인에 재사용됩니다(실행 가능 {1}개 전개, 선행 부족 {2}개 자동 보관).&#10;기본으로 하위 제작 라인을 끝까지 제작하며, 비전서·전승록·레벨·미개방 상점 등 선행 조건이 부족하면 상위 산출물을 자동 보관합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.HelpFishSummary" xml:space="preserve">
+        <source>检测到 {0} 项当前版本鱼类在后续版本配方中仍会用到，默认保留以防图鉴自动丢弃误删。</source>
+        <target>{0}종의 어류가 후속 제작법에 사용되므로 자동 버리기에서 보호하기 위해 기본 보관합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.FutureMeta" xml:space="preserve">
+        <source>后续 {0} · 全线 {1} 配方（可执行 {2}）</source>
+        <target>후속 {0} · 전체 {1} 제작법 (가능 {2})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.FutureMetaBlocked" xml:space="preserve">
+        <source>后续 {0} · 可做 {1} / 缺前置保留 {2}</source>
+        <target>후속 {0} · 가능 {1} / 선행 부족 보관 {2}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.FutureMetaFish" xml:space="preserve">
+        <source>后续 {0} · {1} 配方</source>
+        <target>후속 {0} · {1} 제작법</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.NoActionableFuture" xml:space="preserve">
+        <source>后续整条配方链均缺少前置条件（职业、等级、秘籍、传承录或未解锁商店），暂无法直接制作，已自动保留。</source>
+        <target>연결된 후속 제작 라인이 모두 선행 조건(직업·레벨·비전서·전승록·미개방 상점)을 충족하지 못해 자동 보관됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.TagFutureRecipe" xml:space="preserve">
+        <source>+{0}.0</source>
+        <target>+{0}.0</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.TagReused" xml:space="preserve">
+        <source>跨版本</source>
+        <target>후속</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CrossVersion.TagAutoKept" xml:space="preserve">
+        <source>缺前置自动保留</source>
+        <target>선행 부족 자동 보관</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Policy.StrategyHelp" xml:space="preserve">
+        <source>花费最少时间：优先本服市场板与已解锁 NPC 商店&#10;花费最少金额：可自采优先自采，余项全渠道比价取最低&#10;省心性价比：跨服省幅达阈值才跨服&#10;全自采自给：可自产材料全部自给&#10;&#10;执行时默认自动联动采集与制作，并自动安全丢弃非半成品成品。</source>
+        <target>최소 시간: 홈 서버 장터와 개방된 NPC 상점 우선&#10;최소 비용: 채집 가능 재료는 자급, 나머지는 최저가 구매&#10;가성비: 절감 폭이 기준 이상일 때만 타 서버 구매&#10;전체 자급: 자급 가능 재료는 모두 채집/제작&#10;&#10;실행 시 채집·제작 연동과 비반제품 안전 버리기가 자동 적용됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Policy.FishDiscardHelp" xml:space="preserve">
+        <source>鱼类图鉴专属自动丢弃设置，仅丢弃本次补全期间新钓获的对应鱼类，不会误删包内原有、可收录或已标记保留的鱼。</source>
+        <target>어류 도감 전용 자동 버리기 설정입니다. 이번 보완 중 새로 낚은 어류만 버리며 기존 보유, 등록 가능, 보관 지정 어류는 삭제하지 않습니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.Header" xml:space="preserve">
+        <source>材料清单 ({0})</source>
+        <target>재료 목록 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.Help" xml:space="preserve">
+        <source>参考总花费：{0} · 途径 {1} 张 NPC 商店地图 · 暂无市场价 {2} 项&#10;点击材料行右侧下拉框可单品调整来源并自动记忆，点击左侧材料名可查看物品百科。</source>
+        <target>예상 총비용: {0} · NPC 상점 {1}곳 · 시세 미확인 {2}개&#10;우측 드롭다운에서 개별 조달처를 변경·기억할 수 있으며, 좌측 아이템명을 클릭하면 도감을 엽니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.SourceBlocked" xml:space="preserve">
+        <source>无法获取</source>
+        <target>입수 불가</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.ResetMemory" xml:space="preserve">
+        <source>恢复策略默认</source>
+        <target>전략 기본값으로 복원</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.OptionLockedNPC" xml:space="preserve">
+        <source>{0}（未解锁 · {1}）</source>
+        <target>{0} (미개방: {1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.OptionSelfBlocked" xml:space="preserve">
+        <source>{0}（不可用 · {1}）</source>
+        <target>{0} (사용 불가: {1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.OptionUntradable" xml:space="preserve">
+        <source>{0}（不可交易）</source>
+        <target>{0} (거래 불가)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Materials.OptionNoQuote" xml:space="preserve">
+        <source>{0} · 暂无报价</source>
+        <target>{0} · 시세 없음</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.LockedNPC.Summary" xml:space="preserve">
+        <source>未解锁 NPC 商店：{0} 项（{1} 项无法补全）</source>
+        <target>미개방 NPC 상점: {0}개 ({1}개 보완 불가)</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.LockedNPC.SummaryBooks" xml:space="preserve">
+        <source>未解锁 NPC 商店：{0} 项（{1} 项无法补全） · 缺秘籍 {2} 本</source>
+        <target>미개방 NPC 상점: {0}개 ({1}개 보완 불가) · 비전서 부족 {2}권</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.LockedNPC.BadgeMarket" xml:space="preserve">
+        <source>已转市场板</source>
+        <target>장터 전환</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.LockedNPC.BadgeSelf" xml:space="preserve">
+        <source>已转自产</source>
+        <target>자급 전환</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.LockedNPC.BadgeBlocked" xml:space="preserve">
+        <source>无法补全</source>
+        <target>보완 불가</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.LockedNPC.FooterWarning" xml:space="preserve">
+        <source>有 {0} 项未解锁 NPC 商店材料无法采购，相关配方已跳过</source>
+        <target>미개방 NPC 상점 재료 {0}개를 구매할 수 없어 관련 제작법을 건너뛰었습니다</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.State.LockedNPCShop" xml:space="preserve">
+        <source>商店未解锁</source>
+        <target>상점 미개방</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.LockedNPCShop" xml:space="preserve">
+        <source>NPC 商店未解锁：{0}（{1}）</source>
+        <target>NPC 상점 미개방: {0} ({1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.LockedNPCShopBlocked" xml:space="preserve">
+        <source>{0} 的 NPC 商店未解锁（{1}），且无法走市场板采购，已跳过</source>
+        <target>{0}의 NPC 상점이 미개방({1})이고 장터 구매도 불가하여 건너뛰었습니다</target>
+      </trans-unit>
+      <trans-unit id="Procurement.NPC.AchievementMissing" xml:space="preserve">
+        <source>需达成成就：{0}</source>
+        <target>필요 업적: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Status.Gathering" xml:space="preserve">
+        <source>采集中：{0} ×{1}（本轮采集 {2} / 制作 {3}）</source>
+        <target>채집 중: {0} ×{1} (채집 {2} / 제작 {3})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Status.GatheringDetail" xml:space="preserve">
+        <source>采集中：{0}（本轮采集 {1} / 制作 {2}）</source>
+        <target>채집 중: {0} (채집 {1} / 제작 {2})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Status.Crafting" xml:space="preserve">
+        <source>制作中：{0} ×{1}（本轮采集 {2} / 制作 {3}）</source>
+        <target>제작 중: {0} ×{1} (채집 {2} / 제작 {3})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.CraftGather.SummaryDone" xml:space="preserve">
+        <source>笔记补全结束：本轮完成采集 {0} 项、制作 {1} 项。</source>
+        <target>수첩 채우기 완료: 채집 {0}건, 제작 {1}건.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.JobMissing" xml:space="preserve">
+        <source>尚未解锁职业：{0}</source>
+        <target>직업 미해금: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.GearsetMissing" xml:space="preserve">
+        <source>未找到 {0} 的套装，请先在角色界面保存套装。</source>
+        <target>{0} 장비 세트를 찾을 수 없습니다. 먼저 저장하세요.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.AetheryteMissing" xml:space="preserve">
+        <source>尚未共鸣目标地图的传送水晶：{0}</source>
+        <target>목적지 지역 에테라이트 미교감: {0}</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.GatheringInsufficient" xml:space="preserve">
+        <source>捕鱼人获得力不足（至少需要 {0}，含随身食物最高 {1}）</source>
+        <target>어부 획득력 부족(필요 {0}, 소지 음식 포함 최대 {1})</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.SpecialistMissing" xml:space="preserve">
+        <source>需要 {0} 专家之证才能制作该配方。</source>
+        <target>{0} 전문화 크리스탈이 필요합니다.</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.StatusMissing" xml:space="preserve">
+        <source>需要前置状态「{0}」才能制作该配方。</source>
+        <target>제작에 상태 '{0}'이(가) 필요합니다.</target>
+      </trans-unit>
       <trans-unit id="Collection.FishGuide.Error.AutoFishDisabled" xml:space="preserve">
         <source>请先在树树妙妙屋启用「自动钓鱼」模块。</source>
         <target>먼저 트리하우스에서 '자동 낚시' 모듈을 활성화하세요.</target>
@@ -33362,12 +34022,12 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
         <target>공방 목록</target>
       </trans-unit>
       <trans-unit id="AutoWorkshopDescription" xml:space="preserve">
-        <source>独立自动化生产与采购工坊：支持递归展开配方、跨服货比三家、雇员取货、采集/刺鱼/钓鱼与半成品批量制作，并承接物品百科加入与自动笔记补全的缺饵采购推送。</source>
-        <target>레시피 재귀 전개, 타 서버 최저가 구매, 집사 꺼내기, 채집·작살질·낚시, 중간 재료 일괄 제작을 자동화하는 독립 공방 모듈입니다. 아이템 백과 추가 및 자동 수첩 채우기의 부족 미끼 전송도 지원합니다.</target>
+        <source>自动拆解目标配方并规划材料采购、雇员取货、采集、钓鱼与刺鱼，一键完成半成品与成品的批量制作。</source>
+        <target>목표 레시피를 자동 분해해 재료 구매, 집사 꺼내기, 채집·낚시·작살낚시부터 중간 재료와 완성품 일괄 제작까지 원클릭으로 처리합니다.</target>
       </trans-unit>
       <trans-unit id="Feature.AutoWorkshop.OpenWindow" xml:space="preserve">
-        <source>打开工坊清单窗口</source>
-        <target>공방 목록 열기</target>
+        <source>工坊清单</source>
+        <target>공방 목록</target>
       </trans-unit>
       <trans-unit id="Feature.AutoWorkshop.Error.ModuleDisabled" xml:space="preserve">
         <source>请先在树树妙妙屋中启用「工坊清单」模块。</source>
@@ -33676,6 +34336,386 @@ NPC 수리: 텔레포 비용을 기준으로 가장 가까운 수리공 NPC에�
       <trans-unit id="Feature.DisplayTextReplacement.Mode.Regex" xml:space="preserve">
         <source>正则</source>
         <target>정규식</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.NpcFallbackToSelf" xml:space="preserve">
+        <source>无可用已解锁商人，已自动改为自采/自搓</source>
+        <target>해금된 NPC 상인이 없어 직접 채집/제작으로 전환</target>
+      </trans-unit>
+      <trans-unit id="ItemAtlas.Planner.NpcFallbackRunning" xml:space="preserve">
+        <source>NPC 购买异常，已自动转本服市场板：{0}</source>
+        <target>NPC 구매 실패, 본 서버 장터로 자동 전환: {0}</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Strategy.Label" xml:space="preserve">
+        <source>采购策略</source>
+        <target>조달 전략</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.MinTime" xml:space="preserve">
+        <source>花费最少时间</source>
+        <target>시간 우선</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.MinTime.Help" xml:space="preserve">
+        <source>不跨服、不慢采，在本服市场板与已解锁的无任务 NPC 商店中择优采购。</source>
+        <target>서버 이동과 채집을 피하고 본 서버 장터와 해금된 일반 NPC 상점에서 빠르게 구매합니다.</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.MinCost" xml:space="preserve">
+        <source>花费最少金额</source>
+        <target>최소 비용</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.MinCost.Help" xml:space="preserve">
+        <source>可自采原料优先零花费自采，其余采购项在无锁 NPC、本服与跨服市场板中取最低价。</source>
+        <target>채집 가능한 재료는 무료 채집을 우선하며, 나머지는 NPC·본 서버·타 서버 중 최저가를 선택합니다.</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.Balanced" xml:space="preserve">
+        <source>省心性价比</source>
+        <target>가성비 균형</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.Balanced.Help" xml:space="preserve">
+        <source>自动比价 NPC 与市场板；仅当跨服相对本服/商店省幅达到阈值时才跨服。</source>
+        <target>NPC와 장터 가격을 자동 비교하며, 타 서버가 기준 이상 저렴할 때만 서버 이동합니다.</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.SelfGather" xml:space="preserve">
+        <source>全自采自给</source>
+        <target>자급자족</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Goal.SelfGather.Help" xml:space="preserve">
+        <source>能自采或自搓的材料全部自给，仅无法自产的材料按最低价采购。</source>
+        <target>직접 채집·제작 가능한 재료는 모두 자급하고, 불가능한 재료만 최저가로 구매합니다.</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Memory.Count" xml:space="preserve">
+        <source>记忆 {0} 项</source>
+        <target>기억 {0}개</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Memory.Count.Help" xml:space="preserve">
+        <source>已记住的物品来源在工坊清单与自动笔记补全之间实时互通；切换策略时保留已有记忆。</source>
+        <target>기억된 아이템 조달 경로는 공방 목록과 자동 수첩 완성 간 실시간 공유되며 전략 변경 시 유지됩니다.</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Memory.ReapplyAll" xml:space="preserve">
+        <source>全部重算</source>
+        <target>전체 재계산</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Memory.ReapplyAll.Help" xml:space="preserve">
+        <source>清空全部物品来源记忆，并按当前采购策略重新分配所有材料来源。</source>
+        <target>모든 아이템 기억을 초기화하고 현재 조달 전략으로 전체 재할당합니다.</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Badge.Memory" xml:space="preserve">
+        <source>记忆</source>
+        <target>기억</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Badge.Memory.Help" xml:space="preserve">
+        <source>沿用上次手动选择的来源；点击可清除此物品记忆并恢复当前策略自动分配。</source>
+        <target>이전 수동 선택을 유지 중입니다. 클릭하면 기억을 지우고 전략 자동 할당으로 복원합니다.</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Badge.AvoidedBeast" xml:space="preserve">
+        <source>已避蛮族</source>
+        <target>우호부족 회피</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Badge.SavedVsNpc" xml:space="preserve">
+        <source>比商店省 {0}</source>
+        <target>상점 대비 -{0}</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Route.Toggle" xml:space="preserve">
+        <source>路线 ({0}图)</source>
+        <target>경로 ({0}지역)</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Route.LocalSeg" xml:space="preserve">
+        <source>本服扫货({0})</source>
+        <target>본서버 일괄({0})</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Route.CrossSeg" xml:space="preserve">
+        <source>跨服比价({0})</source>
+        <target>타서버({0})</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Route.Prefix" xml:space="preserve">
+        <source>合并采购路线</source>
+        <target>통합 구매 경로</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Route.Empty" xml:space="preserve">
+        <source>无需采购跑图</source>
+        <target>구매 이동 없음</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Cost.NpcSub" xml:space="preserve">
+        <source>商店 {0}</source>
+        <target>상점 {0}</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Cost.MarketSub" xml:space="preserve">
+        <source>市场板 {0}</source>
+        <target>장터 {0}</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Cost.MarketSubUnquoted" xml:space="preserve">
+        <source>市场板 {0} (+{1}待询)</source>
+        <target>장터 {0} (+{1}미조회)</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Cost.Tooltip" xml:space="preserve">
+        <source>NPC 商店（精确单价）：{0}&#10;市场板（Universalis 参考价，受整组挂单波动影响）：{1}</source>
+        <target>NPC 상점(정확가): {0}&#10;장터(Universalis 참고가, 묶음 판매 변동 가능): {1}</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Cost.LogTooltip" xml:space="preserve">
+        <source>NPC 商店估算：{0}（共合并 {2} 张地图）&#10;市场板估算：{1}（未询价 {3} 项）</source>
+        <target>NPC 예상: {0} ({2}개 지역 통합)&#10;장터 예상: {1} (미조회 {3}건)</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Unit.Each" xml:space="preserve">
+        <source>个</source>
+        <target>개</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Settings.NpcFallback" xml:space="preserve">
+        <source>NPC 购买失败自动转本服市场板</source>
+        <target>NPC 구매 실패 시 본 서버 장터 전환</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Settings.NpcFallback.Help" xml:space="preserve">
+        <source>开启后，若 NPC 商店购买超时或失败且物品可交易，自动改由本服市场板补购继续执行，避免整体中止。</source>
+        <target>활성화하면 거래 가능 아이템의 NPC 구매가 실패/시간 초과될 때 본 서버 장터로 자동 전환해 계속 진행합니다.</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Settings.RememberChoices" xml:space="preserve">
+        <source>记忆物品手动来源</source>
+        <target>수동 선택 조달 경로 기억</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Settings.RememberChoices.Help" xml:space="preserve">
+        <source>开启后，手动为某物品切换来源（含自采/自搓）时自动记住，工坊清单与自动笔记补全下次遇到同一物品直接沿用。</source>
+        <target>활성화하면 수동 변경한 조달 경로(채집/제작 포함)를 기억해 공방과 자동 수첩 완성에서 재사용합니다.</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Kpi.Npc" xml:space="preserve">
+        <source>商店估算</source>
+        <target>상점 예상</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Kpi.Market" xml:space="preserve">
+        <source>市场板估算</source>
+        <target>장터 예상</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Kpi.RollingBatches" xml:space="preserve">
+        <source>自动滚批</source>
+        <target>자동 배치</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Batch.Count" xml:space="preserve">
+        <source>{0} 批</source>
+        <target>{0}회</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Batch.Number" xml:space="preserve">
+        <source>第{0}批</source>
+        <target>#{0}</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Batch.ReadyFooter" xml:space="preserve">
+        <source>全自动滚批就绪 · {0} 项 · 预计 {1} 批连续执行</source>
+        <target>자동 연속 실행 준비 · {0}건 · 약 {1}회</target>
+      </trans-unit>
+      <trans-unit id="Procurement.Batch.RunningFooter" xml:space="preserve">
+        <source>全自动滚批中 · 第 {0}/{1} 批 · 清格后自动续跑</source>
+        <target>자동 실행 중 · {0}/{1}회 · 자동 계속</target>
+      </trans-unit>
+      <trans-unit id="Procurement.SubTab.Materials" xml:space="preserve">
+        <source>材料来源 ({0})</source>
+        <target>재료 조달 ({0})</target>
+      </trans-unit>
+      <trans-unit id="Common.Clear" xml:space="preserve">
+        <source>清空</source>
+        <target>비우기</target>
+      </trans-unit>
+      <trans-unit id="Common.SelectAll" xml:space="preserve">
+        <source>全选</source>
+        <target>전체 선택</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.CollectableReward.ExperienceShort" xml:space="preserve">
+        <source>经验</source>
+        <target>경험치</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.CollectableReward.ScripShort" xml:space="preserve">
+        <source>票据</source>
+        <target>화폐</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Label.Desynthesis" xml:space="preserve">
+        <source>分解</source>
+        <target>분해</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Label.Exchange" xml:space="preserve">
+        <source>兑换</source>
+        <target>교환</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Label.Source" xml:space="preserve">
+        <source>来源</source>
+        <target>획득</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Locations.TotalPrefix" xml:space="preserve">
+        <source>共 </source>
+        <target>총 </target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.AvgShort" xml:space="preserve">
+        <source>平均售价</source>
+        <target>평균가</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.MinShort" xml:space="preserve">
+        <source>最低价格</source>
+        <target>최저가</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.RecentShort" xml:space="preserve">
+        <source>最近购买</source>
+        <target>최근가</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.RegionAvgShort" xml:space="preserve">
+        <source>全服均价</source>
+        <target>전섭 평균</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.RegionMinShort" xml:space="preserve">
+        <source>全服低价</source>
+        <target>전섭 최저</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.RegionRecentShort" xml:space="preserve">
+        <source>全服购买</source>
+        <target>전섭 최근</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.RegionVelShort" xml:space="preserve">
+        <source>全服销量</source>
+        <target>전섭 일판</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.VelShort" xml:space="preserve">
+        <source>每日销量</source>
+        <target>일 판매</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.WorldAvgShort" xml:space="preserve">
+        <source>本服均价</source>
+        <target>본섭 평균</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.WorldMinShort" xml:space="preserve">
+        <source>本服低价</source>
+        <target>본섭 최저</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.WorldRecentShort" xml:space="preserve">
+        <source>本服购买</source>
+        <target>본섭 최근</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.WorldShort" xml:space="preserve">
+        <source>本服</source>
+        <target>본섭</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Market.WorldVelShort" xml:space="preserve">
+        <source>本服销量</source>
+        <target>본섭 일판</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.BlindBox" xml:space="preserve">
+        <source>盲盒收录</source>
+        <target>무작위 상자</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.CollectableReward" xml:space="preserve">
+        <source>收藏品奖励</source>
+        <target>소장품 보상</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.CraftableCollectible" xml:space="preserve">
+        <source>可制收藏</source>
+        <target>제작 수집품</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.Desynthesis" xml:space="preserve">
+        <source>分解与筹备</source>
+        <target>분해 및 군표</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.DesynthOutput" xml:space="preserve">
+        <source>分解产出</source>
+        <target>분해 결과</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.ExchangeCollectible" xml:space="preserve">
+        <source>可兑收藏</source>
+        <target>교환 수집품</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.ExchangeUsage" xml:space="preserve">
+        <source>用于兑换</source>
+        <target>교환 용도</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.FadedRoll" xml:space="preserve">
+        <source>可制乐谱</source>
+        <target>제작 가능 악보</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.GCSeals" xml:space="preserve">
+        <source>军票筹备</source>
+        <target>군표 조달</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.ItemBox" xml:space="preserve">
+        <source>箱内物品</source>
+        <target>상자 구성품</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.ItemSet" xml:space="preserve">
+        <source>套装内容</source>
+        <target>세트 구성품</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.Locations" xml:space="preserve">
+        <source>持有位置</source>
+        <target>보유 위치</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.Market" xml:space="preserve">
+        <source>市场行情</source>
+        <target>장터 시세</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.MoreOnly" xml:space="preserve">
+        <source>+{0} 项</source>
+        <target>+{0}개</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.MoreWithKey" xml:space="preserve">
+        <source>+{0} 项 · {1} 展开</source>
+        <target>+{0}개 · {1} 펼치기</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.ReductionOutput" xml:space="preserve">
+        <source>精选产出</source>
+        <target>정선 결과</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.Sources" xml:space="preserve">
+        <source>获取途径</source>
+        <target>획득처</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.SourcesAndUsages" xml:space="preserve">
+        <source>来源与用途</source>
+        <target>획득 및 용도</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Section.TaskUsages" xml:space="preserve">
+        <source>任务用途</source>
+        <target>임무 용도</target>
+      </trans-unit>
+      <trans-unit id="ItemTooltip.Source.OwnedInline" xml:space="preserve">
+        <source>持有 {0}</source>
+        <target>보유 {0}</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.Section.DescriptionAndCollection" xml:space="preserve">
+        <source>说明与收录追踪：</source>
+        <target>설명 및 수집 추적:</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.Section.HeaderAndNative" xml:space="preserve">
+        <source>基础：</source>
+        <target>기본:</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.Section.SourcesAndUsages" xml:space="preserve">
+        <source>来源与用途：</source>
+        <target>획득처 및 용도:</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowExchangeUsage" xml:space="preserve">
+        <source>用于兑换</source>
+        <target>교환 용도</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowExchangeUsage.Help" xml:space="preserve">
+        <source>在悬浮窗补充该物品可兑换的非收藏目标物品。</source>
+        <target>툴팁에 이 아이템으로 교환할 수 있는 비수집 대상 아이템을 표시합니다.</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowOutputSummary" xml:space="preserve">
+        <source>分解/精选产出</source>
+        <target>분해/정선 결과물</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.ShowOutputSummary.Help" xml:space="preserve">
+        <source>在悬浮窗补充分解或精选的核心产出物品（自动过滤基础碎晶）。</source>
+        <target>툴팁에 분해 또는 정선의 주요 결과물을 표시합니다(기본 샤드/크리스탈 자동 제외).</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.Sources.Filter" xml:space="preserve">
+        <source>获取途径分类筛选（已选 {0}/{1}）</source>
+        <target>획득처 분류 필터 ({0}/{1} 선택됨)</target>
+      </trans-unit>
+      <trans-unit id="ItemSource.ShopName.CommendationCrystal" xml:space="preserve">
+        <source>交易荣誉水晶</source>
+        <target>추천 크리스탈 거래</target>
+      </trans-unit>
+      <trans-unit id="ItemSource.ShopName.SeasonalExchange" xml:space="preserve">
+        <source>交换季节活动报酬</source>
+        <target>시즌 이벤트 보상 교환</target>
+      </trans-unit>
+      <trans-unit id="ItemSource.ShopName.SeasonalPurchase" xml:space="preserve">
+        <source>购买季节活动报酬</source>
+        <target>시즌 이벤트 보상 구매</target>
+      </trans-unit>
+      <trans-unit id="Settings.Tooltip.TaskUsages.Filter" xml:space="preserve">
+        <source>任务用途分类筛选（已选 {0}/{1}）</source>
+        <target>임무 용도 필터 ({0}/{1} 선택됨)</target>
       </trans-unit>
     </body>
   </file>
