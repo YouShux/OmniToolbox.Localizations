@@ -287,8 +287,8 @@
         <target>Better Teleport Management</target>
       </trans-unit>
       <trans-unit id="BetterUserMacroDescription" xml:space="preserve">
-        <source>优化游戏原生的用户宏相关内容</source>
-        <target>Improve the game's built-in user macros.</target>
+        <source>拖动或剪切整理宏时保留热键栏上的宏并自动同步刷新，支持宏技能排队、自定义图标、宏提示与行号。</source>
+        <target>Keep and refresh macros on hotbars when dragging or cutting to organize them, with macro action queueing, custom icons, tooltips, and line numbers.</target>
       </trans-unit>
       <trans-unit id="BetterUserMacroTitle" xml:space="preserve">
         <source>更好的用户宏</source>
@@ -7713,12 +7713,14 @@ On average, each {0:F1} points increases damage reduction by 0.1%.</target>
 Find icon IDs in the Display IDs icon browser.</target>
       </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.DragSwap" xml:space="preserve">
-        <source>拖动同步宏位置</source>
-        <target>Drag to Reorder Macros</target>
+        <source>拖动整理宏</source>
+        <target>Drag to Organize Macros</target>
       </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.DragSwap.Help" xml:space="preserve">
-        <source>鼠标拖动宏到空位可以直接修改位置，拖到已有宏会交换位置。</source>
-        <target>Drag a macro to an empty slot to move it, or onto an existing macro to swap their positions.</target>
+        <source>拖动宏到空位可直接移动，热键栏与快捷面板上的该宏会自动跟随到新位置；
+拖到已有宏上会互换位置，右键剪切宏也不会清空热键栏，并自动同步刷新图标。</source>
+        <target>Drag a macro to an empty slot to move it and automatically update its hotbar and Command Panel slots to the new position.
+Drag onto an existing macro to swap positions; cutting a macro also keeps its hotbar slots and refreshes icons automatically.</target>
       </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.EnableMacroQueueing" xml:space="preserve">
         <source>允许宏技能排队</source>
@@ -16682,8 +16684,8 @@ and add a text hint.</target>
         <target>Apply Now &amp; preview: if those game options are turned off later and tooltips stop showing properly, click Apply Now anytime to restore them; hover the image icon beside the label to preview the corresponding game settings panel.</target>
       </trans-unit>
       <trans-unit id="Guide.SettingsGame.Auto" xml:space="preserve">
-        <source>启动自动配置（默认开启）：启动插件或登录角色时，会自动开启游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（键鼠与手柄同步生效），不会修改快捷键、跟踪方式或弹窗尺寸。</source>
-        <target>Auto on Startup (enabled by default): automatically turns on Display item help, Display action help, and Display pop-up help in the game's Help settings (for both keyboard/mouse and gamepad) on startup or login, without changing modifier keys, tracking mode, or size.</target>
+        <source>启动自动配置（默认开启）：启动插件或登录角色时，会自动开启游戏「帮助信息」中的「显示道具帮助」「按住切换显示普通品质/优质详细信息」「按住隐藏详细信息」「显示技能帮助」和「显示弹出帮助」（键鼠与手柄同步生效），不会修改快捷键、跟踪方式或弹窗尺寸。</source>
+        <target>Auto on Startup (enabled by default): automatically turns on Display item help, Enable toggling between NQ and HQ text, Enable help text toggling, Display action help, and Display pop-up help in the game's Help settings (for both keyboard/mouse and gamepad) on startup or login, without changing modifier keys, tracking mode, or size.</target>
       </trans-unit>
       <trans-unit id="Guide.SettingsGame.Callout" xml:space="preserve">
         <source>自动同步必要游戏设置，支持随时一键恢复</source>
@@ -20236,8 +20238,8 @@ Quantities include stored and placed items. "-" means not read.</target>
         <target>Auto-Configure Game Settings</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.Help" xml:space="preserve">
-        <source>开启后，启动插件或登录角色时自动启用游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（同时同步键鼠与手柄设置），避免原生悬浮窗被关闭；不改按键、显示位置与尺寸。随时可点击「一键配置」立即重新应用。</source>
-        <target>When enabled, automatically turns on Display item help, Display action help, and Display pop-up help in game Help settings (for both keyboard/mouse and gamepad) on startup or character login without changing modifier keys, tracking mode, or size. Click Apply Now anytime to re-apply.</target>
+        <source>开启后，启动插件或登录角色时自动启用游戏「帮助信息」中的「显示道具帮助」「按住切换显示普通品质/优质详细信息」「按住隐藏详细信息」「显示技能帮助」和「显示弹出帮助」（同时同步键鼠与手柄设置），避免原生悬浮窗或详述切换被关闭；不改按键、显示位置与尺寸。随时可点击「一键配置」立即重新应用。</source>
+        <target>When enabled, automatically turns on Display item help, Enable toggling between NQ and HQ text, Enable help text toggling, Display action help, and Display pop-up help in game Help settings (for both keyboard/mouse and gamepad) on startup or character login without changing modifier keys, tracking mode, or size. Click Apply Now anytime to re-apply.</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.NotLoggedIn" xml:space="preserve">
         <source>请先登录角色后再应用游戏设置。</source>

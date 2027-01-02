@@ -287,8 +287,8 @@
         <target>テレポ管理の改善</target>
       </trans-unit>
       <trans-unit id="BetterUserMacroDescription" xml:space="preserve">
-        <source>优化游戏原生的用户宏相关内容</source>
-        <target>ゲーム標準のマクロ関連機能を改善します。</target>
+        <source>拖动或剪切整理宏时保留热键栏上的宏并自动同步刷新，支持宏技能排队、自定义图标、宏提示与行号。</source>
+        <target>ドラッグや切り取りでマクロを整理してもホットバー上のマクロを消さずに自動更新し、先行入力・カスタムアイコン・ツールチップ・行番号に対応します。</target>
       </trans-unit>
       <trans-unit id="BetterUserMacroTitle" xml:space="preserve">
         <source>更好的用户宏</source>
@@ -7713,12 +7713,14 @@ DOT/HOT の効果は平均 {0:F1} ポイントごとに 0.1% 上昇します。<
 アイコン ID は「ID 情報を表示」のアイコンブラウザーで確認できます。</target>
       </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.DragSwap" xml:space="preserve">
-        <source>拖动同步宏位置</source>
-        <target>ドラッグでマクロ位置を変更</target>
+        <source>拖动整理宏</source>
+        <target>ドラッグでマクロ整理</target>
       </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.DragSwap.Help" xml:space="preserve">
-        <source>鼠标拖动宏到空位可以直接修改位置，拖到已有宏会交换位置。</source>
-        <target>空き枠にマクロをドラッグすると移動し、他のマクロにドラッグすると位置を入れ替えます。</target>
+        <source>拖动宏到空位可直接移动，热键栏与快捷面板上的该宏会自动跟随到新位置；
+拖到已有宏上会互换位置，右键剪切宏也不会清空热键栏，并自动同步刷新图标。</source>
+        <target>空き枠にドラッグするとそのまま移動し、ホットバーとコマンドパネルの登録先も新しい位置へ自動追従します。
+既存のマクロにドラッグすると位置を入れ替え、右クリックの切り取りでもホットバーを消さずにアイコンを自動更新します。</target>
       </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.EnableMacroQueueing" xml:space="preserve">
         <source>允许宏技能排队</source>
@@ -16682,8 +16684,8 @@ Universalis のデータを使用するため、プレイヤーのアップロ�
         <target>一括設定とプレビュー：後からゲーム側でこれらの設定をオフにして詳細表示に不具合が出た場合は、「一括設定」でいつでも元に戻せます。左側の画像アイコンにカーソルを合わせると、該当するゲーム設定画面のプレビューを確認できます。</target>
       </trans-unit>
       <trans-unit id="Guide.SettingsGame.Auto" xml:space="preserve">
-        <source>启动自动配置（默认开启）：启动插件或登录角色时，会自动开启游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（键鼠与手柄同步生效），不会修改快捷键、跟踪方式或弹窗尺寸。</source>
-        <target>起動時に自動設定（初期設定でオン）：起動時やログイン時にゲームのヘルプ情報で「アイテム詳細を表示する」「アクション詳細を表示する」「ポップアップヘルプを表示する」を自動で有効にします（キーボード／マウスとゲームパッドの両方に反映）。キー設定・表示位置・サイズは変更しません。</target>
+        <source>启动自动配置（默认开启）：启动插件或登录角色时，会自动开启游戏「帮助信息」中的「显示道具帮助」「按住切换显示普通品质/优质详细信息」「按住隐藏详细信息」「显示技能帮助」和「显示弹出帮助」（键鼠与手柄同步生效），不会修改快捷键、跟踪方式或弹窗尺寸。</source>
+        <target>起動時に自動設定（初期設定でオン）：起動時やログイン時にゲームのヘルプ情報で「アイテム詳細を表示する」「一時的にNQとHQを切り替えて表示する」「一時的に非表示にする」「アクション詳細を表示する」「ポップアップヘルプを表示する」を自動で有効にします（キーボード／マウスとゲームパッドの両方に反映）。キー設定・表示位置・サイズは変更しません。</target>
       </trans-unit>
       <trans-unit id="Guide.SettingsGame.Callout" xml:space="preserve">
         <source>自动同步必要游戏设置，支持随时一键恢复</source>
@@ -20236,8 +20238,8 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <target>ゲーム設定を自動適用</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.Help" xml:space="preserve">
-        <source>开启后，启动插件或登录角色时自动启用游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（同时同步键鼠与手柄设置），避免原生悬浮窗被关闭；不改按键、显示位置与尺寸。随时可点击「一键配置」立即重新应用。</source>
-        <target>オンにすると、起動時やログイン時にゲームのヘルプ情報で「アイテム詳細を表示する」「アクション詳細を表示する」「ポップアップヘルプを表示する」を自動で有効にします（キーボード／マウスとゲームパッドの両方に反映）。キー設定・表示位置・サイズは変更しません。「一括設定」でいつでも再適用できます。</target>
+        <source>开启后，启动插件或登录角色时自动启用游戏「帮助信息」中的「显示道具帮助」「按住切换显示普通品质/优质详细信息」「按住隐藏详细信息」「显示技能帮助」和「显示弹出帮助」（同时同步键鼠与手柄设置），避免原生悬浮窗或详述切换被关闭；不改按键、显示位置与尺寸。随时可点击「一键配置」立即重新应用。</source>
+        <target>オンにすると、起動時やログイン時にゲームのヘルプ情報で「アイテム詳細を表示する」「一時的にNQとHQを切り替えて表示する」「一時的に非表示にする」「アクション詳細を表示する」「ポップアップヘルプを表示する」を自動で有効にします（キーボード／マウスとゲームパッドの両方に反映）。キー設定・表示位置・サイズは変更しません。「一括設定」でいつでも再適用できます。</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.NotLoggedIn" xml:space="preserve">
         <source>请先登录角色后再应用游戏设置。</source>

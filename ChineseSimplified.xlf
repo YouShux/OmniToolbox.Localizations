@@ -216,7 +216,7 @@
         <source>更好的传送管理</source>
       </trans-unit>
       <trans-unit id="BetterUserMacroDescription" xml:space="preserve">
-        <source>优化游戏原生的用户宏相关内容</source>
+        <source>拖动或剪切整理宏时保留热键栏上的宏并自动同步刷新，支持宏技能排队、自定义图标、宏提示与行号。</source>
       </trans-unit>
       <trans-unit id="BetterUserMacroTitle" xml:space="preserve">
         <source>更好的用户宏</source>
@@ -5762,10 +5762,11 @@ DOT/HOT 效果平均每 {0:F1} 点提高 0.1%。</source>
 宏图标 ID 可以使用「显示 ID 信息」的图标浏览器查看。</source>
       </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.DragSwap" xml:space="preserve">
-        <source>拖动同步宏位置</source>
+        <source>拖动整理宏</source>
       </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.DragSwap.Help" xml:space="preserve">
-        <source>鼠标拖动宏到空位可以直接修改位置，拖到已有宏会交换位置。</source>
+        <source>拖动宏到空位可直接移动，热键栏与快捷面板上的该宏会自动跟随到新位置；
+拖到已有宏上会互换位置，右键剪切宏也不会清空热键栏，并自动同步刷新图标。</source>
       </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.EnableMacroQueueing" xml:space="preserve">
         <source>允许宏技能排队</source>
@@ -12432,7 +12433,7 @@ Ctrl+左键：启停一次插件、Ctrl+右键：启动/关闭插件。</source>
         <source>一键配置与预览：若之后在游戏设置中关闭了上述选项导致悬浮窗异常，随时点击「一键配置」即可恢复；悬停左侧图片图标可预览对应的游戏设置界面。</source>
       </trans-unit>
       <trans-unit id="Guide.SettingsGame.Auto" xml:space="preserve">
-        <source>启动自动配置（默认开启）：启动插件或登录角色时，会自动开启游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（键鼠与手柄同步生效），不会修改快捷键、跟踪方式或弹窗尺寸。</source>
+        <source>启动自动配置（默认开启）：启动插件或登录角色时，会自动开启游戏「帮助信息」中的「显示道具帮助」「按住切换显示普通品质/优质详细信息」「按住隐藏详细信息」「显示技能帮助」和「显示弹出帮助」（键鼠与手柄同步生效），不会修改快捷键、跟踪方式或弹窗尺寸。</source>
       </trans-unit>
       <trans-unit id="Guide.SettingsGame.Callout" xml:space="preserve">
         <source>自动同步必要游戏设置，支持随时一键恢复</source>
@@ -15089,7 +15090,7 @@ Token 保存至 Windows 凭据管理器，不写入插件配置；系统凭据�
         <source>自动配置游戏设置</source>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.Help" xml:space="preserve">
-        <source>开启后，启动插件或登录角色时自动启用游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（同时同步键鼠与手柄设置），避免原生悬浮窗被关闭；不改按键、显示位置与尺寸。随时可点击「一键配置」立即重新应用。</source>
+        <source>开启后，启动插件或登录角色时自动启用游戏「帮助信息」中的「显示道具帮助」「按住切换显示普通品质/优质详细信息」「按住隐藏详细信息」「显示技能帮助」和「显示弹出帮助」（同时同步键鼠与手柄设置），避免原生悬浮窗或详述切换被关闭；不改按键、显示位置与尺寸。随时可点击「一键配置」立即重新应用。</source>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.NotLoggedIn" xml:space="preserve">
         <source>请先登录角色后再应用游戏设置。</source>

@@ -455,8 +455,8 @@
         <target>更好的傳送管理</target>
       </trans-unit>
       <trans-unit id="BetterUserMacroDescription" xml:space="preserve">
-        <source>优化游戏原生的用户宏相关内容</source>
-        <target>優化游戲原生的用戶宏相關內容</target>
+        <source>拖动或剪切整理宏时保留热键栏上的宏并自动同步刷新，支持宏技能排队、自定义图标、宏提示与行号。</source>
+        <target>拖動或剪切整理宏時保留熱鍵欄上的宏并自動同步刷新，支持宏技能排隊、自定義圖標、宏提示與行號。</target>
       </trans-unit>
       <trans-unit id="BetterUserMacroTitle" xml:space="preserve">
         <source>更好的用户宏</source>
@@ -14951,12 +14951,14 @@ DOT/HOT 效果平均每 {0:F1} 點提高 0.1%。</target>
 宏圖標 ID 可以使用「顯示 ID 信息」的圖標瀏覽器查看。</target>
       </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.DragSwap" xml:space="preserve">
-        <source>拖动同步宏位置</source>
-        <target>拖動同步宏位置</target>
+        <source>拖动整理宏</source>
+        <target>拖動整理宏</target>
       </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.DragSwap.Help" xml:space="preserve">
-        <source>鼠标拖动宏到空位可以直接修改位置，拖到已有宏会交换位置。</source>
-        <target>鼠標拖動宏到空位可以直接修改位置，拖到已有宏會交換位置。</target>
+        <source>拖动宏到空位可直接移动，热键栏与快捷面板上的该宏会自动跟随到新位置；
+拖到已有宏上会互换位置，右键剪切宏也不会清空热键栏，并自动同步刷新图标。</source>
+        <target>拖動宏到空位可直接移動，熱鍵欄與快捷面板上的該宏會自動跟隨到新位置；
+拖到已有宏上會互換位置，右鍵剪切宏也不會清空熱鍵欄，并自動同步刷新圖標。</target>
       </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.EnableMacroQueueing" xml:space="preserve">
         <source>允许宏技能排队</source>
@@ -26583,8 +26585,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>一鍵配置與預覽：若之后在游戲設置中關閉了上述選項導致懸浮窗異常，隨時點擊「一鍵配置」即可恢復；懸停左側圖片圖標可預覽對應的游戲設置界面。</target>
       </trans-unit>
       <trans-unit id="Guide.SettingsGame.Auto" xml:space="preserve">
-        <source>启动自动配置（默认开启）：启动插件或登录角色时，会自动开启游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（键鼠与手柄同步生效），不会修改快捷键、跟踪方式或弹窗尺寸。</source>
-        <target>啟動自動配置（默認開啟）：啟動插件或登錄角色時，會自動開啟游戲「幫助信息」中的「顯示道具幫助」「顯示技能幫助」和「顯示彈出幫助」（鍵鼠與手柄同步生效），不會修改快捷鍵、跟蹤方式或彈窗尺寸。</target>
+        <source>启动自动配置（默认开启）：启动插件或登录角色时，会自动开启游戏「帮助信息」中的「显示道具帮助」「按住切换显示普通品质/优质详细信息」「按住隐藏详细信息」「显示技能帮助」和「显示弹出帮助」（键鼠与手柄同步生效），不会修改快捷键、跟踪方式或弹窗尺寸。</source>
+        <target>啟動自動配置（默認開啟）：啟動插件或登錄角色時，會自動開啟游戲「幫助信息」中的「顯示道具幫助」「按住切換顯示普通品質/優質詳細信息」「按住隱藏詳細信息」「顯示技能幫助」和「顯示彈出幫助」（鍵鼠與手柄同步生效），不會修改快捷鍵、跟蹤方式或彈窗尺寸。</target>
       </trans-unit>
       <trans-unit id="Guide.SettingsGame.Callout" xml:space="preserve">
         <source>自动同步必要游戏设置，支持随时一键恢复</source>
@@ -33767,8 +33769,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>自動配置游戲設置</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.Help" xml:space="preserve">
-        <source>开启后，启动插件或登录角色时自动启用游戏「帮助信息」中的「显示道具帮助」「显示技能帮助」和「显示弹出帮助」（同时同步键鼠与手柄设置），避免原生悬浮窗被关闭；不改按键、显示位置与尺寸。随时可点击「一键配置」立即重新应用。</source>
-        <target>開啟后，啟動插件或登錄角色時自動啟用游戲「幫助信息」中的「顯示道具幫助」「顯示技能幫助」和「顯示彈出幫助」（同時同步鍵鼠與手柄設置），避免原生懸浮窗被關閉；不改按鍵、顯示位置與尺寸。隨時可點擊「一鍵配置」立即重新應用。</target>
+        <source>开启后，启动插件或登录角色时自动启用游戏「帮助信息」中的「显示道具帮助」「按住切换显示普通品质/优质详细信息」「按住隐藏详细信息」「显示技能帮助」和「显示弹出帮助」（同时同步键鼠与手柄设置），避免原生悬浮窗或详述切换被关闭；不改按键、显示位置与尺寸。随时可点击「一键配置」立即重新应用。</source>
+        <target>開啟后，啟動插件或登錄角色時自動啟用游戲「幫助信息」中的「顯示道具幫助」「按住切換顯示普通品質/優質詳細信息」「按住隱藏詳細信息」「顯示技能幫助」和「顯示彈出幫助」（同時同步鍵鼠與手柄設置），避免原生懸浮窗或詳述切換被關閉；不改按鍵、顯示位置與尺寸。隨時可點擊「一鍵配置」立即重新應用。</target>
       </trans-unit>
       <trans-unit id="Settings.Ui.TooltipGameSettings.NotLoggedIn" xml:space="preserve">
         <source>请先登录角色后再应用游戏设置。</source>
