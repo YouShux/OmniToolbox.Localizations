@@ -155,8 +155,8 @@
         <target>自動狩獵</target>
       </trans-unit>
       <trans-unit id="AutoIshgardRestorationDescription" xml:space="preserve">
-        <source>准备好生产材料后，将使用内置自动制作引擎进行生产，随后自动提交并参与库啵好运道。</source>
-        <target>準備好生產材料后，將使用內置自動制作引擎進行生產，隨后自動提交并參與庫啵好運道。</target>
+        <source>自动制作并提交伊修加德重建物品、抽取库啵好运道及兑换振兴票，缺料可一键取回或推至工坊。</source>
+        <target>自動制作并提交伊修加德重建物品、抽取庫啵好運道及兌換振興票，缺料可一鍵取回或推至工坊。</target>
       </trans-unit>
       <trans-unit id="AutoIshgardRestorationTitle" xml:space="preserve">
         <source>自动重建伊修加德</source>
@@ -3090,18 +3090,6 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <source>/omni store &lt;物品ID&gt; &lt;存货地&gt;</source>
         <target>/omni store &lt;物品ID&gt; &lt;存貨地&gt;</target>
       </trans-unit>
-      <trans-unit id="Command.switchvnav.Description" xml:space="preserve">
-        <source>一键在原版 vnavmesh 与 Navex 之间切换，可附加 navex 或 original 指定目标版本</source>
-        <target>一鍵在原版 vnavmesh 與 Navex 之間切換，可附加 navex 或 original 指定目標版本</target>
-      </trans-unit>
-      <trans-unit id="Command.switchvnav.Name" xml:space="preserve">
-        <source>自动切换寻路插件</source>
-        <target>自動切換尋路插件</target>
-      </trans-unit>
-      <trans-unit id="Command.switchvnav.Usage" xml:space="preserve">
-        <source>/omni switchvnav [navex|original]</source>
-        <target>/omni switchvnav [navex|original]</target>
-      </trans-unit>
       <trans-unit id="Command.teleportpanel.Description" xml:space="preserve">
         <source>打开传送面板</source>
         <target>打開傳送面板</target>
@@ -5797,6 +5785,14 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoFish.Completed" xml:space="preserve">
         <source>钓鱼完成：{0}（共 +{1}）</source>
         <target>釣魚完成：{0}（共 +{1}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.DebugLogging" xml:space="preserve">
+        <source>调试日志</source>
+        <target>調試日志</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoFish.DebugLogging.Help" xml:space="preserve">
+        <source>开启后在卫月日志中输出钓场选点、窗口状态、技能与提钩决策及渔获结果，便于排查问题。</source>
+        <target>開啟后在衛月日志中輸出釣場選點、窗口狀態、技能與提鉤決策及漁獲結果，便于排查問題。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoFish.Disabled" xml:space="preserve">
         <source>自动钓鱼模块未启用</source>
@@ -8499,8 +8495,8 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>篩選或策略已變更，請點擊「重新計算」更新路線</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Capacity.Help" xml:space="preserve">
-        <source>补全启动与每步前都会核查背包与陆行鸟鞍囊空位；背包不足 2 格时会先尝试清理本次可丢弃成品，仍不足则自动中止。打开一次陆行鸟鞍囊即可同步鞍囊空位。</source>
-        <target>補全啟動與每步前都會核查背包與陸行鳥鞍囊空位；背包不足 2 格時會先嘗試清理本次可丟棄成品，仍不足則自動中止。打開一次陸行鳥鞍囊即可同步鞍囊空位。</target>
+        <source>开始补全前要求背包至少有 5 个空位；切换钓场或每步前会自动清理本次可丢弃产出，运行中背包不足 2 格且清理后仍不足时自动中止。打开一次陆行鸟鞍囊即可同步鞍囊空位。</source>
+        <target>開始補全前要求背包至少有 5 個空位；切換釣場或每步前會自動清理本次可丟棄產出，運行中背包不足 2 格且清理后仍不足時自動中止。打開一次陸行鳥鞍囊即可同步鞍囊空位。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Capacity.Pill" xml:space="preserve">
         <source>背包余 {0}/{1} · 鞍囊余 {2}/{3}</source>
@@ -8689,16 +8685,16 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
         <target>請先在樹樹妙妙屋中啟用「自動采集」模塊。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Error.BagAndSaddlebagFull" xml:space="preserve">
-        <source>背包与陆行鸟鞍囊空位均不足（背包余 {0}/{1} 格，鞍囊余 {2}/{3} 格），已中止补全。</source>
-        <target>背包與陸行鳥鞍囊空位均不足（背包余 {0}/{1} 格，鞍囊余 {2}/{3} 格），已中止補全。</target>
+        <source>背包与陆行鸟鞍囊空位均不足（至少需要 {4} 格，背包余 {0}/{1} 格，鞍囊余 {2}/{3} 格），已中止补全。</source>
+        <target>背包與陸行鳥鞍囊空位均不足（至少需要 {4} 格，背包余 {0}/{1} 格，鞍囊余 {2}/{3} 格），已中止補全。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Error.BagFullHasSaddlebag" xml:space="preserve">
-        <source>背包空位不足（背包余 {0}/{1} 格），陆行鸟鞍囊尚余 {2}/{3} 格；请先整理背包或将物品移入鞍囊后再继续。</source>
-        <target>背包空位不足（背包余 {0}/{1} 格），陸行鳥鞍囊尚余 {2}/{3} 格；請先整理背包或將物品移入鞍囊后再繼續。</target>
+        <source>背包空位不足（至少需要 {4} 格，背包余 {0}/{1} 格），陆行鸟鞍囊尚余 {2}/{3} 格；请先整理背包或将物品移入鞍囊后再继续。</source>
+        <target>背包空位不足（至少需要 {4} 格，背包余 {0}/{1} 格），陸行鳥鞍囊尚余 {2}/{3} 格；請先整理背包或將物品移入鞍囊后再繼續。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Error.BagFullSaddlebagUnknown" xml:space="preserve">
-        <source>背包空位不足（背包余 {0}/{1} 格，陆行鸟鞍囊尚未读取），已中止补全；请先整理背包。</source>
-        <target>背包空位不足（背包余 {0}/{1} 格，陸行鳥鞍囊尚未讀取），已中止補全；請先整理背包。</target>
+        <source>背包空位不足（至少需要 {2} 格，背包余 {0}/{1} 格，陆行鸟鞍囊尚未读取），已中止补全；请先整理背包。</source>
+        <target>背包空位不足（至少需要 {2} 格，背包余 {0}/{1} 格，陸行鳥鞍囊尚未讀取），已中止補全；請先整理背包。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Error.ModuleDisabled" xml:space="preserve">
         <source>请先在树树妙妙屋中启用「自动笔记补全」模块。</source>
@@ -8903,6 +8899,10 @@ Ctrl + 左鍵：切換全選；Ctrl + 右鍵：切換全選其他。</target>
       <trans-unit id="Feature.AutoLogCompletion.Prereq.LockedNPCShopBlocked" xml:space="preserve">
         <source>{0} 的 NPC 商店未解锁（{1}），且无法走市场板采购，已跳过</source>
         <target>{0} 的 NPC 商店未解鎖（{1}），且無法走市場板采購，已跳過</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoLogCompletion.Prereq.PerceptionInsufficient" xml:space="preserve">
+        <source>捕鱼人鉴别力不足（至少需要 {0}，含随身食物最高 {1}）</source>
+        <target>捕魚人鑒別力不足（至少需要 {0}，含隨身食物最高 {1}）</target>
       </trans-unit>
       <trans-unit id="Feature.AutoLogCompletion.Prereq.SpecialistMissing" xml:space="preserve">
         <source>需要 {0} 专家之证才能制作该配方。</source>
@@ -11594,25 +11594,21 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <source>发送指令</source>
         <target>發送指令</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoSwitchVnavmesh.AlreadyActive" xml:space="preserve">
-        <source>当前已启用 {0}，无需切换。</source>
-        <target>當前已啟用 {0}，無需切換。</target>
-      </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.AutoOnAutomation" xml:space="preserve">
-        <source>自动类功能自动切换</source>
-        <target>自動類功能自動切換</target>
+        <source>自动类功能自动配置</source>
+        <target>自動類功能自動配置</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.AutoOnAutomation.Help" xml:space="preserve">
-        <source>自动类功能启动时自动切换为 Navex</source>
-        <target>自動類功能啟動時自動切換為 Navex</target>
+        <source>自动类功能启动时自动安装或启用 Navex</source>
+        <target>自動類功能啟動時自動安裝或啟用 Navex</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.AutoSwitchedToNavex" xml:space="preserve">
-        <source>检测到启动需求，已自动切换为 {0}。</source>
-        <target>檢測到啟動需求，已自動切換為 {0}。</target>
+        <source>检测到启动需求，已自动配置并启用 Navex。</source>
+        <target>檢測到啟動需求，已自動配置并啟用 Navex。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.Busy" xml:space="preserve">
-        <source>正在切换寻路插件，请稍候。</source>
-        <target>正在切換尋路插件，請稍候。</target>
+        <source>正在配置 Navex，请稍候。</source>
+        <target>正在配置 Navex，請稍候。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.Cancel" xml:space="preserve">
         <source>取消</source>
@@ -11621,10 +11617,6 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
       <trans-unit id="Feature.AutoSwitchVnavmesh.ChatNotify" xml:space="preserve">
         <source>聊天框提醒</source>
         <target>聊天框提醒</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoSwitchVnavmesh.CommandHelp" xml:space="preserve">
-        <source>一键在原版 vnavmesh 与 Navex 之间切换，可附加 navex 或 original 指定目标版本</source>
-        <target>一鍵在原版 vnavmesh 與 Navex 之間切換，可附加 navex 或 original 指定目標版本</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.Configuring" xml:space="preserve">
         <source>正在配置...</source>
@@ -11635,16 +11627,16 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
         <target>確認</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.CurrentStatus" xml:space="preserve">
-        <source>当前版本：{0}</source>
-        <target>當前版本：{0}</target>
+        <source>当前状态：{0}</source>
+        <target>當前狀態：{0}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.Description" xml:space="preserve">
-        <source>自动类功能启动时自动切换为 Navex，并提供命令一键在原版 vnavmesh 与 Navex 之间切换。</source>
-        <target>自動類功能啟動時自動切換為 Navex，并提供命令一鍵在原版 vnavmesh 與 Navex 之間切換。</target>
+        <source>自动类功能启动时自动安装或启用 Navex，并提供一键配置与更新至最新版。</source>
+        <target>自動類功能啟動時自動安裝或啟用 Navex，并提供一鍵配置與更新至最新版。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.Failed" xml:space="preserve">
-        <source>切换为 {0} 失败：{1}</source>
-        <target>切換為 {0} 失敗：{1}</target>
+        <source>自动配置 Navex 失败：{0}</source>
+        <target>自動配置 Navex 失敗：{0}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.PopupNotify" xml:space="preserve">
         <source>弹窗提醒</source>
@@ -11652,61 +11644,45 @@ NPC修理：前往距離自己最近的NPC修理，按照傳送費判斷；
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.SetupConfirmDescription" xml:space="preserve">
         <source>将依次执行以下操作：
-1. 检查并添加/启用原版 vnavmesh 与 Navex 的插件库链。
-2. 刷新插件库，先安装或更新原版 vnavmesh 至最新版，再安装或更新 Navex 至最新版。
-3. 完成后仅保持启用 Navex（原版 vnavmesh 保持停用），避免寻路插件冲突。</source>
+1. 检查并添加/启用 Navex 插件库链。
+2. 刷新插件库，安装或更新 Navex 至最新版。
+3. 完成后自动启用 Navex。</source>
         <target>將依次執行以下操作：
-1. 檢查并添加/啟用原版 vnavmesh 與 Navex 的插件庫鏈。
-2. 刷新插件庫，先安裝或更新原版 vnavmesh 至最新版，再安裝或更新 Navex 至最新版。
-3. 完成后僅保持啟用 Navex（原版 vnavmesh 保持停用），避免尋路插件沖突。</target>
+1. 檢查并添加/啟用 Navex 插件庫鏈。
+2. 刷新插件庫，安裝或更新 Navex 至最新版。
+3. 完成后自動啟用 Navex。</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.SetupConfirmTitle" xml:space="preserve">
-        <source>确认一键配置寻路插件吗？</source>
-        <target>確認一鍵配置尋路插件嗎？</target>
+        <source>确认一键配置 Navex 吗？</source>
+        <target>確認一鍵配置 Navex 嗎？</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.SetupFailed" xml:space="preserve">
-        <source>一键配置寻路插件失败：{0}</source>
-        <target>一鍵配置尋路插件失敗：{0}</target>
+        <source>一键配置 Navex 失败：{0}</source>
+        <target>一鍵配置 Navex 失敗：{0}</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.SetupNow" xml:space="preserve">
-        <source>一键配置寻路</source>
-        <target>一鍵配置尋路</target>
+        <source>一键配置 Navex</source>
+        <target>一鍵配置 Navex</target>
       </trans-unit>
       <trans-unit id="Feature.AutoSwitchVnavmesh.SetupSuccess" xml:space="preserve">
-        <source>已完成寻路插件配置（原版 vnavmesh {0} / Navex {1}），当前已启用 Navex。</source>
-        <target>已完成尋路插件配置（原版 vnavmesh {0} / Navex {1}），當前已啟用 Navex。</target>
+        <source>已完成 Navex 配置（{0}），当前已启用。</source>
+        <target>已完成 Navex 配置（{0}），當前已啟用。</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoSwitchVnavmesh.SwitchedTo" xml:space="preserve">
-        <source>已切换为 {0}。</source>
-        <target>已切換為 {0}。</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoSwitchVnavmesh.Switching" xml:space="preserve">
-        <source>正在切换...</source>
-        <target>正在切換...</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoSwitchVnavmesh.TargetNotInstalled" xml:space="preserve">
-        <source>未检测到已安装的 {0}，请先在卫月插件库同时安装原版 vnavmesh 与 Navex。</source>
-        <target>未檢測到已安裝的 {0}，請先在衛月插件庫同時安裝原版 vnavmesh 與 Navex。</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoSwitchVnavmesh.Title" xml:space="preserve">
-        <source>自动切换 Navex</source>
-        <target>自動切換 Navex</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoSwitchVnavmesh.ToggleNow" xml:space="preserve">
-        <source>一键切换</source>
-        <target>一鍵切換</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoSwitchVnavmesh.VariantNavex" xml:space="preserve">
-        <source>Navex</source>
-        <target>Navex</target>
-      </trans-unit>
-      <trans-unit id="Feature.AutoSwitchVnavmesh.VariantNone" xml:space="preserve">
+      <trans-unit id="Feature.AutoSwitchVnavmesh.StatusDisabled" xml:space="preserve">
         <source>未启用</source>
         <target>未啟用</target>
       </trans-unit>
-      <trans-unit id="Feature.AutoSwitchVnavmesh.VariantOriginal" xml:space="preserve">
-        <source>原版 vnavmesh</source>
-        <target>原版 vnavmesh</target>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.StatusEnabled" xml:space="preserve">
+        <source>已启用</source>
+        <target>已啟用</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.StatusNotInstalled" xml:space="preserve">
+        <source>未安装</source>
+        <target>未安裝</target>
+      </trans-unit>
+      <trans-unit id="Feature.AutoSwitchVnavmesh.Title" xml:space="preserve">
+        <source>自动配置 Navex</source>
+        <target>自動配置 Navex</target>
       </trans-unit>
       <trans-unit id="Feature.AutoTree.State.Confirmation" xml:space="preserve">
         <source>开始确认</source>
@@ -14981,6 +14957,14 @@ DOT/HOT 效果平均每 {0:F1} 點提高 0.1%。</target>
       <trans-unit id="Feature.BetterUserMacro.DragSwap.Help" xml:space="preserve">
         <source>鼠标拖动宏到空位可以直接修改位置，拖到已有宏会交换位置。</source>
         <target>鼠標拖動宏到空位可以直接修改位置，拖到已有宏會交換位置。</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterUserMacro.EnableMacroQueueing" xml:space="preserve">
+        <source>允许宏技能排队</source>
+        <target>允許宏技能排隊</target>
+      </trans-unit>
+      <trans-unit id="Feature.BetterUserMacro.EnableMacroQueueing.Help" xml:space="preserve">
+        <source>将宏触发的技能按普通施法模式提交，使其进入技能队列。</source>
+        <target>將宏觸發的技能按普通施法模式提交，使其進入技能隊列。</target>
       </trans-unit>
       <trans-unit id="Feature.BetterUserMacro.LineNumbers" xml:space="preserve">
         <source>宏行号</source>
@@ -19510,14 +19494,6 @@ Mount（坐騎）、Retainer（雇員）等。</target>
         <source>未找到匹配的技能</source>
         <target>未找到匹配的技能</target>
       </trans-unit>
-      <trans-unit id="Feature.MacroRedirection.EnableMacroQueueing" xml:space="preserve">
-        <source>允许宏技能排队</source>
-        <target>允許宏技能排隊</target>
-      </trans-unit>
-      <trans-unit id="Feature.MacroRedirection.EnableMacroQueueing.Help" xml:space="preserve">
-        <source>将宏触发的技能按普通施法模式提交，使其进入技能队列。</source>
-        <target>將宏觸發的技能按普通施法模式提交，使其進入技能隊列。</target>
-      </trans-unit>
       <trans-unit id="Feature.MacroRedirection.Error.InvalidTarget" xml:space="preserve">
         <source>无效目标</source>
         <target>無效目標</target>
@@ -21125,6 +21101,14 @@ Mount（坐騎）、Retainer（雇員）等。</target>
       <trans-unit id="Feature.MultiToolbar.CustomDeliveries.Rank" xml:space="preserve">
         <source>信赖等级：{0}/{1}</source>
         <target>信賴等級：{0}/{1}</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.CustomDeliveries.TitleAchievement" xml:space="preserve">
+        <source>称号成就：{0}（{1}/{2}）</source>
+        <target>稱號成就：{0}（{1}/{2}）</target>
+      </trans-unit>
+      <trans-unit id="Feature.MultiToolbar.CustomDeliveries.TitleProgress" xml:space="preserve">
+        <source>称号进度：{0}/{1}</source>
+        <target>稱號進度：{0}/{1}</target>
       </trans-unit>
       <trans-unit id="Feature.MultiToolbar.CustomDeliveries.Unavailable" xml:space="preserve">
         <source>当前角色的老主顾数据不可用。</source>
@@ -23670,6 +23654,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <source>正在驱散：{0}</source>
         <target>正在驅散：{0}</target>
       </trans-unit>
+      <trans-unit id="Feature.RaiseDispelEnhancement.CastingLimitBreak" xml:space="preserve">
+        <source>正在施放极限技</source>
+        <target>正在施放極限技</target>
+      </trans-unit>
+      <trans-unit id="Feature.RaiseDispelEnhancement.CastingLimitBreakWithCaster" xml:space="preserve">
+        <source>正在施放极限技：{0}</source>
+        <target>正在施放極限技：{0}</target>
+      </trans-unit>
       <trans-unit id="Feature.RaiseDispelEnhancement.CastingRaise" xml:space="preserve">
         <source>正在复活</source>
         <target>正在復活</target>
@@ -23700,13 +23692,13 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       </trans-unit>
       <trans-unit id="Feature.RaiseDispelEnhancement.DisplayRangeHelp" xml:space="preserve">
         <source>全部职业：所有职业都显示驱散、复活提醒；
-部分职业：仅有驱散、复活技能的职业显示提醒。
+部分职业：仅有驱散、复活技能的职业显示驱散与复活提醒（极限技提醒在所有职业下均显示）。
 “部分职业”当前包含：
 治疗：白魔法师、学者、占星术士、贤者
 可复活法系：召唤师、赤魔法师、青魔法师
 可驱散输出：吟游诗人</source>
         <target>全部職業：所有職業都顯示驅散、復活提醒；
-部分職業：僅有驅散、復活技能的職業顯示提醒。
+部分職業：僅有驅散、復活技能的職業顯示驅散與復活提醒（極限技提醒在所有職業下均顯示）。
 “部分職業”當前包含：
 治療：白魔法師、學者、占星術士、賢者
 可復活法系：召喚師、赤魔法師、青魔法師
@@ -23715,6 +23707,14 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
       <trans-unit id="Feature.RaiseDispelEnhancement.IconScale" xml:space="preserve">
         <source>世界图标缩放</source>
         <target>世界圖標縮放</target>
+      </trans-unit>
+      <trans-unit id="Feature.RaiseDispelEnhancement.LimitBreak" xml:space="preserve">
+        <source>极限技</source>
+        <target>極限技</target>
+      </trans-unit>
+      <trans-unit id="Feature.RaiseDispelEnhancement.LimitBreakListColor" xml:space="preserve">
+        <source>极限技列表颜色</source>
+        <target>極限技列表顏色</target>
       </trans-unit>
       <trans-unit id="Feature.RaiseDispelEnhancement.List" xml:space="preserve">
         <source>队伍列表</source>
@@ -30213,8 +30213,8 @@ Ctrl+左鍵：啟停一次插件、Ctrl+右鍵：啟動/關閉插件。</target>
         <target>低血量隊友高亮</target>
       </trans-unit>
       <trans-unit id="MacroRedirectionDescription" xml:space="preserve">
-        <source>按职业、修饰键与目标优先级重定向技能施法目标，支持鼠标悬停、准星、地面光标施放与宏技能排队。</source>
-        <target>按職業、修飾鍵與目標優先級重定向技能施法目標，支持鼠標懸停、準星、地面光標施放與宏技能排隊。</target>
+        <source>按职业、修饰键与目标优先级重定向技能施法目标，支持鼠标悬停、准星与地面光标施放。</source>
+        <target>按職業、修飾鍵與目標優先級重定向技能施法目標，支持鼠標懸停、準星與地面光標施放。</target>
       </trans-unit>
       <trans-unit id="MacroRedirectionTitle" xml:space="preserve">
         <source>宏重定向</source>
@@ -32383,8 +32383,8 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
         <target>快捷面板調整</target>
       </trans-unit>
       <trans-unit id="RaiseDispelEnhancementDescription" xml:space="preserve">
-        <source>在世界内标记已复活、正在复活、可驱散与正在驱散目标，并在小队/团队列表中显示提醒。</source>
-        <target>在世界內標記已復活、正在復活、可驅散與正在驅散目標，并在小隊/團隊列表中顯示提醒。</target>
+        <source>在世界内标记已复活、正在复活、可驱散、正在驱散目标与施放极限技的队员，并在小队/团队列表中显示提醒。</source>
+        <target>在世界內標記已復活、正在復活、可驅散、正在驅散目標與施放極限技的隊員，并在小隊/團隊列表中顯示提醒。</target>
       </trans-unit>
       <trans-unit id="RaiseDispelEnhancementTitle" xml:space="preserve">
         <source>复活驱散提醒增强</source>
@@ -34119,6 +34119,10 @@ Token 保存至 Windows 憑據管理器，不寫入插件配置；系統憑據�
       <trans-unit id="TreeHouse.ModuleCount.Help" xml:space="preserve">
         <source>已启动模块数 / 已加载模块总数。</source>
         <target>已啟動模塊數 / 已加載模塊總數。</target>
+      </trans-unit>
+      <trans-unit id="TreeHouse.Prerequisite" xml:space="preserve">
+        <source>前置功能</source>
+        <target>前置功能</target>
       </trans-unit>
       <trans-unit id="TreeHouse.Recommend" xml:space="preserve">
         <source>推荐搭配</source>
